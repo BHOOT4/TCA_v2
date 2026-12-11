@@ -1,0 +1,35 @@
+name: Daily Exam Study Material
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 0 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: exam-daily
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -u agent.py
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ -d data ]; then
+            git add data/state.json data/vocabulary.json data/news-*.json 2>/dev/null || true
+            git add -f data/state.json 2>/dev/null || true
+            for f in data/vocabulary.json data/news-*.json; do [ ! -f "$f" ] || git add "$f"; done
+            git diff --cached --quiet || (git commit -m 'Save daily study material' && git push)
+          fi
