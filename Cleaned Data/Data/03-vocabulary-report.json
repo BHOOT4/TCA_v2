@@ -1,17 +1,17 @@
 {
   "day": "2026-12-11",
-  "status": "partial",
-  "api_calls": 30,
+  "status": "complete",
+  "api_calls": 29,
   "article_errors": 0,
   "classification_errors": 0,
-  "vocabulary_errors": 4,
+  "vocabulary_errors": 0,
   "generated_this_run": 0,
-  "neurons_local": 2329.387,
-  "stage_neurons": 1369.333,
-  "elapsed_seconds": 163.07,
-  "input_count": 10,
-  "selected_words": 156,
-  "cached_entries": 136,
-  "article_vocabulary_entries": 136,
-  "pending_words": 20
+  "neurons_local": 3874.106,
+  "stage_neurons": 879.091,
+  "elapsed_seconds": 146.39,
+  "input_count": 11,
+  "selected_words": 255,
+  "cached_entries": 312,
+  "article_vocabulary_entries": 258,
+  "pending_words": 0
 }

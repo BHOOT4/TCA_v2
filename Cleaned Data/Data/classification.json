@@ -1,255 +1,195 @@
 {
-  "sha256": "c3db7bd63d9962cc1df1f711aa4a26731cd91eeb9c4e3e85d103c69cba47a690",
+  "sha256": "f6c53f732ff966ac8bcc55356bc1a9f7c0cfcb09d7d4e3484f63d53817b68441",
   "scores": {
-    "aff4927fe3e8967ec612": {
-      "id": "aff4927fe3e8967ec612",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Routine Market Operation",
-      "eligible": false,
-      "event": "Government Stock Auction Results",
-      "entity": "Reserve Bank of India"
-    },
-    "ced5b7ec735ddc5dddbf": {
-      "id": "ced5b7ec735ddc5dddbf",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Routine Market Operation",
-      "eligible": false,
-      "event": "Government Stock Auction Results",
-      "entity": "Reserve Bank of India"
-    },
-    "f34b083d556c533c4889": {
-      "id": "f34b083d556c533c4889",
-      "upsc": 65,
-      "banking": 85,
-      "ssc": 50,
-      "category": "Regulatory Action",
-      "eligible": true,
-      "event": "Extension of RBI directions on Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd",
-      "entity": "Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd"
-    },
-    "7fe6056dca19c2f3f03e": {
-      "id": "7fe6056dca19c2f3f03e",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Routine Market Operation",
-      "eligible": false,
-      "event": "Underwriting Auction Results",
-      "entity": "Reserve Bank of India"
-    },
-    "a5e17f22163f72273202": {
-      "id": "a5e17f22163f72273202",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Routine Market Operation",
-      "eligible": false,
-      "event": "Daily Money Market Operations Summary",
-      "entity": "Reserve Bank of India"
-    },
-    "13c376bdfe0afe5f7904": {
-      "id": "13c376bdfe0afe5f7904",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Routine Market Operation",
-      "eligible": false,
-      "event": "Sovereign Gold Bond Premature Redemption Price",
-      "entity": "Sovereign Gold Bond Scheme"
-    },
-    "a2a89bc8833e7c1a61ee": {
-      "id": "a2a89bc8833e7c1a61ee",
-      "upsc": 45,
-      "banking": 30,
-      "ssc": 35,
-      "category": "International Organizations",
-      "eligible": false,
-      "event": "Launch of WTO BISD web portal for decision compilations",
-      "entity": "World Trade Organization"
-    },
-    "61b0b9c01b889fce094f": {
-      "id": "61b0b9c01b889fce094f",
-      "upsc": 40,
-      "banking": 75,
-      "ssc": 50,
-      "category": "Banking/Policy",
-      "eligible": true,
-      "event": "Re-assignment of Lead Bank for North East Delhi district to Canara Bank, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "662008f38d3006078809": {
-      "id": "662008f38d3006078809",
+    "0b09f004d031e527f3fa": {
+      "id": "0b09f004d031e527f3fa",
       "upsc": 75,
-      "banking": 85,
-      "ssc": 60,
-      "category": "Monetary Policy",
+      "banking": 0,
+      "ssc": 65,
+      "category": "Science & Environment",
       "eligible": true,
-      "event": "RBI Post-Monetary Policy Press Conference discussing gold loans and inflation, Dec 2026",
-      "entity": "Reserve Bank of India"
+      "event": "NASA GRACE-FO data analysis on groundwater and drought reversal in US Four Corners region (Sept-Dec 2026)",
+      "entity": "NASA"
     },
     "984053df56f4e264a894": {
       "id": "984053df56f4e264a894",
-      "upsc": 50,
+      "upsc": 40,
       "banking": 0,
       "ssc": 30,
-      "category": "Science/Astronomy",
+      "category": "Science & Technology",
       "eligible": false,
-      "event": "Observation of lenticular galaxy NGC 1316 by Nancy Grace Roman Space Telescope",
-      "entity": "NASA"
+      "event": "Observation of NGC 1316 by Roman Space Telescope",
+      "entity": "Nancy Grace Roman Space Telescope"
     },
     "d509c6c2d72b4a5f9e75": {
       "id": "d509c6c2d72b4a5f9e75",
-      "upsc": 65,
+      "upsc": 85,
       "banking": 0,
-      "ssc": 40,
-      "category": "Environment/Geography",
+      "ssc": 75,
+      "category": "Geography/Environment",
       "eligible": true,
-      "event": "Occurrence of twin tropical cyclones Kaani and Bertrand in the Indian Ocean, Dec 2026",
-      "entity": "India Meteorological Department"
+      "event": "Occurrence of twin tropical cyclones Kaani and Bertrand in Indian Ocean",
+      "entity": "Indian Ocean"
     },
     "dc2375790e15020b6d67": {
       "id": "dc2375790e15020b6d67",
-      "upsc": 45,
+      "upsc": 20,
       "banking": 0,
-      "ssc": 30,
-      "category": "Science",
+      "ssc": 10,
+      "category": "General Awareness",
       "eligible": false,
-      "event": "NASA reports over 1000 citizen science volunteers co-authoring research papers",
+      "event": "NASA citizen science volunteer contributions",
       "entity": "NASA"
-    },
-    "b2df2eb5edd0929ca91c": {
-      "id": "b2df2eb5edd0929ca91c",
-      "upsc": 60,
-      "banking": 0,
-      "ssc": 35,
-      "category": "Science/Technology",
-      "eligible": true,
-      "event": "ISS research on in-space manufacturing and self-assembling structures for Moon/Mars, Dec 2026",
-      "entity": "NASA"
-    },
-    "2afbc1556ad1cf12cc30": {
-      "id": "2afbc1556ad1cf12cc30",
-      "upsc": 85,
-      "banking": 90,
-      "ssc": 75,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "RBI issues final directions on Concentration Risk Management for Rural Co-operative Banks (RCBs), Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "b9dc1964939786dafaa1": {
-      "id": "b9dc1964939786dafaa1",
-      "upsc": 80,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Economy",
-      "eligible": true,
-      "event": "India's Balance of Payments (BoP) data for October 2026 released",
-      "entity": "Balance of Payments"
-    },
-    "ae1d81da4e33bc4be4e3": {
-      "id": "ae1d81da4e33bc4be4e3",
-      "upsc": 75,
-      "banking": 85,
-      "ssc": 70,
-      "category": "Technology/Regulation",
-      "eligible": true,
-      "event": "RBI issues Guidance on Responsible Adoption of Artificial Intelligence (RAAI) in the Financial Sector, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "7463888ef3d8abcb5a8e": {
-      "id": "7463888ef3d8abcb5a8e",
-      "upsc": 60,
-      "banking": 65,
-      "ssc": 50,
-      "category": "Banking Regulation",
-      "eligible": false,
-      "event": "Repeal of previous RCB Concentration Risk Management Directions",
-      "entity": "Reserve Bank of India"
-    },
-    "2e651e49c9df446c134f": {
-      "id": "2e651e49c9df446c134f",
-      "upsc": 75,
-      "banking": 85,
-      "ssc": 70,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "Amendment to RCB Credit Facilities Directions regarding housing loan tenors and moratoriums, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "8c0207abab5bb7ecfa47": {
-      "id": "8c0207abab5bb7ecfa47",
-      "upsc": 85,
-      "banking": 90,
-      "ssc": 75,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "Issuance of new RBI (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
-      "entity": "Reserve Bank of India"
     },
     "eeeca2275ef3b042e75b": {
       "id": "eeeca2275ef3b042e75b",
-      "upsc": 75,
+      "upsc": 50,
       "banking": 0,
-      "ssc": 0,
-      "category": "International Relations/Science",
-      "eligible": true,
-      "event": "Italy and NASA sign agreement for Multi-Purpose Habitation module for Moon Base architecture, Dec 2026",
+      "ssc": 40,
+      "category": "International Relations",
+      "eligible": false,
+      "event": "Italy-NASA agreement for Moon Base architecture",
       "entity": "Italian Space Agency"
     },
     "4442b4d62dc90334e6ec": {
       "id": "4442b4d62dc90334e6ec",
       "upsc": 65,
       "banking": 0,
-      "ssc": 0,
+      "ssc": 55,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "NASA HiCAM project reaches milestone in advanced composite aircraft manufacturing designs for 2028-29",
-      "entity": "NASA"
+      "event": "Milestone in HiCAM project for composite aircraft manufacturing",
+      "entity": "NASA Langley Research Center"
     },
     "eaece3eb70d3431ba1c1": {
       "id": "eaece3eb70d3431ba1c1",
-      "upsc": 70,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Release of first images from NASA's Roman Space Telescope after deployment to L2 point, Dec 2026",
-      "entity": "NASA Roman Space Telescope"
-    },
-    "0b09f004d031e527f3fa": {
-      "id": "0b09f004d031e527f3fa",
       "upsc": 75,
       "banking": 0,
       "ssc": 60,
-      "category": "Science & Environment",
+      "category": "Science & Technology",
       "eligible": true,
-      "event": "NASA GRACE-FO data analysis on Four Corners drought turnaround and groundwater levels, Dec 2026",
-      "entity": "NASA"
+      "event": "Release of first images from Roman Space Telescope",
+      "entity": "Nancy Grace Roman Space Telescope"
     },
-    "5c1a4cbdcdaf40e5b76c": {
-      "id": "5c1a4cbdcdaf40e5b76c",
-      "upsc": 40,
-      "banking": 0,
-      "ssc": 30,
-      "category": "Education/Outreach",
-      "eligible": false,
-      "event": "NASA Science Activation Program student success story",
-      "entity": "NASA"
+    "8ec12e63e91254a29fe6": {
+      "id": "8ec12e63e91254a29fe6",
+      "upsc": 90,
+      "banking": 60,
+      "ssc": 75,
+      "category": "Government Scheme",
+      "eligible": true,
+      "event": "Approval of Sagarmala 2.0 Scheme, Dec 2026",
+      "entity": "Ministry of Ports, Shipping and Waterways"
     },
-    "0f8bbf9f837822f2169e": {
-      "id": "0f8bbf9f837822f2169e",
-      "upsc": 65,
+    "83d728508249565201e4": {
+      "id": "83d728508249565201e4",
+      "upsc": 85,
       "banking": 50,
-      "ssc": 55,
-      "category": "Space Technology/Contracts",
+      "ssc": 70,
+      "category": "Policy",
       "eligible": true,
-      "event": "NASA awards $45.8 million TENS contract to a.i. solutions Inc. for Moon Base support",
+      "event": "Approval of National Policy for Heritage Public-Private Partnerships, Dec 2026",
+      "entity": "Ministry of Culture"
+    },
+    "5f8c3d5b12d717155f09": {
+      "id": "5f8c3d5b12d717155f09",
+      "upsc": 80,
+      "banking": 55,
+      "ssc": 75,
+      "category": "Agriculture Policy",
+      "eligible": true,
+      "event": "Fixing of Minimum Support Price (MSP) for Copra for 2027 season",
+      "entity": "Ministry of Agriculture and Farmers Welfare"
+    },
+    "9451fa3bbc6cd1345dc6": {
+      "id": "9451fa3bbc6cd1345dc6",
+      "upsc": 85,
+      "banking": 65,
+      "ssc": 80,
+      "category": "Industrial Policy",
+      "eligible": true,
+      "event": "Approval of ₹11,000 crore Scheme for CIE Manufacturing Ecosystem, Nov 2026",
+      "entity": "Ministry of Heavy Industries"
+    },
+    "b2df2eb5edd0929ca91c": {
+      "id": "b2df2eb5edd0929ca91c",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 60,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "NASA ISS research on in-space manufacturing and construction technologies",
       "entity": "NASA"
+    },
+    "f34b083d556c533c4889": {
+      "id": "f34b083d556c533c4889",
+      "upsc": 0,
+      "banking": 10,
+      "ssc": 0,
+      "category": "Regulatory Order",
+      "eligible": false,
+      "event": "Extension of RBI directions for Loknete R.D. (Appa) Kshirsagar Sahakari Bank",
+      "entity": "Reserve Bank of India"
+    },
+    "13c376bdfe0afe5f7904": {
+      "id": "13c376bdfe0afe5f7904",
+      "upsc": 20,
+      "banking": 40,
+      "ssc": 20,
+      "category": "Government Schemes",
+      "eligible": true,
+      "event": "SGB 2019-20 Series I premature redemption price announcement, Dec 2026",
+      "entity": "Sovereign Gold Bond Scheme"
+    },
+    "2afbc1556ad1cf12cc30": {
+      "id": "2afbc1556ad1cf12cc30",
+      "upsc": 75,
+      "banking": 95,
+      "ssc": 70,
+      "category": "Banking Regulation",
+      "eligible": true,
+      "event": "RBI issues Final Directions on Concentration Risk Management for Rural Co-operative Banks, Dec 2026",
+      "entity": "Reserve Bank of India"
+    },
+    "7463888ef3d8abcb5a8e": {
+      "id": "7463888ef3d8abcb5a8e",
+      "upsc": 60,
+      "banking": 50,
+      "ssc": 40,
+      "category": "Banking Regulation",
+      "eligible": true,
+      "event": "Repeal of RBI (Rural Co-operative Banks – Concentration Risk Management) Directions, 2025",
+      "entity": "Reserve Bank of India"
+    },
+    "2e651e49c9df446c134f": {
+      "id": "2e651e49c9df446c134f",
+      "upsc": 75,
+      "banking": 95,
+      "ssc": 70,
+      "category": "Banking Regulation",
+      "eligible": true,
+      "event": "Amendment to RBI (Rural Co-operative Banks – Credit Facilities) Directions, 2026",
+      "entity": "Reserve Bank of India"
+    },
+    "8c0207abab5bb7ecfa47": {
+      "id": "8c0207abab5bb7ecfa47",
+      "upsc": 80,
+      "banking": 95,
+      "ssc": 75,
+      "category": "Banking Regulation",
+      "eligible": true,
+      "event": "Issuance of new RBI (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+      "entity": "Reserve Bank of India"
+    },
+    "662008f38d3006078809": {
+      "id": "662008f38d3006078809",
+      "upsc": 65,
+      "banking": 60,
+      "ssc": 30,
+      "category": "Monetary Policy",
+      "eligible": true,
+      "event": "RBI Post-Monetary Policy Press Conference, Dec 2026",
+      "entity": "Reserve Bank of India"
     }
   }
 }

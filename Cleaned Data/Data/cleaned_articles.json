@@ -1,22 +1,22 @@
 [
   {
-    "id": "b9dc1964939786dafaa1",
-    "title": "Developments in India’s Balance of Payments for the Month of October 2026",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+    "id": "2afbc1556ad1cf12cc30",
+    "title": "Final Directions on Concentration Norms of RCBs",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
     "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172"
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173"
     ],
-    "published": "2026-12-10T17:30:00+05:30",
+    "published": "2026-12-10T18:00:00+05:30",
     "date_status": "feed_date",
     "classification": {
-      "id": "b9dc1964939786dafaa1",
-      "upsc": 80,
+      "id": "2afbc1556ad1cf12cc30",
+      "upsc": 75,
       "banking": 95,
       "ssc": 70,
-      "category": "Economy",
+      "category": "Banking Regulation",
       "eligible": true,
-      "event": "India's Balance of Payments (BoP) data for October 2026 released",
-      "entity": "Balance of Payments"
+      "event": "RBI issues Final Directions on Concentration Risk Management for Rural Co-operative Banks, Dec 2026",
+      "entity": "Reserve Bank of India"
     },
     "exam_labels": [
       "upsc",
@@ -24,17 +24,101 @@
       "ssc"
     ],
     "primary_exam": "banking",
-    "article": "Press Releases\n| () | \n| Date : Dec 10, 2026 | \n| Developments in India’s Balance of Payments for the Month of October 2026 | \n| Preliminary data on India’s balance of payments (BoP) for October 2026 are presented in the following table. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1694 | \n| Major Items of India's Balance of Payments |  |  |  |  | \n| (US$ billion) |  |  |  |  | \n| Item | October 2025 PR | October 2026 P | April-October 2025 PR | April-October 2026 P | \n| A. Current Account (Net) [A.1 to A.4] | -20.0 | -18.9 | -42.7 | -44.5 | \n| A.1 Merchandise (Net) [a-b] | -43.3 | -39.6 | -201.3 | -216.4 | \n| a. Exports | 34.4 | 50.4 | 255.9 | 315.1 | \n| b. Imports | 77.7 | 90.0 | 457.2 | 531.5 | \n| A.2 Services (Net) [a-b] | 17.4 | 16.5 | 116.2 | 122.3 | \n| a. Exports | 35.2 | 37.5 | 234.2 | 256.8 | \n| b. Imports | 17.7 | 21.1 | 118.0 | 134.5 | \n| A.3 Transfers (Net) | 10.7 | 11.5 | 77.9 | 89.4 | \n| A.4 Income (Net) | -4.8 | -7.2 | -35.4 | -39.8 | \n| B. Capital Account (Net) [B.1 to B.6] | 10.1 | -2.2 | 26.3 | 90.2 | \n| B.1 Foreign Direct Investment (Net) [a-b] | -2.1 | 0.04 | 6.0 | 9.6 | \n| a. In India (Net) | 1.0 | 3.8 | 27.9 | 35.4 | \n| b. Abroad (Net) | 3.2 | 3.7 | 21.9 | 25.9 | \n| B.2 Foreign Portfolio Investment (Net) [a-b] | 3.4 | -1.3 | -0.7 | -10.6 | \n| a. In India (Net) | 3.5 | -1.2 | 0.5 | -9.7 | \n| b. Abroad (Net) | 0.03 | 0.1 | 1.2 | 0.9 | \n| B.3 External Commercial Borrowings (Net) [a-b] | 2.2 | -6.1 | 9.4 | -46.4 | \n| a. To India (Net) | 1.0 | -3.4 | 7.7 | 7.4 | \n| b. By India (Net) | -1.2 | 2.7 | -1.7 | 53.8 | \n| B.4 Short-term Credit to India (Net) | 4.1 | 2.2 | 8.0 | 9.2 | \n| B.5 Banking Capital (Net) | 3.3 | 4.1 | 3.6 | 128.6 | \n| of which: NRI Deposits (Net) | 2.3 | 0.7 | 8.4 | 126.3 | \n| B.6 Other Capital (Net) | -0.8 | -1.1 | 0.1 | -0.2 | \n| C. Overall Balance (A+B) | -9.9 | -21.1 | -16.3 | 45.7 | \n| D. Monetary Movements [‘-’ : Increase ; ‘+’ : Decrease] | 9.9 | 21.1 | 16.3 | -45.7 | \n| PR: Partially Revised; and P: Preliminary. |  |  |  |  | \n| Notes: 1.",
+    "article": "Press Releases\n| () | \n| Date : Dec 10, 2026 | \n| Final Directions on Concentration Norms of RCBs | \n| Reserve Bank vide press release dated August 6, 2026 on “Review of Guidelines on Concentration Risk Management - Rural Co-operative Banks” had issued the following two draft directions seeking feedback from stakeholders: 2.\n\nThe draft Directions proposed, inter alia, prudential exposure limits for single / group counterparties, enhanced housing loan limits, prudential ceilings on unsecured advances, limit on inter-bank deposits, guidelines on lending to nominal members, and withdrawal of sectoral exposure limits, except for real estate sector.\n\nAdditionally, it was proposed to allow flexibility to larger RCBs with deposits above ₹1,000 crore in deciding the tenor and moratorium requirements for housing loans, while increasing the ceilings for these parameters in cases of other RCBs.",
     "article_method": "extractive_modular",
-    "source_hash": "c602141bdfb409eb30fd5eccd9a183c0dfb58a39a68d06f98746048f16747552",
+    "source_hash": "0e1136fbdec5ac944a8f02071e5e06a353617df81dead0f4f82e104a9461364a",
     "selected_sentences": [
       {
         "id": 0,
-        "text": "Press Releases\n| () | \n| Date : Dec 10, 2026 | \n| Developments in India’s Balance of Payments for the Month of October 2026 | \n| Preliminary data on India’s balance of payments (BoP) for October 2026 are presented in the following table. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1694 | \n| Major Items of India's Balance of Payments |  |  |  |  | \n| (US$ billion) |  |  |  |  | \n| Item | October 2025 PR | October 2026 P | April-October 2025 PR | April-October 2026 P | \n| A. Current Account (Net) [A.1 to A.4] | -20.0 | -18.9 | -42.7 | -44.5 | \n| A.1 Merchandise (Net) [a-b] | -43.3 | -39.6 | -201.3 | -216.4 | \n| a. Exports | 34.4 | 50.4 | 255.9 | 315.1 | \n| b. Imports | 77.7 | 90.0 | 457.2 | 531.5 | \n| A.2 Services (Net) [a-b] | 17.4 | 16.5 | 116.2 | 122.3 | \n| a. Exports | 35.2 | 37.5 | 234.2 | 256.8 | \n| b. Imports | 17.7 | 21.1 | 118.0 | 134.5 | \n| A.3 Transfers (Net) | 10.7 | 11.5 | 77.9 | 89.4 | \n| A.4 Income (Net) | -4.8 | -7.2 | -35.4 | -39.8 | \n| B. Capital Account (Net) [B.1 to B.6] | 10.1 | -2.2 | 26.3 | 90.2 | \n| B.1 Foreign Direct Investment (Net) [a-b] | -2.1 | 0.04 | 6.0 | 9.6 | \n| a. In India (Net) | 1.0 | 3.8 | 27.9 | 35.4 | \n| b. Abroad (Net) | 3.2 | 3.7 | 21.9 | 25.9 | \n| B.2 Foreign Portfolio Investment (Net) [a-b] | 3.4 | -1.3 | -0.7 | -10.6 | \n| a. In India (Net) | 3.5 | -1.2 | 0.5 | -9.7 | \n| b. Abroad (Net) | 0.03 | 0.1 | 1.2 | 0.9 | \n| B.3 External Commercial Borrowings (Net) [a-b] | 2.2 | -6.1 | 9.4 | -46.4 | \n| a. To India (Net) | 1.0 | -3.4 | 7.7 | 7.4 | \n| b. By India (Net) | -1.2 | 2.7 | -1.7 | 53.8 | \n| B.4 Short-term Credit to India (Net) | 4.1 | 2.2 | 8.0 | 9.2 | \n| B.5 Banking Capital (Net) | 3.3 | 4.1 | 3.6 | 128.6 | \n| of which: NRI Deposits (Net) | 2.3 | 0.7 | 8.4 | 126.3 | \n| B.6 Other Capital (Net) | -0.8 | -1.1 | 0.1 | -0.2 | \n| C. Overall Balance (A+B) | -9.9 | -21.1 | -16.3 | 45.7 | \n| D. Monetary Movements [‘-’ : Increase ; ‘+’ : Decrease] | 9.9 | 21.1 | 16.3 | -45.7 | \n| PR: Partially Revised; and P: Preliminary. |  |  |  |  | \n| Notes: 1."
+        "text": "Press Releases\n| () | \n| Date : Dec 10, 2026 | \n| Final Directions on Concentration Norms of RCBs | \n| Reserve Bank vide press release dated August 6, 2026 on “Review of Guidelines on Concentration Risk Management - Rural Co-operative Banks” had issued the following two draft directions seeking feedback from stakeholders: 2."
+      },
+      {
+        "id": 1,
+        "text": "The draft Directions proposed, inter alia, prudential exposure limits for single / group counterparties, enhanced housing loan limits, prudential ceilings on unsecured advances, limit on inter-bank deposits, guidelines on lending to nominal members, and withdrawal of sectoral exposure limits, except for real estate sector."
+      },
+      {
+        "id": 2,
+        "text": "Additionally, it was proposed to allow flexibility to larger RCBs with deposits above ₹1,000 crore in deciding the tenor and moratorium requirements for housing loans, while increasing the ceilings for these parameters in cases of other RCBs."
       }
     ],
-    "topic": "Balance of Payments",
-    "event": "India's Balance of Payments (BoP) data for October 2026 released",
+    "topic": "Reserve Bank of India",
+    "event": "RBI issues Final Directions on Concentration Risk Management for Rural Co-operative Banks, Dec 2026",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "2e651e49c9df446c134f",
+    "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+    "source_urls": [
+      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
+    ],
+    "published": "2026-12-10T18:00:00+05:30",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "2e651e49c9df446c134f",
+      "upsc": 75,
+      "banking": 95,
+      "ssc": 70,
+      "category": "Banking Regulation",
+      "eligible": true,
+      "event": "Amendment to RBI (Rural Co-operative Banks – Credit Facilities) Directions, 2026",
+      "entity": "Reserve Bank of India"
+    },
+    "exam_labels": [
+      "upsc",
+      "banking",
+      "ssc"
+    ],
+    "primary_exam": "banking",
+    "article": "Notifications\n| () | \n| Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 | \n| RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) Directions, 2025 (hereinafter referred to as ‘the Directions’).\n\nOn a review and in exercise of the powers conferred by the Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949; and all other enabling provisions / laws in this regard, the Reserve Bank of India being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.\n\nThe Amendment Directions modifies the Directions as under: 3(1) In ‘Chapter VI – Housing Loan’ of the Directions, the following modifications shall be effected:- (i) Section D “Period of Loan” shall be replaced as under: D. Tenor of and moratorium on Housing Loan (ii) Paragraph 64 shall be substituted with the following paragraph: 64. (1) The tenor of housing loans extended by an RCB with deposits upto ₹1000 crore as on March 31 of the preceding financial year, shall not exceed 20 years, including any moratorium period.\n\nMoratorium period in housing loans for these RCBs may be permitted upto the date of completion of construction, subject to a maximum of 24 months from the date of first disbursement of the loan. (2) Other RCBs are permitted to determine the tenor of housing loans, including moratorium periods, as per their Board-approved policies. (3) Moratorium may be allowed only in cases of housing loans extended for under construction houses.\n\nLoans for repairs / additions / alterations (1) A RCB may extend additional finance to carry out alterations and repairs to house / flat already financed by them.\n\nIn the case of individuals, who might have raised funds for construction / acquisition of accommodation from other sources and need supplementary finance, banks may extend credit after obtaining pari passu or second mortgage charge in their favour over the property already mortgaged in favour of other lenders, and / or against such other security as they may deem appropriate. (2) A RCB may also extend need-based credit to owner of houses / flats for repairs, additions, alterations, etc., whether it is owner occupied or tenant occupied after obtaining such security as the bank may deem appropriate.\n\nIt should satisfy themselves regarding the estimated cost of repairs, additions, etc. having regard to the extent of such repairs or additions, materials to be used, cost of labour and other charges and after obtaining certificate/s from qualified engineers / architects in respect thereof. (3) Loans sanctioned in terms of this paragraph shall be subject to the following limits: (i) if the loan is secured by the housing property under repair/additions, it may be sanctioned within the limits permitted for housing purposes as prescribed under paragraph 7(2) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026. (ii) If the loan is not secured by the mortgage of the house or any other acceptable security, it shall be subject to the limits for Unsecured advances as prescribed in paragraph 8(5)(ii) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026. (v) The words “Act and the rules framed thereunder.” appearing in the beginning of the paragraph 71 shall be deleted. (vi) Paragraph 73 shall be substituted with the following paragraph: 73.\n\nFor exposure limits on housing loans to individuals, RCBs may refer to paragraph 7(2) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026 (vii) In Paragraph 77, the words “aggregate housing finance limit of 5 per cent of their total assets” shall be replaced with “aggregate limit for credit exposure to real estate sector as mentioned under paragraph 8(4) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026”.\n\nIn ‘Chapter VIII - Other Instructions on Credit Facilities’ of the Directions, the following modifications shall be effected:- (i) Section E “Prior authorisation from NABARD”, paragraph 118 and Annex III shall be deleted.\n\nThe above amendments shall come into force from April 1, 2027. (Vaibhav Chaturvedi) Chief General Manager |",
+    "article_method": "extractive_modular",
+    "source_hash": "f4fa08affaafb7c9e08d95e140f23829ff543f497bc4037d96c791b9ff6028f2",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "Notifications\n| () | \n| Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 | \n| RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) Directions, 2025 (hereinafter referred to as ‘the Directions’)."
+      },
+      {
+        "id": 2,
+        "text": "On a review and in exercise of the powers conferred by the Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949; and all other enabling provisions / laws in this regard, the Reserve Bank of India being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified."
+      },
+      {
+        "id": 4,
+        "text": "The Amendment Directions modifies the Directions as under: 3(1) In ‘Chapter VI – Housing Loan’ of the Directions, the following modifications shall be effected:- (i) Section D “Period of Loan” shall be replaced as under: D. Tenor of and moratorium on Housing Loan (ii) Paragraph 64 shall be substituted with the following paragraph: 64. (1) The tenor of housing loans extended by an RCB with deposits upto ₹1000 crore as on March 31 of the preceding financial year, shall not exceed 20 years, including any moratorium period."
+      },
+      {
+        "id": 5,
+        "text": "Moratorium period in housing loans for these RCBs may be permitted upto the date of completion of construction, subject to a maximum of 24 months from the date of first disbursement of the loan. (2) Other RCBs are permitted to determine the tenor of housing loans, including moratorium periods, as per their Board-approved policies. (3) Moratorium may be allowed only in cases of housing loans extended for under construction houses."
+      },
+      {
+        "id": 7,
+        "text": "Loans for repairs / additions / alterations (1) A RCB may extend additional finance to carry out alterations and repairs to house / flat already financed by them."
+      },
+      {
+        "id": 8,
+        "text": "In the case of individuals, who might have raised funds for construction / acquisition of accommodation from other sources and need supplementary finance, banks may extend credit after obtaining pari passu or second mortgage charge in their favour over the property already mortgaged in favour of other lenders, and / or against such other security as they may deem appropriate. (2) A RCB may also extend need-based credit to owner of houses / flats for repairs, additions, alterations, etc., whether it is owner occupied or tenant occupied after obtaining such security as the bank may deem appropriate."
+      },
+      {
+        "id": 9,
+        "text": "It should satisfy themselves regarding the estimated cost of repairs, additions, etc. having regard to the extent of such repairs or additions, materials to be used, cost of labour and other charges and after obtaining certificate/s from qualified engineers / architects in respect thereof. (3) Loans sanctioned in terms of this paragraph shall be subject to the following limits: (i) if the loan is secured by the housing property under repair/additions, it may be sanctioned within the limits permitted for housing purposes as prescribed under paragraph 7(2) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026. (ii) If the loan is not secured by the mortgage of the house or any other acceptable security, it shall be subject to the limits for Unsecured advances as prescribed in paragraph 8(5)(ii) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026. (v) The words “Act and the rules framed thereunder.” appearing in the beginning of the paragraph 71 shall be deleted. (vi) Paragraph 73 shall be substituted with the following paragraph: 73."
+      },
+      {
+        "id": 10,
+        "text": "For exposure limits on housing loans to individuals, RCBs may refer to paragraph 7(2) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026 (vii) In Paragraph 77, the words “aggregate housing finance limit of 5 per cent of their total assets” shall be replaced with “aggregate limit for credit exposure to real estate sector as mentioned under paragraph 8(4) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026”."
+      },
+      {
+        "id": 13,
+        "text": "In ‘Chapter VIII - Other Instructions on Credit Facilities’ of the Directions, the following modifications shall be effected:- (i) Section E “Prior authorisation from NABARD”, paragraph 118 and Annex III shall be deleted."
+      },
+      {
+        "id": 15,
+        "text": "The above amendments shall come into force from April 1, 2027. (Vaibhav Chaturvedi) Chief General Manager |"
+      }
+    ],
+    "topic": "Reserve Bank of India",
+    "event": "Amendment to RBI (Rural Co-operative Banks – Credit Facilities) Directions, 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -44,15 +128,14 @@
     "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
     "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
     "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173"
+      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0"
     ],
     "published": "2026-12-10T18:00:00+05:30",
     "date_status": "feed_date",
     "classification": {
       "id": "8c0207abab5bb7ecfa47",
-      "upsc": 85,
-      "banking": 90,
+      "upsc": 80,
+      "banking": 95,
       "ssc": 75,
       "category": "Banking Regulation",
       "eligible": true,
@@ -145,814 +228,460 @@
     "publication_ready": false
   },
   {
-    "id": "2e651e49c9df446c134f",
-    "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+    "id": "8ec12e63e91254a29fe6",
+    "title": "Sagarmala 2.0: Steering India’s Next Maritime Leap",
+    "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151282",
     "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
+      "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151282"
     ],
-    "published": "2026-12-10T18:00:00+05:30",
-    "date_status": "feed_date",
+    "published": "2026-12-10T00:00:00+05:30",
+    "date_status": "listing_date",
     "classification": {
-      "id": "2e651e49c9df446c134f",
-      "upsc": 75,
-      "banking": 85,
-      "ssc": 70,
-      "category": "Banking Regulation",
+      "id": "8ec12e63e91254a29fe6",
+      "upsc": 90,
+      "banking": 60,
+      "ssc": 75,
+      "category": "Government Scheme",
       "eligible": true,
-      "event": "Amendment to RCB Credit Facilities Directions regarding housing loan tenors and moratoriums, Dec 2026",
-      "entity": "Reserve Bank of India"
+      "event": "Approval of Sagarmala 2.0 Scheme, Dec 2026",
+      "entity": "Ministry of Ports, Shipping and Waterways"
     },
     "exam_labels": [
       "upsc",
-      "banking",
       "ssc"
     ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 | \n| RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) Directions, 2025 (hereinafter referred to as ‘the Directions’).\n\nOn a review and in exercise of the powers conferred by the Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949; and all other enabling provisions / laws in this regard, the Reserve Bank of India being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.\n\nThe Amendment Directions modifies the Directions as under: 3(1) In ‘Chapter VI – Housing Loan’ of the Directions, the following modifications shall be effected:- (i) Section D “Period of Loan” shall be replaced as under: D. Tenor of and moratorium on Housing Loan (ii) Paragraph 64 shall be substituted with the following paragraph: 64. (1) The tenor of housing loans extended by an RCB with deposits upto ₹1000 crore as on March 31 of the preceding financial year, shall not exceed 20 years, including any moratorium period.\n\nMoratorium period in housing loans for these RCBs may be permitted upto the date of completion of construction, subject to a maximum of 24 months from the date of first disbursement of the loan. (2) Other RCBs are permitted to determine the tenor of housing loans, including moratorium periods, as per their Board-approved policies. (3) Moratorium may be allowed only in cases of housing loans extended for under construction houses.\n\nLoans for repairs / additions / alterations (1) A RCB may extend additional finance to carry out alterations and repairs to house / flat already financed by them.\n\nIn the case of individuals, who might have raised funds for construction / acquisition of accommodation from other sources and need supplementary finance, banks may extend credit after obtaining pari passu or second mortgage charge in their favour over the property already mortgaged in favour of other lenders, and / or against such other security as they may deem appropriate. (2) A RCB may also extend need-based credit to owner of houses / flats for repairs, additions, alterations, etc., whether it is owner occupied or tenant occupied after obtaining such security as the bank may deem appropriate.\n\nIt should satisfy themselves regarding the estimated cost of repairs, additions, etc. having regard to the extent of such repairs or additions, materials to be used, cost of labour and other charges and after obtaining certificate/s from qualified engineers / architects in respect thereof. (3) Loans sanctioned in terms of this paragraph shall be subject to the following limits: (i) if the loan is secured by the housing property under repair/additions, it may be sanctioned within the limits permitted for housing purposes as prescribed under paragraph 7(2) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026. (ii) If the loan is not secured by the mortgage of the house or any other acceptable security, it shall be subject to the limits for Unsecured advances as prescribed in paragraph 8(5)(ii) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026. (v) The words “Act and the rules framed thereunder.” appearing in the beginning of the paragraph 71 shall be deleted. (vi) Paragraph 73 shall be substituted with the following paragraph: 73.\n\nFor exposure limits on housing loans to individuals, RCBs may refer to paragraph 7(2) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026 (vii) In Paragraph 77, the words “aggregate housing finance limit of 5 per cent of their total assets” shall be replaced with “aggregate limit for credit exposure to real estate sector as mentioned under paragraph 8(4) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026”.\n\nIn ‘Chapter VIII - Other Instructions on Credit Facilities’ of the Directions, the following modifications shall be effected:- (i) Section E “Prior authorisation from NABARD”, paragraph 118 and Annex III shall be deleted.\n\nThe above amendments shall come into force from April 1, 2027. (Vaibhav Chaturvedi) Chief General Manager |",
+    "primary_exam": "upsc",
+    "article": "The country has a coastline of about 11,099 km and around 14,000 km of navigable inland waterways.\n\nNearly 95% of India’s trade by volume and about 70% by value moves through maritime routes.\n\nThis trade is handled by 12 Major Ports under the Central Government, and over 217 non-major ports under the State Governments.\n\nTo turn this coastline into an engine of growth, Sagarmala Programme was launched in March 2015.\n\nSince then, that is between 2014 and 2025, port capacity has nearly doubled, from 1,400 million metric tonnes per annum (MMTPA) to 2,762 MMTPA.\n\nBuilding on the gains of the first phase of Sagarmala, the Government has approved Sagarmala 2.0 Scheme on 09 December 2026.\n\nThe new scheme will support States, Union Territories (UTs), Major Ports and other Government agencies in linking ports with industries, islands and coastal communities.\n\nAround 845 projects worth ₹6.06 lakh crore have been taken up under the programme.\n\nOf these, 315 projects worth ₹1.57 lakh crore had been completed by 24 March 2026.\n\nThe Sagarmala Scheme\nSagarmala provides financial assistance to States, UTs, ports and other agencies under five pillars.\n\nThese are port modernisation, port connectivity, port-led industrialisation, coastal community development, and coastal shipping and inland waterways transport.\n\nAssistance generally covers up to 50% of the project cost.\n\nBased on need and criticality, it can be raised up to 100%.\n\nAcross the 14th and 15th Finance Commission cycles, the scheme had a total outlay of ₹3,530 crore.\n\nOut of this, ₹3,288 crore was sanctioned for 129 projects with a combined cost of ₹9,046 crore.\n\nKey outcomes of its completed projects are given below:\n| Sagarmala at a Glance |  | \n|---|---|\n| Area | Progress | \n| Fishing harbours | 11 projects completed, benefiting more than 35,000 fishermen | \n| Coastal berths | 6 coastal berths developed, adding 6.35 million tonnes per annum (MTPA) of cargo handling capacity | \n| Coastal shipping and inland waterways | 25 projects completed, helping shift cargo from road and rail to waterways and lowering logistics costs | \n| Ro-Pax and ferry services | 18 projects completed, moving over 85 lakh passengers, over 15 lakh vehicles and about 3.2 lakh commercial vehicles | \n| Employment | 6 to 10 lakh man-days of work during construction, and 12,000 to 16,000 direct and indirect jobs | \n| Skill development | Over 7,000 candidates trained and over 3,000 placed in the maritime sector through skill development convergence | \n| Port efficiency | Average ship turnaround time reduced from 96 hours in 2014 to 49.5 hours in 2025 | \n| Global standing | 9 Indian ports among the world's top 100 | \nSagarmala 2.0: Key Features of the Scheme\nOutlay and Coverage\nSagarmala 2.0 is a central sector scheme with a total budgetary outlay of ₹8,872.85 crore.\n\nIt will run for ten years, from FY 2026-27 to FY 2035-36.\n\nBuilding on Lessons from the First Phase\nSagarmala 2.0 is based on an independent evaluation of the existing Sagarmala Scheme by the National Productivity Council (NPC).\n\nFollowing wide consultations with States, UTs, Major Ports and other agencies, three key changes have been made:\n- Merged pillar: 'Coastal Community Development' and 'Coastal Shipping' have been brought together into one pillar named as 'Coastal Community Development and Coastal Shipping'.\n- New pillar: A new pillar, ‘Island Development’ has been added for the Andaman & Nicobar Islands and Lakshadweep.\n- Renamed pillar: ‘Port-led Industrialisation’ is now ‘Port-led Development’.\n\nFive Pillars of the Scheme\nSupport under Sagarmala 2.0 will flow through five pillars, each meeting a distinct need of the maritime sector:\n| Pillars of Sagarmala 2.0 |  | \n|---|---|\n| Pillar | What it Supports | \n| Port-led Development | Industrial clusters and logistics ecosystems near ports, with multimodal and last-mile connectivity | \n| Island Development | Port facilities, jetties, passenger infrastructure and connectivity in the Andaman & Nicobar Islands and Lakshadweep | \n| Coastal Community Development and Coastal Shipping | Fishing harbours and Ro-Ro/Ro-Pax facilities for better livelihoods and connectivity, along with maritime research, innovation and capacity building | \n| Port Modernisation | New port infrastructure, expansion and modernisation of existing facilities, mechanisation and modern maritime technologies | \n| Port Connectivity | Road and rail links to and within ports, faster cargo evacuation and closer links with the wider logistics network | \nPillar-wise Outlay\nProjects under the scheme will be co-funded by implementing agencies and the Centre.\n\nThe pillar-wise distribution of funds is as follows:\n| Pillar-wise Outlay of Sagarmala 2.0 (₹ crore) |  |  |  | \n|---|---|---|---|\n| Pillar | Total Cost of Projects | Share of Implementing Agencies | Share under Sagarmala 2.0 | \n| Port-led Development | 2,204 | 1,091 | 1,113 | \n| Island Development | 2,661 | 8 | 2,653 | \n| Coastal Community Development and Coastal Shipping | 4,576 | 2,812 | 1,764 | \n| Port Modernisation | 4,373 | 2,172 | 2,201 | \n| Port Connectivity | 1,830 | 1,127 | 703 | \n| Total | 15,644 | 7,210 | 8,434 | \n| Ongoing projects of the current scheme | – | – | 351 | \n| Administrative expenses (1% of total budgetary support) | – | – | 87.85 | \n| Total Outlay | – | – | 8,872.85 | \nUp to 20% of each pillar’s outlay may be shifted to other pillars.\n\nProposals will compete with each other, and the best ones will receive funding.\n- Reform-linked support: Ministry of Ports, Shipping and Waterways (MoPSW) will identify reforms to be taken up by States and UTs.\n\nFunding will depend on meeting them.\n- Extent of assistance: Central support for a project will be capped at 50% of its total cost.\n\nIsland development projects are an exception and may be funded up to 100%\n- Supported projects: Projects with low financial but high economic returns will be supported.\n\nGovernance and Monitoring\nThe scheme will be run through a two-tier framework under the overall control of MoPSW:\n- Inter-Ministerial Committee (IMC): A committee chaired by the Secretary, MoPSW, will steer the scheme.\n- Nodal agency: Sagarmala Finance Corporation Limited (SMFCL), or any agency appointed by the IMC, will handle implementation and overall management.\n\nThe major outcomes envisaged are:\n- Island infrastructure: 18 island development projects in the Andaman & Nicobar Islands and Lakshadweep.\n- Higher port capacity: About 160 MTPA of additional capacity through 8 new ports and capacity expansion projects.\n- Industrial growth near ports: 5 port-linked industrial clusters, in convergence with the City Economic Region schemes and BHAVYA.\n\nBHAVYA supports 100 plug-and-play industrial parks.\n- Smoother cargo movement: 5 road and 8 rail connectivity projects within port limits across 6 Major Ports.\n- Easier coastal travel: 5 roll-on/roll-off (Ro-Ro) and roll-on/roll-off passenger (Ro-Pax) services for coastal communities.\n\nOn these vessels, vehicles drive on and off, along with passengers.\n- Knowledge and skills: A Maritime Research Institute at the National Maritime Heritage Complex (NMHC), Lothal, Gujarat.\n\nThis will be supported by capacity building initiatives.\n- Support for fishermen: An estimated 35,000 to 50,000 fishermen to benefit from 8 fishing harbours.\n- New jobs: Around 10,000 direct and more than 50,000 indirect jobs across the sector.",
     "article_method": "extractive_modular",
-    "source_hash": "f4fa08affaafb7c9e08d95e140f23829ff543f497bc4037d96c791b9ff6028f2",
+    "source_hash": "7c61eb5f77fc5bfa8b48dec5cdf587efde9235bba92f2e0f30106eaca12e59c0",
     "selected_sentences": [
       {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 | \n| RBI/2026-27/329 DOR.CRE.REC.274/07-01-006/2026-27 December 10, 2026 Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 Please refer to Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) Directions, 2025 (hereinafter referred to as ‘the Directions’)."
+        "id": 1,
+        "text": "The country has a coastline of about 11,099 km and around 14,000 km of navigable inland waterways."
       },
       {
         "id": 2,
-        "text": "On a review and in exercise of the powers conferred by the Sections 21 and 35A read with Section 56 of the Banking Regulation Act, 1949; and all other enabling provisions / laws in this regard, the Reserve Bank of India being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified."
-      },
-      {
-        "id": 4,
-        "text": "The Amendment Directions modifies the Directions as under: 3(1) In ‘Chapter VI – Housing Loan’ of the Directions, the following modifications shall be effected:- (i) Section D “Period of Loan” shall be replaced as under: D. Tenor of and moratorium on Housing Loan (ii) Paragraph 64 shall be substituted with the following paragraph: 64. (1) The tenor of housing loans extended by an RCB with deposits upto ₹1000 crore as on March 31 of the preceding financial year, shall not exceed 20 years, including any moratorium period."
-      },
-      {
-        "id": 5,
-        "text": "Moratorium period in housing loans for these RCBs may be permitted upto the date of completion of construction, subject to a maximum of 24 months from the date of first disbursement of the loan. (2) Other RCBs are permitted to determine the tenor of housing loans, including moratorium periods, as per their Board-approved policies. (3) Moratorium may be allowed only in cases of housing loans extended for under construction houses."
-      },
-      {
-        "id": 7,
-        "text": "Loans for repairs / additions / alterations (1) A RCB may extend additional finance to carry out alterations and repairs to house / flat already financed by them."
-      },
-      {
-        "id": 8,
-        "text": "In the case of individuals, who might have raised funds for construction / acquisition of accommodation from other sources and need supplementary finance, banks may extend credit after obtaining pari passu or second mortgage charge in their favour over the property already mortgaged in favour of other lenders, and / or against such other security as they may deem appropriate. (2) A RCB may also extend need-based credit to owner of houses / flats for repairs, additions, alterations, etc., whether it is owner occupied or tenant occupied after obtaining such security as the bank may deem appropriate."
-      },
-      {
-        "id": 9,
-        "text": "It should satisfy themselves regarding the estimated cost of repairs, additions, etc. having regard to the extent of such repairs or additions, materials to be used, cost of labour and other charges and after obtaining certificate/s from qualified engineers / architects in respect thereof. (3) Loans sanctioned in terms of this paragraph shall be subject to the following limits: (i) if the loan is secured by the housing property under repair/additions, it may be sanctioned within the limits permitted for housing purposes as prescribed under paragraph 7(2) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026. (ii) If the loan is not secured by the mortgage of the house or any other acceptable security, it shall be subject to the limits for Unsecured advances as prescribed in paragraph 8(5)(ii) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026. (v) The words “Act and the rules framed thereunder.” appearing in the beginning of the paragraph 71 shall be deleted. (vi) Paragraph 73 shall be substituted with the following paragraph: 73."
-      },
-      {
-        "id": 10,
-        "text": "For exposure limits on housing loans to individuals, RCBs may refer to paragraph 7(2) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026 (vii) In Paragraph 77, the words “aggregate housing finance limit of 5 per cent of their total assets” shall be replaced with “aggregate limit for credit exposure to real estate sector as mentioned under paragraph 8(4) of the Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Directions, 2026”."
-      },
-      {
-        "id": 13,
-        "text": "In ‘Chapter VIII - Other Instructions on Credit Facilities’ of the Directions, the following modifications shall be effected:- (i) Section E “Prior authorisation from NABARD”, paragraph 118 and Annex III shall be deleted."
-      },
-      {
-        "id": 15,
-        "text": "The above amendments shall come into force from April 1, 2027. (Vaibhav Chaturvedi) Chief General Manager |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "Amendment to RCB Credit Facilities Directions regarding housing loan tenors and moratoriums, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "662008f38d3006078809",
-    "title": "Edited Transcript of the Reserve Bank of India’s Post-Monetary Policy Press Conference: December 4, 2026 (Friday) -",
-    "source_url": "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1596",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1596"
-    ],
-    "published": "2026-12-09T17:50:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "662008f38d3006078809",
-      "upsc": 75,
-      "banking": 85,
-      "ssc": 60,
-      "category": "Monetary Policy",
-      "eligible": true,
-      "event": "RBI Post-Monetary Policy Press Conference discussing gold loans and inflation, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking"
-    ],
-    "primary_exam": "banking",
-    "article": "Sanjay Malhotra: Well, I don't think banks have, to best of my understanding, approached us.\n\nBut let me mention to you that at a system level, gold loans are certainly not, you know, while we are alert to any stress that may emerge in any specific entity or at any point of time.\n\nBut at a system level, there is no risk or concern in so far as gold loans are concerned because there is sufficient LTV, I mean, the cushion in the LTV that is provided.\n\nI may also mention to you that banks' share in the gold loans is about 75% to 80%.\n\nAnd their asset quality of gold loans, even as late as I had given you earlier numbers for September, but even as late as November, which is the last month only, their asset quality is super in so far as banks are concerned.\n\nSee, gold being a commodity, we knew that it will face cyclicality.\n\nSo, it is not a surprise such a moderation has happened, number one.\n\nNumber two, at system level, what we track in terms of the loan-to-value is still at a level which is not a matter of concern.\n\nWhile there are a few entities that could be outlier, again to reiterate that point, 80% of the gold loan book is with the banks, which have best of the asset qualities even today.\n\nEven as at the end of November, the banks' numbers are looking good.\n\nWe don’t see any concern even at the system level or any entity level.\n\nBut a few NBFCs who had probably pursued a little aggressive growth and also looks like that they entertained more of EMI-based loans for many of their customers to slightly get a better loan quantum as opposed to a bullet repayment, while the underlying customers do not seem to have a monthly regular income.\n\nSo, in terms of exuberance, it happens that some underwriting standards get a little bit diluted because of which a few select entities may come under stress.\n\nBut we are handling them through bilateral exchanges.\n\nSo, net-net at this point in time, this is not a system level concern, number one.\n\nBulk of the book is with the banks, which is showing good asset quality even as of now.\n\nAnd last, to clarify, at this point in time, we do not have any request from any banks for any dispensation.\n\nGovernor, my question concerns the growth-inflation outlook that you have laid out in your statement today.\n\nConsidering all of that and considering inflation has now moved above the tolerance band, in the MPC's assessment, how much of a growth sacrifice do you think would be required or would be tolerable to bring inflation back to 4%?\n\nSanjay Malhotra: See, the MPC has been very clear.\n\nWe will be data dependent.\n\nWe will go policy-by-policy.\n\nWhat matters is the mandate, which is price stability.\n\nAnd we are committed to that mandate, of course, keeping in view growth in mind.\n\nAnd so that's why, given the elevated inflation, the Monetary Policy Committee took this decision.\n\nThe stance going forward is calibrated tightening, which obviously, as was explained last time, means that rate cuts are off the table for the moment.\n\nSo, it's going to be either a pause or a hike.\n\nI will reiterate that our goal is price stability.\n\nAnd we will endeavor that the headline inflation, as quickly as possible, aligns as nearly to the target that we have.\n\nSanjay Malhotra: I would only say that the growth is very strong.\n\nAnd the repo rate that we have hiked, we don't see that causing significant concerns or deceleration or impact on growth.\n\nSanjay Malhotra: We have regulations in so far as interest, I think your question pertains to interest rates.\n\nWe have regulations with respect to interest rates not only for banks but also for NBFCs.\n\nAnd the same applies to the lending apps.\n\nSo, as per our regulations, the banks, they need to have an internal policy for interest rates.\n\nSimilarly, NBFCs are required not to charge usurious interest rates.\n\nAnd in so far as recovery is concerned, you asked, there is a Fair Practices Code.\n\nSo, our supervisors are always alert to such issues if they are coming in.\n\nAnd they will take appropriate action if there is any regulated entity directly or indirectly through outsourced agencies and lending apps, if they are flouting or taking advantage of any of our requirements.\n\nI want to ask about the rupee.\n\nAs of yesterday’s close from the last policy, the appreciation has been close to 4%.\n\nThat we will endeavor that the markets for rupee are orderly.\n\nAnd if there is any excessive volatility, we will try to curb that.\n\nNumber two, we do not have any level or price in mind.\n\nThe macroeconomic fundamentals of the country are very strong.\n\nAnd I am very optimistic of our external position even going forward.\n\nIn so far as measures are concerned, we will continue to monitor the situation.\n\nSanjay Malhotra: That's right.\n\nIt's partial.\n\nBut yes, the limited answer is yes, it was partially withdrawn.\n\nSanjay Malhotra: So that is calibration, what it means.\n\nBut I may repeat, it basically means that we will be data dependent.\n\nWe do not have a preset path in mind.\n\nAnd that is specifically so, given the fact that there is still a lot of uncertainty.\n\nThat's why this word, calibrated has been used to signify the uncertainty going forward.\n\nWe have given details as to how the growth-inflation dynamics has changed in the last couple of months.\n\nAnd it’s because of these changed circumstances that the Monetary Policy Committee has decided to do what it did.\n\nSir, my question is, your forecast for Q2 FY28 is 5.3%, which is well above the target of 4%.\n\nI just wanted to know, is there any time frame in mind as to when inflation will come back to 4%?\n\nAnd since you said that inflation is expected to stay above or close to 6% for the next three quarters, is the RBI focusing more on bringing it back to below 6% or is the endeavour still 4%?\n\nSanjay Malhotra: See, we give a three-quarter ahead forecast.\n\nOur target is, as given to us by the Government, 4% for headline.\n\nThat’s what we will endeavor to achieve.\n\nLatha Venkatesh, CNBC TV18: Sir, you have said very clearly that you are not going to tie yourself to quantum and duration of the repo rate because you want to be data dependent.\n\nSanjay Malhotra: So, as we have said that we will continue to be data dependent, number one...\n\nGiven the fact, assuming that the forecast was to turn out to be correct, we will still be data dependent.\n\nWe will still observe as to where inflation is going, where growth is going because we have given only nine months of data.\n\nNow, the other thing to be kept in mind is, as I mentioned earlier, that we are committed to achieving our target of price stability, keeping in view growth in mind.\n\nSo if that requires some policy action, we will do that.\n\nI have already mentioned in my statement, even earlier, we have mentioned that it will be our endeavor to keep the operating target as closely as possible to the repo rate, which is 6%.\n\nWith the (cumulative) 75 basis point rate hike, with very strong credit growth, 90% CD ratio, the credit-deposit ratio is also going back to the historic high levels - do you expect some moderation in credit growth with the 75 basis point rate hike?\n\nSanjay Malhotra: So, for one question, first question, credit growth moderation obviously, while, you know, credit growth is dependent on many factors, not only interest rates, but all other things remaining same.\n\nIf interest rates go up, then credit growth should decelerate to some extent.\n\nAs I mentioned, I do not expect it to alter very much so as to impact growth adversely.\n\nI also mentioned over here that we are looking only at bank credit growth.\n\nLet's look at the overall credit to the economic sectors, to the economy.\n\nAnd while credit, bank credit has grown, you know, 11% last year to 19%, which seems to be very high, but overall credit, when you take into account NBFCs, corporate bonds and others, the growth rate is less than 4%, from about 13 plus percent to 17%.\n\nSir, rupee is appreciating, has appreciated quite a lot after your measures.\n\nSanjay Malhotra: I already answered that question.\n\nAs I said I am optimistic that the external sector position will improve quickly.\n\nSo, it will depend on how quickly we come to a position where we feel that the forex markets are not volatile and there is not excessive speculation, etc., which is going on.\n\nMy question is on liquidity.\n\nSo last policy when we came in, we were at around the surplus of ₹11 lakh crore, which quickly came down to ₹4 lakh crore.\n\nWe were also negative in the negative zone for a while and we flipped back to positive.\n\nThe expectation is that as we close the year, we will probably see the average liquidity around ₹1 lakh crore.\n\nSanjay Malhotra: We have a number of tools.\n\nYou are aware of that, starting with the VRRs, VRRRs, which are short-term and other tools that we have to manage liquidity.\n\nI will only say that we will use whatever tools are at our disposal with the objective of ensuring that the operating target, the WACR, stays as closely aligned as possible to the repo rate, which is 6%.\n\nSanjay Malhotra: As I mentioned, we will provide as much liquidity as may be necessary to align the operating target to the policy repo rate.\n\nSir, my question is related to gold loans.\n\nWe have talked about banks that 80% of the gold loan portfolio is with the banks, but there are some NBFCs whose aggressive model is to give a loan on gold.\n\nAnd as on date, the way the prices of gold are falling, somewhere or the other, the LTV is being breached.\n\nSanjay Malhotra: No, as I told you that the ads of three pages or stress is in a very limited area.\n\nThere are very few such NBFCs where there is such stress.\n\nSo, there is no such weakness or problem at the system level.\n\nAs our DG [SJ] told you in detail, there can be such problems in some specific entities, in some specific places.\n\nThere they are being advised that whatever recovery you are doing, then keep in mind the Fair Practices Code in it.\n\nYou keep a generous attitude, an empathetic view towards the customers.\n\nAnd use the process of auction as a last resort.\n\nSanjay Malhotra: There is no such proposal under consideration.\n\nSir, regarding the listing of upper layer NBFCs, will RBI give a deadline there?\n\nSanjay Malhotra: Our rules and regulations are absolutely clear.\n\nAnd there will be action in accordance with them.\n\nSanjay Malhotra: We will act in accordance with our rules.\n\nNow, whether you consider it to be strictness or softness, it is up to you.\n\nWe will implement our rules and regulations on all the NBFCs, banks and regulated entities under our ambit.\n\nSo, forex book net of the forwards is about 6.9 months.\n\nSanjay Malhotra: See, we have a sufficient level (of forex reserves).\n\nWe are not at all concerned.\n\nI may also mention to you that the forwards - that the forward liability in a way, I mean it reduces your forward liabilities, actual liabilities on that day.\n\nWhat is important is the actual BOP.\n\nThe actual BOP has not been as bad given the fact that crude oil prices and commodity prices have been very high.\n\nThe current account deficit is at a very manageable level.\n\nGovernor, my question is on liquidity.\n\nDoes the calibrated tightening preclude the RBI from taking measures such as these open market operations if bond yields rise?\n\nSanjay Malhotra: Let me mention that it's not yields.\n\nIt is primarily the alignment of our operating target with the repo rate which will determine the liquidity.\n\nAnd if that requires any of the tools including OMOs to be done, then we will resort to that.\n\nPrarthana, Akashvani: Due to the drought situation in Maharashtra, the State Government has issued certain directions to the moneylenders in the State regarding the recovery of loans.\n\nSo, we are concerned about our regulated entities.\n\nThe DG [SJ] mentioned in great detail saying that if there is any stress which is building up because of a natural calamity, of the kind of drought conditions or otherwise, then we have a framework through the SLBC which takes appropriate decisions, giving out relief which could be in terms of moratorium, restructuring, etc.\n\nAnd so, you know, we advise our regulated entities including the banks to go through that forum if anything needs to be done.\n\nOther thing he [DG (SJ)] mentioned is that they have to follow the Fair Practices Code when it comes to recovery in case of stress.\n\nSanjay Malhotra: I never gave you a timeline that it will.\n\nI only said that it will be drained out latest by - so, it has happened little early which is okay.\n\nSome of it is also because, see, the Government balances are quite high.\n\nSo, otherwise in the system, there is still about ₹6 lakh crore of liquidity, but that is primarily with the Government.\n\nI just want to understand from you on the proposed general purpose bond framework.\n\nShirish Chandra Murmu: This will definitely help, no doubt about that, because it is a general purpose.\n\nAnd we have harmonized with our existing guidelines on the bonds.\n\nA relaxation will be given for the SLR.\n\nNDTL and SLR.\n\nSir, I just wanted to understand, do you see any sign of stress among the small businesses, particularly MSMEs because of the higher borrowing cost?\n\nSanjay Malhotra: We don't find any higher stress in SMEs.\n\nIn fact, loan growth has been very robust, about 27% or so in the last one year.\n\nSo, in your statement, you have pointed that, this quarter being the peak of the inflation cycle but as per the data that came out last week, kharif harvest has gone down about 5% year-on-year, rabi acreage is pretty much behind where it should be, water reservoir levels are low.\n\nHow do you assess the risk that the peak might actually be delayed to the next quarter?\n\nBecause food inflation from here on, is there any chance that it gets even worse, especially if oil prices remain where they are right now?\n\nSanjay Malhotra: We are aware of the risks.\n\nAs mentioned, the risks are even on both sides.\n\nWe have given a fan chart.\n\nSo, there is a possibility, I mean, that we may have a higher inflation.\n\nOn the other hand, there is a possibility that we may not have and we may have a lower inflation.\n\nSir, my question is about cyber security.\n\nIn the last few months, we have seen two incidents of data breaches involving two public sector banks.\n\nSanjay Malhotra: No, we are aware of the risk.\n\nThey have been flagged, alerted to our banks and NBFCs.\n\nThey are taking various measures to strengthen it.",
-    "article_method": "extractive_modular",
-    "source_hash": "5484d3bad70ad1e3b59b2fb97088cf3ff15c2121a3ef88b589437cbe3581031e",
-    "selected_sentences": [
-      {
-        "id": 26,
-        "text": "Sanjay Malhotra: Well, I don't think banks have, to best of my understanding, approached us."
-      },
-      {
-        "id": 28,
-        "text": "But let me mention to you that at a system level, gold loans are certainly not, you know, while we are alert to any stress that may emerge in any specific entity or at any point of time."
-      },
-      {
-        "id": 29,
-        "text": "But at a system level, there is no risk or concern in so far as gold loans are concerned because there is sufficient LTV, I mean, the cushion in the LTV that is provided."
-      },
-      {
-        "id": 30,
-        "text": "I may also mention to you that banks' share in the gold loans is about 75% to 80%."
-      },
-      {
-        "id": 31,
-        "text": "And their asset quality of gold loans, even as late as I had given you earlier numbers for September, but even as late as November, which is the last month only, their asset quality is super in so far as banks are concerned."
-      },
-      {
-        "id": 37,
-        "text": "See, gold being a commodity, we knew that it will face cyclicality."
-      },
-      {
-        "id": 38,
-        "text": "So, it is not a surprise such a moderation has happened, number one."
-      },
-      {
-        "id": 39,
-        "text": "Number two, at system level, what we track in terms of the loan-to-value is still at a level which is not a matter of concern."
-      },
-      {
-        "id": 40,
-        "text": "While there are a few entities that could be outlier, again to reiterate that point, 80% of the gold loan book is with the banks, which have best of the asset qualities even today."
-      },
-      {
-        "id": 42,
-        "text": "Even as at the end of November, the banks' numbers are looking good."
-      },
-      {
-        "id": 43,
-        "text": "We don’t see any concern even at the system level or any entity level."
-      },
-      {
-        "id": 44,
-        "text": "But a few NBFCs who had probably pursued a little aggressive growth and also looks like that they entertained more of EMI-based loans for many of their customers to slightly get a better loan quantum as opposed to a bullet repayment, while the underlying customers do not seem to have a monthly regular income."
-      },
-      {
-        "id": 46,
-        "text": "So, in terms of exuberance, it happens that some underwriting standards get a little bit diluted because of which a few select entities may come under stress."
-      },
-      {
-        "id": 47,
-        "text": "But we are handling them through bilateral exchanges."
-      },
-      {
-        "id": 51,
-        "text": "So, net-net at this point in time, this is not a system level concern, number one."
-      },
-      {
-        "id": 52,
-        "text": "Bulk of the book is with the banks, which is showing good asset quality even as of now."
-      },
-      {
-        "id": 54,
-        "text": "And last, to clarify, at this point in time, we do not have any request from any banks for any dispensation."
-      },
-      {
-        "id": 65,
-        "text": "Governor, my question concerns the growth-inflation outlook that you have laid out in your statement today."
-      },
-      {
-        "id": 66,
-        "text": "Considering all of that and considering inflation has now moved above the tolerance band, in the MPC's assessment, how much of a growth sacrifice do you think would be required or would be tolerable to bring inflation back to 4%?"
-      },
-      {
-        "id": 69,
-        "text": "Sanjay Malhotra: See, the MPC has been very clear."
-      },
-      {
-        "id": 70,
-        "text": "We will be data dependent."
-      },
-      {
-        "id": 71,
-        "text": "We will go policy-by-policy."
-      },
-      {
-        "id": 72,
-        "text": "What matters is the mandate, which is price stability."
-      },
-      {
-        "id": 73,
-        "text": "And we are committed to that mandate, of course, keeping in view growth in mind."
-      },
-      {
-        "id": 76,
-        "text": "And so that's why, given the elevated inflation, the Monetary Policy Committee took this decision."
-      },
-      {
-        "id": 77,
-        "text": "The stance going forward is calibrated tightening, which obviously, as was explained last time, means that rate cuts are off the table for the moment."
-      },
-      {
-        "id": 78,
-        "text": "So, it's going to be either a pause or a hike."
-      },
-      {
-        "id": 80,
-        "text": "I will reiterate that our goal is price stability."
-      },
-      {
-        "id": 81,
-        "text": "And we will endeavor that the headline inflation, as quickly as possible, aligns as nearly to the target that we have."
-      },
-      {
-        "id": 83,
-        "text": "Sanjay Malhotra: I would only say that the growth is very strong."
-      },
-      {
-        "id": 84,
-        "text": "And the repo rate that we have hiked, we don't see that causing significant concerns or deceleration or impact on growth."
-      },
-      {
-        "id": 98,
-        "text": "Sanjay Malhotra: We have regulations in so far as interest, I think your question pertains to interest rates."
-      },
-      {
-        "id": 99,
-        "text": "We have regulations with respect to interest rates not only for banks but also for NBFCs."
-      },
-      {
-        "id": 100,
-        "text": "And the same applies to the lending apps."
-      },
-      {
-        "id": 102,
-        "text": "So, as per our regulations, the banks, they need to have an internal policy for interest rates."
-      },
-      {
-        "id": 103,
-        "text": "Similarly, NBFCs are required not to charge usurious interest rates."
-      },
-      {
-        "id": 104,
-        "text": "And in so far as recovery is concerned, you asked, there is a Fair Practices Code."
-      },
-      {
-        "id": 105,
-        "text": "So, our supervisors are always alert to such issues if they are coming in."
-      },
-      {
-        "id": 106,
-        "text": "And they will take appropriate action if there is any regulated entity directly or indirectly through outsourced agencies and lending apps, if they are flouting or taking advantage of any of our requirements."
-      },
-      {
-        "id": 112,
-        "text": "I want to ask about the rupee."
-      },
-      {
-        "id": 113,
-        "text": "As of yesterday’s close from the last policy, the appreciation has been close to 4%."
-      },
-      {
-        "id": 124,
-        "text": "That we will endeavor that the markets for rupee are orderly."
-      },
-      {
-        "id": 125,
-        "text": "And if there is any excessive volatility, we will try to curb that."
-      },
-      {
-        "id": 126,
-        "text": "Number two, we do not have any level or price in mind."
-      },
-      {
-        "id": 128,
-        "text": "The macroeconomic fundamentals of the country are very strong."
-      },
-      {
-        "id": 129,
-        "text": "And I am very optimistic of our external position even going forward."
-      },
-      {
-        "id": 130,
-        "text": "In so far as measures are concerned, we will continue to monitor the situation."
-      },
-      {
-        "id": 136,
-        "text": "Sanjay Malhotra: That's right."
-      },
-      {
-        "id": 139,
-        "text": "It's partial."
-      },
-      {
-        "id": 145,
-        "text": "But yes, the limited answer is yes, it was partially withdrawn."
-      },
-      {
-        "id": 155,
-        "text": "Sanjay Malhotra: So that is calibration, what it means."
-      },
-      {
-        "id": 157,
-        "text": "But I may repeat, it basically means that we will be data dependent."
-      },
-      {
-        "id": 158,
-        "text": "We do not have a preset path in mind."
-      },
-      {
-        "id": 159,
-        "text": "And that is specifically so, given the fact that there is still a lot of uncertainty."
-      },
-      {
-        "id": 160,
-        "text": "That's why this word, calibrated has been used to signify the uncertainty going forward."
-      },
-      {
-        "id": 162,
-        "text": "We have given details as to how the growth-inflation dynamics has changed in the last couple of months."
-      },
-      {
-        "id": 163,
-        "text": "And it’s because of these changed circumstances that the Monetary Policy Committee has decided to do what it did."
-      },
-      {
-        "id": 170,
-        "text": "Sir, my question is, your forecast for Q2 FY28 is 5.3%, which is well above the target of 4%."
-      },
-      {
-        "id": 171,
-        "text": "I just wanted to know, is there any time frame in mind as to when inflation will come back to 4%?"
-      },
-      {
-        "id": 172,
-        "text": "And since you said that inflation is expected to stay above or close to 6% for the next three quarters, is the RBI focusing more on bringing it back to below 6% or is the endeavour still 4%?"
-      },
-      {
-        "id": 173,
-        "text": "Sanjay Malhotra: See, we give a three-quarter ahead forecast."
-      },
-      {
-        "id": 176,
-        "text": "Our target is, as given to us by the Government, 4% for headline."
-      },
-      {
-        "id": 177,
-        "text": "That’s what we will endeavor to achieve."
-      },
-      {
-        "id": 182,
-        "text": "Latha Venkatesh, CNBC TV18: Sir, you have said very clearly that you are not going to tie yourself to quantum and duration of the repo rate because you want to be data dependent."
-      },
-      {
-        "id": 191,
-        "text": "Sanjay Malhotra: So, as we have said that we will continue to be data dependent, number one..."
-      },
-      {
-        "id": 194,
-        "text": "Given the fact, assuming that the forecast was to turn out to be correct, we will still be data dependent."
-      },
-      {
-        "id": 195,
-        "text": "We will still observe as to where inflation is going, where growth is going because we have given only nine months of data."
-      },
-      {
-        "id": 200,
-        "text": "Now, the other thing to be kept in mind is, as I mentioned earlier, that we are committed to achieving our target of price stability, keeping in view growth in mind."
-      },
-      {
-        "id": 201,
-        "text": "So if that requires some policy action, we will do that."
-      },
-      {
-        "id": 203,
-        "text": "I have already mentioned in my statement, even earlier, we have mentioned that it will be our endeavor to keep the operating target as closely as possible to the repo rate, which is 6%."
-      },
-      {
-        "id": 208,
-        "text": "With the (cumulative) 75 basis point rate hike, with very strong credit growth, 90% CD ratio, the credit-deposit ratio is also going back to the historic high levels - do you expect some moderation in credit growth with the 75 basis point rate hike?"
-      },
-      {
-        "id": 210,
-        "text": "Sanjay Malhotra: So, for one question, first question, credit growth moderation obviously, while, you know, credit growth is dependent on many factors, not only interest rates, but all other things remaining same."
-      },
-      {
-        "id": 211,
-        "text": "If interest rates go up, then credit growth should decelerate to some extent."
-      },
-      {
-        "id": 212,
-        "text": "As I mentioned, I do not expect it to alter very much so as to impact growth adversely."
-      },
-      {
-        "id": 213,
-        "text": "I also mentioned over here that we are looking only at bank credit growth."
-      },
-      {
-        "id": 214,
-        "text": "Let's look at the overall credit to the economic sectors, to the economy."
-      },
-      {
-        "id": 215,
-        "text": "And while credit, bank credit has grown, you know, 11% last year to 19%, which seems to be very high, but overall credit, when you take into account NBFCs, corporate bonds and others, the growth rate is less than 4%, from about 13 plus percent to 17%."
-      },
-      {
-        "id": 221,
-        "text": "Sir, rupee is appreciating, has appreciated quite a lot after your measures."
-      },
-      {
-        "id": 226,
-        "text": "Sanjay Malhotra: I already answered that question."
-      },
-      {
-        "id": 227,
-        "text": "As I said I am optimistic that the external sector position will improve quickly."
-      },
-      {
-        "id": 228,
-        "text": "So, it will depend on how quickly we come to a position where we feel that the forex markets are not volatile and there is not excessive speculation, etc., which is going on."
-      },
-      {
-        "id": 236,
-        "text": "My question is on liquidity."
-      },
-      {
-        "id": 237,
-        "text": "So last policy when we came in, we were at around the surplus of ₹11 lakh crore, which quickly came down to ₹4 lakh crore."
-      },
-      {
-        "id": 238,
-        "text": "We were also negative in the negative zone for a while and we flipped back to positive."
-      },
-      {
-        "id": 239,
-        "text": "The expectation is that as we close the year, we will probably see the average liquidity around ₹1 lakh crore."
-      },
-      {
-        "id": 244,
-        "text": "Sanjay Malhotra: We have a number of tools."
-      },
-      {
-        "id": 245,
-        "text": "You are aware of that, starting with the VRRs, VRRRs, which are short-term and other tools that we have to manage liquidity."
-      },
-      {
-        "id": 246,
-        "text": "I will only say that we will use whatever tools are at our disposal with the objective of ensuring that the operating target, the WACR, stays as closely aligned as possible to the repo rate, which is 6%."
-      },
-      {
-        "id": 249,
-        "text": "Sanjay Malhotra: As I mentioned, we will provide as much liquidity as may be necessary to align the operating target to the policy repo rate."
-      },
-      {
-        "id": 254,
-        "text": "Sir, my question is related to gold loans."
-      },
-      {
-        "id": 255,
-        "text": "We have talked about banks that 80% of the gold loan portfolio is with the banks, but there are some NBFCs whose aggressive model is to give a loan on gold."
-      },
-      {
-        "id": 256,
-        "text": "And as on date, the way the prices of gold are falling, somewhere or the other, the LTV is being breached."
-      },
-      {
-        "id": 262,
-        "text": "Sanjay Malhotra: No, as I told you that the ads of three pages or stress is in a very limited area."
-      },
-      {
-        "id": 263,
-        "text": "There are very few such NBFCs where there is such stress."
-      },
-      {
-        "id": 264,
-        "text": "So, there is no such weakness or problem at the system level."
-      },
-      {
-        "id": 265,
-        "text": "As our DG [SJ] told you in detail, there can be such problems in some specific entities, in some specific places."
-      },
-      {
-        "id": 266,
-        "text": "There they are being advised that whatever recovery you are doing, then keep in mind the Fair Practices Code in it."
-      },
-      {
-        "id": 267,
-        "text": "You keep a generous attitude, an empathetic view towards the customers."
-      },
-      {
-        "id": 268,
-        "text": "And use the process of auction as a last resort."
-      },
-      {
-        "id": 270,
-        "text": "Sanjay Malhotra: There is no such proposal under consideration."
-      },
-      {
-        "id": 275,
-        "text": "Sir, regarding the listing of upper layer NBFCs, will RBI give a deadline there?"
-      },
-      {
-        "id": 277,
-        "text": "Sanjay Malhotra: Our rules and regulations are absolutely clear."
-      },
-      {
-        "id": 278,
-        "text": "And there will be action in accordance with them."
-      },
-      {
-        "id": 280,
-        "text": "Sanjay Malhotra: We will act in accordance with our rules."
-      },
-      {
-        "id": 281,
-        "text": "Now, whether you consider it to be strictness or softness, it is up to you."
-      },
-      {
-        "id": 282,
-        "text": "We will implement our rules and regulations on all the NBFCs, banks and regulated entities under our ambit."
-      },
-      {
-        "id": 288,
-        "text": "So, forex book net of the forwards is about 6.9 months."
-      },
-      {
-        "id": 291,
-        "text": "Sanjay Malhotra: See, we have a sufficient level (of forex reserves)."
-      },
-      {
-        "id": 292,
-        "text": "We are not at all concerned."
-      },
-      {
-        "id": 293,
-        "text": "I may also mention to you that the forwards - that the forward liability in a way, I mean it reduces your forward liabilities, actual liabilities on that day."
-      },
-      {
-        "id": 294,
-        "text": "What is important is the actual BOP."
-      },
-      {
-        "id": 295,
-        "text": "The actual BOP has not been as bad given the fact that crude oil prices and commodity prices have been very high."
-      },
-      {
-        "id": 296,
-        "text": "The current account deficit is at a very manageable level."
-      },
-      {
-        "id": 305,
-        "text": "Governor, my question is on liquidity."
-      },
-      {
-        "id": 306,
-        "text": "Does the calibrated tightening preclude the RBI from taking measures such as these open market operations if bond yields rise?"
-      },
-      {
-        "id": 308,
-        "text": "Sanjay Malhotra: Let me mention that it's not yields."
-      },
-      {
-        "id": 309,
-        "text": "It is primarily the alignment of our operating target with the repo rate which will determine the liquidity."
-      },
-      {
-        "id": 310,
-        "text": "And if that requires any of the tools including OMOs to be done, then we will resort to that."
-      },
-      {
-        "id": 314,
-        "text": "Prarthana, Akashvani: Due to the drought situation in Maharashtra, the State Government has issued certain directions to the moneylenders in the State regarding the recovery of loans."
-      },
-      {
-        "id": 319,
-        "text": "So, we are concerned about our regulated entities."
-      },
-      {
-        "id": 320,
-        "text": "The DG [SJ] mentioned in great detail saying that if there is any stress which is building up because of a natural calamity, of the kind of drought conditions or otherwise, then we have a framework through the SLBC which takes appropriate decisions, giving out relief which could be in terms of moratorium, restructuring, etc."
-      },
-      {
-        "id": 321,
-        "text": "And so, you know, we advise our regulated entities including the banks to go through that forum if anything needs to be done."
-      },
-      {
-        "id": 323,
-        "text": "Other thing he [DG (SJ)] mentioned is that they have to follow the Fair Practices Code when it comes to recovery in case of stress."
-      },
-      {
-        "id": 333,
-        "text": "Sanjay Malhotra: I never gave you a timeline that it will."
-      },
-      {
-        "id": 334,
-        "text": "I only said that it will be drained out latest by - so, it has happened little early which is okay."
-      },
-      {
-        "id": 335,
-        "text": "Some of it is also because, see, the Government balances are quite high."
-      },
-      {
-        "id": 336,
-        "text": "So, otherwise in the system, there is still about ₹6 lakh crore of liquidity, but that is primarily with the Government."
-      },
-      {
-        "id": 344,
-        "text": "I just want to understand from you on the proposed general purpose bond framework."
-      },
-      {
-        "id": 348,
-        "text": "Shirish Chandra Murmu: This will definitely help, no doubt about that, because it is a general purpose."
-      },
-      {
-        "id": 349,
-        "text": "And we have harmonized with our existing guidelines on the bonds."
-      },
-      {
-        "id": 351,
-        "text": "A relaxation will be given for the SLR."
-      },
-      {
-        "id": 352,
-        "text": "NDTL and SLR."
-      },
-      {
-        "id": 361,
-        "text": "Sir, I just wanted to understand, do you see any sign of stress among the small businesses, particularly MSMEs because of the higher borrowing cost?"
-      },
-      {
-        "id": 363,
-        "text": "Sanjay Malhotra: We don't find any higher stress in SMEs."
-      },
-      {
-        "id": 364,
-        "text": "In fact, loan growth has been very robust, about 27% or so in the last one year."
-      },
-      {
-        "id": 369,
-        "text": "So, in your statement, you have pointed that, this quarter being the peak of the inflation cycle but as per the data that came out last week, kharif harvest has gone down about 5% year-on-year, rabi acreage is pretty much behind where it should be, water reservoir levels are low."
-      },
-      {
-        "id": 370,
-        "text": "How do you assess the risk that the peak might actually be delayed to the next quarter?"
-      },
-      {
-        "id": 372,
-        "text": "Because food inflation from here on, is there any chance that it gets even worse, especially if oil prices remain where they are right now?"
-      },
-      {
-        "id": 373,
-        "text": "Sanjay Malhotra: We are aware of the risks."
-      },
-      {
-        "id": 374,
-        "text": "As mentioned, the risks are even on both sides."
-      },
-      {
-        "id": 376,
-        "text": "We have given a fan chart."
-      },
-      {
-        "id": 377,
-        "text": "So, there is a possibility, I mean, that we may have a higher inflation."
-      },
-      {
-        "id": 378,
-        "text": "On the other hand, there is a possibility that we may not have and we may have a lower inflation."
-      },
-      {
-        "id": 386,
-        "text": "Sir, my question is about cyber security."
-      },
-      {
-        "id": 387,
-        "text": "In the last few months, we have seen two incidents of data breaches involving two public sector banks."
-      },
-      {
-        "id": 393,
-        "text": "Sanjay Malhotra: No, we are aware of the risk."
-      },
-      {
-        "id": 394,
-        "text": "They have been flagged, alerted to our banks and NBFCs."
-      },
-      {
-        "id": 395,
-        "text": "They are taking various measures to strengthen it."
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "RBI Post-Monetary Policy Press Conference discussing gold loans and inflation, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "ae1d81da4e33bc4be4e3",
-    "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170"
-    ],
-    "published": "2026-12-10T15:40:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "ae1d81da4e33bc4be4e3",
-      "upsc": 75,
-      "banking": 85,
-      "ssc": 70,
-      "category": "Technology/Regulation",
-      "eligible": true,
-      "event": "RBI issues Guidance on Responsible Adoption of Artificial Intelligence (RAAI) in the Financial Sector, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "Press Releases\n| () | \n| Date : Dec 10, 2026 | \n| Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 | \n| The Reserve Bank of India (RBI) had set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on December 26, 2024.\n\nThe Committee, after extensive deliberations with various stakeholders, submitted its report on August 13, 2025 which has since been published.\n\nBasis the above report and further consultation, the Reserve Bank has prepared the ‘Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026’, as a principle-based framework with best-practices, to guide entities adopting AI.\n\nThis covers institutional AI strategy and policy, innovation and experimentation, AI lifecycle management, third-party AI and dependencies, evolving AI capabilities, customer protection, security and resilience, and monitoring and independent oversight.\n\nThe Guidance covers all entities forming part of the AI value chain, supporting AI systems used in, or in connection with financial products or financial services in India.",
-    "article_method": "extractive_modular",
-    "source_hash": "db5f0947dbf31e81f730c1bc83adc19dc6b84c3a0ff6376120db16056cfd64ad",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Press Releases\n| () | \n| Date : Dec 10, 2026 | \n| Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026 | \n| The Reserve Bank of India (RBI) had set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on December 26, 2024."
-      },
-      {
-        "id": 1,
-        "text": "The Committee, after extensive deliberations with various stakeholders, submitted its report on August 13, 2025 which has since been published."
+        "text": "Nearly 95% of India’s trade by volume and about 70% by value moves through maritime routes."
       },
       {
         "id": 3,
-        "text": "Basis the above report and further consultation, the Reserve Bank has prepared the ‘Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026’, as a principle-based framework with best-practices, to guide entities adopting AI."
+        "text": "This trade is handled by 12 Major Ports under the Central Government, and over 217 non-major ports under the State Governments."
       },
       {
         "id": 4,
-        "text": "This covers institutional AI strategy and policy, innovation and experimentation, AI lifecycle management, third-party AI and dependencies, evolving AI capabilities, customer protection, security and resilience, and monitoring and independent oversight."
+        "text": "To turn this coastline into an engine of growth, Sagarmala Programme was launched in March 2015."
       },
       {
         "id": 5,
-        "text": "The Guidance covers all entities forming part of the AI value chain, supporting AI systems used in, or in connection with financial products or financial services in India."
+        "text": "Since then, that is between 2014 and 2025, port capacity has nearly doubled, from 1,400 million metric tonnes per annum (MMTPA) to 2,762 MMTPA."
+      },
+      {
+        "id": 7,
+        "text": "Building on the gains of the first phase of Sagarmala, the Government has approved Sagarmala 2.0 Scheme on 09 December 2026."
+      },
+      {
+        "id": 8,
+        "text": "The new scheme will support States, Union Territories (UTs), Major Ports and other Government agencies in linking ports with industries, islands and coastal communities."
+      },
+      {
+        "id": 10,
+        "text": "Around 845 projects worth ₹6.06 lakh crore have been taken up under the programme."
+      },
+      {
+        "id": 11,
+        "text": "Of these, 315 projects worth ₹1.57 lakh crore had been completed by 24 March 2026."
+      },
+      {
+        "id": 12,
+        "text": "The Sagarmala Scheme\nSagarmala provides financial assistance to States, UTs, ports and other agencies under five pillars."
+      },
+      {
+        "id": 13,
+        "text": "These are port modernisation, port connectivity, port-led industrialisation, coastal community development, and coastal shipping and inland waterways transport."
+      },
+      {
+        "id": 14,
+        "text": "Assistance generally covers up to 50% of the project cost."
+      },
+      {
+        "id": 15,
+        "text": "Based on need and criticality, it can be raised up to 100%."
+      },
+      {
+        "id": 16,
+        "text": "Across the 14th and 15th Finance Commission cycles, the scheme had a total outlay of ₹3,530 crore."
+      },
+      {
+        "id": 17,
+        "text": "Out of this, ₹3,288 crore was sanctioned for 129 projects with a combined cost of ₹9,046 crore."
+      },
+      {
+        "id": 19,
+        "text": "Key outcomes of its completed projects are given below:\n| Sagarmala at a Glance |  | \n|---|---|\n| Area | Progress | \n| Fishing harbours | 11 projects completed, benefiting more than 35,000 fishermen | \n| Coastal berths | 6 coastal berths developed, adding 6.35 million tonnes per annum (MTPA) of cargo handling capacity | \n| Coastal shipping and inland waterways | 25 projects completed, helping shift cargo from road and rail to waterways and lowering logistics costs | \n| Ro-Pax and ferry services | 18 projects completed, moving over 85 lakh passengers, over 15 lakh vehicles and about 3.2 lakh commercial vehicles | \n| Employment | 6 to 10 lakh man-days of work during construction, and 12,000 to 16,000 direct and indirect jobs | \n| Skill development | Over 7,000 candidates trained and over 3,000 placed in the maritime sector through skill development convergence | \n| Port efficiency | Average ship turnaround time reduced from 96 hours in 2014 to 49.5 hours in 2025 | \n| Global standing | 9 Indian ports among the world's top 100 | \nSagarmala 2.0: Key Features of the Scheme\nOutlay and Coverage\nSagarmala 2.0 is a central sector scheme with a total budgetary outlay of ₹8,872.85 crore."
+      },
+      {
+        "id": 20,
+        "text": "It will run for ten years, from FY 2026-27 to FY 2035-36."
+      },
+      {
+        "id": 23,
+        "text": "Building on Lessons from the First Phase\nSagarmala 2.0 is based on an independent evaluation of the existing Sagarmala Scheme by the National Productivity Council (NPC)."
+      },
+      {
+        "id": 24,
+        "text": "Following wide consultations with States, UTs, Major Ports and other agencies, three key changes have been made:\n- Merged pillar: 'Coastal Community Development' and 'Coastal Shipping' have been brought together into one pillar named as 'Coastal Community Development and Coastal Shipping'.\n- New pillar: A new pillar, ‘Island Development’ has been added for the Andaman & Nicobar Islands and Lakshadweep.\n- Renamed pillar: ‘Port-led Industrialisation’ is now ‘Port-led Development’."
+      },
+      {
+        "id": 26,
+        "text": "Five Pillars of the Scheme\nSupport under Sagarmala 2.0 will flow through five pillars, each meeting a distinct need of the maritime sector:\n| Pillars of Sagarmala 2.0 |  | \n|---|---|\n| Pillar | What it Supports | \n| Port-led Development | Industrial clusters and logistics ecosystems near ports, with multimodal and last-mile connectivity | \n| Island Development | Port facilities, jetties, passenger infrastructure and connectivity in the Andaman & Nicobar Islands and Lakshadweep | \n| Coastal Community Development and Coastal Shipping | Fishing harbours and Ro-Ro/Ro-Pax facilities for better livelihoods and connectivity, along with maritime research, innovation and capacity building | \n| Port Modernisation | New port infrastructure, expansion and modernisation of existing facilities, mechanisation and modern maritime technologies | \n| Port Connectivity | Road and rail links to and within ports, faster cargo evacuation and closer links with the wider logistics network | \nPillar-wise Outlay\nProjects under the scheme will be co-funded by implementing agencies and the Centre."
+      },
+      {
+        "id": 27,
+        "text": "The pillar-wise distribution of funds is as follows:\n| Pillar-wise Outlay of Sagarmala 2.0 (₹ crore) |  |  |  | \n|---|---|---|---|\n| Pillar | Total Cost of Projects | Share of Implementing Agencies | Share under Sagarmala 2.0 | \n| Port-led Development | 2,204 | 1,091 | 1,113 | \n| Island Development | 2,661 | 8 | 2,653 | \n| Coastal Community Development and Coastal Shipping | 4,576 | 2,812 | 1,764 | \n| Port Modernisation | 4,373 | 2,172 | 2,201 | \n| Port Connectivity | 1,830 | 1,127 | 703 | \n| Total | 15,644 | 7,210 | 8,434 | \n| Ongoing projects of the current scheme | – | – | 351 | \n| Administrative expenses (1% of total budgetary support) | – | – | 87.85 | \n| Total Outlay | – | – | 8,872.85 | \nUp to 20% of each pillar’s outlay may be shifted to other pillars."
+      },
+      {
+        "id": 30,
+        "text": "Proposals will compete with each other, and the best ones will receive funding.\n- Reform-linked support: Ministry of Ports, Shipping and Waterways (MoPSW) will identify reforms to be taken up by States and UTs."
+      },
+      {
+        "id": 32,
+        "text": "Funding will depend on meeting them.\n- Extent of assistance: Central support for a project will be capped at 50% of its total cost."
+      },
+      {
+        "id": 33,
+        "text": "Island development projects are an exception and may be funded up to 100%\n- Supported projects: Projects with low financial but high economic returns will be supported."
+      },
+      {
+        "id": 36,
+        "text": "Governance and Monitoring\nThe scheme will be run through a two-tier framework under the overall control of MoPSW:\n- Inter-Ministerial Committee (IMC): A committee chaired by the Secretary, MoPSW, will steer the scheme.\n- Nodal agency: Sagarmala Finance Corporation Limited (SMFCL), or any agency appointed by the IMC, will handle implementation and overall management."
+      },
+      {
+        "id": 40,
+        "text": "The major outcomes envisaged are:\n- Island infrastructure: 18 island development projects in the Andaman & Nicobar Islands and Lakshadweep.\n- Higher port capacity: About 160 MTPA of additional capacity through 8 new ports and capacity expansion projects.\n- Industrial growth near ports: 5 port-linked industrial clusters, in convergence with the City Economic Region schemes and BHAVYA."
+      },
+      {
+        "id": 41,
+        "text": "BHAVYA supports 100 plug-and-play industrial parks.\n- Smoother cargo movement: 5 road and 8 rail connectivity projects within port limits across 6 Major Ports.\n- Easier coastal travel: 5 roll-on/roll-off (Ro-Ro) and roll-on/roll-off passenger (Ro-Pax) services for coastal communities."
+      },
+      {
+        "id": 42,
+        "text": "On these vessels, vehicles drive on and off, along with passengers.\n- Knowledge and skills: A Maritime Research Institute at the National Maritime Heritage Complex (NMHC), Lothal, Gujarat."
+      },
+      {
+        "id": 43,
+        "text": "This will be supported by capacity building initiatives.\n- Support for fishermen: An estimated 35,000 to 50,000 fishermen to benefit from 8 fishing harbours.\n- New jobs: Around 10,000 direct and more than 50,000 indirect jobs across the sector."
       }
     ],
-    "topic": "Reserve Bank of India",
-    "event": "RBI issues Guidance on Responsible Adoption of Artificial Intelligence (RAAI) in the Financial Sector, 2026",
+    "topic": "Ministry of Ports, Shipping and Waterways",
+    "event": "Approval of Sagarmala 2.0 Scheme, Dec 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
   },
   {
-    "id": "f34b083d556c533c4889",
-    "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal. Niphad, Dist. Nashik – Extension of Period",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
+    "id": "83d728508249565201e4",
+    "title": "National Policy for Heritage Public-Private Partnerships",
+    "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151276",
     "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177"
+      "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151276"
     ],
-    "published": "2026-12-11T11:00:00+05:30",
-    "date_status": "feed_date",
+    "published": "2026-12-09T00:00:00+05:30",
+    "date_status": "listing_date",
     "classification": {
-      "id": "f34b083d556c533c4889",
-      "upsc": 65,
-      "banking": 85,
-      "ssc": 50,
-      "category": "Regulatory Action",
+      "id": "83d728508249565201e4",
+      "upsc": 85,
+      "banking": 50,
+      "ssc": 70,
+      "category": "Policy",
       "eligible": true,
-      "event": "Extension of RBI directions on Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd",
-      "entity": "Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd"
+      "event": "Approval of National Policy for Heritage Public-Private Partnerships, Dec 2026",
+      "entity": "Ministry of Culture"
     },
     "exam_labels": [
-      "banking"
+      "upsc",
+      "ssc"
     ],
-    "primary_exam": "banking",
-    "article": "Nashik – Extension of Period | \n| The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal.\n\nNashik, vide Directive No. CO.DOS.SED.\n\nNo. S6986/ 12-22-482/2025-2026 dated December 15, 2025, for a period of six months up to the close of business on June 16, 2026, which were last extended up to the close of business on December 16, 2026, vide Directive No. DOR.MON/D-38/12-22-488/ 2026-27 dated September 10, 2026.\n\nThe Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on December 16, 2026.\n\nAccordingly, the Reserve Bank of India, in the exercise of powers vested in it under sub-section (1) of Section 35A read with Section 56 of the Banking Regulation Act, 1949, hereby extends the Directive for a further period of three months from close of business on December 16, 2026, to close of business on March 16, 2027, subject to review.",
+    "primary_exam": "upsc",
+    "article": "To improve visitor infrastructure and services at Centrally Protected Monuments, the Cabinet approved the National Policy for Heritage Public-Private Partnerships on 9 December 2026.\n\nThe policy seeks to bring private investment and specialised expertise to facilities and services for visitors, while conservation, preservation and regulatory functions remain with the Government.\n\nThis is aimed at unlocking the potential of India’s rich cultural heritage through structured private-sector participation in the development of visitor infrastructure and services at Centrally Protected Monuments.\n\nIndia is home to more than 3,600 Centrally Protected Monuments and archaeological sites, 45 UNESCO World Heritage Sites, over 1 crore performing artists and more than 650 Geographical Indication (GI)-tagged crafts and food products.\n\nAs on 3 December 2026, India has 17 such elements inscribed on UNESCO’s Lists of Intangible Cultural Heritage, the latest being henna.\n\nCentrally Protected Monuments Today\n• Centrally Protected Monuments: These are monuments and sites declared under the Ancient Monuments and Archaeological Sites and Remains Act, 1958.\n\nThe Archaeological Survey of India (ASI), under the Ministry of Culture, undertakes their conservation and preservation.\n• Ticketed monuments: As on 9 December 2026, visitors buy an entry ticket at 144 Centrally Protected Monuments.\n• Facilities for visitors: Visitor amenities such as pathways, signage, drinking water, toilets, benches, cultural notice boards and site museums are developed at Centrally Protected Monuments, wherever feasible.\n• Private participation so far: Under the Adopt a Heritage 2.0 programme, launched on 4 September 2023, private and public sector companies, NGOs, trusts and societies develop and provide amenities at protected monuments under the guidance of the ASI.\n\nKey Features of the National Policy for Heritage Public-Private Partnerships\nThe policy seeks to draw on private investment and specialised expertise in hospitality, technology, cultural programming and destination management.\n• More ticketed monuments: The policy envisages expanding the number of ticketed monuments from 144 to 500 in phases to enhance visitor experience.\n• Bundled projects: Monuments and heritage sites will be identified and bundled into commercially viable projects based on geographical proximity, visitor potential, conservation requirements and financial viability.\n• Detailed Project Reports: Site-specific reports will guide project development, how revenue and risks are shared between the partners, and implementation.\n\nEach project will also have a feasibility report, a study of whether it can work technically and financially.\n• Institutional and digital support: A dedicated Heritage Investment Cell within the ASI and a Unified Digital Infrastructure for Heritage will provide institutional and technological support for project development, investment mobilisation, visitor services and performance monitoring.\n\nThe Cell will function under the oversight of the Ministry of Culture and coordinate with the National Monuments Authority on approvals that affect heritage sites.\n\nInvestment and Financing\nThe policy aims to mobilise approximately Rs. 10,000 crore in private investment over a period of three years.\n• Revenue and concessions: The investment is to be recovered from ticket and amenity revenue over a concession period of 15 years.\n\nJobs and Livelihoods\nThe policy seeks to position heritage as a driver of inclusive economic growth and sustainable livelihoods.\n• Employment: The policy is expected to generate approximately 80,000 direct employment opportunities across the heritage, tourism and allied sectors.\n• Enterprises: It is expected to support over 250 specialised heritage operators, cultural enterprises and hospitality partners.\n• Local communities: By creating opportunities for artists, artisans, cultural practitioners, guides and local communities, the policy will strengthen local tourism value chains, encourage youth entrepreneurship and stimulate regional economic activity.",
     "article_method": "extractive_modular",
-    "source_hash": "c262aee18dabde0079dab7b69c6e652e68b5a286cb1ad996cc8ee07ea767506d",
+    "source_hash": "8b08133af5d17b93bb84d26e8a6fbccfe8a27d562190c0ceb628dfe79542b396",
     "selected_sentences": [
       {
+        "id": 1,
+        "text": "To improve visitor infrastructure and services at Centrally Protected Monuments, the Cabinet approved the National Policy for Heritage Public-Private Partnerships on 9 December 2026."
+      },
+      {
         "id": 2,
-        "text": "Nashik – Extension of Period | \n| The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal."
+        "text": "The policy seeks to bring private investment and specialised expertise to facilities and services for visitors, while conservation, preservation and regulatory functions remain with the Government."
       },
       {
         "id": 4,
-        "text": "Nashik, vide Directive No. CO.DOS.SED."
-      },
-      {
-        "id": 5,
-        "text": "No. S6986/ 12-22-482/2025-2026 dated December 15, 2025, for a period of six months up to the close of business on June 16, 2026, which were last extended up to the close of business on December 16, 2026, vide Directive No. DOR.MON/D-38/12-22-488/ 2026-27 dated September 10, 2026."
+        "text": "This is aimed at unlocking the potential of India’s rich cultural heritage through structured private-sector participation in the development of visitor infrastructure and services at Centrally Protected Monuments."
       },
       {
         "id": 6,
-        "text": "The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on December 16, 2026."
+        "text": "India is home to more than 3,600 Centrally Protected Monuments and archaeological sites, 45 UNESCO World Heritage Sites, over 1 crore performing artists and more than 650 Geographical Indication (GI)-tagged crafts and food products."
       },
       {
         "id": 8,
-        "text": "Accordingly, the Reserve Bank of India, in the exercise of powers vested in it under sub-section (1) of Section 35A read with Section 56 of the Banking Regulation Act, 1949, hereby extends the Directive for a further period of three months from close of business on December 16, 2026, to close of business on March 16, 2027, subject to review."
+        "text": "As on 3 December 2026, India has 17 such elements inscribed on UNESCO’s Lists of Intangible Cultural Heritage, the latest being henna."
+      },
+      {
+        "id": 10,
+        "text": "Centrally Protected Monuments Today\n• Centrally Protected Monuments: These are monuments and sites declared under the Ancient Monuments and Archaeological Sites and Remains Act, 1958."
+      },
+      {
+        "id": 11,
+        "text": "The Archaeological Survey of India (ASI), under the Ministry of Culture, undertakes their conservation and preservation.\n• Ticketed monuments: As on 9 December 2026, visitors buy an entry ticket at 144 Centrally Protected Monuments.\n• Facilities for visitors: Visitor amenities such as pathways, signage, drinking water, toilets, benches, cultural notice boards and site museums are developed at Centrally Protected Monuments, wherever feasible.\n• Private participation so far: Under the Adopt a Heritage 2.0 programme, launched on 4 September 2023, private and public sector companies, NGOs, trusts and societies develop and provide amenities at protected monuments under the guidance of the ASI."
+      },
+      {
+        "id": 14,
+        "text": "Key Features of the National Policy for Heritage Public-Private Partnerships\nThe policy seeks to draw on private investment and specialised expertise in hospitality, technology, cultural programming and destination management.\n• More ticketed monuments: The policy envisages expanding the number of ticketed monuments from 144 to 500 in phases to enhance visitor experience.\n• Bundled projects: Monuments and heritage sites will be identified and bundled into commercially viable projects based on geographical proximity, visitor potential, conservation requirements and financial viability.\n• Detailed Project Reports: Site-specific reports will guide project development, how revenue and risks are shared between the partners, and implementation."
+      },
+      {
+        "id": 15,
+        "text": "Each project will also have a feasibility report, a study of whether it can work technically and financially.\n• Institutional and digital support: A dedicated Heritage Investment Cell within the ASI and a Unified Digital Infrastructure for Heritage will provide institutional and technological support for project development, investment mobilisation, visitor services and performance monitoring."
+      },
+      {
+        "id": 16,
+        "text": "The Cell will function under the oversight of the Ministry of Culture and coordinate with the National Monuments Authority on approvals that affect heritage sites."
+      },
+      {
+        "id": 20,
+        "text": "Investment and Financing\nThe policy aims to mobilise approximately Rs. 10,000 crore in private investment over a period of three years.\n• Revenue and concessions: The investment is to be recovered from ticket and amenity revenue over a concession period of 15 years."
+      },
+      {
+        "id": 22,
+        "text": "Jobs and Livelihoods\nThe policy seeks to position heritage as a driver of inclusive economic growth and sustainable livelihoods.\n• Employment: The policy is expected to generate approximately 80,000 direct employment opportunities across the heritage, tourism and allied sectors.\n• Enterprises: It is expected to support over 250 specialised heritage operators, cultural enterprises and hospitality partners.\n• Local communities: By creating opportunities for artists, artisans, cultural practitioners, guides and local communities, the policy will strengthen local tourism value chains, encourage youth entrepreneurship and stimulate regional economic activity."
       }
     ],
-    "topic": "Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd",
-    "event": "Extension of RBI directions on Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd",
+    "topic": "Ministry of Culture",
+    "event": "Approval of National Policy for Heritage Public-Private Partnerships, Dec 2026",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "9451fa3bbc6cd1345dc6",
+    "title": "A New Push for Construction Equipment Manufacturing",
+    "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151271",
+    "source_urls": [
+      "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151271"
+    ],
+    "published": "2026-12-09T00:00:00+05:30",
+    "date_status": "listing_date",
+    "classification": {
+      "id": "9451fa3bbc6cd1345dc6",
+      "upsc": 85,
+      "banking": 65,
+      "ssc": 80,
+      "category": "Industrial Policy",
+      "eligible": true,
+      "event": "Approval of ₹11,000 crore Scheme for CIE Manufacturing Ecosystem, Nov 2026",
+      "entity": "Ministry of Heavy Industries"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "The country has the world’s third-largest CIE industry, after China and the United States.\n\nValued at ~₹97,500 crore in FY 2024-25, the market is projected to more than double to ₹2,28,100 crore by FY 2029-30.\n\nTo advance domestic manufacturing, a Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem was approved on 25 November 2026 with an outlay of ₹11,000 crore.\n\nIt includes excavators, loaders, cranes, compactors, pavers, concrete mixers and pumps, batching plants, drilling equipment and tunnelling machines. | \nOperational Framework of the Scheme\nThe scheme covers two key areas of the CIE ecosystem: domestic manufacturing and testing infrastructure.\n\nIt comprises two components:\n|  | Components under the Scheme |  | \n| Provisions | Sales-linked incentives | Grant for a CIE testing facility | \n| Recipients | Approved applicants from among eligible original equipment manufacturers (OEMs) and component manufacturers | Automotive Research Association of India (ARAI) | \n| Financial support | Graded incentives ranging from 13% to 8% of incremental sales of eligible CIE and components | Grant of up to ₹375 crore as Viability Gap Funding (VGF). | \n| Disbursement period | Five years | - | \n| Purpose | Encourage manufacturers to increase domestic production | Establish a dedicated facility to test and certify equipment manufactured in India | \nScope of Manufacturing Support\nThe scheme supports domestic manufacturing of construction and infrastructure equipment, along with key components used in their production.\n\nPhased Roadmap for Implementation\nThe scheme will be implemented in three phases over eight years, from FY 2026-27 to FY 2033-34.\n| Phase | Implementation Period | Duration | Purpose | \n| Gestation period | FY 2026-27 to FY 2027-28 | 2 years | Setting up manufacturing facilities | \n| Incentive disbursement | FY 2028-29 to FY 2032-33 | 5 years | Disbursing sales-linked incentives | \n| Final settlement | FY 2033-34 | 1 year | Settling incentives linked to incremental sales in FY 2032-33 | \nExpected Economic and Industrial Benefits\nBy encouraging domestic manufacturing, it is expected to attract ~₹21,000 crore in investment and substitute imports worth ~₹22,500 crore during the Scheme period.",
+    "article_method": "extractive_modular",
+    "source_hash": "b44928246e78d67cedd8de5c730723b1428900d2ff8b8984137eb53d7a2798e3",
+    "selected_sentences": [
+      {
+        "id": 1,
+        "text": "The country has the world’s third-largest CIE industry, after China and the United States."
+      },
+      {
+        "id": 2,
+        "text": "Valued at ~₹97,500 crore in FY 2024-25, the market is projected to more than double to ₹2,28,100 crore by FY 2029-30."
+      },
+      {
+        "id": 4,
+        "text": "To advance domestic manufacturing, a Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem was approved on 25 November 2026 with an outlay of ₹11,000 crore."
+      },
+      {
+        "id": 7,
+        "text": "It includes excavators, loaders, cranes, compactors, pavers, concrete mixers and pumps, batching plants, drilling equipment and tunnelling machines. | \nOperational Framework of the Scheme\nThe scheme covers two key areas of the CIE ecosystem: domestic manufacturing and testing infrastructure."
+      },
+      {
+        "id": 10,
+        "text": "It comprises two components:\n|  | Components under the Scheme |  | \n| Provisions | Sales-linked incentives | Grant for a CIE testing facility | \n| Recipients | Approved applicants from among eligible original equipment manufacturers (OEMs) and component manufacturers | Automotive Research Association of India (ARAI) | \n| Financial support | Graded incentives ranging from 13% to 8% of incremental sales of eligible CIE and components | Grant of up to ₹375 crore as Viability Gap Funding (VGF). | \n| Disbursement period | Five years | - | \n| Purpose | Encourage manufacturers to increase domestic production | Establish a dedicated facility to test and certify equipment manufactured in India | \nScope of Manufacturing Support\nThe scheme supports domestic manufacturing of construction and infrastructure equipment, along with key components used in their production."
+      },
+      {
+        "id": 11,
+        "text": "Phased Roadmap for Implementation\nThe scheme will be implemented in three phases over eight years, from FY 2026-27 to FY 2033-34.\n| Phase | Implementation Period | Duration | Purpose | \n| Gestation period | FY 2026-27 to FY 2027-28 | 2 years | Setting up manufacturing facilities | \n| Incentive disbursement | FY 2028-29 to FY 2032-33 | 5 years | Disbursing sales-linked incentives | \n| Final settlement | FY 2033-34 | 1 year | Settling incentives linked to incremental sales in FY 2032-33 | \nExpected Economic and Industrial Benefits\nBy encouraging domestic manufacturing, it is expected to attract ~₹21,000 crore in investment and substitute imports worth ~₹22,500 crore during the Scheme period."
+      }
+    ],
+    "topic": "Ministry of Heavy Industries",
+    "event": "Approval of ₹11,000 crore Scheme for CIE Manufacturing Ecosystem, Nov 2026",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "d509c6c2d72b4a5f9e75",
+    "title": "Twin Cyclones, Opposite Spin",
+    "source_url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+    "source_urls": [
+      "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/"
+    ],
+    "published": "2026-12-11T05:00:00+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "d509c6c2d72b4a5f9e75",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Geography/Environment",
+      "eligible": true,
+      "event": "Occurrence of twin tropical cyclones Kaani and Bertrand in Indian Ocean",
+      "entity": "Indian Ocean"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "NASA Earth Observatory/Michala Garrison In December 2026, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean.\n\nKaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise.\n\nThe VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026.\n\nAround the time that the image was acquired, the Joint Typhoon Warning Center reported that Bertrand’s sustained winds measured 150 kilometers (90 miles) per hour, equivalent to a Category 1 storm on the Saffir-Simpson hurricane wind scale—having weakened from a Category 4-equivalent storm on December 9.\n\nKaani was weaker, with sustained winds of about 110 kilometers (70 miles) per hour.\n\nBut Kaani and Bertrand are notable for their proximity, with their centers only about 1,200 kilometers (750 miles) apart around the time of this image.\n\nAccording to an advisory from the India Meteorological Department, Kaani, moving west-northwest, could strengthen as Bertrand moves southwest and the distance between the storms increases.\n\nBertrand, in the South-West Indian Ocean basin, is expected to stay over open ocean and away from land.\n\nKaani, however, in the North Indian Ocean basin, is expected to cross the Maldives on December 11.",
+    "article_method": "extractive_modular",
+    "source_hash": "2827f3b1e0108d004a296a65d8ba9746e40a6ee32b5413225496239ca61cae97",
+    "selected_sentences": [
+      {
+        "id": 1,
+        "text": "NASA Earth Observatory/Michala Garrison In December 2026, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean."
+      },
+      {
+        "id": 2,
+        "text": "Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun clockwise."
+      },
+      {
+        "id": 3,
+        "text": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026."
+      },
+      {
+        "id": 6,
+        "text": "Around the time that the image was acquired, the Joint Typhoon Warning Center reported that Bertrand’s sustained winds measured 150 kilometers (90 miles) per hour, equivalent to a Category 1 storm on the Saffir-Simpson hurricane wind scale—having weakened from a Category 4-equivalent storm on December 9."
+      },
+      {
+        "id": 7,
+        "text": "Kaani was weaker, with sustained winds of about 110 kilometers (70 miles) per hour."
+      },
+      {
+        "id": 12,
+        "text": "But Kaani and Bertrand are notable for their proximity, with their centers only about 1,200 kilometers (750 miles) apart around the time of this image."
+      },
+      {
+        "id": 13,
+        "text": "According to an advisory from the India Meteorological Department, Kaani, moving west-northwest, could strengthen as Bertrand moves southwest and the distance between the storms increases."
+      },
+      {
+        "id": 14,
+        "text": "Bertrand, in the South-West Indian Ocean basin, is expected to stay over open ocean and away from land."
+      },
+      {
+        "id": 15,
+        "text": "Kaani, however, in the North Indian Ocean basin, is expected to cross the Maldives on December 11."
+      }
+    ],
+    "topic": "Indian Ocean",
+    "event": "Occurrence of twin tropical cyclones Kaani and Bertrand in Indian Ocean",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "5f8c3d5b12d717155f09",
+    "title": "Minimum Support Price for Copra 2027",
+    "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151275",
+    "source_urls": [
+      "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151275"
+    ],
+    "published": "2026-12-09T00:00:00+05:30",
+    "date_status": "listing_date",
+    "classification": {
+      "id": "5f8c3d5b12d717155f09",
+      "upsc": 80,
+      "banking": 55,
+      "ssc": 75,
+      "category": "Agriculture Policy",
+      "eligible": true,
+      "event": "Fixing of Minimum Support Price (MSP) for Copra for 2027 season",
+      "entity": "Ministry of Agriculture and Farmers Welfare"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "For the 2027 season, MSP has been fixed at ₹12,428 per quintal for milling copra and ₹12,917 for ball copra.\n\nAn estimated 77,231.28 metric tonnes of copra will be procured at MSP in 2027, involving payments of ₹979.11 crore.\n\nIndia produces two types of copra: milling copra and ball copra.\n\nMilling copra is primarily used for oil extraction and is prepared by drying the coconut kernel after removing it from the shell.\n\nBall copra, also known as edible copra, is consumed as a dry fruit and used for religious purposes.\n\nIndia's Coconut Production Landscape\nAs per the Second Advance Estimates for 2025-26, India’s coconut production is estimated at 139 lakh metric tonnes.\n\nTamil Nadu, Keralam, Karnataka and Andhra Pradesh together account for around 90.6% of the area and production during the Triennium Ending (TE)* 2025-26.\n\nAmong these States, Tamil Nadu has the highest share of coconut production at 32.1%.\n\nIt is followed by Keralam (25.9%), Karnataka (23.3%) and Andhra Pradesh (9.2%).\n\nKeralam and Tamil Nadu are major producers of milling copra, while Karnataka predominantly produces ball copra.\n\nCopra is among the 22 mandated crops covered under the Minimum Support Price regime.\n\n2027 MSP: Ensuring Better Returns for Copra Varieties\nOn 09 December 2026, the Government approved the MSP for copra for the 2027 season.\n\nThe MSP for Fair Average Quality (FAQ) copra has been fixed at:\n| Type of Copra | MSP (₹per quintal) | \n| Milling Copra | 12,428 | \n| Ball Copra | 12,917 | \nMSP is fixed at least 1.5 times the all-India weighted average cost of production for all mandated crops, as announced in the Union Budget 2018-19.\n\nOver the years, the Government has significantly increased MSP rates from the 2014 marketing season to the 2027 marketing season:\n- Milling copra: Increased from ₹5,250 to ₹12,428 per quintal, registering a 137% growth.\n- Ball copra: Increased from ₹5,500 to ₹12,917 per quintal, registering 135% growth.\n\nFor 2027, the estimated copra procurement is 77,231.28 metric tonnes, with an estimated corresponding payment of ₹979.11 crore to farmers.",
+    "article_method": "extractive_modular",
+    "source_hash": "e6b36ead75d3f40b957a8545dee67c3966370520afbdc3b6cd42a41ee6e0e21e",
+    "selected_sentences": [
+      {
+        "id": 3,
+        "text": "For the 2027 season, MSP has been fixed at ₹12,428 per quintal for milling copra and ₹12,917 for ball copra."
+      },
+      {
+        "id": 5,
+        "text": "An estimated 77,231.28 metric tonnes of copra will be procured at MSP in 2027, involving payments of ₹979.11 crore."
+      },
+      {
+        "id": 11,
+        "text": "India produces two types of copra: milling copra and ball copra."
+      },
+      {
+        "id": 12,
+        "text": "Milling copra is primarily used for oil extraction and is prepared by drying the coconut kernel after removing it from the shell."
+      },
+      {
+        "id": 13,
+        "text": "Ball copra, also known as edible copra, is consumed as a dry fruit and used for religious purposes."
+      },
+      {
+        "id": 16,
+        "text": "India's Coconut Production Landscape\nAs per the Second Advance Estimates for 2025-26, India’s coconut production is estimated at 139 lakh metric tonnes."
+      },
+      {
+        "id": 18,
+        "text": "Tamil Nadu, Keralam, Karnataka and Andhra Pradesh together account for around 90.6% of the area and production during the Triennium Ending (TE)* 2025-26."
+      },
+      {
+        "id": 19,
+        "text": "Among these States, Tamil Nadu has the highest share of coconut production at 32.1%."
+      },
+      {
+        "id": 20,
+        "text": "It is followed by Keralam (25.9%), Karnataka (23.3%) and Andhra Pradesh (9.2%)."
+      },
+      {
+        "id": 21,
+        "text": "Keralam and Tamil Nadu are major producers of milling copra, while Karnataka predominantly produces ball copra."
+      },
+      {
+        "id": 23,
+        "text": "Copra is among the 22 mandated crops covered under the Minimum Support Price regime."
+      },
+      {
+        "id": 32,
+        "text": "2027 MSP: Ensuring Better Returns for Copra Varieties\nOn 09 December 2026, the Government approved the MSP for copra for the 2027 season."
+      },
+      {
+        "id": 33,
+        "text": "The MSP for Fair Average Quality (FAQ) copra has been fixed at:\n| Type of Copra | MSP (₹per quintal) | \n| Milling Copra | 12,428 | \n| Ball Copra | 12,917 | \nMSP is fixed at least 1.5 times the all-India weighted average cost of production for all mandated crops, as announced in the Union Budget 2018-19."
+      },
+      {
+        "id": 36,
+        "text": "Over the years, the Government has significantly increased MSP rates from the 2014 marketing season to the 2027 marketing season:\n- Milling copra: Increased from ₹5,250 to ₹12,428 per quintal, registering a 137% growth.\n- Ball copra: Increased from ₹5,500 to ₹12,917 per quintal, registering 135% growth."
+      },
+      {
+        "id": 44,
+        "text": "For 2027, the estimated copra procurement is 77,231.28 metric tonnes, with an estimated corresponding payment of ₹979.11 crore to farmers."
+      }
+    ],
+    "topic": "Ministry of Agriculture and Farmers Welfare",
+    "event": "Fixing of Minimum Support Price (MSP) for Copra for 2027 season",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -970,10 +699,10 @@
       "id": "0b09f004d031e527f3fa",
       "upsc": 75,
       "banking": 0,
-      "ssc": 60,
+      "ssc": 65,
       "category": "Science & Environment",
       "eligible": true,
-      "event": "NASA GRACE-FO data analysis on Four Corners drought turnaround and groundwater levels, Dec 2026",
+      "event": "NASA GRACE-FO data analysis on groundwater and drought reversal in US Four Corners region (Sept-Dec 2026)",
       "entity": "NASA"
     },
     "exam_labels": [
@@ -1050,99 +779,101 @@
       }
     ],
     "topic": "NASA",
-    "event": "NASA GRACE-FO data analysis on Four Corners drought turnaround and groundwater levels, Dec 2026",
+    "event": "NASA GRACE-FO data analysis on groundwater and drought reversal in US Four Corners region (Sept-Dec 2026)",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
   },
   {
-    "id": "61b0b9c01b889fce094f",
-    "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
+    "id": "b2df2eb5edd0929ca91c",
+    "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+    "source_url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
     "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0"
+      "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
     ],
-    "published": "2026-12-10T11:25:00+05:30",
+    "published": "2026-12-10T16:30:00+00:00",
     "date_status": "feed_date",
     "classification": {
-      "id": "61b0b9c01b889fce094f",
-      "upsc": 40,
-      "banking": 75,
-      "ssc": 50,
-      "category": "Banking/Policy",
-      "eligible": true,
-      "event": "Re-assignment of Lead Bank for North East Delhi district to Canara Bank, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "banking"
-    ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district | \n| RBI/2026-27/326 FIDD.CO.LBS.BC.No.13/02.08.001/2026-27 December 9, 2026 The Chairman / Managing Director & Chief Executive Officer Lead Bank concerned Madam/ Dear Sir, Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district Please refer to the circular No. FIDD.CO.LBS.BC.No.12/02.08.001/2026-27 dated October 26, 2026 on the assignment of Lead Bank (LB) responsibility in the re-organised districts of the National Capital Territory of Delhi (NCT of Delhi).\n\nIn continuation of the same, the Lead Bank responsibility in respect of the district of North East Delhi stands modified as below: 3.\n\nThere is no change in the Lead Banks of other districts in the NCT of Delhi.\n\nYours faithfully, (Nisha Nambiar) Chief General Manager-in-Charge | \n| Sr. No | Name of District | Existing Lead Bank | District Working Code | Newly Assigned Lead Bank | \n| 1. | North East Delhi | Punjab National Bank | 366 | Canara Bank |",
-    "article_method": "extractive_modular",
-    "source_hash": "52574ef0f7f735fb60087d71356eafeec060b47f40479519ab42f1101971422a",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district | \n| RBI/2026-27/326 FIDD.CO.LBS.BC.No.13/02.08.001/2026-27 December 9, 2026 The Chairman / Managing Director & Chief Executive Officer Lead Bank concerned Madam/ Dear Sir, Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district Please refer to the circular No. FIDD.CO.LBS.BC.No.12/02.08.001/2026-27 dated October 26, 2026 on the assignment of Lead Bank (LB) responsibility in the re-organised districts of the National Capital Territory of Delhi (NCT of Delhi)."
-      },
-      {
-        "id": 2,
-        "text": "In continuation of the same, the Lead Bank responsibility in respect of the district of North East Delhi stands modified as below: 3."
-      },
-      {
-        "id": 3,
-        "text": "There is no change in the Lead Banks of other districts in the NCT of Delhi."
-      },
-      {
-        "id": 4,
-        "text": "Yours faithfully, (Nisha Nambiar) Chief General Manager-in-Charge | \n| Sr. No | Name of District | Existing Lead Bank | District Working Code | Newly Assigned Lead Bank | \n| 1. | North East Delhi | Punjab National Bank | 366 | Canara Bank |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "Re-assignment of Lead Bank for North East Delhi district to Canara Bank, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "eeeca2275ef3b042e75b",
-    "title": "Replica Spacesuit at Embassy of Italy",
-    "source_url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-    "source_urls": [
-      "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
-    ],
-    "published": "2026-12-10T16:12:40+00:00",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "eeeca2275ef3b042e75b",
+      "id": "b2df2eb5edd0929ca91c",
       "upsc": 75,
       "banking": 0,
-      "ssc": 0,
-      "category": "International Relations/Science",
+      "ssc": 60,
+      "category": "Science & Technology",
       "eligible": true,
-      "event": "Italy and NASA sign agreement for Multi-Purpose Habitation module for Moon Base architecture, Dec 2026",
-      "entity": "Italian Space Agency"
+      "event": "NASA ISS research on in-space manufacturing and construction technologies",
+      "entity": "NASA"
     },
     "exam_labels": [
       "upsc"
     ],
     "primary_exam": "upsc",
-    "article": "NASA/Aubrey Gemignani A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026.\n\nNASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base architecture.",
+    "article": "From self-assembling structures to welding in space, the Northrop Grumman Commercial Resupply Services 25 mission for NASA recently delivered new research sponsored by the agency and the International Space Station National Laboratory to explore innovative technologies that could help sustain a long-term human presence beyond Earth.\n\nConstruction reimagined Tessellated Electromagnetic Space Structures for the Exploration of Reconfigurable, Adaptive (TESSERAE) tiles self-assemble using magnetic edges aboard the International Space Station during Axiom Mission 1.\n\nThe Self-Assembling Robotic Modules for In-Space Infrastructure and Construction (TESSERAE Gen 5) project is testing this concept with an autonomous swarm of tiles that use magnetic edges to create structures in space.\n\nBuilding on previous research developed by Aurelia Institute and managed through Rendezvous Robotics, this investigation tests a set of larger, lighter tiles that magnetically connect to assemble a full spherical structure aboard the space station.\n\nIn a collaboration between the University of Illinois Urbana-Champaign and Champaign-Urbana Aerospace, Voyager Rapid Extrusion uses microgravity to test a method for producing strong, lightweight carbon fiber structures in space.\n\nThis investigation is evaluating a resin that can be stored for months and then hardened when needed using less time and energy than traditional epoxy-curing methods.\n\nPorous Lightweight Material Development (POSITIVE) is testing the capability to produce foams and porous materials aboard the space station using simulated lunar materials.\n\nResearchers from Admantis will compare materials produced in microgravity with those made on Earth to better understand how gravity affects the manufacturing process.\n\nIn an investigation supported by Aexa Aerospace, Lunar Concrete with Visual Indicator of Radiation Damage is testing a color-changing concrete made from insect-derived materials and material simulant designed to mimic resources found near the Moon’s South Pole.\n\nMerging metals NASA astronaut Tom Marshburn works on the SUBSA-BRAINS investigation aboard the International Space Station in 2021.\n\nThe investigation examined differences in flow and bubble formation as metal alloys solidify in microgravity.\n\nNASA is studying this method as part of Solidification Using a Baffle in Sealed Ampoules-BRazing of Aluminum-alloys IN Space 2 (SUBSA-BRAINS2).\n\nDeveloped by the University of Kentucky and Consolidated Safety Services Inc., this investigation examines how alloys melt, flow, and solidify in microgravity.\n\nTo advance in-space manufacturing and repair capabilities, Lockheed Martin’s Joining Demonstrations In Space (JOINS) will test the welding capabilities of robotic systems in the challenging conditions of space – including vacuum, microgravity, and thermal extremes.\n\nThe experiment will be exposed to the external space environment through Voyager’s Bishop Airlock, where it will conduct 24 welding and inspection demonstrations on aluminum and stainless steel.",
     "article_method": "extractive_modular",
-    "source_hash": "925195e77a8cf41184410af7e71bad9a5c85aedb3c1b68706f06f99b47ead22a",
+    "source_hash": "6d9a5364c6d8aabaf174a56fd3c0d3644a9cf9f6f1a7561d963d1b3065386492",
     "selected_sentences": [
       {
-        "id": 0,
-        "text": "NASA/Aubrey Gemignani A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026."
+        "id": 3,
+        "text": "From self-assembling structures to welding in space, the Northrop Grumman Commercial Resupply Services 25 mission for NASA recently delivered new research sponsored by the agency and the International Space Station National Laboratory to explore innovative technologies that could help sustain a long-term human presence beyond Earth."
       },
       {
-        "id": 1,
-        "text": "NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base architecture."
+        "id": 4,
+        "text": "Construction reimagined Tessellated Electromagnetic Space Structures for the Exploration of Reconfigurable, Adaptive (TESSERAE) tiles self-assemble using magnetic edges aboard the International Space Station during Axiom Mission 1."
+      },
+      {
+        "id": 6,
+        "text": "The Self-Assembling Robotic Modules for In-Space Infrastructure and Construction (TESSERAE Gen 5) project is testing this concept with an autonomous swarm of tiles that use magnetic edges to create structures in space."
+      },
+      {
+        "id": 7,
+        "text": "Building on previous research developed by Aurelia Institute and managed through Rendezvous Robotics, this investigation tests a set of larger, lighter tiles that magnetically connect to assemble a full spherical structure aboard the space station."
+      },
+      {
+        "id": 10,
+        "text": "In a collaboration between the University of Illinois Urbana-Champaign and Champaign-Urbana Aerospace, Voyager Rapid Extrusion uses microgravity to test a method for producing strong, lightweight carbon fiber structures in space."
+      },
+      {
+        "id": 11,
+        "text": "This investigation is evaluating a resin that can be stored for months and then hardened when needed using less time and energy than traditional epoxy-curing methods."
+      },
+      {
+        "id": 14,
+        "text": "Porous Lightweight Material Development (POSITIVE) is testing the capability to produce foams and porous materials aboard the space station using simulated lunar materials."
+      },
+      {
+        "id": 15,
+        "text": "Researchers from Admantis will compare materials produced in microgravity with those made on Earth to better understand how gravity affects the manufacturing process."
+      },
+      {
+        "id": 18,
+        "text": "In an investigation supported by Aexa Aerospace, Lunar Concrete with Visual Indicator of Radiation Damage is testing a color-changing concrete made from insect-derived materials and material simulant designed to mimic resources found near the Moon’s South Pole."
+      },
+      {
+        "id": 21,
+        "text": "Merging metals NASA astronaut Tom Marshburn works on the SUBSA-BRAINS investigation aboard the International Space Station in 2021."
+      },
+      {
+        "id": 22,
+        "text": "The investigation examined differences in flow and bubble formation as metal alloys solidify in microgravity."
+      },
+      {
+        "id": 26,
+        "text": "NASA is studying this method as part of Solidification Using a Baffle in Sealed Ampoules-BRazing of Aluminum-alloys IN Space 2 (SUBSA-BRAINS2)."
+      },
+      {
+        "id": 27,
+        "text": "Developed by the University of Kentucky and Consolidated Safety Services Inc., this investigation examines how alloys melt, flow, and solidify in microgravity."
+      },
+      {
+        "id": 30,
+        "text": "To advance in-space manufacturing and repair capabilities, Lockheed Martin’s Joining Demonstrations In Space (JOINS) will test the welding capabilities of robotic systems in the challenging conditions of space – including vacuum, microgravity, and thermal extremes."
+      },
+      {
+        "id": 31,
+        "text": "The experiment will be exposed to the external space environment through Voyager’s Bishop Airlock, where it will conduct 24 welding and inspection demonstrations on aluminum and stainless steel."
       }
     ],
-    "topic": "Italian Space Agency",
-    "event": "Italy and NASA sign agreement for Multi-Purpose Habitation module for Moon Base architecture, Dec 2026",
+    "topic": "NASA",
+    "event": "NASA ISS research on in-space manufacturing and construction technologies",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -1158,13 +889,13 @@
     "date_status": "feed_date",
     "classification": {
       "id": "eaece3eb70d3431ba1c1",
-      "upsc": 70,
+      "upsc": 75,
       "banking": 0,
-      "ssc": 0,
+      "ssc": 60,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "Release of first images from NASA's Roman Space Telescope after deployment to L2 point, Dec 2026",
-      "entity": "NASA Roman Space Telescope"
+      "event": "Release of first images from Roman Space Telescope",
+      "entity": "Nancy Grace Roman Space Telescope"
     },
     "exam_labels": [
       "upsc"
@@ -1191,8 +922,8 @@
         "text": "One of Roman’s programs is to repeatedly image this field, where it is expected to discover around 100 thousand new worlds."
       }
     ],
-    "topic": "NASA Roman Space Telescope",
-    "event": "Release of first images from NASA's Roman Space Telescope after deployment to L2 point, Dec 2026",
+    "topic": "Nancy Grace Roman Space Telescope",
+    "event": "Release of first images from Roman Space Telescope",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false

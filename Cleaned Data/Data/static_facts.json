@@ -1,16 +1,7 @@
 [
   {
-    "id": "b9dc1964939786dafaa1",
-    "article_key": "6760696b2157b8cd3153216a8f0072d5746a8ee17b031c4af955c3de84434a34",
-    "topic": "balance of payments",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "8c0207abab5bb7ecfa47",
-    "article_key": "5bf4db9ee1ad6d97ea365a8c86538635ab3fb2ddfb5d78f7e607acdcb81cd738",
+    "id": "2afbc1556ad1cf12cc30",
+    "article_key": "b13a94f5eef101f3bef85abf2241e542b2e05dbe2bec81bd4e75acdeffecbc4c",
     "topic": "reserve bank of india",
     "static_facts": [
       {
@@ -79,8 +70,8 @@
     "review_required": false
   },
   {
-    "id": "662008f38d3006078809",
-    "article_key": "9bac0bf3694015f65276f1a4d5e17bf5c4032ae08c509ef5671d7498ca4930c0",
+    "id": "8c0207abab5bb7ecfa47",
+    "article_key": "5bf4db9ee1ad6d97ea365a8c86538635ab3fb2ddfb5d78f7e607acdcb81cd738",
     "topic": "reserve bank of india",
     "static_facts": [
       {
@@ -114,44 +105,45 @@
     "review_required": false
   },
   {
-    "id": "ae1d81da4e33bc4be4e3",
-    "article_key": "779176ed81fdd1f2ddbd202034b6691c48abb430df414b2fc1aac339567eae2b",
-    "topic": "reserve bank of india",
-    "static_facts": [
-      {
-        "fact": "RBI began operations on 1 April 1935.",
-        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
-        "verification": "curated_official"
-      },
-      {
-        "fact": "Its founding statute was the Reserve Bank of India Act, 1934.",
-        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
-        "verification": "curated_official"
-      },
-      {
-        "fact": "RBI was nationalised on 1 January 1949.",
-        "source": "https://www.rbi.org.in/scripts/his_Chro1935to1949.aspx",
-        "verification": "curated_official"
-      },
-      {
-        "fact": "Its central office moved from Kolkata to Mumbai in 1937.",
-        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
-        "verification": "curated_official"
-      },
-      {
-        "fact": "RBI acts as banker to the central and state governments.",
-        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
-        "verification": "curated_official"
-      }
-    ],
-    "status": "curated_seed",
-    "count": 5,
-    "review_required": false
+    "id": "8ec12e63e91254a29fe6",
+    "article_key": "bcd5d92946e102aa9642a1aefadc0a5abf9d88044d82df0736e65e660fac0292",
+    "topic": "ministry of ports, shipping and waterways",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
   },
   {
-    "id": "f34b083d556c533c4889",
-    "article_key": "179cf43645744850a5f1296555200b87da2c77437275912fe58f463a3292a43d",
-    "topic": "loknete r.d. (appa) kshirsagar sahakari bank ltd",
+    "id": "83d728508249565201e4",
+    "article_key": "84e229737fbd27efbffba625dad4fa7baece64f7c0b264d596009d7f2ebfc11b",
+    "topic": "ministry of culture",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "9451fa3bbc6cd1345dc6",
+    "article_key": "d8df098b6a4d2e79842979b2c32f3b498a4f88943510a3c7b5479dac0ea5553f",
+    "topic": "ministry of heavy industries",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "d509c6c2d72b4a5f9e75",
+    "article_key": "e9555a7cc0a1d0c952b591056d8ee6e508b0cfad4449aadfa8df897d2d41e20b",
+    "topic": "indian ocean",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "5f8c3d5b12d717155f09",
+    "article_key": "4123fe088c42c3330d60943bb3853958a64d2ed3d2c23a2f17793bd2745a6239",
+    "topic": "ministry of agriculture and farmers welfare",
     "static_facts": [],
     "status": "pending",
     "count": 0,
@@ -193,52 +185,8 @@
     "review_required": false
   },
   {
-    "id": "61b0b9c01b889fce094f",
-    "article_key": "e4c33527608dd8528ab086c6bc94973785e5b4c472df7a0aefbc81e240c2ba48",
-    "topic": "reserve bank of india",
-    "static_facts": [
-      {
-        "fact": "RBI began operations on 1 April 1935.",
-        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
-        "verification": "curated_official"
-      },
-      {
-        "fact": "Its founding statute was the Reserve Bank of India Act, 1934.",
-        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
-        "verification": "curated_official"
-      },
-      {
-        "fact": "RBI was nationalised on 1 January 1949.",
-        "source": "https://www.rbi.org.in/scripts/his_Chro1935to1949.aspx",
-        "verification": "curated_official"
-      },
-      {
-        "fact": "Its central office moved from Kolkata to Mumbai in 1937.",
-        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
-        "verification": "curated_official"
-      },
-      {
-        "fact": "RBI acts as banker to the central and state governments.",
-        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
-        "verification": "curated_official"
-      }
-    ],
-    "status": "curated_seed",
-    "count": 5,
-    "review_required": false
-  },
-  {
-    "id": "eeeca2275ef3b042e75b",
-    "article_key": "12bd5b96250ff87c3564f9568bc27698ab69fb109e319fc6749dc034a5ede4bf",
-    "topic": "italian space agency",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "eaece3eb70d3431ba1c1",
-    "article_key": "08de3ac921f27ff31efe0216c9df3b610b41d8f0882f0e05b94f61987c651311",
+    "id": "b2df2eb5edd0929ca91c",
+    "article_key": "d6d94cf1bac7234e55b4a40fe0c75b84b5c6c3fbaa6a5075b66bf676d2de9aad",
     "topic": "national aeronautics and space administration",
     "static_facts": [
       {
@@ -270,5 +218,14 @@
     "status": "curated_seed",
     "count": 5,
     "review_required": false
+  },
+  {
+    "id": "eaece3eb70d3431ba1c1",
+    "article_key": "08de3ac921f27ff31efe0216c9df3b610b41d8f0882f0e05b94f61987c651311",
+    "topic": "nancy grace roman space telescope",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
   }
 ]

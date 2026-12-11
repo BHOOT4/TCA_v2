@@ -1,89 +1,43 @@
 [
   {
-    "id": "b9dc1964939786dafaa1",
-    "article_key": "6760696b2157b8cd3153216a8f0072d5746a8ee17b031c4af955c3de84434a34",
+    "id": "2afbc1556ad1cf12cc30",
+    "article_key": "b13a94f5eef101f3bef85abf2241e542b2e05dbe2bec81bd4e75acdeffecbc4c",
     "quick_facts": [
-      "Preliminary data on India’s balance of payments (BoP) for October 2026 are presented.",
-      "The Current Account (Net) for October 2026 P was -18.9 US$ billion.",
-      "Merchandise (Net) for October 2026 P was -39.6 US$ billion.",
-      "Services (Net) for October 2026 P was 16.5 US$ billion.",
-      "The Capital Account (Net) for October 2026 P was -2.2 US$ billion."
+      "Reserve Bank issued draft directions on concentration norms of RCBs via a press release dated August 6, 2026.",
+      "The draft Directions proposed prudential exposure limits for single / group counterparties and enhanced housing loan limits.",
+      "The draft Directions proposed prudential ceilings on unsecured advances and a limit on inter-bank deposits.",
+      "The draft Directions proposed guidelines on lending to nominal members and the withdrawal of sectoral exposure limits, except for real estate sector.",
+      "It was proposed to allow flexibility to larger RCBs with deposits above ₹1,000 crore in deciding the tenor and moratorium requirements for housing loans."
     ],
     "fact_evidence": [
       {
-        "text": "Preliminary data on India’s balance of payments (BoP) for October 2026 are presented.",
+        "text": "Reserve Bank issued draft directions on concentration norms of RCBs via a press release dated August 6, 2026.",
         "evidence_ids": [
           0
         ]
       },
       {
-        "text": "The Current Account (Net) for October 2026 P was -18.9 US$ billion.",
+        "text": "The draft Directions proposed prudential exposure limits for single / group counterparties and enhanced housing loan limits.",
         "evidence_ids": [
-          0
+          1
         ]
       },
       {
-        "text": "Merchandise (Net) for October 2026 P was -39.6 US$ billion.",
+        "text": "The draft Directions proposed prudential ceilings on unsecured advances and a limit on inter-bank deposits.",
         "evidence_ids": [
-          0
+          1
         ]
       },
       {
-        "text": "Services (Net) for October 2026 P was 16.5 US$ billion.",
+        "text": "The draft Directions proposed guidelines on lending to nominal members and the withdrawal of sectoral exposure limits, except for real estate sector.",
         "evidence_ids": [
-          0
+          1
         ]
       },
       {
-        "text": "The Capital Account (Net) for October 2026 P was -2.2 US$ billion.",
+        "text": "It was proposed to allow flexibility to larger RCBs with deposits above ₹1,000 crore in deciding the tenor and moratorium requirements for housing loans.",
         "evidence_ids": [
-          0
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "8c0207abab5bb7ecfa47",
-    "article_key": "5bf4db9ee1ad6d97ea365a8c86538635ab3fb2ddfb5d78f7e607acdcb81cd738",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 on December 10, 2026.",
-      "These Directions apply to Rural Co-operative Banks (RCBs), which include State Co-operative Banks (StCBs) and Central Co-operative Banks (CCBs).",
-      "The Directions are scheduled to come into effect on April 1, 2027.",
-      "Aggregate credit exposure of a RCB to the real estate sector shall not exceed 15 per cent of its total loans and advances.",
-      "The aggregate unsecured advances granted by a RCB shall not exceed 15 per cent of its total loans and advances."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 on December 10, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "These Directions apply to Rural Co-operative Banks (RCBs), which include State Co-operative Banks (StCBs) and Central Co-operative Banks (CCBs).",
-        "evidence_ids": [
-          9,
-          10
-        ]
-      },
-      {
-        "text": "The Directions are scheduled to come into effect on April 1, 2027.",
-        "evidence_ids": [
-          6
-        ]
-      },
-      {
-        "text": "Aggregate credit exposure of a RCB to the real estate sector shall not exceed 15 per cent of its total loans and advances.",
-        "evidence_ids": [
-          38
-        ]
-      },
-      {
-        "text": "The aggregate unsecured advances granted by a RCB shall not exceed 15 per cent of its total loans and advances.",
-        "evidence_ids": [
-          40
+          2
         ]
       }
     ],
@@ -137,97 +91,45 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "662008f38d3006078809",
-    "article_key": "9bac0bf3694015f65276f1a4d5e17bf5c4032ae08c509ef5671d7498ca4930c0",
+    "id": "8c0207abab5bb7ecfa47",
+    "article_key": "5bf4db9ee1ad6d97ea365a8c86538635ab3fb2ddfb5d78f7e607acdcb81cd738",
     "quick_facts": [
-      "Sanjay Malhotra stated that gold loans do not pose a system-level risk because banks hold about 75% to 80% of the gold loan book and maintain good asset quality.",
-      "The Monetary Policy Committee's stance is calibrated tightening to achieve the mandate of price stability, with a target headline inflation of 4%.",
-      "Sanjay Malhotra noted that the RBI will be data dependent and will use available tools to ensure the operating target stays aligned with the 6% repo rate.",
-      "Sanjay Malhotra addressed cyber security risks, stating that recent data breaches have been flagged and banks and NBFCs are taking measures to strengthen security."
+      "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 on December 10, 2026.",
+      "These Directions apply to Rural Co-operative Banks (RCBs), which include State Co-operative Banks (StCBs) and Central Co-operative Banks (CCBs).",
+      "The Directions are scheduled to come into effect on April 1, 2027.",
+      "Aggregate credit exposure of a RCB to the real estate sector shall not exceed 15 per cent of its total loans and advances.",
+      "The aggregate unsecured advances granted by a RCB shall not exceed 15 per cent of its total loans and advances."
     ],
     "fact_evidence": [
       {
-        "text": "Sanjay Malhotra stated that gold loans do not pose a system-level risk because banks hold about 75% to 80% of the gold loan book and maintain good asset quality.",
-        "evidence_ids": [
-          30,
-          31,
-          40,
-          51,
-          52
-        ]
-      },
-      {
-        "text": "The Monetary Policy Committee's stance is calibrated tightening to achieve the mandate of price stability, with a target headline inflation of 4%.",
-        "evidence_ids": [
-          72,
-          76,
-          77,
-          81,
-          176
-        ]
-      },
-      {
-        "text": "Sanjay Malhotra noted that the RBI will be data dependent and will use available tools to ensure the operating target stays aligned with the 6% repo rate.",
-        "evidence_ids": [
-          70,
-          157,
-          191,
-          246,
-          249
-        ]
-      },
-      {
-        "text": "Sanjay Malhotra addressed cyber security risks, stating that recent data breaches have been flagged and banks and NBFCs are taking measures to strengthen security.",
-        "evidence_ids": [
-          387,
-          393,
-          394,
-          395
-        ]
-      }
-    ],
-    "status": "insufficient_supported_facts",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "ae1d81da4e33bc4be4e3",
-    "article_key": "779176ed81fdd1f2ddbd202034b6691c48abb430df414b2fc1aac339567eae2b",
-    "quick_facts": [
-      "The Reserve Bank of India (RBI) set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on December 26, 2024.",
-      "The Committee submitted its report on August 13, 2025.",
-      "The Reserve Bank has prepared the ‘Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026’, as a principle-based framework with best-practices, to guide entities adopting AI.",
-      "The Guidance covers institutional AI strategy and policy, innovation and experimentation, AI lifecycle management, third-party AI and dependencies, evolving AI capabilities, customer protection, security and resilience, and monitoring and independent oversight.",
-      "The Guidance covers all entities forming part of the AI value chain, supporting AI systems used in, or in connection with financial products or financial services in India."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India (RBI) set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on December 26, 2024.",
+        "text": "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 on December 10, 2026.",
         "evidence_ids": [
           0
         ]
       },
       {
-        "text": "The Committee submitted its report on August 13, 2025.",
+        "text": "These Directions apply to Rural Co-operative Banks (RCBs), which include State Co-operative Banks (StCBs) and Central Co-operative Banks (CCBs).",
         "evidence_ids": [
-          1
+          9,
+          10
         ]
       },
       {
-        "text": "The Reserve Bank has prepared the ‘Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026’, as a principle-based framework with best-practices, to guide entities adopting AI.",
+        "text": "The Directions are scheduled to come into effect on April 1, 2027.",
         "evidence_ids": [
-          3
+          6
         ]
       },
       {
-        "text": "The Guidance covers institutional AI strategy and policy, innovation and experimentation, AI lifecycle management, third-party AI and dependencies, evolving AI capabilities, customer protection, security and resilience, and monitoring and independent oversight.",
+        "text": "Aggregate credit exposure of a RCB to the real estate sector shall not exceed 15 per cent of its total loans and advances.",
         "evidence_ids": [
-          4
+          38
         ]
       },
       {
-        "text": "The Guidance covers all entities forming part of the AI value chain, supporting AI systems used in, or in connection with financial products or financial services in India.",
+        "text": "The aggregate unsecured advances granted by a RCB shall not exceed 15 per cent of its total loans and advances.",
         "evidence_ids": [
-          5
+          40
         ]
       }
     ],
@@ -235,38 +137,30 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "f34b083d556c533c4889",
-    "article_key": "179cf43645744850a5f1296555200b87da2c77437275912fe58f463a3292a43d",
+    "id": "8ec12e63e91254a29fe6",
+    "article_key": "bcd5d92946e102aa9642a1aefadc0a5abf9d88044d82df0736e65e660fac0292",
     "quick_facts": [
-      "The Reserve Bank of India issued Directions to Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal. Nashik, under Section 35A read with Section 56 of the Banking Regulation Act, 1949.",
-      "The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on December 16, 2026.",
-      "The Reserve Bank of India extends the Directive for a further period of three months from close of business on December 16, 2026, to close of business on March 16, 2027, subject to review.",
-      "The Directive was last extended up to the close of business on December 16, 2026, vide Directive No. DOR.MON/D-38/12-22-488/ 2026-27 dated September 10, 2026."
+      "The Sagarmala Programme was launched in March 2015 to turn India's coastline into an engine of growth.",
+      "Between 2014 and 2025, port capacity nearly doubled from 1,400 million metric tonnes per annum (MMTPA) to 2,762 MMTPA.",
+      "Sagarmala 2.0 is a central sector scheme with a total budgetary outlay of ₹8,872.85 crore."
     ],
     "fact_evidence": [
       {
-        "text": "The Reserve Bank of India issued Directions to Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal. Nashik, under Section 35A read with Section 56 of the Banking Regulation Act, 1949.",
+        "text": "The Sagarmala Programme was launched in March 2015 to turn India's coastline into an engine of growth.",
         "evidence_ids": [
-          2,
           4
         ]
       },
       {
-        "text": "The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on December 16, 2026.",
-        "evidence_ids": [
-          6
-        ]
-      },
-      {
-        "text": "The Reserve Bank of India extends the Directive for a further period of three months from close of business on December 16, 2026, to close of business on March 16, 2027, subject to review.",
-        "evidence_ids": [
-          8
-        ]
-      },
-      {
-        "text": "The Directive was last extended up to the close of business on December 16, 2026, vide Directive No. DOR.MON/D-38/12-22-488/ 2026-27 dated September 10, 2026.",
+        "text": "Between 2014 and 2025, port capacity nearly doubled from 1,400 million metric tonnes per annum (MMTPA) to 2,762 MMTPA.",
         "evidence_ids": [
           5
+        ]
+      },
+      {
+        "text": "Sagarmala 2.0 is a central sector scheme with a total budgetary outlay of ₹8,872.85 crore.",
+        "evidence_ids": [
+          19
         ]
       }
     ],
@@ -274,13 +168,135 @@
     "verification": "ai_source_check_not_independent"
   },
   {
+    "id": "83d728508249565201e4",
+    "article_key": "84e229737fbd27efbffba625dad4fa7baece64f7c0b264d596009d7f2ebfc11b",
+    "quick_facts": [
+      "The policy seeks to bring private investment and specialised expertise to facilities and services for visitors at Centrally Protected Monuments.",
+      "The policy envisages expanding the number of ticketed monuments from 144 to 500 in phases.",
+      "The policy aims to mobilise approximately Rs. 10,000 crore in private investment over a period of three years.",
+      "The policy is expected to generate approximately 80,000 direct employment opportunities across the heritage, tourism and allied sectors."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The policy seeks to bring private investment and specialised expertise to facilities and services for visitors at Centrally Protected Monuments.",
+        "evidence_ids": [
+          2,
+          4
+        ]
+      },
+      {
+        "text": "The policy envisages expanding the number of ticketed monuments from 144 to 500 in phases.",
+        "evidence_ids": [
+          14
+        ]
+      },
+      {
+        "text": "The policy aims to mobilise approximately Rs. 10,000 crore in private investment over a period of three years.",
+        "evidence_ids": [
+          20
+        ]
+      },
+      {
+        "text": "The policy is expected to generate approximately 80,000 direct employment opportunities across the heritage, tourism and allied sectors.",
+        "evidence_ids": [
+          22
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "9451fa3bbc6cd1345dc6",
+    "article_key": "d8df098b6a4d2e79842979b2c32f3b498a4f88943510a3c7b5479dac0ea5553f",
+    "quick_facts": [
+      "The country has the world’s third-largest CIE industry, after China and the United States.",
+      "The CIE market valued at ~₹97,500 crore in FY 2024-25 is projected to more than double to ₹2,28,100 crore by FY 2029-30.",
+      "The scheme includes sales-linked incentives of 13% to 8% of incremental sales and a grant of up to ₹375 crore for a CIE testing facility.",
+      "The scheme will be implemented in three phases over eight years, from FY 2026-27 to FY 2033-34."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The country has the world’s third-largest CIE industry, after China and the United States.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "The CIE market valued at ~₹97,500 crore in FY 2024-25 is projected to more than double to ₹2,28,100 crore by FY 2029-30.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "The scheme includes sales-linked incentives of 13% to 8% of incremental sales and a grant of up to ₹375 crore for a CIE testing facility.",
+        "evidence_ids": [
+          10
+        ]
+      },
+      {
+        "text": "The scheme will be implemented in three phases over eight years, from FY 2026-27 to FY 2033-34.",
+        "evidence_ids": [
+          11
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "d509c6c2d72b4a5f9e75",
+    "article_key": "e9555a7cc0a1d0c952b591056d8ee6e508b0cfad4449aadfa8df897d2d41e20b",
+    "quick_facts": [
+      "The VIIRS on the NOAA-20 satellite captured an image of the storms on December 10, 2026.",
+      "Bertrand had sustained winds of 150 kilometers (90 miles) per hour, having weakened from a Category 4-equivalent storm on December 9.",
+      "Kaani had sustained winds of about 110 kilometers (70 miles) per hour.",
+      "The centers of Kaani and Bertrand were only about 1,200 kilometers (750 miles) apart around the time of the image."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The VIIRS on the NOAA-20 satellite captured an image of the storms on December 10, 2026.",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "Bertrand had sustained winds of 150 kilometers (90 miles) per hour, having weakened from a Category 4-equivalent storm on December 9.",
+        "evidence_ids": [
+          6
+        ]
+      },
+      {
+        "text": "Kaani had sustained winds of about 110 kilometers (70 miles) per hour.",
+        "evidence_ids": [
+          7
+        ]
+      },
+      {
+        "text": "The centers of Kaani and Bertrand were only about 1,200 kilometers (750 miles) apart around the time of the image.",
+        "evidence_ids": [
+          12
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "5f8c3d5b12d717155f09",
+    "article_key": "4123fe088c42c3330d60943bb3853958a64d2ed3d2c23a2f17793bd2745a6239",
+    "quick_facts": [],
+    "fact_evidence": [],
+    "status": "pending"
+  },
+  {
     "id": "0b09f004d031e527f3fa",
     "article_key": "5489ad3b3c2cdd471b5c98ae49c83db52bec7014966d382a24338f65a420000e",
     "quick_facts": [
       "Virtually all of the Four Corners region was either abnormally dry or in drought in early September 2026, according to data from the U.S. Drought Monitor and NASA.",
       "By early December 2026, only 3% of the area of the Four Corners states still met the threshold for extreme or exceptional drought.",
-      "The Four Corners states were hit with back-to-back major rainstorms in late October and early November that caused serious flood damage.",
-      "Precipitation averaged across the four states between September and November was the highest on record, according to NOAA’s National Center for Environmental Information."
+      "Precipitation averaged across the four states between September and November was the highest on record, according to NOAA’s National Center for Environmental Information.",
+      "The Four Corners states were hit with back-to-back major rainstorms in late October and early November that caused serious flood damage."
     ],
     "fact_evidence": [
       {
@@ -297,88 +313,65 @@
         ]
       },
       {
-        "text": "The Four Corners states were hit with back-to-back major rainstorms in late October and early November that caused serious flood damage.",
-        "evidence_ids": [
-          12
-        ]
-      },
-      {
         "text": "Precipitation averaged across the four states between September and November was the highest on record, according to NOAA’s National Center for Environmental Information.",
         "evidence_ids": [
           15
         ]
+      },
+      {
+        "text": "The Four Corners states were hit with back-to-back major rainstorms in late October and early November that caused serious flood damage.",
+        "evidence_ids": [
+          12
+        ]
       }
     ],
     "status": "insufficient_supported_facts",
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "61b0b9c01b889fce094f",
-    "article_key": "e4c33527608dd8528ab086c6bc94973785e5b4c472df7a0aefbc81e240c2ba48",
+    "id": "b2df2eb5edd0929ca91c",
+    "article_key": "d6d94cf1bac7234e55b4a40fe0c75b84b5c6c3fbaa6a5075b66bf676d2de9aad",
     "quick_facts": [
-      "RBI issued a notification on December 9, 2026, regarding the re-organisation of districts in the NCT of Delhi.",
-      "The Lead Bank responsibility for the North East Delhi district has been modified.",
-      "Canara Bank is the newly assigned Lead Bank for North East Delhi.",
-      "Punjab National Bank was the existing Lead Bank for North East Delhi.",
-      "There is no change in the Lead Banks of other districts in the NCT of Delhi."
+      "The Northrop Grumman Commercial Resupply Services 25 mission for NASA recently delivered new research to explore technologies that could help sustain a long-term human presence beyond Earth.",
+      "The TESSERAE Gen 5 project is testing an autonomous swarm of tiles that use magnetic edges to create structures in space.",
+      "Voyager Rapid Extrusion uses microgravity to test a method for producing strong, lightweight carbon fiber structures in space.",
+      "Porous Lightweight Material Development (POSITIVE) is testing the capability to produce foams and porous materials aboard the space station using simulated lunar materials.",
+      "Lockheed Martin’s Joining Demonstrations In Space (JOINS) will conduct 24 welding and inspection demonstrations on aluminum and stainless steel."
     ],
     "fact_evidence": [
       {
-        "text": "RBI issued a notification on December 9, 2026, regarding the re-organisation of districts in the NCT of Delhi.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The Lead Bank responsibility for the North East Delhi district has been modified.",
-        "evidence_ids": [
-          2
-        ]
-      },
-      {
-        "text": "Canara Bank is the newly assigned Lead Bank for North East Delhi.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "Punjab National Bank was the existing Lead Bank for North East Delhi.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "There is no change in the Lead Banks of other districts in the NCT of Delhi.",
+        "text": "The Northrop Grumman Commercial Resupply Services 25 mission for NASA recently delivered new research to explore technologies that could help sustain a long-term human presence beyond Earth.",
         "evidence_ids": [
           3
+        ]
+      },
+      {
+        "text": "The TESSERAE Gen 5 project is testing an autonomous swarm of tiles that use magnetic edges to create structures in space.",
+        "evidence_ids": [
+          6
+        ]
+      },
+      {
+        "text": "Voyager Rapid Extrusion uses microgravity to test a method for producing strong, lightweight carbon fiber structures in space.",
+        "evidence_ids": [
+          10
+        ]
+      },
+      {
+        "text": "Porous Lightweight Material Development (POSITIVE) is testing the capability to produce foams and porous materials aboard the space station using simulated lunar materials.",
+        "evidence_ids": [
+          14
+        ]
+      },
+      {
+        "text": "Lockheed Martin’s Joining Demonstrations In Space (JOINS) will conduct 24 welding and inspection demonstrations on aluminum and stainless steel.",
+        "evidence_ids": [
+          30,
+          31
         ]
       }
     ],
     "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "eeeca2275ef3b042e75b",
-    "article_key": "12bd5b96250ff87c3564f9568bc27698ab69fb109e319fc6749dc034a5ede4bf",
-    "quick_facts": [
-      "A spacesuit replica was seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026.",
-      "The agreement formalizes Italy’s role in supporting NASA’s Moon Base architecture."
-    ],
-    "fact_evidence": [
-      {
-        "text": "A spacesuit replica was seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The agreement formalizes Italy’s role in supporting NASA’s Moon Base architecture.",
-        "evidence_ids": [
-          1
-        ]
-      }
-    ],
-    "status": "insufficient_supported_facts",
     "verification": "ai_source_check_not_independent"
   },
   {
