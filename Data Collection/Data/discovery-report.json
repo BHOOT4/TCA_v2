@@ -1,0 +1,18 @@
+{
+  "topics": 4,
+  "sources": [
+    {
+      "source": "https://www.pib.gov.in/AllFactsheet.aspx?lang=1&reg=3",
+      "topics": 4
+    },
+    {
+      "source": "https://www.pib.gov.in/ViewBackgrounder.aspx?MenuId=52&lang=1&reg=3",
+      "topics": 0
+    }
+  ],
+  "disabled_coaching_sources": [
+    "Insights IAS",
+    "AffairsCloud",
+    "BankersAdda"
+  ]
+}

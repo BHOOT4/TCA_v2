@@ -1,199 +1,35 @@
 {
   "day": "2026-12-11",
-  "feeds": [
-    {
-      "url": "https://rbi.org.in/pressreleases_rss.xml",
-      "entries": 10,
-      "recent": 10,
-      "old": 0,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml"
-    },
-    {
-      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "entries": 30,
-      "recent": 25,
-      "old": 5,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "application/rss+xml; charset=utf-8"
-    },
-    {
-      "url": "https://rbi.org.in/notifications_rss.xml",
-      "entries": 10,
-      "recent": 5,
-      "old": 5,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml"
-    },
-    {
-      "url": "https://rbi.org.in/speeches_rss.xml",
-      "entries": 10,
-      "recent": 1,
-      "old": 9,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml"
-    },
-    {
-      "url": "https://www.nasa.gov/news-release/feed/",
-      "entries": 10,
-      "recent": 10,
-      "old": 0,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "application/rss+xml; charset=UTF-8"
-    },
-    {
-      "url": "https://www.wto.org/library/rss/latest_news_e.xml",
-      "entries": 10,
-      "recent": 1,
-      "old": 9,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml"
-    },
-    {
-      "url": "https://www.noaa.gov/rss.xml",
-      "entries": 10,
-      "recent": 0,
-      "old": 10,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "application/rss+xml; charset=utf-8"
-    },
-    {
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
-      "entries": 20,
-      "recent": 0,
-      "old": 0,
-      "undated": 20,
-      "http_status": 200,
-      "content_type": "text/xml"
-    },
-    {
-      "url": "https://www.sebi.gov.in/sebirss.xml",
-      "entries": 30,
-      "recent": 0,
-      "old": 0,
-      "undated": 30,
-      "http_status": 200,
-      "content_type": "text/xml"
-    },
-    {
-      "url": "https://rbi.org.in/Publication_rss.xml",
-      "entries": 10,
-      "recent": 0,
-      "old": 10,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml"
-    },
-    {
-      "url": "https://www.ungeneva.org/news-media/press-items-list/rss.xml",
-      "entries": 10,
-      "recent": 0,
-      "old": 10,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "application/rss+xml; charset=utf-8"
-    },
-    {
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=5",
-      "entries": 0,
-      "recent": 0,
-      "old": 0,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml",
-      "error": "Empty or non-RSS response"
-    },
-    {
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
-      "entries": 0,
-      "recent": 0,
-      "old": 0,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml",
-      "error": "Empty or non-RSS response"
-    },
-    {
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=6",
-      "entries": 0,
-      "recent": 0,
-      "old": 0,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml",
-      "error": "Empty or non-RSS response"
-    },
-    {
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=20",
-      "entries": 0,
-      "recent": 0,
-      "old": 0,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml",
-      "error": "Empty or non-RSS response"
-    },
-    {
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=17",
-      "entries": 0,
-      "recent": 0,
-      "old": 0,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml",
-      "error": "Empty or non-RSS response"
-    },
-    {
-      "url": "https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=1",
-      "kind": "html_listing",
-      "entries": 476,
-      "recent": 136,
-      "old": 340,
-      "undated": 0,
-      "http_status": 200
-    },
-    {
-      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=22",
-      "entries": 0,
-      "recent": 0,
-      "old": 0,
-      "undated": 0,
-      "http_status": 200,
-      "content_type": "text/xml",
-      "error": "Empty or non-RSS response"
-    }
-  ],
-  "input_count": 238,
-  "unique_count": 217,
+  "feeds": [],
+  "input_count": 44,
+  "unique_count": 19,
   "duplicate_count": 6,
   "invalid_count": 0,
   "status": "ok",
+  "mode": "curated_first",
   "previously_generated_skipped": 0,
-  "collection_target_met": true,
-  "full_text_fetched": 57,
-  "full_text_errors": 79,
+  "collection_target_met": false,
+  "full_text_fetched": 4,
+  "full_text_errors": 0,
+  "curated_usable": 4,
+  "curated_candidates": 4,
+  "fallback_candidates": 34,
+  "fallback_used": true,
+  "fallback_usable": 15,
+  "unusable_removed": 19,
   "article_fetch_status": {
-    "already_full": 10,
-    "not_allowlisted": 25,
-    "full_text_fetched": 57,
-    "fetch_error:HTTPError": 6,
-    "no_extra_text": 1,
-    "fetch_error:TimeoutError": 73,
-    "error_page": 60
+    "full_text_fetched": 4,
+    "budget_skipped": 0,
+    "already_full": 15,
+    "error_page": 18,
+    "no_extra_text": 1
   },
   "stale_after_date_recovery": 0,
-  "unsafe_or_error_source_removed": 15,
-  "unknown_date_count": 35,
-  "usable_source_count": 25,
-  "full_text_count": 44,
-  "headline_only_count": 173,
+  "unsafe_or_error_source_removed": 0,
+  "unknown_date_count": 0,
+  "usable_source_count": 19,
+  "full_text_count": 19,
+  "headline_only_count": 0,
   "usable_target_met": false,
-  "elapsed_seconds": 66.68
+  "elapsed_seconds": 16.29
 }
