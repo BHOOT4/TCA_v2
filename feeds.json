@@ -1,1 +1,13 @@
-["https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3", "https://www.rbi.org.in/Scripts/rss.aspx", "https://news.un.org/feed/subscribe/en/news/all/rss.xml"]
+[
+  "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1",
+  "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+  "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=5",
+  "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=6",
+  "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=20",
+  "https://rbi.org.in/pressreleases_rss.xml",
+  "https://rbi.org.in/notifications_rss.xml",
+  "https://rbi.org.in/speeches_rss.xml",
+  "https://rbi.org.in/Publication_rss.xml",
+  "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+  "https://www.nasa.gov/news-release/feed/"
+]
