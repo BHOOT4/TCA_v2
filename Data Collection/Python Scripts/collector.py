@@ -226,7 +226,7 @@ def pdf_text(payload):
 
 def enrich(row,allowed):
     # Never discard a candidate just because an optional page fetch fails.
-    if len(row['body'].split())>=65 and row['published'] and not ERROR_PAGE.search(row['body']): return row,'already_full'
+    if len(row['body'].split())>=65 and len(row['body'])>=250 and row['published'] and not ERROR_PAGE.search(row['body']): return row,'already_full'
     u=urllib.parse.urlsplit(row['url'])
     if u.scheme!='https' or u.hostname not in allowed: return row,'not_allowlisted'
     if time.monotonic()>=DEADLINE: return row,'budget_skipped'
@@ -240,8 +240,15 @@ def enrich(row,allowed):
         if not date_value(row['published']):
             stamp=page_date(page)
             if stamp: row['published']=stamp.isoformat(); row['date_status']='page_date'
-        text=trafilatura.extract(page,include_comments=False,include_tables=True) or ''
-        if len(text.split())<65 and u.hostname in {'rbi.org.in','www.rbi.org.in','sebi.gov.in','www.sebi.gov.in'} and time.monotonic()<DEADLINE-2:
+        text=''
+        if site(u.hostname)=='pib.gov.in':
+            tree=html.fromstring(page)
+            nodes=tree.xpath('//*[@id="ContentPlaceHolder1_divContent" or @id="divContent" or contains(concat(" ",normalize-space(@class)," ")," releaseContent ")]')
+            if nodes and not nodes[0].xpath('.//table'):
+                text='\n\n'.join(' '.join(el.text_content().split()) for el in nodes[0].xpath('.//p|.//li') if el.text_content().strip())
+        if len(text.split())<65:
+            text=trafilatura.extract(page,include_comments=False,include_tables=True) or ''
+        if len(text.split())<65 and u.hostname in {'rbi.org.in','www.rbi.org.in','sebi.gov.in','www.sebi.gov.in','pib.gov.in','www.pib.gov.in'} and time.monotonic()<DEADLINE-2:
             for link in html.fromstring(page).xpath('//a[@href]/@href'):
                 target=urllib.parse.urljoin(row['url'],link); p=urllib.parse.urlsplit(target)
                 if p.scheme=='https' and p.hostname in allowed and p.path.lower().endswith('.pdf'):
@@ -255,6 +262,7 @@ def enrich(row,allowed):
                     except Exception: pass
                     break
         if ERROR_PAGE.search(text): return row,'error_page'
+        if re.search(r'(?i)copyright.{0,25}(?:third.party|all rights reserved)|reproduced with permission',text): return row,'rights_review_needed'
         if len(text)>max(len(row['summary']),len(row['body'])):
             row['body']=text[:30000]; return row,'full_text_fetched'
         return row,'no_extra_text'
@@ -289,7 +297,11 @@ def main():
     global DEADLINE
     started=time.monotonic(); DEADLINE=started+BUDGET
     print("COLLECTOR MODULAR — parallel collection; no AI calls",flush=True)
-    collected=collect(); REPORT['input_count']=len(collected)
+    planpath=ROOT/'source_urls.json'
+    if not planpath.exists(): raise RuntimeError('Run 01_discover_topics.py and 02_find_original_sources.py first')
+    plan=json.loads(planpath.read_text()); collected=plan['curated']+plan['fallback']; REPORT['input_count']=len(collected)
+    cfg=json.loads((SCRIPT_DIR/'discovery_config.json').read_text())
+    REPORT['mode']='curated_first'
     rows=[]; by_url={}; by_title={}
     for r in collected:
         if not isinstance(r,dict):
@@ -305,6 +317,8 @@ def main():
         if not titlekey:
             REPORT['invalid_count']+=1; continue
         row={'id':hashlib.sha256(canonical.encode()).hexdigest()[:20], 'title':title[:500], 'url':url, 'published':str(r.get('published') or ''), 'date_status':r.get('date_status') or ('input_date' if r.get('published') else 'unknown'), 'summary':plain(r.get('summary',''))[:1200], 'body':str(r.get('body',r.get('content','')) or '').strip()[:30000]}
+        for key in ('topic_ids','discovery_providers','exam_hints','match_score','match_method','collection_mode'):
+            if key in r: row[key]=r[key]
         idx=by_url.get(canonical,by_title.get(titlekey))
         if idx is not None:
             REPORT['duplicate_count']+=1
@@ -331,30 +345,54 @@ def main():
     before_history=len(rows)
     rows=[r for r in rows if canonical_url(r['url']) not in history]
     REPORT['previously_generated_skipped']=before_history-len(rows)
-    REPORT['unique_count']=len(rows); REPORT['collection_target_met']=len(rows)>=100
+    REPORT['unique_count']=len(rows); REPORT['collection_target_met']=len(rows)>=int(cfg.get('minimum_curated_bodies',20))
     print('Collected:',len(collected),'Unique raw articles:',len(rows),'Duplicates:',REPORT['duplicate_count'],flush=True)
     if not rows:
-        REPORT['status']='collection_failed'; report(); raise RuntimeError('No usable input news; see collection-report.json')
-    if len(rows)<100: print('::warning::Collection below target of 100; see collection-report.json')
+        REPORT['status']='collection_failed'; report(); raise RuntimeError('No source candidates; see discovery-report.json and source-match-report.json')
+    
     allowed=set(json.loads((SCRIPT_DIR/'allowed_hosts.json').read_text()))
     REPORT['full_text_fetched']=0; REPORT['full_text_errors']=0
     stats={}; total=len(rows)
-    # Round-robin by publisher, so one slow host cannot occupy all workers.
-    from collections import defaultdict,deque
-    groups=defaultdict(deque)
-    for row in rows: groups[site(urllib.parse.urlsplit(row['url']).hostname)].append(row)
-    ordered=[]
-    while groups:
-        for host in list(groups):
-            ordered.append(groups[host].popleft())
-            if not groups[host]: del groups[host]
-    print('Parallel article enrichment:',total,'candidates;',ARTICLE_WORKERS,'workers; max',PER_HOST,'per host',flush=True)
-    with ThreadPoolExecutor(max_workers=ARTICLE_WORKERS) as pool:
-        futures=[pool.submit(enrich,row,allowed) for row in ordered]
-        for index,future in enumerate(as_completed(futures),1):
-            row,status=future.result(); stats[status]=stats.get(status,0)+1
-            if index%25==0 or index==total:
-                print(f'Article progress {index}/{total}; full text fetched {stats.get("full_text_fetched",0)}; elapsed {time.monotonic()-started:.1f}s',flush=True)
+    # Host lanes: queued jobs do not compete for a semaphore before their turn.
+    # Reserve the first half of the deadline for curated articles, then fallback.
+    from collections import defaultdict
+    from concurrent.futures import wait, FIRST_COMPLETED
+    from collections import deque
+    def run_group(batch,seconds):
+        global DEADLINE
+        DEADLINE=min(started+BUDGET,time.monotonic()+seconds)
+        queues=defaultdict(deque); active=defaultdict(int); pending={}
+        for r in batch: queues[site(urllib.parse.urlsplit(r['url']).hostname)].append(r)
+        with ThreadPoolExecutor(max_workers=ARTICLE_WORKERS) as pool:
+            while pending or any(queues.values()):
+                for host,q in queues.items():
+                    while q and active[host]<PER_HOST and len(pending)<ARTICLE_WORKERS and time.monotonic()<DEADLINE:
+                        r=q.popleft(); f=pool.submit(enrich,r,allowed); pending[f]=host; active[host]+=1
+                if not pending: break
+                done,_=wait(pending,return_when=FIRST_COMPLETED)
+                for f in done:
+                    host=pending.pop(f); active[host]-=1
+                    _,status=f.result(); stats[status]=stats.get(status,0)+1
+        skipped=sum(len(q) for q in queues.values()); stats['budget_skipped']=stats.get('budget_skipped',0)+skipped
+    def usable(r):
+        stamp=date_value(r['published'])
+        return bool(stamp and is_recent(stamp,int(os.getenv('NEWS_LOOKBACK_HOURS','72'))) and len(r['body'].split())>=65 and len(r['body'])>=250 and not ERROR_PAGE.search(r['body']) and not PERSONAL_ID.search(' '.join((r['title'],r['body'],r['url']))))
+    curated=[r for r in rows if r.get('collection_mode')=='curated']
+    fallback=[r for r in rows if r.get('collection_mode')!='curated']
+    if curated: run_group(curated,BUDGET if not fallback else BUDGET*.55)
+    good=sum(usable(r) for r in curated)
+    REPORT['curated_usable']=good
+    REPORT['curated_candidates']=len(curated)
+    REPORT['fallback_candidates']=len(fallback)
+    if good<int(cfg.get('minimum_curated_bodies',20)) and fallback:
+        run_group(fallback,max(0,started+BUDGET-time.monotonic()))
+        REPORT['fallback_used']=True
+    else:
+        fallback=[]; REPORT['fallback_used']=False
+    REPORT['fallback_usable']=sum(usable(r) for r in fallback)
+    REPORT['unusable_removed']=sum(not usable(r) for r in curated+fallback)
+    rows=[r for r in curated+fallback if usable(r)]
+    print('CURATED USABLE:',good,'FALLBACK USABLE:',REPORT['fallback_usable'],flush=True)
     REPORT['article_fetch_status']=stats
     REPORT['full_text_fetched']=stats.get('full_text_fetched',0)
     REPORT['full_text_errors']=sum(v for k,v in stats.items() if k.startswith('fetch_error:'))
@@ -368,14 +406,14 @@ def main():
     for r in rows:
         if not date_value(r['published']): r['published']=''; r['date_status']='unknown'
     REPORT['unknown_date_count']=sum(not r['published'] for r in rows)
-    REPORT['unique_count']=len(rows); REPORT['collection_target_met']=len(rows)>=100
+    REPORT['unique_count']=len(rows); REPORT['collection_target_met']=len(rows)>=int(cfg.get('minimum_curated_bodies',20))
     if not rows:
         REPORT['status']='collection_failed'; report(); raise RuntimeError('No recent or undated candidate news')
     print('FINAL UNIQUE:',len(rows),'Undated:',REPORT['unknown_date_count'],flush=True)
     REPORT['usable_source_count']=sum(len(r['body'].split())>=65 and len(r['body'])>=250 and bool(r['published']) for r in rows)
     REPORT['full_text_count']=sum(len(r['body'].split())>=65 and len(r['body'])>=250 for r in rows)
     REPORT['headline_only_count']=len(rows)-REPORT['full_text_count']
-    REPORT['usable_target_met']=REPORT['usable_source_count']>=100
+    REPORT['usable_target_met']=REPORT['usable_source_count']>=int(cfg.get('minimum_curated_bodies',20))
     REPORT['elapsed_seconds']=round(time.monotonic()-started,2)
     print('USABLE SOURCE:',REPORT['usable_source_count'],'FULL TEXT:',REPORT['full_text_count'],'HEADLINE ONLY:',REPORT['headline_only_count'],'SECONDS:',REPORT['elapsed_seconds'],flush=True)
     save(ROOT/'raw_articles.json',rows)
@@ -384,7 +422,7 @@ def main():
     for r in rows:
         if r['published'] and len(r['body'])>=180: history[canonical_url(r['url'])]=DAY
     save(HISTORY,history)
-    REPORT['status']='ok' if len(rows)>=100 else 'below_collection_target'
+    REPORT['status']='ok' if rows else 'collection_failed'
     report(); print('COLLECTION REPORT:',json.dumps(REPORT,ensure_ascii=False),flush=True)
 
 if __name__=="__main__": main()

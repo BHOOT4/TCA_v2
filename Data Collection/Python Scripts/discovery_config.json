@@ -1,0 +1,49 @@
+{
+  "lookback_hours": 72,
+  "minimum_curated_bodies": 20,
+  "fallback_candidates": 40,
+  "max_curated_candidates": 100,
+  "official_topic_indexes": [
+    "https://www.pib.gov.in/AllFactsheet.aspx?lang=1&reg=3",
+    "https://www.pib.gov.in/ViewBackgrounder.aspx?MenuId=52&lang=1&reg=3"
+  ],
+  "coaching_sources": [
+    {
+      "name": "Insights IAS",
+      "enabled": false,
+      "index": "https://www.insightsonindia.com/current-affairs-upsc/",
+      "exams": [
+        "upsc"
+      ]
+    },
+    {
+      "name": "AffairsCloud",
+      "enabled": false,
+      "index": "https://affairscloud.com/",
+      "exams": [
+        "banking",
+        "ssc"
+      ]
+    },
+    {
+      "name": "BankersAdda",
+      "enabled": false,
+      "index": "https://www.bankersadda.com/current-affairs/",
+      "exams": [
+        "banking",
+        "ssc"
+      ]
+    }
+  ],
+  "manual_topics": [],
+  "public_reuse_hosts": [
+    "pib.gov.in",
+    "www.pib.gov.in",
+    "static.pib.gov.in",
+    "rbi.org.in",
+    "www.rbi.org.in",
+    "nasa.gov",
+    "www.nasa.gov",
+    "science.nasa.gov"
+  ]
+}
