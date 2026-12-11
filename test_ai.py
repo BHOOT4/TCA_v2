@@ -21,20 +21,25 @@ payload = {
         {
             "role": "system",
             "content": (
-                "You are an educational assistant "
-                "for UPSC, SSC and Banking exams."
+                "You are an educational content generator "
+                "for UPSC, SSC and Banking exams. "
+                "Provide concise and factual answers."
             )
         },
         {
             "role": "user",
             "content": (
-                "Explain the role of the Reserve Bank "
-                "of India in exactly 5 short points."
+                "Explain the role of RBI in exactly "
+                "5 short numbered points. "
+                "Do not include any introduction."
             )
         }
     ],
-    "max_completion_tokens": 512,
-    "temperature": 0.2
+    "max_completion_tokens": 1024,
+    "temperature": 0.1,
+    "chat_template_kwargs": {
+        "enable_thinking": False
+    }
 }
 
 request = urllib.request.Request(
