@@ -1,0 +1,110 @@
+{
+  "reserve bank of india": [
+    {
+      "fact": "RBI began operations on 1 April 1935.",
+      "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "Its founding statute was the Reserve Bank of India Act, 1934.",
+      "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "RBI was nationalised on 1 January 1949.",
+      "source": "https://www.rbi.org.in/scripts/his_Chro1935to1949.aspx",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "Its central office moved from Kolkata to Mumbai in 1937.",
+      "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "RBI acts as banker to the central and state governments.",
+      "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+      "verification": "curated_official"
+    }
+  ],
+  "securities and exchange board of india": [
+    {
+      "fact": "SEBI originated as a non-statutory body on 12 April 1988.",
+      "source": "https://www.sebi.gov.in/about-sebi.html",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "SEBI received statutory status in 1992.",
+      "source": "https://www.sebi.gov.in/about-sebi.html",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "The SEBI Act took effect on 30 January 1992.",
+      "source": "https://www.sebi.gov.in/about-sebi.html",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "Investor protection in securities is one of SEBI’s statutory objectives.",
+      "source": "https://www.sebi.gov.in/about-sebi.html",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "SEBI’s remit includes developing and regulating the securities market.",
+      "source": "https://www.sebi.gov.in/about-sebi.html",
+      "verification": "curated_official"
+    }
+  ],
+  "indian space research organisation": [
+    {
+      "fact": "ISRO was formed on 15 August 1969.",
+      "source": "https://www.isro.gov.in/ISRO_EN/profile.html",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "ISRO succeeded INCOSPAR.",
+      "source": "https://www.isro.gov.in/ISRO_EN/profile.html",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "ISRO functions within India’s Department of Space.",
+      "source": "https://www.isro.gov.in/ISRO_EN/profile.html",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "ISRO headquarters are in Bengaluru.",
+      "source": "https://www.isro.gov.in/ISRO_EN/profile.html",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "ISRO became a government organisation in April 1975.",
+      "source": "https://www.isro.gov.in/Timeline.html",
+      "verification": "curated_official"
+    }
+  ],
+  "national aeronautics and space administration": [
+    {
+      "fact": "NASA commenced operations on 1 October 1958.",
+      "source": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "NASA was established under the National Aeronautics and Space Act of 1958.",
+      "source": "https://www.nasa.gov/history/",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "NASA incorporated the National Advisory Committee for Aeronautics (NACA) at its formation.",
+      "source": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "NACA had been founded in 1915.",
+      "source": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/",
+      "verification": "curated_official"
+    },
+    {
+      "fact": "NASA’s original remit included civilian spaceflight and aeronautical research.",
+      "source": "https://www.nasa.gov/image-article/nasas-origins/",
+      "verification": "curated_official"
+    }
+  ]
+}
