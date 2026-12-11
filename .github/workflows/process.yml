@@ -19,7 +19,7 @@ jobs:
       github.event.workflow_run.head_branch == github.event.repository.default_branch &&
       (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_dispatch'))
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -95,7 +95,8 @@ jobs:
           RAW_INPUT: incoming/raw.json
           COLLECTOR_RUN_ID: ${{ steps.collector.outputs.run_id }}
           AI_WORKERS: '6'
-          AI_SOFT_SECONDS: '540'
+          AI_SOFT_SECONDS: '720'
+          VOCAB_LIMIT: '30'
         run: |
           echo "Processor commit: $(git rev-parse HEAD)"
           python -u agent.py
@@ -107,6 +108,12 @@ jobs:
           path: |
             data/run-report.json
             data/news-*.json
+            data/drafts-v8-*.json
+            data/state.json
+            data/vocabulary.json
+            data/classification-v8.json
+            data/groups-v8.json
+            data/static-gk-v8.json
           if-no-files-found: warn
           retention-days: 7
       - name: Save progress and quota ledger
@@ -114,11 +121,10 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for f in data/state.json data/vocabulary.json data/classification-v6.json data/news-*.json; do
+          for f in data/state.json data/vocabulary.json data/classification-v8.json data/groups-v8.json data/static-gk-v8.json data/drafts-v8-*.json data/news-*.json; do
             if [ -f "$f" ]; then git add -f -- "$f"; fi
           done
           if ! git diff --cached --quiet; then
             git commit -m 'Save daily study material and processing checkpoint'
             git push
           fi
-          
