@@ -12,13 +12,8 @@ jobs:
   collect:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
-      - name: Require private storage
-        env:
-          PRIVATE_REPO: ${{ github.event.repository.private }}
-        run: |
-          
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.event.repository.default_branch }}
@@ -28,10 +23,17 @@ jobs:
           cache: pip
       - name: Install dependencies
         run: pip install -r requirements.txt
+      - name: Discover curated current affairs topics
+        run: python -u "Data Collection/Python Scripts/01_discover_topics.py"
+      - name: Find original news sources
+        env:
+          NEWS_LOOKBACK_HOURS: '72'
+          PUBLIC_REPO: ${{ !github.event.repository.private }}
+        run: python -u "Data Collection/Python Scripts/02_find_original_sources.py"
       - name: Collect raw articles (no AI)
         env:
           NEWS_LOOKBACK_HOURS: '72'
-          COLLECTION_BUDGET_SECONDS: '65'
+          COLLECTION_BUDGET_SECONDS: '90'
           ARTICLE_WORKERS: '20'
           FEED_WORKERS: '12'
           PER_HOST_WORKERS: '3'
@@ -40,7 +42,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -f -- 'Data Collection/Data/raw_articles.json' 'Data Collection/Data/scraped_urls.json' 'Data Collection/Data/collection-report.json'
+          git add -f -- 'Data Collection/Data/raw_articles.json' 'Data Collection/Data/scraped_urls.json' 'Data Collection/Data/collection-report.json' 'Data Collection/Data/discovery-report.json' 'Data Collection/Data/source-match-report.json'
           if ! git diff --cached --quiet; then
             git commit -m 'Save raw news collection'
             for attempt in 1 2 3; do
@@ -63,6 +65,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: collection-diagnostics-${{ github.run_attempt }}
-          path: Data Collection/Data/collection-report.json
+          path: |
+            Data Collection/Data/collection-report.json
+            Data Collection/Data/discovery-report.json
+            Data Collection/Data/source-match-report.json
           if-no-files-found: warn
           retention-days: 7
