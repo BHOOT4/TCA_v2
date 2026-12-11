@@ -1,0 +1,63 @@
+name: 02 - Process News with AI
+on:
+  workflow_run:
+    workflows: ['01 - Collect Raw News']
+    types: [completed]
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: exam-news-processor
+  cancel-in-progress: false
+jobs:
+  process:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.head_branch == github.event.repository.default_branch &&
+      (github.event.workflow_run.event == 'schedule' || github.event.workflow_run.event == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download exact collector artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: raw-news-${{ github.event.workflow_run.run_attempt }}
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: incoming
+      - name: Generate study material
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          RAW_INPUT: incoming/raw.json
+          COLLECTOR_RUN_ID: ${{ github.event.workflow_run.id }}
+        run: python -u agent.py
+      - name: Upload processing diagnostics and output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: study-material-${{ github.run_attempt }}
+          path: |
+            data/run-report.json
+            data/news-*.json
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Save progress and quota ledger
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for f in data/state.json data/vocabulary.json data/news-*.json; do
+            if [ -f "$f" ]; then git add -f -- "$f"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m 'Save daily study material'
+            git push
+          fi
