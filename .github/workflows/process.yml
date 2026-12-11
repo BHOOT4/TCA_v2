@@ -4,16 +4,6 @@ on:
     workflows: ['01 - Collect Raw News']
     types: [completed]
   workflow_dispatch:
-    inputs:
-      collector_run_id:
-        description: 'Successful collector run ID (number in the Actions URL)'
-        required: true
-        type: string
-      collector_attempt:
-        description: 'Collector run attempt (usually 1)'
-        required: true
-        default: '1'
-        type: string
 permissions:
   actions: read
   contents: write
@@ -37,41 +27,73 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Validate collector run
+      - name: Select collector artifact automatically
+        id: collector
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          RUN_ID: ${{ github.event.workflow_run.id || inputs.collector_run_id }}
-          ATTEMPT: ${{ github.event.workflow_run.run_attempt || inputs.collector_attempt }}
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          python - <<'PY'
-          import json, os, subprocess
-          run_id, attempt = os.environ['RUN_ID'], os.environ['ATTEMPT']
-          if not run_id.isdecimal() or not attempt.isdecimal() or int(attempt)<1:
-              raise SystemExit('Invalid collector run ID or attempt')
+          python - <<'PYCODE'
+          import json, os, subprocess, sys
+
           repo = os.environ['GITHUB_REPOSITORY']
-          endpoint = f'repos/{repo}/actions/runs/{run_id}/attempts/{attempt}'
-          run = json.loads(subprocess.check_output(['gh','api',endpoint]))
-          if (run.get('name') != '01 - Collect Raw News' or run.get('conclusion') != 'success'
-              or run.get('head_branch') != os.environ['DEFAULT_BRANCH']
-              or (run.get('head_repository') or {}).get('full_name') != repo
-              or run.get('event') not in ('schedule','workflow_dispatch')):
-              raise SystemExit('Expected a successful collector run on the default branch of this repository')
-          print('Verified collector run:', run_id, 'attempt:', attempt)
-          PY
-      - name: Download exact collector artifact
+          branch = os.environ['DEFAULT_BRANCH']
+          event = json.load(open(os.environ['GITHUB_EVENT_PATH'], encoding='utf-8'))
+
+          def api(path, *args):
+              result = subprocess.run(['gh', 'api', '--method', 'GET', path, *args],
+                                      capture_output=True, text=True)
+              if result.returncode:
+                  sys.exit(f'GitHub API request failed: {path}: {result.stderr.strip()}')
+              return json.loads(result.stdout)
+
+          def trusted(run):
+              return (run.get('name') == '01 - Collect Raw News'
+                      and run.get('conclusion') == 'success'
+                      and run.get('head_branch') == branch
+                      and (run.get('head_repository') or {}).get('full_name') == repo
+                      and run.get('event') in ('schedule', 'workflow_dispatch'))
+
+          automatic = os.environ['GITHUB_EVENT_NAME'] == 'workflow_run'
+          if automatic:
+              runs = [event['workflow_run']]
+          else:
+              runs = api(f'repos/{repo}/actions/workflows/collect.yml/runs',
+                         '-f', f'branch={branch}', '-f', 'status=success',
+                         '-f', 'per_page=30').get('workflow_runs', [])
+
+          for run in runs:
+              if not trusted(run):
+                  continue
+              run_id, attempt = run['id'], run['run_attempt']
+              name = f'raw-news-{attempt}'
+              artifacts = api(f'repos/{repo}/actions/runs/{run_id}/artifacts',
+                              '-f', f'name={name}', '-f', 'per_page=100').get('artifacts', [])
+              if not any(a.get('name') == name and a.get('expired') is False for a in artifacts):
+                  print(f'No available {name} in collector run {run_id}', flush=True)
+                  continue
+              with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+                  f.write(f'run_id={run_id}\nartifact_name={name}\n')
+              print(f'Collector selected: {run_id}, attempt {attempt}, artifact {name}', flush=True)
+              print(f'Collector run: https://github.com/{repo}/actions/runs/{run_id}', flush=True)
+              break
+          else:
+              sys.exit('No usable collector artifact found. Run 01 - Collect Raw News on the default branch first.')
+          PYCODE
+      - name: Download selected collector artifact
         uses: actions/download-artifact@v4
         with:
-          name: raw-news-${{ github.event.workflow_run.run_attempt || inputs.collector_attempt }}
-          run-id: ${{ github.event.workflow_run.id || inputs.collector_run_id }}
+          name: ${{ steps.collector.outputs.artifact_name }}
+          run-id: ${{ steps.collector.outputs.run_id }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: incoming
       - name: Generate study material
+        id: generate
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           RAW_INPUT: incoming/raw.json
-          COLLECTOR_RUN_ID: ${{ github.event.workflow_run.id || inputs.collector_run_id }}
+          COLLECTOR_RUN_ID: ${{ steps.collector.outputs.run_id }}
           AI_WORKERS: '6'
           AI_SOFT_SECONDS: '540'
         run: |
@@ -88,7 +110,7 @@ jobs:
           if-no-files-found: warn
           retention-days: 7
       - name: Save progress and quota ledger
-        if: always()
+        if: always() && (steps.generate.outcome == 'success' || steps.generate.outcome == 'failure')
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -99,3 +121,4 @@ jobs:
             git commit -m 'Save daily study material and processing checkpoint'
             git push
           fi
+          
