@@ -2,3 +2,4 @@ feedparser>=6,<7
 trafilatura>=2,<3
 PySocks>=1.7,<2
 lxml>=5,<7
+pypdf>=5,<7
