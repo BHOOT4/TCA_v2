@@ -6,7 +6,10 @@ from html.parser import HTMLParser
 from lxml import html
 import feedparser
 import trafilatura
-ROOT=Path('collected'); ROOT.mkdir(exist_ok=True)
+SCRIPT_DIR=Path(__file__).resolve().parent
+ROOT=SCRIPT_DIR.parent/'Data'; ROOT.mkdir(parents=True,exist_ok=True)
+HISTORY=ROOT/'scraped_urls.json'
+REPO=SCRIPT_DIR.parent.parent
 DAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
 FEED_WORKERS=max(1,min(16,int(os.getenv('FEED_WORKERS','12'))))
 ARTICLE_WORKERS=max(1,min(24,int(os.getenv('ARTICLE_WORKERS','20'))))
@@ -197,13 +200,13 @@ def feed_task(url,hours):
     return rows,info
 
 def collect():
-    raw=Path(os.getenv('RAW_NEWS_FILE','raw_news.json')); rows=[]
+    raw=Path(os.getenv('RAW_NEWS_FILE',str(REPO/'raw_news.json'))); rows=[]
     if raw.exists():
         obj=json.loads(raw.read_text(encoding='utf-8')); incoming=obj if isinstance(obj,list) else obj['articles']
         if not isinstance(incoming,list): raise ValueError('raw_news.json must contain an article list')
         rows.extend(incoming); print('Existing collector input:',len(incoming)); REPORT['existing_input']=len(incoming)
     hours=int(os.getenv('NEWS_LOOKBACK_HOURS','72'))
-    config=json.loads(Path('feeds.json').read_text())
+    config=json.loads((SCRIPT_DIR/'feeds.json').read_text())
     urls=config if isinstance(config,list) else config['feeds']+config.get('approved_extra_feeds',[])
     urls=list(dict.fromkeys(urls))
     print('Parallel feed collection:',len(urls),'RSS + PIB listing;',FEED_WORKERS,'workers',flush=True)
@@ -214,43 +217,78 @@ def collect():
             print('FEED:',json.dumps(info,ensure_ascii=False),flush=True)
     report(); return rows
 
+def pdf_text(payload):
+    if not payload.startswith(b'%PDF-'): return ''
+    import io
+    from pypdf import PdfReader
+    reader=PdfReader(io.BytesIO(payload))
+    return '\n'.join((p.extract_text() or '') for p in reader.pages[:12])[:30000]
+
 def enrich(row,allowed):
     # Never discard a candidate just because an optional page fetch fails.
-    if len(row['body'])>=180 and row['published']: return row,'already_full'
+    if len(row['body'].split())>=65 and row['published'] and not ERROR_PAGE.search(row['body']): return row,'already_full'
     u=urllib.parse.urlsplit(row['url'])
     if u.scheme!='https' or u.hostname not in allowed: return row,'not_allowlisted'
     if time.monotonic()>=DEADLINE: return row,'budget_skipped'
     try:
-        page,_,_=fetch(row['url'],allowed,2000000)
+        page,_,ctype=fetch(row['url'],allowed,5000000)
+        if page.startswith(b'%PDF-'):
+            text=pdf_text(page)
+            if len(text.split())>=65:
+                row['body']=text[:30000]; return row,'pdf_full_text'
+            return row,'pdf_insufficient'
         if not date_value(row['published']):
             stamp=page_date(page)
             if stamp: row['published']=stamp.isoformat(); row['date_status']='page_date'
-        text=trafilatura.extract(page,include_comments=False,include_tables=False) or ''
+        text=trafilatura.extract(page,include_comments=False,include_tables=True) or ''
+        if len(text.split())<65 and u.hostname in {'rbi.org.in','www.rbi.org.in','sebi.gov.in','www.sebi.gov.in'} and time.monotonic()<DEADLINE-2:
+            for link in html.fromstring(page).xpath('//a[@href]/@href'):
+                target=urllib.parse.urljoin(row['url'],link); p=urllib.parse.urlsplit(target)
+                if p.scheme=='https' and p.hostname in allowed and p.path.lower().endswith('.pdf'):
+                    # Only use document links explicitly labelled by matching article title or a PDF download.
+                    links=html.fromstring(page).xpath('//a[@href=$href]',href=link)
+                    label=' '.join(a.text_content() for a in links).lower()
+                    if not re.search(r'pdf|download|'+re.escape(row['title'][:25].lower()),label): continue
+                    try:
+                        payload,_,_=fetch(target,allowed,5000000); candidate=pdf_text(payload)
+                        if len(candidate.split())>=65: text=candidate; row['document_url']=target
+                    except Exception: pass
+                    break
         if ERROR_PAGE.search(text): return row,'error_page'
         if len(text)>max(len(row['summary']),len(row['body'])):
-            row['body']=text[:18000]; return row,'full_text_fetched'
+            row['body']=text[:30000]; return row,'full_text_fetched'
         return row,'no_extra_text'
     except Exception as exc:
         return row,'budget_skipped' if time.monotonic()>=DEADLINE else 'fetch_error:'+type(exc).__name__
 
-def previous_generated():
-    # Reuse persisted successful processor output; never mark a failed raw item as done.
-    urls=set(); today=dt.date.fromisoformat(DAY)
-    for path in Path('data').glob('news-*.json'):
+def load_history():
+    try: data=json.loads(HISTORY.read_text(encoding='utf-8'))
+    except (OSError,ValueError): return {}
+    today=dt.date.fromisoformat(DAY); out={}
+    for url,stamp in data.items():
         try:
-            day=dt.date.fromisoformat(path.stem[5:])
-            if not 0<(today-day).days<=7: continue # same-day reruns are handled by agent.py
-            for item in json.loads(path.read_text(encoding='utf-8')):
-                if item.get('source_url') and item.get('article') and item.get('article_method')=='extractive_v8' and item.get('automated_checks_passed') and not item.get('vocabulary_pending'):
-                    urls.add(canonical_url(item['source_url']))
-        except (ValueError,TypeError,KeyError,OSError,AttributeError): continue
-    return urls
+            if 0<=(today-dt.date.fromisoformat(stamp)).days<=7: out[url]=stamp
+        except (TypeError,ValueError): pass
+    return out
+
+def previous_generated():
+    # Do not discard news solely because it was fetched; it may still need AI processing.
+    # Skip only prior-day, successfully processed items, using the durable history.
+    path=REPO/'Cleaned Data'/'Data'/'processed_urls.json'
+    try: data=json.loads(path.read_text(encoding='utf-8'))
+    except (OSError,ValueError): return set()
+    today=dt.date.fromisoformat(DAY); out=set()
+    for url,stamp in data.items():
+        try:
+            if 0<(today-dt.date.fromisoformat(stamp)).days<=7: out.add(url)
+        except (TypeError,ValueError): pass
+    return out
 
 
 def main():
     global DEADLINE
     started=time.monotonic(); DEADLINE=started+BUDGET
-    print("COLLECTOR V8 — parallel collection; no AI calls",flush=True)
+    print("COLLECTOR MODULAR — parallel collection; no AI calls",flush=True)
     collected=collect(); REPORT['input_count']=len(collected)
     rows=[]; by_url={}; by_title={}
     for r in collected:
@@ -266,7 +304,7 @@ def main():
         titlekey=re.sub(r'[^\w]+','',title.casefold())
         if not titlekey:
             REPORT['invalid_count']+=1; continue
-        row={'id':hashlib.sha256(canonical.encode()).hexdigest()[:20], 'title':title[:500], 'url':url, 'published':str(r.get('published') or ''), 'date_status':r.get('date_status') or ('input_date' if r.get('published') else 'unknown'), 'summary':plain(r.get('summary',''))[:1200], 'body':plain(r.get('body',r.get('content','')))[:18000]}
+        row={'id':hashlib.sha256(canonical.encode()).hexdigest()[:20], 'title':title[:500], 'url':url, 'published':str(r.get('published') or ''), 'date_status':r.get('date_status') or ('input_date' if r.get('published') else 'unknown'), 'summary':plain(r.get('summary',''))[:1200], 'body':str(r.get('body',r.get('content','')) or '').strip()[:30000]}
         idx=by_url.get(canonical,by_title.get(titlekey))
         if idx is not None:
             REPORT['duplicate_count']+=1
@@ -282,6 +320,13 @@ def main():
                     if is_english(row['title'])==is_english(rows[idx]['title']) and len(row[field])>len(rows[idx][field]): rows[idx][field]=row[field]
             continue
         by_url[canonical]=len(rows); by_title[titlekey]=len(rows); rows.append(row)
+    # Reuse unchanged, recent, full bodies from the last saved raw snapshot.
+    try: prior=json.loads((ROOT/'raw_articles.json').read_text(encoding='utf-8'))
+    except (OSError,ValueError): prior=[]
+    cache={canonical_url(v['url']):v for v in prior if isinstance(v,dict) and v.get('url') and len(v.get('body',''))>=180 and not ERROR_PAGE.search(v['body'])}
+    for r in rows:
+        old=cache.get(canonical_url(r['url']))
+        if old and old.get('published')==r.get('published') and len(old['body'])>len(r['body']) and is_english(old['title'])==is_english(r['title']): r['body']=old['body']
     history=previous_generated()
     before_history=len(rows)
     rows=[r for r in rows if canonical_url(r['url']) not in history]
@@ -291,7 +336,7 @@ def main():
     if not rows:
         REPORT['status']='collection_failed'; report(); raise RuntimeError('No usable input news; see collection-report.json')
     if len(rows)<100: print('::warning::Collection below target of 100; see collection-report.json')
-    allowed=set(json.loads(Path('allowed_hosts.json').read_text()))
+    allowed=set(json.loads((SCRIPT_DIR/'allowed_hosts.json').read_text()))
     REPORT['full_text_fetched']=0; REPORT['full_text_errors']=0
     stats={}; total=len(rows)
     # Round-robin by publisher, so one slow host cannot occupy all workers.
@@ -327,12 +372,18 @@ def main():
     if not rows:
         REPORT['status']='collection_failed'; report(); raise RuntimeError('No recent or undated candidate news')
     print('FINAL UNIQUE:',len(rows),'Undated:',REPORT['unknown_date_count'],flush=True)
-    REPORT['usable_source_count']=sum(max(len(r['body']),len(r['summary']))>=180 for r in rows)
-    REPORT['full_text_count']=sum(len(r['body'])>=180 for r in rows)
-    REPORT['headline_only_count']=len(rows)-REPORT['usable_source_count']
+    REPORT['usable_source_count']=sum(len(r['body'].split())>=65 and len(r['body'])>=250 and bool(r['published']) for r in rows)
+    REPORT['full_text_count']=sum(len(r['body'].split())>=65 and len(r['body'])>=250 for r in rows)
+    REPORT['headline_only_count']=len(rows)-REPORT['full_text_count']
+    REPORT['usable_target_met']=REPORT['usable_source_count']>=100
     REPORT['elapsed_seconds']=round(time.monotonic()-started,2)
     print('USABLE SOURCE:',REPORT['usable_source_count'],'FULL TEXT:',REPORT['full_text_count'],'HEADLINE ONLY:',REPORT['headline_only_count'],'SECONDS:',REPORT['elapsed_seconds'],flush=True)
-    save(ROOT/'raw.json',rows)
+    save(ROOT/'raw_articles.json',rows)
+    # Record only successfully fetched dated bodies, not unprocessed headlines.
+    history = load_history()
+    for r in rows:
+        if r['published'] and len(r['body'])>=180: history[canonical_url(r['url'])]=DAY
+    save(HISTORY,history)
     REPORT['status']='ok' if len(rows)>=100 else 'below_collection_target'
     report(); print('COLLECTION REPORT:',json.dumps(REPORT,ensure_ascii=False),flush=True)
 
