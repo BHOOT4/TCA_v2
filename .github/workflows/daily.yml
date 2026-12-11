@@ -22,6 +22,14 @@ jobs:
         env:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      - name: Upload run diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-diagnostics
+          path: data/run-report.json
+          if-no-files-found: warn
+          retention-days: 7
       - name: Save progress
         if: always()
         run: |
