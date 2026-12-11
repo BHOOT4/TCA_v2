@@ -1,5 +1,6 @@
 """Stage 1: collect and deduplicate news. No AI calls or secrets."""
-import os,json,re,hashlib,datetime as dt,urllib.request,urllib.parse,time,calendar
+import os,json,re,hashlib,datetime as dt,urllib.request,urllib.parse,urllib.error,time,calendar,threading
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from html.parser import HTMLParser
 from lxml import html
@@ -7,6 +8,50 @@ import feedparser
 import trafilatura
 ROOT=Path('collected'); ROOT.mkdir(exist_ok=True)
 DAY=dt.datetime.now(dt.timezone.utc).date().isoformat()
+FEED_WORKERS=max(1,min(16,int(os.getenv('FEED_WORKERS','12'))))
+ARTICLE_WORKERS=max(1,min(24,int(os.getenv('ARTICLE_WORKERS','20'))))
+PER_HOST=max(1,min(4,int(os.getenv('PER_HOST_WORKERS','3'))))
+BUDGET=max(20,int(os.getenv('COLLECTION_BUDGET_SECONDS','55')))
+TIMEOUT=max(2,min(15,int(os.getenv('FETCH_TIMEOUT_SECONDS','6'))))
+UA='ExamStudyCollector/5.0 (educational news index)'
+LOCK=threading.Lock()
+GATES={}
+BLOCKED=set()
+DEADLINE=float('inf')
+
+def site(host):
+    return (host or '').lower().removeprefix('www.')
+
+def fetch(url, hosts=None, max_bytes=4000000):
+    host=urllib.parse.urlsplit(url).hostname
+    group=site(host)
+    with LOCK:
+        gate=GATES.setdefault(group,threading.BoundedSemaphore(PER_HOST))
+    if not gate.acquire(timeout=max(0,min(TIMEOUT,DEADLINE-time.monotonic()))):
+        raise TimeoutError('per-host queue timeout')
+    try:
+        if time.monotonic()>=DEADLINE: raise TimeoutError('collection budget reached')
+        with LOCK:
+            if group in BLOCKED: raise RuntimeError('source paused after rate limit')
+        class AllowedRedirect(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self,req,fp,code,msg,headers,newurl):
+                u=urllib.parse.urlsplit(newurl)
+                if u.scheme!='https' or not u.hostname or u.username or u.password or (hosts is not None and u.hostname not in hosts):
+                    raise ValueError('redirect outside allowed HTTPS hosts')
+                return super().redirect_request(req,fp,code,msg,headers,newurl)
+        u=urllib.parse.urlsplit(url)
+        if u.scheme!='https' or not u.hostname or u.username or u.password or (hosts is not None and u.hostname not in hosts): raise ValueError('URL outside allowed HTTPS hosts')
+        req=urllib.request.Request(url,headers={'User-Agent':UA,'Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, text/html, */*'})
+        try:
+            with urllib.request.build_opener(AllowedRedirect()).open(req,timeout=max(0.5,min(TIMEOUT,DEADLINE-time.monotonic()))) as res:
+                data=res.read(max_bytes+1)
+                if len(data)>max_bytes: raise ValueError('response size limit')
+                return data,res.status,res.headers.get('Content-Type','')
+        except urllib.error.HTTPError as exc:
+            if exc.code in (429,503):
+                with LOCK: BLOCKED.add(group)
+            raise
+    finally: gate.release()
 REPORT={'day':DAY,'feeds':[],'input_count':0,'unique_count':0,'duplicate_count':0,'invalid_count':0,'status':'running'}
 def save(path,obj):
     tmp=path.with_suffix('.tmp'); tmp.write_text(json.dumps(obj,ensure_ascii=False,indent=2),encoding='utf-8'); tmp.replace(path)
@@ -65,10 +110,9 @@ def is_recent(stamp,hours):
 def pib_listing(hours):
     url='https://www.pib.gov.in/AllRelease.aspx?lang=1&reg=1'
     info={'url':url,'kind':'html_listing','entries':0,'recent':0,'old':0,'undated':0}
-    REPORT['feeds'].append(info); rows=[]
+    rows=[]
     try:
-        req=urllib.request.Request(url,headers={'User-Agent':'ExamStudyCollector/4.0'})
-        with urllib.request.urlopen(req,timeout=25) as res: page=res.read(4000000); info['http_status']=res.status
+        page,status,_=fetch(url,{'www.pib.gov.in','pib.gov.in'}); info['http_status']=status
         tree=html.fromstring(page)
         seen=set()
         for a in tree.xpath('//a[@href]'):
@@ -91,7 +135,7 @@ def pib_listing(hours):
             rows.append({'title':title,'url':link,'summary':'','body':'','published':stamp.isoformat(),'date_status':'listing_date'})
             info['recent']+=1
     except Exception as exc: info['error']=f'{type(exc).__name__}: {str(exc)[:200]}'
-    print('FEED:',json.dumps(info,ensure_ascii=False)); report(); return rows
+    return rows,info
 
 def page_date(page):
     tree=html.fromstring(page)
@@ -119,42 +163,90 @@ def page_date(page):
         if (stamp:=date_value(el.text_content())): return stamp
     return None
 
+def entry_date(e):
+    # RSS publication dates, not collection timestamps.
+    stamp=e.get('published_parsed')
+    if stamp:
+        try: return dt.datetime.fromtimestamp(calendar.timegm(stamp),dt.timezone.utc)
+        except (ValueError,TypeError,OverflowError): pass
+    return date_value(e.get('published') or e.get('date') or e.get('dc_date'))
+
+def feed_task(url,hours):
+    info={'url':url,'entries':0,'recent':0,'old':0,'undated':0}; rows=[]
+    try:
+        host=urllib.parse.urlsplit(url).hostname
+        allowed={host,site(host),'www.'+site(host)}
+        payload,status,ctype=fetch(url,allowed)
+        info.update(http_status=status,content_type=ctype)
+        feed=feedparser.parse(payload); info['entries']=len(feed.entries)
+        if not feed.entries: info['error']=str(getattr(feed,'bozo_exception','Empty or non-RSS response'))[:250]
+        for e in feed.entries[:500]:
+            stamp=entry_date(e)
+            if not stamp: info['undated']+=1
+            elif not is_recent(stamp,hours): info['old']+=1; continue
+            else: info['recent']+=1
+            summary=plain(e.get('summary',''))
+            content=' '.join(plain(c.get('value','')) for c in e.get('content',[]) if isinstance(c,dict))
+            link=urllib.parse.urljoin(url,e.get('link','')) if e.get('link') else ''
+            if link==url: continue
+            rows.append({'title':plain(e.get('title','')),'url':link,'summary':summary,'body':content if len(content)>len(summary) else '', 'published':stamp.isoformat() if stamp else '', 'date_status':'feed_date' if stamp else 'unknown'})
+    except Exception as exc: info['error']=f'{type(exc).__name__}: {str(exc)[:200]}'
+    return rows,info
+
 def collect():
     raw=Path(os.getenv('RAW_NEWS_FILE','raw_news.json')); rows=[]
     if raw.exists():
         obj=json.loads(raw.read_text(encoding='utf-8')); incoming=obj if isinstance(obj,list) else obj['articles']
         if not isinstance(incoming,list): raise ValueError('raw_news.json must contain an article list')
         rows.extend(incoming); print('Existing collector input:',len(incoming)); REPORT['existing_input']=len(incoming)
-    # Keep existing collector as primary; add feeds when it provides too few unique items.
-    distinct={canonical_url(str(r.get('url',r.get('link','')))) for r in rows if isinstance(r,dict) and r.get('title') and str(r.get('url',r.get('link',''))).startswith(('https://','http://'))}
-    if len(distinct)>=100 and os.getenv("SKIP_RSS_IF_INPUT_FULL", "0") == "1": return rows
     hours=int(os.getenv('NEWS_LOOKBACK_HOURS','72'))
-    for url in json.loads(Path('feeds.json').read_text()):
-        info={'url':url,'entries':0,'recent':0,'old':0,'undated':0}; REPORT['feeds'].append(info)
+    config=json.loads(Path('feeds.json').read_text())
+    urls=config if isinstance(config,list) else config['feeds']+config.get('approved_extra_feeds',[])
+    urls=list(dict.fromkeys(urls))
+    print('Parallel feed collection:',len(urls),'RSS + PIB listing;',FEED_WORKERS,'workers',flush=True)
+    with ThreadPoolExecutor(max_workers=FEED_WORKERS) as pool:
+        futures=[pool.submit(feed_task,url,hours) for url in urls]+[pool.submit(pib_listing,hours)]
+        for future in as_completed(futures):
+            batch,info=future.result(); rows.extend(batch); REPORT['feeds'].append(info)
+            print('FEED:',json.dumps(info,ensure_ascii=False),flush=True)
+    report(); return rows
+
+def enrich(row,allowed):
+    # Never discard a candidate just because an optional page fetch fails.
+    if len(row['body'])>=180 and row['published']: return row,'already_full'
+    u=urllib.parse.urlsplit(row['url'])
+    if u.scheme!='https' or u.hostname not in allowed: return row,'not_allowlisted'
+    if time.monotonic()>=DEADLINE: return row,'budget_skipped'
+    try:
+        page,_,_=fetch(row['url'],allowed,2000000)
+        if not date_value(row['published']):
+            stamp=page_date(page)
+            if stamp: row['published']=stamp.isoformat(); row['date_status']='page_date'
+        text=trafilatura.extract(page,include_comments=False,include_tables=False) or ''
+        if len(text)>max(len(row['summary']),len(row['body'])):
+            row['body']=text[:18000]; return row,'full_text_fetched'
+        return row,'no_extra_text'
+    except Exception as exc:
+        return row,'budget_skipped' if time.monotonic()>=DEADLINE else 'fetch_error:'+type(exc).__name__
+
+def previous_generated():
+    # Reuse persisted successful processor output; never mark a failed raw item as done.
+    urls=set(); today=dt.date.fromisoformat(DAY)
+    for path in Path('data').glob('news-*.json'):
         try:
-            req=urllib.request.Request(url,headers={'User-Agent':'ExamStudyCollector/2.0','Accept':'application/rss+xml, application/atom+xml, application/xml, text/xml, */*'})
-            with urllib.request.urlopen(req,timeout=25) as response:
-                info['http_status']=response.status; info['content_type']=response.headers.get('Content-Type',''); payload=response.read(4000000)
-            feed=feedparser.parse(payload); info['entries']=len(feed.entries)
-            if not feed.entries:
-                info['error']=str(getattr(feed,'bozo_exception','Empty or non-RSS response'))[:250]
-            for e in feed.entries[:200]:
-                stamp=e.get('published_parsed') or e.get('updated_parsed')
-                parsed=dt.datetime.fromtimestamp(calendar.timegm(stamp),dt.timezone.utc) if stamp else date_value(e.get('published') or e.get('updated') or e.get('date'))
-                if not parsed: info['undated']+=1
-                elif not is_recent(parsed,hours): info['old']+=1; continue
-                summary=plain(e.get('summary',''))
-                content=' '.join(plain(c.get('value','')) for c in e.get('content',[]) if isinstance(c,dict))
-                rows.append({'title':plain(e.get('title','')),'url':e.get('link',''),'summary':summary,'body':content if len(content)>len(summary) else '', 'published':parsed.isoformat() if parsed else '', 'date_status':'feed_date' if parsed else 'unknown'})
-                if parsed: info['recent']+=1
-        except Exception as exc: info['error']=f'{type(exc).__name__}: {str(exc)[:200]}'
-        print('FEED:',json.dumps(info,ensure_ascii=False)); report()
-    rows.extend(pib_listing(hours))
-    return rows
+            day=dt.date.fromisoformat(path.stem[5:])
+            if not 0<(today-day).days<=7: continue # same-day reruns are handled by agent.py
+            for item in json.loads(path.read_text(encoding='utf-8')):
+                if item.get('source_url') and item.get('article') and not item.get('vocabulary_pending'):
+                    urls.add(canonical_url(item['source_url']))
+        except (ValueError,TypeError,KeyError,OSError,AttributeError): continue
+    return urls
 
 
 def main():
-    print("COLLECTOR V4 — no AI calls",flush=True)
+    global DEADLINE
+    started=time.monotonic(); DEADLINE=started+BUDGET
+    print("COLLECTOR V5 — parallel collection; no AI calls",flush=True)
     collected=collect(); REPORT['input_count']=len(collected)
     rows=[]; by_url={}; by_title={}
     for r in collected:
@@ -182,6 +274,10 @@ def main():
                     if len(row[field])>len(rows[idx][field]): rows[idx][field]=row[field]
             continue
         by_url[canonical]=len(rows); by_title[titlekey]=len(rows); rows.append(row)
+    history=previous_generated()
+    before_history=len(rows)
+    rows=[r for r in rows if canonical_url(r['url']) not in history]
+    REPORT['previously_generated_skipped']=before_history-len(rows)
     REPORT['unique_count']=len(rows); REPORT['collection_target_met']=len(rows)>=100
     print('Collected:',len(collected),'Unique raw articles:',len(rows),'Duplicates:',REPORT['duplicate_count'],flush=True)
     if not rows:
@@ -189,28 +285,26 @@ def main():
     if len(rows)<100: print('::warning::Collection below target of 100; see collection-report.json')
     allowed=set(json.loads(Path('allowed_hosts.json').read_text()))
     REPORT['full_text_fetched']=0; REPORT['full_text_errors']=0
-    for r in rows:
-        if (len(r['body'])>=180 and r['published']) or urllib.parse.urlsplit(r['url']).hostname not in allowed: continue
-        try:
-            # Use a bounded request; do not follow redirects outside the explicit allowlist.
-            class AllowedRedirect(urllib.request.HTTPRedirectHandler):
-                def redirect_request(self,req,fp,code,msg,headers,newurl):
-                    if urllib.parse.urlsplit(newurl).hostname not in allowed or urllib.parse.urlsplit(newurl).scheme!='https':
-                        raise ValueError('Redirect outside allowed HTTPS hosts')
-                    return super().redirect_request(req,fp,code,msg,headers,newurl)
-            if urllib.parse.urlsplit(r['url']).scheme!='https': continue
-            opener=urllib.request.build_opener(AllowedRedirect())
-            req=urllib.request.Request(r['url'],headers={'User-Agent':'ExamStudyCollector/3.0'})
-            with opener.open(req,timeout=12) as res:
-                page=res.read(2000000)
-            if not date_value(r['published']) and (stamp:=page_date(page)):
-                r['published']=stamp.isoformat(); r['date_status']='page_date'
-            text=trafilatura.extract(page) or ''
-            if len(text)>max(len(r['summary']),len(r['body'])):
-                r['body']=text[:18000]; REPORT['full_text_fetched']+=1
-            else: REPORT['full_text_errors']+=1
-        except Exception as e:
-            REPORT['full_text_errors']+=1; print('Full article unavailable:',r['id'],type(e).__name__,flush=True)
+    stats={}; total=len(rows)
+    # Round-robin by publisher, so one slow host cannot occupy all workers.
+    from collections import defaultdict,deque
+    groups=defaultdict(deque)
+    for row in rows: groups[site(urllib.parse.urlsplit(row['url']).hostname)].append(row)
+    ordered=[]
+    while groups:
+        for host in list(groups):
+            ordered.append(groups[host].popleft())
+            if not groups[host]: del groups[host]
+    print('Parallel article enrichment:',total,'candidates;',ARTICLE_WORKERS,'workers; max',PER_HOST,'per host',flush=True)
+    with ThreadPoolExecutor(max_workers=ARTICLE_WORKERS) as pool:
+        futures=[pool.submit(enrich,row,allowed) for row in ordered]
+        for index,future in enumerate(as_completed(futures),1):
+            row,status=future.result(); stats[status]=stats.get(status,0)+1
+            if index%25==0 or index==total:
+                print(f'Article progress {index}/{total}; full text fetched {stats.get("full_text_fetched",0)}; elapsed {time.monotonic()-started:.1f}s',flush=True)
+    REPORT['article_fetch_status']=stats
+    REPORT['full_text_fetched']=stats.get('full_text_fetched',0)
+    REPORT['full_text_errors']=sum(v for k,v in stats.items() if k.startswith('fetch_error:'))
     hours=int(os.getenv('NEWS_LOOKBACK_HOURS','72'))
     before=len(rows)
     rows=[r for r in rows if (not (stamp:=date_value(r['published']))) or is_recent(stamp,hours)]
@@ -223,6 +317,10 @@ def main():
         REPORT['status']='collection_failed'; report(); raise RuntimeError('No recent or undated candidate news')
     print('FINAL UNIQUE:',len(rows),'Undated:',REPORT['unknown_date_count'],flush=True)
     REPORT['usable_source_count']=sum(max(len(r['body']),len(r['summary']))>=180 for r in rows)
+    REPORT['full_text_count']=sum(len(r['body'])>=180 for r in rows)
+    REPORT['headline_only_count']=len(rows)-REPORT['usable_source_count']
+    REPORT['elapsed_seconds']=round(time.monotonic()-started,2)
+    print('USABLE SOURCE:',REPORT['usable_source_count'],'FULL TEXT:',REPORT['full_text_count'],'HEADLINE ONLY:',REPORT['headline_only_count'],'SECONDS:',REPORT['elapsed_seconds'],flush=True)
     save(ROOT/'raw.json',rows)
     REPORT['status']='ok' if len(rows)>=100 else 'below_collection_target'
     report(); print('COLLECTION REPORT:',json.dumps(REPORT,ensure_ascii=False),flush=True)
