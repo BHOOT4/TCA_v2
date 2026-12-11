@@ -1,0 +1,62 @@
+{
+  "sha256": "3f5fa1a438b571fed9c23d0c8bf69aaf346935012d1e4220bcdc11cfde4cc8e9",
+  "group_hash": "7143220478441d01dd05e99ff059428ac9e7cf58bb9dca8ec93ba783f02f1eff",
+  "groups": [
+    {
+      "id": "2e651e49c9df446c134f",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
+      ]
+    },
+    {
+      "id": "b9dc1964939786dafaa1",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172"
+      ]
+    },
+    {
+      "id": "8c0207abab5bb7ecfa47",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0"
+      ]
+    },
+    {
+      "id": "a2e86cb42be486deaff2",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0"
+      ]
+    },
+    {
+      "id": "71dcaf0ef4e23a3e6dc7",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171"
+      ]
+    },
+    {
+      "id": "662008f38d3006078809",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1596"
+      ]
+    },
+    {
+      "id": "b2df2eb5edd0929ca91c",
+      "urls": [
+        "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+      ]
+    },
+    {
+      "id": "0f8bbf9f837822f2169e",
+      "urls": [
+        "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+      ]
+    },
+    {
+      "id": "eaece3eb70d3431ba1c1",
+      "urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
+      ]
+    }
+  ]
+}
