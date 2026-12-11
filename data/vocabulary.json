@@ -84,5 +84,2193 @@
       "inability",
       "actuality"
     ]
+  },
+  "expenditure|an amount of money spent": {
+    "hindi_meaning": "व्यय",
+    "english_meaning": "an amount of money spent",
+    "synonyms": [
+      "spending",
+      "outlay",
+      "expense"
+    ],
+    "antonyms": [
+      "income",
+      "savings",
+      "revenue"
+    ]
+  },
+  "beneficiaries|people who derive advantage from something, especially a scheme or will": {
+    "hindi_meaning": "लाभार्थी",
+    "english_meaning": "people who derive advantage from something, especially a scheme or will",
+    "synonyms": [
+      "recipients",
+      "heirs",
+      "donees"
+    ],
+    "antonyms": []
+  },
+  "interventions|actions taken to improve a situation, especially in a market": {
+    "hindi_meaning": "हस्तक्षेप",
+    "english_meaning": "actions taken to improve a situation, especially in a market",
+    "synonyms": [
+      "interference",
+      "mediation",
+      "involvement"
+    ],
+    "antonyms": [
+      "non-interference",
+      "neglect",
+      "inaction"
+    ]
+  },
+  "transparency|the quality of being done in an open way without secrets": {
+    "hindi_meaning": "पारदर्शिता",
+    "english_meaning": "the quality of being done in an open way without secrets",
+    "synonyms": [
+      "openness",
+      "clarity",
+      "candor"
+    ],
+    "antonyms": [
+      "opacity",
+      "secrecy",
+      "ambiguity"
+    ]
+  },
+  "fiscal|relating to government revenue, especially taxes": {
+    "hindi_meaning": "राजकोषीय",
+    "english_meaning": "relating to government revenue, especially taxes",
+    "synonyms": [
+      "financial",
+      "monetary",
+      "economic"
+    ],
+    "antonyms": []
+  },
+  "initiative|an act or strategy intended to resolve a difficulty or improve a situation": {
+    "hindi_meaning": "पहल",
+    "english_meaning": "an act or strategy intended to resolve a difficulty or improve a situation",
+    "synonyms": [
+      "measure",
+      "step",
+      "undertaking"
+    ],
+    "antonyms": [
+      "inaction",
+      "passivity",
+      "idleness"
+    ]
+  },
+  "resilient|able to withstand or recover quickly from difficult conditions": {
+    "hindi_meaning": "लचीला",
+    "english_meaning": "able to withstand or recover quickly from difficult conditions",
+    "synonyms": [
+      "tough",
+      "strong",
+      "adaptable"
+    ],
+    "antonyms": [
+      "fragile",
+      "vulnerable",
+      "weak"
+    ]
+  },
+  "transform|to make a thorough or dramatic change in form, appearance, or character": {
+    "hindi_meaning": "परिवर्तित करना",
+    "english_meaning": "to make a thorough or dramatic change in form, appearance, or character",
+    "synonyms": [
+      "convert",
+      "alter",
+      "modify"
+    ],
+    "antonyms": [
+      "preserve",
+      "maintain",
+      "stagnate"
+    ]
+  },
+  "landscape|the visible features of an area of land or a specific field of activity": {
+    "hindi_meaning": "परिदृश्य",
+    "english_meaning": "the visible features of an area of land or a specific field of activity",
+    "synonyms": [
+      "scenery",
+      "terrain",
+      "panorama"
+    ],
+    "antonyms": []
+  },
+  "outlay|an amount of money spent on something": {
+    "hindi_meaning": "खर्च",
+    "english_meaning": "an amount of money spent on something",
+    "synonyms": [
+      "expenditure",
+      "cost",
+      "disbursement"
+    ],
+    "antonyms": [
+      "income",
+      "profit",
+      "gain"
+    ]
+  },
+  "maritime|connected with the sea, especially in relation to commercial shipping or navigation": {
+    "hindi_meaning": "समुद्री",
+    "english_meaning": "connected with the sea, especially in relation to commercial shipping or navigation",
+    "synonyms": [
+      "nautical",
+      "marine",
+      "oceanic"
+    ],
+    "antonyms": [
+      "terrestrial",
+      "land-based"
+    ]
+  },
+  "infrastructure|the basic physical and organizational structures needed for the operation of a society or enterprise": {
+    "hindi_meaning": "बुनियादी ढांचा",
+    "english_meaning": "the basic physical and organizational structures needed for the operation of a society or enterprise",
+    "synonyms": [
+      "framework",
+      "foundation",
+      "base"
+    ],
+    "antonyms": []
+  },
+  "competitive|relating to bids made in competition with others": {
+    "hindi_meaning": "प्रतिस्पर्धी",
+    "english_meaning": "relating to bids made in competition with others",
+    "synonyms": [
+      "rivalrous",
+      "contending",
+      "emulative"
+    ],
+    "antonyms": [
+      "cooperative",
+      "uncompetitive"
+    ]
+  },
+  "allotment|the process of distributing or assigning a portion of something": {
+    "hindi_meaning": "आवंटन",
+    "english_meaning": "the process of distributing or assigning a portion of something",
+    "synonyms": [
+      "allocation",
+      "distribution",
+      "apportionment"
+    ],
+    "antonyms": [
+      "withholding",
+      "retention"
+    ]
+  },
+  "devolvement|the transfer or passing of responsibility or assets": {
+    "hindi_meaning": "हस्तांतरण",
+    "english_meaning": "the transfer or passing of responsibility or assets",
+    "synonyms": [
+      "transfer",
+      "delegation",
+      "handover"
+    ],
+    "antonyms": [
+      "centralization",
+      "retention"
+    ]
+  },
+  "calibrated|carefully adjusted or planned to achieve a specific effect": {
+    "hindi_meaning": "परिकलित",
+    "english_meaning": "carefully adjusted or planned to achieve a specific effect",
+    "synonyms": [
+      "adjusted",
+      "tuned",
+      "fine-tuned"
+    ],
+    "antonyms": [
+      "unadjusted",
+      "uncalibrated"
+    ]
+  },
+  "mandate|an official order or commission to do something": {
+    "hindi_meaning": "जनादेश",
+    "english_meaning": "an official order or commission to do something",
+    "synonyms": [
+      "command",
+      "directive",
+      "order"
+    ],
+    "antonyms": []
+  },
+  "volatility|the liability to change rapidly and unpredictably": {
+    "hindi_meaning": "अस्थिरता",
+    "english_meaning": "the liability to change rapidly and unpredictably",
+    "synonyms": [
+      "instability",
+      "fluctuation",
+      "variability"
+    ],
+    "antonyms": [
+      "stability",
+      "constancy",
+      "steadfastness"
+    ]
+  },
+  "underwriting|the process of evaluating the risk of a potential borrower": {
+    "hindi_meaning": "बीमाकरण/जोखिम मूल्यांकन",
+    "english_meaning": "the process of evaluating the risk of a potential borrower",
+    "synonyms": [
+      "assessment",
+      "guarantee",
+      "insurance"
+    ],
+    "antonyms": []
+  },
+  "modification|a slight change made to something": {
+    "hindi_meaning": "संशोधन",
+    "english_meaning": "a slight change made to something",
+    "synonyms": [
+      "alteration",
+      "adjustment",
+      "amendment"
+    ],
+    "antonyms": [
+      "preservation",
+      "stagnation"
+    ]
+  },
+  "assigned|given a particular job or responsibility": {
+    "hindi_meaning": "सौंपा गया",
+    "english_meaning": "given a particular job or responsibility",
+    "synonyms": [
+      "allotted",
+      "allocated",
+      "designated"
+    ],
+    "antonyms": [
+      "withdrawn",
+      "unassigned"
+    ]
+  },
+  "designated|officially chosen for a particular purpose": {
+    "hindi_meaning": "नामित",
+    "english_meaning": "officially chosen for a particular purpose",
+    "synonyms": [
+      "appointed",
+      "specified",
+      "selected"
+    ],
+    "antonyms": []
+  },
+  "restructuring|the act of organizing something in a new way": {
+    "hindi_meaning": "पुनर्गठन",
+    "english_meaning": "the act of organizing something in a new way",
+    "synonyms": [
+      "reorganization",
+      "remodeling",
+      "rearrangement"
+    ],
+    "antonyms": []
+  },
+  "segment|a distinct part or section of something": {
+    "hindi_meaning": "खंड",
+    "english_meaning": "a distinct part or section of something",
+    "synonyms": [
+      "section",
+      "portion",
+      "part"
+    ],
+    "antonyms": [
+      "whole",
+      "entirety"
+    ]
+  },
+  "absorption|the process of taking in or soaking up something, in this context referring to liquidity removal": {
+    "hindi_meaning": "अवशोषण",
+    "english_meaning": "the process of taking in or soaking up something",
+    "synonyms": [
+      "soaking up",
+      "assimilation",
+      "consumption"
+    ],
+    "antonyms": [
+      "emission",
+      "rejection"
+    ]
+  },
+  "outstanding|not yet resolved, settled, or completed": {
+    "hindi_meaning": "बकाया",
+    "english_meaning": "not yet resolved, settled, or completed",
+    "synonyms": [
+      "unpaid",
+      "unsettled",
+      "pending"
+    ],
+    "antonyms": [
+      "paid",
+      "settled",
+      "resolved"
+    ]
+  },
+  "tenor|the period of time remaining before a financial contract expires": {
+    "hindi_meaning": "अवधि",
+    "english_meaning": "the period of time remaining before a financial contract expires",
+    "synonyms": [
+      "duration",
+      "term",
+      "period"
+    ],
+    "antonyms": []
+  },
+  "preliminary|denoting an action or event preceding or done in preparation for something fuller or more important": {
+    "hindi_meaning": "प्रारंभिक",
+    "english_meaning": "denoting an action or event preceding or done in preparation",
+    "synonyms": [
+      "introductory",
+      "initial",
+      "preparatory"
+    ],
+    "antonyms": [
+      "final",
+      "concluding"
+    ]
+  },
+  "deficit|the amount by which something, especially a sum of money, is too small": {
+    "hindi_meaning": "घाटा",
+    "english_meaning": "the amount by which something is too small",
+    "synonyms": [
+      "shortfall",
+      "deficiency",
+      "loss"
+    ],
+    "antonyms": [
+      "surplus",
+      "excess",
+      "profit"
+    ]
+  },
+  "surplus|an amount of something left over when requirements have been met": {
+    "hindi_meaning": "अधिशेष",
+    "english_meaning": "an amount of something left over when requirements have been met",
+    "synonyms": [
+      "excess",
+      "remainder",
+      "abundance"
+    ],
+    "antonyms": [
+      "deficit",
+      "shortage",
+      "scarcity"
+    ]
+  },
+  "cumulative|increasing or increased in quantity, degree, or force by successive additions": {
+    "hindi_meaning": "संचयी",
+    "english_meaning": "increasing by successive additions",
+    "synonyms": [
+      "accumulated",
+      "collective",
+      "additive"
+    ],
+    "antonyms": [
+      "individual",
+      "decreasing"
+    ]
+  },
+  "acquisition|the act of obtaining or buying something, such as shares or control of a company": {
+    "hindi_meaning": "अधिग्रहण",
+    "english_meaning": "the act of obtaining or buying something",
+    "synonyms": [
+      "purchase",
+      "attainment",
+      "procurement"
+    ],
+    "antonyms": [
+      "loss",
+      "sale",
+      "disposal"
+    ]
+  },
+  "systemic|relating to a whole system rather than just individual parts": {
+    "hindi_meaning": "प्रणालीगत",
+    "english_meaning": "relating to a whole system rather than just individual parts",
+    "synonyms": [
+      "comprehensive",
+      "widespread",
+      "structural"
+    ],
+    "antonyms": [
+      "localized",
+      "partial"
+    ]
+  },
+  "stakeholders|people or groups that have an interest or concern in an organization or project": {
+    "hindi_meaning": "हितधारक",
+    "english_meaning": "people or groups that have an interest or concern in an organization",
+    "synonyms": [
+      "interested parties",
+      "investors",
+      "participants"
+    ],
+    "antonyms": []
+  },
+  "collaboration|the action of working with someone to produce or create something": {
+    "hindi_meaning": "सहयोग",
+    "english_meaning": "the action of working with someone to produce something",
+    "synonyms": [
+      "cooperation",
+      "partnership",
+      "alliance"
+    ],
+    "antonyms": [
+      "competition",
+      "conflict",
+      "division"
+    ]
+  },
+  "awareness|knowledge or perception of a situation or fact": {
+    "hindi_meaning": "जागरूकता",
+    "english_meaning": "knowledge or perception of a situation or fact",
+    "synonyms": [
+      "consciousness",
+      "understanding",
+      "perception"
+    ],
+    "antonyms": [
+      "ignorance",
+      "unawareness"
+    ]
+  },
+  "investment|the action or process of investing money for profit or material result": {
+    "hindi_meaning": "निवेश",
+    "english_meaning": "the action or process of investing money for profit or material result",
+    "synonyms": [
+      "capital",
+      "funding",
+      "venture"
+    ],
+    "antonyms": []
+  },
+  "enabled|made operative or able to function": {
+    "hindi_meaning": "सक्षम किया",
+    "english_meaning": "made operative or able to function",
+    "synonyms": [
+      "empowered",
+      "activated",
+      "facilitated"
+    ],
+    "antonyms": [
+      "disabled",
+      "prevented",
+      "hindered"
+    ]
+  },
+  "bilateral|involving two parties, usually two countries": {
+    "hindi_meaning": "द्विपक्षीय",
+    "english_meaning": "involving two parties, usually two countries",
+    "synonyms": [
+      "two-sided",
+      "mutual",
+      "dual"
+    ],
+    "antonyms": [
+      "unilateral",
+      "multilateral"
+    ]
+  },
+  "comprehensive|complete; including all or nearly all elements or aspects of something": {
+    "hindi_meaning": "व्यापक",
+    "english_meaning": "complete; including all or nearly all elements or aspects of something",
+    "synonyms": [
+      "inclusive",
+      "thorough",
+      "exhaustive"
+    ],
+    "antonyms": [
+      "partial",
+      "limited",
+      "incomplete"
+    ]
+  },
+  "strategic|relating to the identification of long-term or overall aims and interests and the means of achieving them": {
+    "hindi_meaning": "रणनीतिक",
+    "english_meaning": "relating to the identification of long-term or overall aims and interests and the means of achieving them",
+    "synonyms": [
+      "planned",
+      "tactical",
+      "calculated"
+    ],
+    "antonyms": []
+  },
+  "partnership|an association of two or more people as partners": {
+    "hindi_meaning": "साझेदारी",
+    "english_meaning": "an association of two or more people as partners",
+    "synonyms": [
+      "collaboration",
+      "alliance",
+      "association"
+    ],
+    "antonyms": []
+  },
+  "bilateral|involving two parties, usually countries": {
+    "hindi_meaning": "द्विपक्षीय",
+    "english_meaning": "involving two parties, usually countries",
+    "synonyms": [
+      "two-way",
+      "reciprocal"
+    ],
+    "antonyms": [
+      "unilateral"
+    ]
+  },
+  "innovation|the introduction of new ideas, methods, or products": {
+    "hindi_meaning": "नवाचार",
+    "english_meaning": "the introduction of new ideas, methods, or products",
+    "synonyms": [
+      "novelty",
+      "invention",
+      "modernization"
+    ],
+    "antonyms": [
+      "stagnation",
+      "tradition"
+    ]
+  },
+  "incubation|the process of supporting the early stages of new businesses or ideas": {
+    "hindi_meaning": "उष्मायन",
+    "english_meaning": "the process of supporting the early stages of new businesses or ideas",
+    "synonyms": [
+      "development",
+      "nurturing",
+      "cultivation"
+    ],
+    "antonyms": []
+  },
+  "reiterated|said something again or a number of times, typically for emphasis or clarity": {
+    "hindi_meaning": "दोहराया गया",
+    "english_meaning": "said something again or a number of times, typically for emphasis or clarity",
+    "synonyms": [
+      "repeated",
+      "restated",
+      "echoed"
+    ],
+    "antonyms": []
+  },
+  "ambitious|requiring exceptional effort, skill, or resources to achieve": {
+    "hindi_meaning": "महत्वाकांक्षी",
+    "english_meaning": "requiring exceptional effort, skill, or resources to achieve",
+    "synonyms": [
+      "aspirational",
+      "determined",
+      "challenging"
+    ],
+    "antonyms": [
+      "unambitious",
+      "lazy",
+      "easy"
+    ]
+  },
+  "milestone|an action or event marking a significant change or stage in development": {
+    "hindi_meaning": "मील का पत्थर",
+    "english_meaning": "an action or event marking a significant change or stage in development",
+    "synonyms": [
+      "landmark",
+      "turning point",
+      "breakthrough"
+    ],
+    "antonyms": []
+  },
+  "underwriting|the process of accepting liability for a financial risk": {
+    "hindi_meaning": "बीमाकरण या जोखिम वहन करना",
+    "english_meaning": "the process of accepting liability for a financial risk",
+    "synonyms": [
+      "insurance",
+      "guarantee",
+      "subscription"
+    ],
+    "antonyms": []
+  },
+  "commission|a fee paid to an agent or dealer for services rendered": {
+    "hindi_meaning": "दलाली या कमीशन",
+    "english_meaning": "a fee paid to an agent or dealer for services rendered",
+    "synonyms": [
+      "fee",
+      "percentage",
+      "brokerage"
+    ],
+    "antonyms": []
+  },
+  "commitment|an obligation or pledge to provide a certain amount of funds": {
+    "hindi_meaning": "प्रतिबद्धता या वचनबद्धता",
+    "english_meaning": "an obligation or pledge to provide a certain amount of funds",
+    "synonyms": [
+      "obligation",
+      "pledge",
+      "promise"
+    ],
+    "antonyms": [
+      "indifference",
+      "unreliability"
+    ]
+  },
+  "dependencies|states of relying on something or someone": {
+    "hindi_meaning": "निर्भरता",
+    "english_meaning": "states of relying on something or someone",
+    "synonyms": [
+      "reliance",
+      "subordination"
+    ],
+    "antonyms": [
+      "independence",
+      "autonomy"
+    ]
+  },
+  "resilience|the capacity to recover quickly from difficulties": {
+    "hindi_meaning": "लचीलापन या पुनरुत्थान की क्षमता",
+    "english_meaning": "the capacity to recover quickly from difficulties",
+    "synonyms": [
+      "toughness",
+      "flexibility",
+      "buoyancy"
+    ],
+    "antonyms": [
+      "fragility",
+      "vulnerability"
+    ]
+  },
+  "maturity|the state, stage, or period of being fully developed": {
+    "hindi_meaning": "परिपक्वता",
+    "english_meaning": "the state, stage, or period of being fully developed",
+    "synonyms": [
+      "fullness",
+      "ripeness",
+      "adulthood"
+    ],
+    "antonyms": [
+      "immaturity",
+      "infancy"
+    ]
+  },
+  "prudential|relating to or based on care and good judgment, especially in financial regulation": {
+    "hindi_meaning": "विवेकपूर्ण या सावधानीपूर्ण",
+    "english_meaning": "relating to or based on care and good judgment, especially in financial regulation",
+    "synonyms": [
+      "prudent",
+      "judicious",
+      "cautious"
+    ],
+    "antonyms": [
+      "imprudent",
+      "reckless"
+    ]
+  },
+  "moratorium|a temporary prohibition of an activity or a period of delay in repayment": {
+    "hindi_meaning": "रोक या स्थगन",
+    "english_meaning": "a temporary prohibition of an activity or a period of delay in repayment",
+    "synonyms": [
+      "suspension",
+      "deferment",
+      "delay"
+    ],
+    "antonyms": [
+      "continuation",
+      "resumption"
+    ]
+  },
+  "repeal|the action of revoking or annulling a law or regulation": {
+    "hindi_meaning": "निरस्त करना या रद्द करना",
+    "english_meaning": "the action of revoking or annulling a law or regulation",
+    "synonyms": [
+      "revocation",
+      "annulment",
+      "abrogation"
+    ],
+    "antonyms": [
+      "enactment",
+      "ratification"
+    ]
+  },
+  "outcomes|the results or consequences of an event or process": {
+    "hindi_meaning": "परिणाम",
+    "english_meaning": "the results or consequences of an event or process",
+    "synonyms": [
+      "results",
+      "consequences",
+      "effects"
+    ],
+    "antonyms": [
+      "causes",
+      "origins"
+    ]
+  },
+  "unsupported|not being able to be used or operated by a specific system": {
+    "hindi_meaning": "असमर्थित या जो काम न करे",
+    "english_meaning": "not being able to be used or operated by a specific system",
+    "synonyms": [
+      "incompatible",
+      "unassisted",
+      "unaided"
+    ],
+    "antonyms": [
+      "supported",
+      "compatible"
+    ]
+  },
+  "collaborative|produced or conducted by two or more parties working together": {
+    "hindi_meaning": "सहयोगात्मक",
+    "english_meaning": "produced or conducted by two or more parties working together",
+    "synonyms": [
+      "cooperative",
+      "joint",
+      "collective"
+    ],
+    "antonyms": [
+      "individual",
+      "solitary"
+    ]
+  },
+  "guidelines|a set of rules or instructions that show how something should be done": {
+    "hindi_meaning": "दिशानिर्देश",
+    "english_meaning": "a set of rules or instructions that show how something should be done",
+    "synonyms": [
+      "instructions",
+      "rules",
+      "principles"
+    ],
+    "antonyms": []
+  },
+  "recommendations|suggestions or proposals for a course of action": {
+    "hindi_meaning": "सिफारिशें",
+    "english_meaning": "suggestions or proposals for a course of action",
+    "synonyms": [
+      "suggestions",
+      "proposals",
+      "advices"
+    ],
+    "antonyms": []
+  },
+  "yield|the income returned on an investment, such as interest or dividends": {
+    "hindi_meaning": "मुनाफा / प्रतिफल",
+    "english_meaning": "the income returned on an investment, such as interest or dividends",
+    "synonyms": [
+      "return",
+      "profit",
+      "earnings"
+    ],
+    "antonyms": [
+      "loss"
+    ]
+  },
+  "devolvement|the transfer or passing of responsibility or assets to a lower level or different entity": {
+    "hindi_meaning": "अधिकारों का हस्तांतरण",
+    "english_meaning": "the transfer or passing of responsibility or assets to a lower level or different entity",
+    "synonyms": [
+      "transfer",
+      "delegation",
+      "handover"
+    ],
+    "antonyms": [
+      "centralization"
+    ]
+  },
+  "sanitation|relating to public health conditions caused by removal of waste": {
+    "hindi_meaning": "स्वच्छता",
+    "english_meaning": "relating to public health conditions caused by removal of waste",
+    "synonyms": [
+      "hygiene",
+      "cleanliness",
+      "purification"
+    ],
+    "antonyms": [
+      "pollution",
+      "contamination"
+    ]
+  },
+  "empowerment|the process of becoming stronger and more confident": {
+    "hindi_meaning": "सशक्तीकरण",
+    "english_meaning": "the process of becoming stronger and more confident",
+    "synonyms": [
+      "enabling",
+      "strengthening",
+      "authorization"
+    ],
+    "antonyms": [
+      "disempowerment",
+      "weakening"
+    ]
+  },
+  "vulnerabilities|states of being exposed to the possibility of being attacked or harmed": {
+    "hindi_meaning": "कमजोरियां",
+    "english_meaning": "states of being exposed to the possibility of being attacked or harmed",
+    "synonyms": [
+      "weaknesses",
+      "susceptibilities",
+      "exposures"
+    ],
+    "antonyms": [
+      "strengths",
+      "resilience",
+      "security"
+    ]
+  },
+  "construed|interpreted in a particular way": {
+    "hindi_meaning": "व्याख्या की गई",
+    "english_meaning": "interpreted in a particular way",
+    "synonyms": [
+      "interpreted",
+      "understood",
+      "deciphered"
+    ],
+    "antonyms": []
+  },
+  "extension|the action of making something longer or larger": {
+    "hindi_meaning": "विस्तार",
+    "english_meaning": "the action of making something longer or larger",
+    "synonyms": [
+      "expansion",
+      "prolongation",
+      "lengthening"
+    ],
+    "antonyms": [
+      "reduction",
+      "contraction"
+    ]
+  },
+  "directive|an official or authoritative instruction": {
+    "hindi_meaning": "निर्देश",
+    "english_meaning": "an official or authoritative instruction",
+    "synonyms": [
+      "order",
+      "command",
+      "instruction"
+    ],
+    "antonyms": []
+  },
+  "redemption|the action of regaining possession or redeeming something": {
+    "hindi_meaning": "मुक्ति / पुनरुद्धार",
+    "english_meaning": "the action of regaining possession or redeeming something",
+    "synonyms": [
+      "recovery",
+      "salvation",
+      "ransom"
+    ],
+    "antonyms": [
+      "loss",
+      "forfeiture"
+    ]
+  },
+  "tranche|a portion of something, especially a part of a larger financial transaction": {
+    "hindi_meaning": "किस्त / हिस्सा",
+    "english_meaning": "a portion of something, especially a part of a larger financial transaction",
+    "synonyms": [
+      "portion",
+      "installment",
+      "segment"
+    ],
+    "antonyms": []
+  },
+  "purity|the quality of being pure or free from contaminants": {
+    "hindi_meaning": "शुद्धता",
+    "english_meaning": "the quality of being pure or free from contaminants",
+    "synonyms": [
+      "cleanliness",
+      "clarity",
+      "innocence"
+    ],
+    "antonyms": [
+      "impurity",
+      "contamination",
+      "corruption"
+    ]
+  },
+  "prejudicially|in a manner that causes harm or injury to a person's rights or claims": {
+    "hindi_meaning": "पक्षपाती रूप से",
+    "english_meaning": "in a manner that causes harm or injury to a person's rights or claims",
+    "synonyms": [
+      "unfairly",
+      "biasedly",
+      "harmfully"
+    ],
+    "antonyms": [
+      "fairly",
+      "impartially",
+      "objectively"
+    ]
+  },
+  "autonomous|acting independently or having the freedom to do so": {
+    "hindi_meaning": "स्वायत्त",
+    "english_meaning": "acting independently or having the freedom to do so",
+    "synonyms": [
+      "independent",
+      "self-governing",
+      "free"
+    ],
+    "antonyms": [
+      "dependent",
+      "subservient",
+      "subject"
+    ]
+  },
+  "infrastructure|the basic physical and organizational structures and facilities needed for the operation of a society or enterprise": {
+    "hindi_meaning": "बुनियादी ढांचा",
+    "english_meaning": "the basic physical and organizational structures and facilities needed for the operation of a society or enterprise",
+    "synonyms": [
+      "framework",
+      "foundation",
+      "base"
+    ],
+    "antonyms": []
+  },
+  "microgravity|a state of apparent weightlessness experienced by objects in free fall": {
+    "hindi_meaning": "सूक्ष्म गुरुत्वाकर्षण",
+    "english_meaning": "a state of apparent weightlessness experienced by objects in free fall",
+    "synonyms": [
+      "weightlessness",
+      "zero gravity"
+    ],
+    "antonyms": [
+      "hypergravity"
+    ]
+  },
+  "extremes|the highest or lowest possible degree, amount, or intensity of something": {
+    "hindi_meaning": "चरम सीमा",
+    "english_meaning": "the highest or lowest possible degree, amount, or intensity of something",
+    "synonyms": [
+      "extremities",
+      "peaks",
+      "depths"
+    ],
+    "antonyms": [
+      "averages",
+      "mediocrity",
+      "middles"
+    ]
+  },
+  "interaction|communication or direct involvement between people or groups": {
+    "hindi_meaning": "बातचीत या परस्पर क्रिया",
+    "english_meaning": "communication or direct involvement between people or groups",
+    "synonyms": [
+      "communication",
+      "interplay",
+      "connection"
+    ],
+    "antonyms": [
+      "isolation",
+      "detachment",
+      "separation"
+    ]
+  },
+  "implementation|the process of putting a decision or plan into effect.": {
+    "hindi_meaning": "कार्यान्वयन",
+    "english_meaning": "the process of putting a decision or plan into effect.",
+    "synonyms": [
+      "execution",
+      "application",
+      "enforcement"
+    ],
+    "antonyms": [
+      "failure",
+      "neglect",
+      "stoppage"
+    ]
+  },
+  "recommendations|suggestions or advice about what should be done.": {
+    "hindi_meaning": "सिफारिशें",
+    "english_meaning": "suggestions or advice about what should be done.",
+    "synonyms": [
+      "suggestions",
+      "proposals",
+      "advices"
+    ],
+    "antonyms": [
+      "criticisms",
+      "disapprovals",
+      "rejections"
+    ]
+  },
+  "grants|sums of money given by an organization for a particular purpose.": {
+    "hindi_meaning": "अनुदान",
+    "english_meaning": "sums of money given by an organization for a particular purpose.",
+    "synonyms": [
+      "subsidies",
+      "allowances",
+      "endowments"
+    ],
+    "antonyms": [
+      "loans",
+      "debts",
+      "taxes"
+    ]
+  },
+  "settlement|an official agreement intended to resolve a dispute or matter.": {
+    "hindi_meaning": "समझौता",
+    "english_meaning": "an official agreement intended to resolve a dispute or matter.",
+    "synonyms": [
+      "agreement",
+      "resolution",
+      "compromise"
+    ],
+    "antonyms": [
+      "dispute",
+      "conflict",
+      "disagreement"
+    ]
+  },
+  "enforcement|the act of compelling observance of or compliance with a law, rule, or obligation.": {
+    "hindi_meaning": "प्रवर्तन",
+    "english_meaning": "the act of compelling observance of or compliance with a law, rule, or obligation.",
+    "synonyms": [
+      "application",
+      "execution",
+      "imposition"
+    ],
+    "antonyms": [
+      "violation",
+      "disobedience",
+      "neglect"
+    ]
+  },
+  "implement|to put a decision, plan, or agreement into effect": {
+    "hindi_meaning": "लागू करना",
+    "english_meaning": "to put a decision, plan, or agreement into effect",
+    "synonyms": [
+      "execute",
+      "apply",
+      "enforce"
+    ],
+    "antonyms": [
+      "halt",
+      "ignore",
+      "neglect"
+    ]
+  },
+  "facilitate|to make an action or process easy or easier": {
+    "hindi_meaning": "सुगम बनाना",
+    "english_meaning": "to make an action or process easy or easier",
+    "synonyms": [
+      "ease",
+      "assist",
+      "expedite"
+    ],
+    "antonyms": [
+      "hinder",
+      "obstruct",
+      "impede"
+    ]
+  },
+  "mandatory|required by law or rules; compulsory": {
+    "hindi_meaning": "अनिवार्य",
+    "english_meaning": "required by law or rules; compulsory",
+    "synonyms": [
+      "compulsory",
+      "obligatory",
+      "required"
+    ],
+    "antonyms": [
+      "optional",
+      "voluntary",
+      "discretionary"
+    ]
+  },
+  "phased|carried out in gradual stages": {
+    "hindi_meaning": "चरणबद्ध",
+    "english_meaning": "carried out in gradual stages",
+    "synonyms": [
+      "gradual",
+      "step-by-step",
+      "incremental"
+    ],
+    "antonyms": [
+      "simultaneous",
+      "immediate",
+      "abrupt"
+    ]
+  },
+  "alleviation|the action or process of making suffering or a problem less severe": {
+    "hindi_meaning": "शमन",
+    "english_meaning": "the action or process of making suffering or a problem less severe",
+    "synonyms": [
+      "relief",
+      "mitigation",
+      "reduction"
+    ],
+    "antonyms": [
+      "aggravation",
+      "worsening",
+      "intensification"
+    ]
+  },
+  "initiatives|new plans or strategies intended to solve a problem or improve a situation": {
+    "hindi_meaning": "पहल",
+    "english_meaning": "new plans or strategies intended to solve a problem or improve a situation",
+    "synonyms": [
+      "measures",
+      "strategies",
+      "schemes"
+    ],
+    "antonyms": []
+  },
+  "ecological|relating to the relation of living organisms to one another and to their physical surroundings": {
+    "hindi_meaning": "पारिस्थितिक",
+    "english_meaning": "relating to the relation of living organisms to one another and to their physical surroundings",
+    "synonyms": [
+      "environmental",
+      "biological",
+      "ecosystemic"
+    ],
+    "antonyms": []
+  },
+  "security|the state of being free from danger or threat": {
+    "hindi_meaning": "सुरक्षा",
+    "english_meaning": "the state of being free from danger or threat",
+    "synonyms": [
+      "safety",
+      "protection",
+      "defense"
+    ],
+    "antonyms": [
+      "danger",
+      "risk",
+      "vulnerability"
+    ]
+  },
+  "responsibility|a duty or obligation to deal with something": {
+    "hindi_meaning": "ज़िम्मेदारी",
+    "english_meaning": "a duty or obligation to deal with something",
+    "synonyms": [
+      "duty",
+      "obligation",
+      "accountability"
+    ],
+    "antonyms": [
+      "irresponsibility",
+      "negligence"
+    ]
+  },
+  "enduring|lasting over a long period of time": {
+    "hindi_meaning": "स्थायी",
+    "english_meaning": "lasting over a long period of time",
+    "synonyms": [
+      "lasting",
+      "persistent",
+      "abiding"
+    ],
+    "antonyms": [
+      "temporary",
+      "fleeting",
+      "transient"
+    ]
+  },
+  "stability|the state of being steady and not changing or being disturbed": {
+    "hindi_meaning": "स्थिरता",
+    "english_meaning": "the state of being steady and not changing or being disturbed",
+    "synonyms": [
+      "steadiness",
+      "constancy",
+      "equilibrium"
+    ],
+    "antonyms": [
+      "instability",
+      "volatility",
+      "chaos"
+    ]
+  },
+  "strategic|relating to a long-term plan or important relationship": {
+    "hindi_meaning": "रणनीतिक",
+    "english_meaning": "relating to a long-term plan or important relationship",
+    "synonyms": [
+      "planned",
+      "tactical",
+      "deliberate"
+    ],
+    "antonyms": [
+      "accidental",
+      "random",
+      "unplanned"
+    ]
+  },
+  "partnership|an arrangement where two parties work together": {
+    "hindi_meaning": "साझेदारी",
+    "english_meaning": "an arrangement where two parties work together",
+    "synonyms": [
+      "collaboration",
+      "alliance",
+      "association"
+    ],
+    "antonyms": [
+      "separation",
+      "division",
+      "disunity"
+    ]
+  },
+  "cooperation|the process of working together to the same end": {
+    "hindi_meaning": "सहयोग",
+    "english_meaning": "the process of working together to the same end",
+    "synonyms": [
+      "collaboration",
+      "assistance",
+      "synergy"
+    ],
+    "antonyms": [
+      "opposition",
+      "resistance",
+      "conflict"
+    ]
+  },
+  "transformation|a complete change in the form or appearance of something": {
+    "hindi_meaning": "कायाकल्प",
+    "english_meaning": "a complete change in the form or appearance of something",
+    "synonyms": [
+      "alteration",
+      "conversion",
+      "modification"
+    ],
+    "antonyms": [
+      "stagnation",
+      "preservation",
+      "constancy"
+    ]
+  },
+  "conclave|a private or secret meeting": {
+    "hindi_meaning": "गुप्त बैठक",
+    "english_meaning": "a private or secret meeting",
+    "synonyms": [
+      "assembly",
+      "gathering",
+      "session"
+    ],
+    "antonyms": []
+  },
+  "advocated|publicly recommended or supported a particular cause or policy": {
+    "hindi_meaning": "वकालत की",
+    "english_meaning": "publicly recommended or supported a particular cause or policy",
+    "synonyms": [
+      "supported",
+      "championed",
+      "promoted"
+    ],
+    "antonyms": [
+      "opposed",
+      "criticized",
+      "rejected"
+    ]
+  },
+  "conservation|the protection of plants, animals, and natural areas from the damaging effects of human activity": {
+    "hindi_meaning": "संरक्षण",
+    "english_meaning": "the protection of plants, animals, and natural areas from the damaging effects of human activity",
+    "synonyms": [
+      "preservation",
+      "protection",
+      "maintenance"
+    ],
+    "antonyms": [
+      "destruction",
+      "depletion",
+      "waste"
+    ]
+  },
+  "tertiary|relating to the third level of specialized medical care": {
+    "hindi_meaning": "तृतीयक",
+    "english_meaning": "relating to the third level of specialized medical care",
+    "synonyms": [
+      "third-level",
+      "specialized"
+    ],
+    "antonyms": [
+      "primary",
+      "secondary"
+    ]
+  },
+  "prevalence|the fact or condition of being common or widespread": {
+    "hindi_meaning": "प्रचलन",
+    "english_meaning": "the fact or condition of being common or widespread",
+    "synonyms": [
+      "commonness",
+      "ubiquity",
+      "frequency"
+    ],
+    "antonyms": [
+      "rarity",
+      "scarcity",
+      "uncommonness"
+    ]
+  },
+  "indigenous|originating or occurring naturally in a particular place; native": {
+    "hindi_meaning": "स्वदेशी",
+    "english_meaning": "originating or occurring naturally in a particular place; native",
+    "synonyms": [
+      "native",
+      "aboriginal",
+      "local"
+    ],
+    "antonyms": [
+      "foreign",
+      "exotic",
+      "alien"
+    ]
+  },
+  "multidisciplinary|combining or involving several academic disciplines or professional specializations": {
+    "hindi_meaning": "बहुविषयक",
+    "english_meaning": "combining or involving several academic disciplines or professional specializations",
+    "synonyms": [
+      "interdisciplinary",
+      "multifaceted",
+      "diverse"
+    ],
+    "antonyms": [
+      "monodisciplinary",
+      "specialized"
+    ]
+  },
+  "biomedical|relating to both biology and medicine": {
+    "hindi_meaning": "जैव चिकित्सा",
+    "english_meaning": "relating to both biology and medicine",
+    "synonyms": [
+      "biological",
+      "medical"
+    ],
+    "antonyms": []
+  },
+  "dialogue|a formal discussion between two or more people or groups": {
+    "hindi_meaning": "संवाद",
+    "english_meaning": "a formal discussion between two or more people or groups",
+    "synonyms": [
+      "discussion",
+      "conversation",
+      "discourse"
+    ],
+    "antonyms": [
+      "monologue",
+      "silence",
+      "dispute"
+    ]
+  },
+  "joint|shared or held by two or more parties": {
+    "hindi_meaning": "संयुक्त",
+    "english_meaning": "shared or held by two or more parties",
+    "synonyms": [
+      "shared",
+      "combined",
+      "collective"
+    ],
+    "antonyms": [
+      "individual",
+      "separate",
+      "single"
+    ]
+  },
+  "statement|a formal communication or announcement": {
+    "hindi_meaning": "कथन",
+    "english_meaning": "a formal communication or announcement",
+    "synonyms": [
+      "declaration",
+      "announcement",
+      "assertion"
+    ],
+    "antonyms": []
+  },
+  "mitigate|to make something less severe, serious, or painful": {
+    "hindi_meaning": "कम करना",
+    "english_meaning": "to make something less severe, serious, or painful",
+    "synonyms": [
+      "alleviate",
+      "reduce",
+      "diminish"
+    ],
+    "antonyms": [
+      "aggravate",
+      "exacerbate",
+      "intensify"
+    ]
+  },
+  "holistic|characterized by comprehension of the parts of something as intimately interconnected and explicable only by reference to the whole": {
+    "hindi_meaning": "समग्र",
+    "english_meaning": "characterized by comprehension of the parts of something as intimately interconnected and explicable only by reference to the whole",
+    "synonyms": [
+      "comprehensive",
+      "integrated",
+      "complete"
+    ],
+    "antonyms": [
+      "fragmented",
+      "partial",
+      "disjointed"
+    ]
+  },
+  "prominence|the state of being important or famous": {
+    "hindi_meaning": "प्रमुखता",
+    "english_meaning": "the state of being important or famous",
+    "synonyms": [
+      "importance",
+      "notoriety",
+      "distinction"
+    ],
+    "antonyms": [
+      "obscurity",
+      "insignificance",
+      "unimportance"
+    ]
+  },
+  "emerging|becoming apparent, important, or prominent": {
+    "hindi_meaning": "उभरता हुआ",
+    "english_meaning": "becoming apparent, important, or prominent",
+    "synonyms": [
+      "developing",
+      "arising",
+      "evolving"
+    ],
+    "antonyms": [
+      "fading",
+      "declining",
+      "vanishing"
+    ]
+  },
+  "exceptional|unusually good or outstanding; in this context, a category of extreme drought": {
+    "hindi_meaning": "असाधारण",
+    "english_meaning": "unusually good or outstanding; in this context, a category of extreme drought",
+    "synonyms": [
+      "extraordinary",
+      "outstanding",
+      "unusual"
+    ],
+    "antonyms": [
+      "ordinary",
+      "common",
+      "average"
+    ]
+  },
+  "remnants|a small remaining quantity of something": {
+    "hindi_meaning": "अवशेष",
+    "english_meaning": "a small remaining quantity of something",
+    "synonyms": [
+      "remains",
+      "residue",
+      "leftovers"
+    ],
+    "antonyms": [
+      "whole",
+      "entirety",
+      "totality"
+    ]
+  },
+  "atmospheric|relating to the atmosphere of the earth": {
+    "hindi_meaning": "वायुमंडलीय",
+    "english_meaning": "relating to the atmosphere of the earth",
+    "synonyms": [
+      "aerial",
+      "gaseous",
+      "climatic"
+    ],
+    "antonyms": []
+  },
+  "resolution|the detail with which an image or data is represented": {
+    "hindi_meaning": "विभेदन",
+    "english_meaning": "the detail with which an image or data is represented",
+    "synonyms": [
+      "clarity",
+      "precision",
+      "definition"
+    ],
+    "antonyms": [
+      "blurriness",
+      "vagueness"
+    ]
+  },
+  "assimilation|the process of taking in and incorporating information or data": {
+    "hindi_meaning": "आत्मसातीकरण",
+    "english_meaning": "the process of taking in and incorporating information or data",
+    "synonyms": [
+      "incorporation",
+      "absorption",
+      "integration"
+    ],
+    "antonyms": [
+      "rejection",
+      "separation",
+      "exclusion"
+    ]
+  },
+  "repository|a central location in which data or information is stored": {
+    "hindi_meaning": "भंडार",
+    "english_meaning": "a central location in which data or information is stored",
+    "synonyms": [
+      "storehouse",
+      "archive",
+      "depository"
+    ],
+    "antonyms": []
+  },
+  "ecosystem|a complex network or interconnected system": {
+    "hindi_meaning": "पारिस्थितिकी तंत्र",
+    "english_meaning": "a complex network or interconnected system",
+    "synonyms": [
+      "network",
+      "environment",
+      "web"
+    ],
+    "antonyms": []
+  },
+  "pilot|a small-scale experimental study or program": {
+    "hindi_meaning": "प्रायोगिक",
+    "english_meaning": "a small-scale experimental study or program",
+    "synonyms": [
+      "experimental",
+      "trial",
+      "test"
+    ],
+    "antonyms": [
+      "final",
+      "permanent"
+    ]
+  },
+  "multitracking|the process of laying multiple parallel tracks for railway use": {
+    "hindi_meaning": "बहु-ट्रैकिंग",
+    "english_meaning": "the process of laying multiple parallel tracks for railway use",
+    "synonyms": [],
+    "antonyms": []
+  },
+  "co-authored|written in collaboration with others": {
+    "hindi_meaning": "सह-लिखित",
+    "english_meaning": "written in collaboration with others",
+    "synonyms": [
+      "collaborative",
+      "jointly written"
+    ],
+    "antonyms": [
+      "solo-authored"
+    ]
+  },
+  "peer-reviewed|evaluated by experts in the same field to ensure quality and validity": {
+    "hindi_meaning": "सहकर्मी द्वारा समीक्षा किया गया",
+    "english_meaning": "evaluated by experts in the same field to ensure quality and validity",
+    "synonyms": [
+      "validated",
+      "scrutinized"
+    ],
+    "antonyms": []
+  },
+  "milestone|a significant stage or event in the development of something": {
+    "hindi_meaning": "मील का पत्थर",
+    "english_meaning": "a significant stage or event in the development of something",
+    "synonyms": [
+      "landmark",
+      "turning point",
+      "breakthrough"
+    ],
+    "antonyms": []
+  },
+  "implementation|the process of putting a decision or plan into effect": {
+    "hindi_meaning": "कार्यान्वयन",
+    "english_meaning": "the process of putting a decision or plan into effect",
+    "synonyms": [
+      "execution",
+      "application",
+      "enforcement"
+    ],
+    "antonyms": [
+      "failure",
+      "neglect"
+    ]
+  },
+  "graded|arranged or done in stages or levels": {
+    "hindi_meaning": "क्रमबद्ध",
+    "english_meaning": "arranged or done in stages or levels",
+    "synonyms": [
+      "tiered",
+      "leveled",
+      "classified"
+    ],
+    "antonyms": [
+      "unorganized",
+      "random"
+    ]
+  },
+  "replica|an exact copy or model of something": {
+    "hindi_meaning": "प्रतिलिपि",
+    "english_meaning": "an exact copy or model of something",
+    "synonyms": [
+      "duplicate",
+      "imitation",
+      "reproduction"
+    ],
+    "antonyms": [
+      "original"
+    ]
+  },
+  "architecture|the complex structure or design of a system or project": {
+    "hindi_meaning": "संरचना",
+    "english_meaning": "the complex structure or design of a system or project",
+    "synonyms": [
+      "structure",
+      "design",
+      "framework"
+    ],
+    "antonyms": []
+  },
+  "habitation|the process of living in or being provided with a home": {
+    "hindi_meaning": "आवास",
+    "english_meaning": "the process of living in or being provided with a home",
+    "synonyms": [
+      "residence",
+      "dwelling",
+      "settlement"
+    ],
+    "antonyms": []
+  },
+  "counterclockwise|moving in the direction opposite to the hands of a clock": {
+    "hindi_meaning": "वामावर्त",
+    "english_meaning": "moving in the direction opposite to the hands of a clock",
+    "synonyms": [
+      "anti-clockwise"
+    ],
+    "antonyms": [
+      "clockwise"
+    ]
+  },
+  "collaboration|the action of working with someone to produce or achieve something": {
+    "hindi_meaning": "सहयोग",
+    "english_meaning": "the action of working with someone to produce or achieve something",
+    "synonyms": [
+      "cooperation",
+      "partnership",
+      "collaboration"
+    ],
+    "antonyms": [
+      "competition",
+      "conflict",
+      "division"
+    ]
+  },
+  "tribal|relating to a group of people with a common ancestor or culture": {
+    "hindi_meaning": "जनजातीय",
+    "english_meaning": "relating to a group of people with a common ancestor or culture",
+    "synonyms": [
+      "ethnic",
+      "clannish",
+      "communal"
+    ],
+    "antonyms": []
+  },
+  "grievances|complaints about unfair treatment": {
+    "hindi_meaning": "शिकायतें",
+    "english_meaning": "complaints about unfair treatment",
+    "synonyms": [
+      "complaints",
+      "grumbles",
+      "objections"
+    ],
+    "antonyms": [
+      "satisfaction",
+      "approval",
+      "contentment"
+    ]
+  },
+  "authentication|the process of proving something is genuine": {
+    "hindi_meaning": "प्रमाणीकरण",
+    "english_meaning": "the process of proving something is genuine",
+    "synonyms": [
+      "verification",
+      "validation",
+      "certification"
+    ],
+    "antonyms": [
+      "falsification",
+      "forgery",
+      "invalidation"
+    ]
+  },
+  "redress|to set right an undesirable or unfair situation": {
+    "hindi_meaning": "निवारण करना",
+    "english_meaning": "to set right an undesirable or unfair situation",
+    "synonyms": [
+      "remedy",
+      "rectify",
+      "correct"
+    ],
+    "antonyms": [
+      "damage",
+      "worsen",
+      "aggravate"
+    ]
+  },
+  "authentication|the process of proving that something is genuine": {
+    "hindi_meaning": "प्रमाणीकरण",
+    "english_meaning": "the process of proving that something is genuine",
+    "synonyms": [
+      "verification",
+      "validation",
+      "confirmation"
+    ],
+    "antonyms": [
+      "falsification",
+      "denial",
+      "disproof"
+    ]
+  },
+  "enforcement|the act of compelling observance of or compliance with a law or rule": {
+    "hindi_meaning": "प्रवर्तन",
+    "english_meaning": "the act of compelling observance of or compliance with a law or rule",
+    "synonyms": [
+      "application",
+      "implementation",
+      "execution"
+    ],
+    "antonyms": [
+      "violation",
+      "disregard",
+      "neglect"
+    ]
+  },
+  "irregularities|things that are not regular, standard, or expected, often implying dishonest behavior": {
+    "hindi_meaning": "अनियमितताएँ",
+    "english_meaning": "things that are not regular, standard, or expected, often implying dishonest behavior",
+    "synonyms": [
+      "anomalies",
+      "abnormalities",
+      "discrepancies"
+    ],
+    "antonyms": [
+      "regularities",
+      "conformity",
+      "consistency"
+    ]
+  },
+  "conservation|the protection or preservation of something, such as natural resources": {
+    "hindi_meaning": "संरक्षण",
+    "english_meaning": "the protection or preservation of something, such as natural resources",
+    "synonyms": [
+      "preservation",
+      "protection",
+      "conservation"
+    ],
+    "antonyms": [
+      "destruction",
+      "waste",
+      "depletion"
+    ]
+  },
+  "announced|to make a formal public statement about a fact or occurrence": {
+    "hindi_meaning": "घोषित किया",
+    "english_meaning": "to make a formal public statement about a fact or occurrence",
+    "synonyms": [
+      "declared",
+      "proclaimed",
+      "broadcast"
+    ],
+    "antonyms": [
+      "concealed",
+      "withheld",
+      "suppressed"
+    ]
+  },
+  "decisive|settling an issue; producing a definite result": {
+    "hindi_meaning": "निर्णायक",
+    "english_meaning": "settling an issue; producing a definite result",
+    "synonyms": [
+      "conclusive",
+      "resolute",
+      "definitive"
+    ],
+    "antonyms": [
+      "indecisive",
+      "uncertain",
+      "hesitant"
+    ]
+  },
+  "cartels|an association of manufacturers or suppliers with the purpose of maintaining prices at a high level and restricting competition": {
+    "hindi_meaning": "कार्टेल / संघ",
+    "english_meaning": "an association of manufacturers or suppliers with the purpose of maintaining prices at a high level and restricting competition",
+    "synonyms": [
+      "syndicates",
+      "monopolies",
+      "coalitions"
+    ],
+    "antonyms": []
+  },
+  "employees|people employed for wages or salary": {
+    "hindi_meaning": "कर्मचारी",
+    "english_meaning": "people employed for wages or salary",
+    "synonyms": [
+      "workers",
+      "staff",
+      "personnel"
+    ],
+    "antonyms": [
+      "employers",
+      "bosses"
+    ]
+  },
+  "inaugural|marking the beginning of an institution, activity, or period of office": {
+    "hindi_meaning": "उद्घाटन संबंधी",
+    "english_meaning": "marking the beginning of an institution, activity, or period of office",
+    "synonyms": [
+      "opening",
+      "introductory",
+      "commencing"
+    ],
+    "antonyms": [
+      "concluding",
+      "closing",
+      "final"
+    ]
+  },
+  "trafficking|the illegal trade or movement of goods": {
+    "hindi_meaning": "तस्करी",
+    "english_meaning": "the illegal trade or movement of goods",
+    "synonyms": [
+      "smuggling",
+      "trafficking",
+      "dealing"
+    ],
+    "antonyms": []
+  },
+  "seizure|the act of taking something by legal or forceful means": {
+    "hindi_meaning": "ज़ब्ती",
+    "english_meaning": "the act of taking something by legal or forceful means",
+    "synonyms": [
+      "confiscation",
+      "capture",
+      "repossession"
+    ],
+    "antonyms": [
+      "release",
+      "liberation",
+      "return"
+    ]
+  },
+  "sophisticated|highly developed and complex": {
+    "hindi_meaning": "परिष्कृत / जटिल",
+    "english_meaning": "highly developed and complex",
+    "synonyms": [
+      "advanced",
+      "complex",
+      "elaborate"
+    ],
+    "antonyms": [
+      "simple",
+      "primitive",
+      "naive"
+    ]
+  },
+  "transit|the carrying of people or goods from one place to another": {
+    "hindi_meaning": "पारगमन / आवागमन",
+    "english_meaning": "the carrying of people or goods from one place to another",
+    "synonyms": [
+      "transport",
+      "passage",
+      "conveyance"
+    ],
+    "antonyms": []
+  },
+  "initiatives|new plans or processes to achieve a particular goal": {
+    "hindi_meaning": "पहल",
+    "english_meaning": "new plans or processes to achieve a particular goal",
+    "synonyms": [
+      "strategies",
+      "measures",
+      "undertakings"
+    ],
+    "antonyms": []
+  },
+  "sustained|continuing for an extended period without interruption": {
+    "hindi_meaning": "लगातार",
+    "english_meaning": "continuing for an extended period without interruption",
+    "synonyms": [
+      "continuous",
+      "constant",
+      "uninterrupted"
+    ],
+    "antonyms": [
+      "intermittent",
+      "sporadic",
+      "temporary"
+    ]
+  },
+  "remittance|a sum of money sent in payment for goods or services or as a debt": {
+    "hindi_meaning": "प्रेषण",
+    "english_meaning": "a sum of money sent in payment for goods or services or as a debt",
+    "synonyms": [
+      "payment",
+      "transfer",
+      "remittance"
+    ],
+    "antonyms": []
+  },
+  "proceedings|an action taken in a court of law": {
+    "hindi_meaning": "कार्यवाही",
+    "english_meaning": "an action taken in a court of law",
+    "synonyms": [
+      "litigation",
+      "legal action",
+      "lawsuit"
+    ],
+    "antonyms": []
+  },
+  "enforcement|the act of compelling observance of or compliance with a law, rule, or obligation": {
+    "hindi_meaning": "प्रवर्तन",
+    "english_meaning": "the act of compelling observance of or compliance with a law, rule, or obligation",
+    "synonyms": [
+      "application",
+      "implementation",
+      "execution"
+    ],
+    "antonyms": [
+      "violation",
+      "disregard",
+      "neglect"
+    ]
+  },
+  "settlement|an official agreement intended to resolve a dispute or claim": {
+    "hindi_meaning": "समझौता",
+    "english_meaning": "an official agreement intended to resolve a dispute or claim",
+    "synonyms": [
+      "agreement",
+      "resolution",
+      "compromise"
+    ],
+    "antonyms": [
+      "dispute",
+      "conflict",
+      "disagreement"
+    ]
+  },
+  "summary|done quickly and without much detail or formality": {
+    "hindi_meaning": "संक्षिप्त",
+    "english_meaning": "done quickly and without much detail or formality",
+    "synonyms": [
+      "brief",
+      "concise",
+      "abbreviated"
+    ],
+    "antonyms": [
+      "detailed",
+      "lengthy",
+      "elaborate"
+    ]
+  },
+  "enforcement|the act of compelling observance of or compliance with a law, rule, or order": {
+    "hindi_meaning": "लागू करना",
+    "english_meaning": "the act of compelling observance of or compliance with a law, rule, or order",
+    "synonyms": [
+      "compulsion",
+      "administration",
+      "enactment"
+    ],
+    "antonyms": []
+  },
+  "adjudication|the formal act of making a judicial decision or judgment": {
+    "hindi_meaning": "निर्णयन",
+    "english_meaning": "the formal act of making a judicial decision or judgment",
+    "synonyms": [
+      "judgment",
+      "arbitration",
+      "ruling"
+    ],
+    "antonyms": []
+  },
+  "front running|the illegal practice of trading a security based on advance knowledge of pending orders from other investors": {
+    "hindi_meaning": "फ्रंट रनिंग",
+    "english_meaning": "the illegal practice of trading a security based on advance knowledge of pending orders from other investors",
+    "synonyms": [
+      "insider trading",
+      "market manipulation"
+    ],
+    "antonyms": []
+  },
+  "procure|to obtain something, especially with care or effort": {
+    "hindi_meaning": "प्राप्त करना",
+    "english_meaning": "to obtain something, especially with care or effort",
+    "synonyms": [
+      "acquire",
+      "obtain",
+      "secure"
+    ],
+    "antonyms": [
+      "lose",
+      "forfeit",
+      "relinquish"
+    ]
+  },
+  "repeatability|the ability of a process to produce the same results consistently": {
+    "hindi_meaning": "पुनरावृत्ति",
+    "english_meaning": "the ability of a process to produce the same results consistently",
+    "synonyms": [
+      "consistency",
+      "reliability",
+      "reproducibility"
+    ],
+    "antonyms": [
+      "variability",
+      "inconsistency"
+    ]
+  },
+  "consortium|an association of several business companies or organizations": {
+    "hindi_meaning": "संघ",
+    "english_meaning": "an association of several business companies or organizations",
+    "synonyms": [
+      "syndicate",
+      "alliance",
+      "partnership"
+    ],
+    "antonyms": []
+  },
+  "engagement|the act of participating or being involved in something": {
+    "hindi_meaning": "भागीदारी",
+    "english_meaning": "the act of participating or being involved in something",
+    "synonyms": [
+      "participation",
+      "involvement",
+      "commitment"
+    ],
+    "antonyms": [
+      "detachment",
+      "indifference",
+      "withdrawal"
+    ]
+  },
+  "efficiency|the ability to achieve maximum productivity with minimum wasted effort": {
+    "hindi_meaning": "कार्यकुशलता",
+    "english_meaning": "the ability to achieve maximum productivity with minimum wasted effort",
+    "synonyms": [
+      "productivity",
+      "competence",
+      "effectiveness"
+    ],
+    "antonyms": [
+      "inefficiency",
+      "wastefulness",
+      "incompetence"
+    ]
+  },
+  "strengthen|to make something stronger or more effective": {
+    "hindi_meaning": "मजबूत करना",
+    "english_meaning": "to make something stronger or more effective",
+    "synonyms": [
+      "reinforce",
+      "fortify",
+      "bolster"
+    ],
+    "antonyms": [
+      "weaken",
+      "undermine",
+      "diminish"
+    ]
+  },
+  "nationwide|extending or reaching throughout an entire nation": {
+    "hindi_meaning": "देशव्यापी",
+    "english_meaning": "extending or reaching throughout an entire nation",
+    "synonyms": [
+      "national",
+      "countrywide",
+      "comprehensive"
+    ],
+    "antonyms": [
+      "local",
+      "regional",
+      "limited"
+    ]
+  },
+  "successful|achieving the desired aim or result": {
+    "hindi_meaning": "सफल",
+    "english_meaning": "achieving the desired aim or result",
+    "synonyms": [
+      "prosperous",
+      "triumphant",
+      "effective"
+    ],
+    "antonyms": [
+      "unsuccessful",
+      "failing",
+      "fruitless"
+    ]
+  },
+  "inauguration|the formal beginning or introduction of a system, policy, or institution": {
+    "hindi_meaning": "उद्घाटन",
+    "english_meaning": "the formal beginning or introduction of a system, policy, or institution",
+    "synonyms": [
+      "commencement",
+      "launch",
+      "initiation"
+    ],
+    "antonyms": [
+      "conclusion",
+      "termination",
+      "closure"
+    ]
+  },
+  "modernizing|adapting something to modern needs or habits, typically by installing new technology": {
+    "hindi_meaning": "आधुनिकीकरण करना",
+    "english_meaning": "adapting something to modern needs or habits, typically by installing new technology",
+    "synonyms": [
+      "updating",
+      "advancing",
+      "refining"
+    ],
+    "antonyms": [
+      "outdating",
+      "regressing",
+      "preserving"
+    ]
+  },
+  "delegates|people chosen to represent or act for others": {
+    "hindi_meaning": "प्रतिनिधि",
+    "english_meaning": "people chosen to represent or act for others",
+    "synonyms": [
+      "representatives",
+      "emissaries",
+      "deputies"
+    ],
+    "antonyms": []
+  },
+  "spiritual|relating to or affecting the human spirit or soul": {
+    "hindi_meaning": "आध्यात्मिक",
+    "english_meaning": "relating to or affecting the human spirit or soul",
+    "synonyms": [
+      "sacred",
+      "divine",
+      "ethereal"
+    ],
+    "antonyms": [
+      "material",
+      "physical",
+      "secular"
+    ]
+  },
+  "distinguished|successful, authoritative, and commanding great respect": {
+    "hindi_meaning": "विशिष्ट",
+    "english_meaning": "successful, authoritative, and commanding great respect",
+    "synonyms": [
+      "eminent",
+      "renowned",
+      "prestigious"
+    ],
+    "antonyms": [
+      "ordinary",
+      "unknown",
+      "unremarkable"
+    ]
+  },
+  "innovation|the action or process of innovating; a new method, idea, or product": {
+    "hindi_meaning": "नवाचार",
+    "english_meaning": "the action or process of innovating; a new method, idea, or product",
+    "synonyms": [
+      "novelty",
+      "invention",
+      "breakthrough"
+    ],
+    "antonyms": [
+      "stagnation",
+      "imitation",
+      "tradition"
+    ]
+  },
+  "efficiency|the state or quality of being efficient; achieving maximum productivity with minimum wasted effort": {
+    "hindi_meaning": "दक्षता",
+    "english_meaning": "the state or quality of being efficient; achieving maximum productivity with minimum wasted effort",
+    "synonyms": [
+      "efficacy",
+      "proficiency",
+      "capability"
+    ],
+    "antonyms": [
+      "ineffectiveness",
+      "ineptitude",
+      "sloth"
+    ]
   }
 }
