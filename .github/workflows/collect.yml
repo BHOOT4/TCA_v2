@@ -1,0 +1,45 @@
+name: 01 - Collect Raw News
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 0 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: exam-news-collector
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install collector dependencies
+        run: pip install -r requirements.txt
+      - name: Collect and deduplicate news
+        env:
+          NEWS_LOOKBACK_HOURS: '72'
+        run: python -u collector.py
+      - name: Upload raw data for processor
+        uses: actions/upload-artifact@v4
+        with:
+          name: raw-news-${{ github.run_attempt }}
+          path: |
+            collected/raw.json
+            collected/collection-report.json
+          if-no-files-found: error
+          retention-days: 7
+      - name: Upload collector diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: collection-diagnostics-${{ github.run_attempt }}
+          path: collected/collection-report.json
+          if-no-files-found: warn
+          retention-days: 7
