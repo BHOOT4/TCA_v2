@@ -13,12 +13,15 @@ ARTICLE_WORKERS=max(1,min(24,int(os.getenv('ARTICLE_WORKERS','20'))))
 PER_HOST=max(1,min(4,int(os.getenv('PER_HOST_WORKERS','3'))))
 BUDGET=max(20,int(os.getenv('COLLECTION_BUDGET_SECONDS','55')))
 TIMEOUT=max(2,min(15,int(os.getenv('FETCH_TIMEOUT_SECONDS','6'))))
-UA='ExamStudyCollector/5.0 (educational news index)'
+UA='ExamStudyCollector/8.0 (educational news index)'
 LOCK=threading.Lock()
 GATES={}
 BLOCKED=set()
 DEADLINE=float('inf')
 
+ERROR_PAGE=re.compile(r'(?i)enable javascript|javascript (?:is required|to continue)|access denied|verify (?:that )?you are human|captcha|404 not found|internal server error|technical error message|checking your browser|please turn javascript on')
+PERSONAL_ID=re.compile(r'(?i)\b[A-Z]{5}\d{4}[A-Z]\b|\b\d{4}[ -]\d{4}[ -]\d{4}\b')
+def is_english(s): return len(re.findall(r'[A-Za-z]',s))>3*len(re.findall(r'[\u0900-\u097f]',s))
 def site(host):
     return (host or '').lower().removeprefix('www.')
 
@@ -223,6 +226,7 @@ def enrich(row,allowed):
             stamp=page_date(page)
             if stamp: row['published']=stamp.isoformat(); row['date_status']='page_date'
         text=trafilatura.extract(page,include_comments=False,include_tables=False) or ''
+        if ERROR_PAGE.search(text): return row,'error_page'
         if len(text)>max(len(row['summary']),len(row['body'])):
             row['body']=text[:18000]; return row,'full_text_fetched'
         return row,'no_extra_text'
@@ -237,7 +241,7 @@ def previous_generated():
             day=dt.date.fromisoformat(path.stem[5:])
             if not 0<(today-day).days<=7: continue # same-day reruns are handled by agent.py
             for item in json.loads(path.read_text(encoding='utf-8')):
-                if item.get('source_url') and item.get('article') and not item.get('vocabulary_pending'):
+                if item.get('source_url') and item.get('article') and item.get('article_method')=='extractive_v8' and item.get('automated_checks_passed') and not item.get('vocabulary_pending'):
                     urls.add(canonical_url(item['source_url']))
         except (ValueError,TypeError,KeyError,OSError,AttributeError): continue
     return urls
@@ -246,7 +250,7 @@ def previous_generated():
 def main():
     global DEADLINE
     started=time.monotonic(); DEADLINE=started+BUDGET
-    print("COLLECTOR V5 — parallel collection; no AI calls",flush=True)
+    print("COLLECTOR V8 — parallel collection; no AI calls",flush=True)
     collected=collect(); REPORT['input_count']=len(collected)
     rows=[]; by_url={}; by_title={}
     for r in collected:
@@ -268,10 +272,14 @@ def main():
             REPORT['duplicate_count']+=1
             # Preserve the original source identity; only merge content from same canonical URL.
             if canonical_url(rows[idx]['url'])==canonical:
+                if is_english(row['title']) and not is_english(rows[idx]['title']):
+                    rows[idx]=row
+                    by_title[titlekey]=idx
+                    continue
                 if not rows[idx]['published'] and row['published']:
                     rows[idx]['published']=row['published']; rows[idx]['date_status']=row['date_status']
                 for field in ('summary','body'):
-                    if len(row[field])>len(rows[idx][field]): rows[idx][field]=row[field]
+                    if is_english(row['title'])==is_english(rows[idx]['title']) and len(row[field])>len(rows[idx][field]): rows[idx][field]=row[field]
             continue
         by_url[canonical]=len(rows); by_title[titlekey]=len(rows); rows.append(row)
     history=previous_generated()
@@ -309,6 +317,9 @@ def main():
     before=len(rows)
     rows=[r for r in rows if (not (stamp:=date_value(r['published']))) or is_recent(stamp,hours)]
     REPORT['stale_after_date_recovery']=before-len(rows)
+    before=len(rows)
+    rows=[r for r in rows if not PERSONAL_ID.search(' '.join((r['title'],r['url'],r['body'],r['summary']))) and not ERROR_PAGE.search(r['body'])]
+    REPORT['unsafe_or_error_source_removed']=before-len(rows)
     for r in rows:
         if not date_value(r['published']): r['published']=''; r['date_status']='unknown'
     REPORT['unknown_date_count']=sum(not r['published'] for r in rows)
