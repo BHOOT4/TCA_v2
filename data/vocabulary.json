@@ -1,0 +1,88 @@
+{
+  "infrastructure|the basic physical and organizational structures and facilities needed for the operation of a society or enterprise.": {
+    "word": "infrastructure",
+    "hindi_meaning": "बुनियादी ढांचा",
+    "english_meaning": "the basic physical and organizational structures and facilities needed for the operation of a society or enterprise.",
+    "synonyms": [
+      "framework",
+      "foundation",
+      "base"
+    ],
+    "antonyms": []
+  },
+  "autonomous|acting independently or having the freedom to do so; self-governing.": {
+    "word": "autonomous",
+    "hindi_meaning": "स्वायत्त, स्वतंत्र",
+    "english_meaning": "acting independently or having the freedom to do so; self-governing.",
+    "synonyms": [
+      "independent",
+      "self-governing",
+      "self-reliant"
+    ],
+    "antonyms": [
+      "dependent",
+      "subservient",
+      "subject"
+    ]
+  },
+  "exceptional|unusually good or outstanding; in this context, the highest level of drought intensity": {
+    "word": "exceptional",
+    "hindi_meaning": "असाधारण, अभूतपूर्व",
+    "english_meaning": "unusually good or outstanding; in this context, the highest level of drought intensity",
+    "synonyms": [
+      "extraordinary",
+      "outstanding",
+      "unprecedented"
+    ],
+    "antonyms": [
+      "ordinary",
+      "average",
+      "commonplace"
+    ]
+  },
+  "assess|to evaluate or estimate the nature, ability, or quality of something": {
+    "word": "assess",
+    "hindi_meaning": "आकलन करना, मूल्यांकन करना",
+    "english_meaning": "to evaluate or estimate the nature, ability, or quality of something",
+    "synonyms": [
+      "evaluate",
+      "appraise",
+      "estimate"
+    ],
+    "antonyms": [
+      "ignore",
+      "neglect",
+      "disregard"
+    ]
+  },
+  "analyze|to examine methodically and in detail the constitution or structure of something": {
+    "word": "analyze",
+    "hindi_meaning": "विश्लेषण करना",
+    "english_meaning": "to examine methodically and in detail the constitution or structure of something",
+    "synonyms": [
+      "examine",
+      "inspect",
+      "scrutinize"
+    ],
+    "antonyms": [
+      "ignore",
+      "neglect",
+      "disregard"
+    ]
+  },
+  "potential|having or showing the capacity to become or develop into something in the future": {
+    "word": "potential",
+    "hindi_meaning": "संभावना, क्षमता",
+    "english_meaning": "having or showing the capacity to become or develop into something in the future",
+    "synonyms": [
+      "capability",
+      "possibility",
+      "capacity"
+    ],
+    "antonyms": [
+      "impossibility",
+      "inability",
+      "actuality"
+    ]
+  }
+}
