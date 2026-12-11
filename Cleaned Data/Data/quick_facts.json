@@ -1,0 +1,415 @@
+[
+  {
+    "id": "b9dc1964939786dafaa1",
+    "article_key": "6760696b2157b8cd3153216a8f0072d5746a8ee17b031c4af955c3de84434a34",
+    "quick_facts": [
+      "Preliminary data on India’s balance of payments (BoP) for October 2026 are presented.",
+      "The Current Account (Net) for October 2026 P was -18.9 US$ billion.",
+      "Merchandise (Net) for October 2026 P was -39.6 US$ billion.",
+      "Services (Net) for October 2026 P was 16.5 US$ billion.",
+      "The Capital Account (Net) for October 2026 P was -2.2 US$ billion."
+    ],
+    "fact_evidence": [
+      {
+        "text": "Preliminary data on India’s balance of payments (BoP) for October 2026 are presented.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The Current Account (Net) for October 2026 P was -18.9 US$ billion.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "Merchandise (Net) for October 2026 P was -39.6 US$ billion.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "Services (Net) for October 2026 P was 16.5 US$ billion.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The Capital Account (Net) for October 2026 P was -2.2 US$ billion.",
+        "evidence_ids": [
+          0
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "8c0207abab5bb7ecfa47",
+    "article_key": "5bf4db9ee1ad6d97ea365a8c86538635ab3fb2ddfb5d78f7e607acdcb81cd738",
+    "quick_facts": [
+      "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 on December 10, 2026.",
+      "These Directions apply to Rural Co-operative Banks (RCBs), which include State Co-operative Banks (StCBs) and Central Co-operative Banks (CCBs).",
+      "The Directions are scheduled to come into effect on April 1, 2027.",
+      "Aggregate credit exposure of a RCB to the real estate sector shall not exceed 15 per cent of its total loans and advances.",
+      "The aggregate unsecured advances granted by a RCB shall not exceed 15 per cent of its total loans and advances."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026 on December 10, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "These Directions apply to Rural Co-operative Banks (RCBs), which include State Co-operative Banks (StCBs) and Central Co-operative Banks (CCBs).",
+        "evidence_ids": [
+          9,
+          10
+        ]
+      },
+      {
+        "text": "The Directions are scheduled to come into effect on April 1, 2027.",
+        "evidence_ids": [
+          6
+        ]
+      },
+      {
+        "text": "Aggregate credit exposure of a RCB to the real estate sector shall not exceed 15 per cent of its total loans and advances.",
+        "evidence_ids": [
+          38
+        ]
+      },
+      {
+        "text": "The aggregate unsecured advances granted by a RCB shall not exceed 15 per cent of its total loans and advances.",
+        "evidence_ids": [
+          40
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "2e651e49c9df446c134f",
+    "article_key": "61bd187e21d19f1f619e7e8a795a28cd29e10c84d050b85ee04a7c00aaca88ba",
+    "quick_facts": [
+      "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 on December 10, 2026.",
+      "For RCBs with deposits up to ₹1000 crore as on March 31 of the preceding financial year, the tenor of housing loans shall not exceed 20 years, including any moratorium period.",
+      "Moratorium periods in housing loans for these RCBs may be permitted up to the date of completion of construction, subject to a maximum of 24 months from the date of first disbursement.",
+      "The Amendment Directions modifies the Directions by replacing Section D \"Period of Loan\" with \"Tenor of and moratorium on Housing Loan\" and deleting Section E \"Prior authorisation from NABARD\", paragraph 118 and Annex III.",
+      "The above amendments shall come into force from April 1, 2027."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026 on December 10, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "For RCBs with deposits up to ₹1000 crore as on March 31 of the preceding financial year, the tenor of housing loans shall not exceed 20 years, including any moratorium period.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "Moratorium periods in housing loans for these RCBs may be permitted up to the date of completion of construction, subject to a maximum of 24 months from the date of first disbursement.",
+        "evidence_ids": [
+          5
+        ]
+      },
+      {
+        "text": "The Amendment Directions modifies the Directions by replacing Section D \"Period of Loan\" with \"Tenor of and moratorium on Housing Loan\" and deleting Section E \"Prior authorisation from NABARD\", paragraph 118 and Annex III.",
+        "evidence_ids": [
+          4,
+          13
+        ]
+      },
+      {
+        "text": "The above amendments shall come into force from April 1, 2027.",
+        "evidence_ids": [
+          15
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "662008f38d3006078809",
+    "article_key": "9bac0bf3694015f65276f1a4d5e17bf5c4032ae08c509ef5671d7498ca4930c0",
+    "quick_facts": [
+      "Sanjay Malhotra stated that gold loans do not pose a system-level risk because banks hold about 75% to 80% of the gold loan book and maintain good asset quality.",
+      "The Monetary Policy Committee's stance is calibrated tightening to achieve the mandate of price stability, with a target headline inflation of 4%.",
+      "Sanjay Malhotra noted that the RBI will be data dependent and will use available tools to ensure the operating target stays aligned with the 6% repo rate.",
+      "Sanjay Malhotra addressed cyber security risks, stating that recent data breaches have been flagged and banks and NBFCs are taking measures to strengthen security."
+    ],
+    "fact_evidence": [
+      {
+        "text": "Sanjay Malhotra stated that gold loans do not pose a system-level risk because banks hold about 75% to 80% of the gold loan book and maintain good asset quality.",
+        "evidence_ids": [
+          30,
+          31,
+          40,
+          51,
+          52
+        ]
+      },
+      {
+        "text": "The Monetary Policy Committee's stance is calibrated tightening to achieve the mandate of price stability, with a target headline inflation of 4%.",
+        "evidence_ids": [
+          72,
+          76,
+          77,
+          81,
+          176
+        ]
+      },
+      {
+        "text": "Sanjay Malhotra noted that the RBI will be data dependent and will use available tools to ensure the operating target stays aligned with the 6% repo rate.",
+        "evidence_ids": [
+          70,
+          157,
+          191,
+          246,
+          249
+        ]
+      },
+      {
+        "text": "Sanjay Malhotra addressed cyber security risks, stating that recent data breaches have been flagged and banks and NBFCs are taking measures to strengthen security.",
+        "evidence_ids": [
+          387,
+          393,
+          394,
+          395
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "ae1d81da4e33bc4be4e3",
+    "article_key": "779176ed81fdd1f2ddbd202034b6691c48abb430df414b2fc1aac339567eae2b",
+    "quick_facts": [
+      "The Reserve Bank of India (RBI) set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on December 26, 2024.",
+      "The Committee submitted its report on August 13, 2025.",
+      "The Reserve Bank has prepared the ‘Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026’, as a principle-based framework with best-practices, to guide entities adopting AI.",
+      "The Guidance covers institutional AI strategy and policy, innovation and experimentation, AI lifecycle management, third-party AI and dependencies, evolving AI capabilities, customer protection, security and resilience, and monitoring and independent oversight.",
+      "The Guidance covers all entities forming part of the AI value chain, supporting AI systems used in, or in connection with financial products or financial services in India."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The Reserve Bank of India (RBI) set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on December 26, 2024.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The Committee submitted its report on August 13, 2025.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "The Reserve Bank has prepared the ‘Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026’, as a principle-based framework with best-practices, to guide entities adopting AI.",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "The Guidance covers institutional AI strategy and policy, innovation and experimentation, AI lifecycle management, third-party AI and dependencies, evolving AI capabilities, customer protection, security and resilience, and monitoring and independent oversight.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "The Guidance covers all entities forming part of the AI value chain, supporting AI systems used in, or in connection with financial products or financial services in India.",
+        "evidence_ids": [
+          5
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "f34b083d556c533c4889",
+    "article_key": "179cf43645744850a5f1296555200b87da2c77437275912fe58f463a3292a43d",
+    "quick_facts": [
+      "The Reserve Bank of India issued Directions to Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal. Nashik, under Section 35A read with Section 56 of the Banking Regulation Act, 1949.",
+      "The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on December 16, 2026.",
+      "The Reserve Bank of India extends the Directive for a further period of three months from close of business on December 16, 2026, to close of business on March 16, 2027, subject to review.",
+      "The Directive was last extended up to the close of business on December 16, 2026, vide Directive No. DOR.MON/D-38/12-22-488/ 2026-27 dated September 10, 2026."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The Reserve Bank of India issued Directions to Loknete R.D. (Appa) Kshirsagar Sahakari Bank Ltd., Niphad, Tal. Nashik, under Section 35A read with Section 56 of the Banking Regulation Act, 1949.",
+        "evidence_ids": [
+          2,
+          4
+        ]
+      },
+      {
+        "text": "The Reserve Bank of India is satisfied that in the public interest, it is necessary to further extend the period of operation of the Directive beyond close of business on December 16, 2026.",
+        "evidence_ids": [
+          6
+        ]
+      },
+      {
+        "text": "The Reserve Bank of India extends the Directive for a further period of three months from close of business on December 16, 2026, to close of business on March 16, 2027, subject to review.",
+        "evidence_ids": [
+          8
+        ]
+      },
+      {
+        "text": "The Directive was last extended up to the close of business on December 16, 2026, vide Directive No. DOR.MON/D-38/12-22-488/ 2026-27 dated September 10, 2026.",
+        "evidence_ids": [
+          5
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "0b09f004d031e527f3fa",
+    "article_key": "5489ad3b3c2cdd471b5c98ae49c83db52bec7014966d382a24338f65a420000e",
+    "quick_facts": [
+      "Virtually all of the Four Corners region was either abnormally dry or in drought in early September 2026, according to data from the U.S. Drought Monitor and NASA.",
+      "By early December 2026, only 3% of the area of the Four Corners states still met the threshold for extreme or exceptional drought.",
+      "The Four Corners states were hit with back-to-back major rainstorms in late October and early November that caused serious flood damage.",
+      "Precipitation averaged across the four states between September and November was the highest on record, according to NOAA’s National Center for Environmental Information."
+    ],
+    "fact_evidence": [
+      {
+        "text": "Virtually all of the Four Corners region was either abnormally dry or in drought in early September 2026, according to data from the U.S. Drought Monitor and NASA.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "By early December 2026, only 3% of the area of the Four Corners states still met the threshold for extreme or exceptional drought.",
+        "evidence_ids": [
+          3,
+          4
+        ]
+      },
+      {
+        "text": "The Four Corners states were hit with back-to-back major rainstorms in late October and early November that caused serious flood damage.",
+        "evidence_ids": [
+          12
+        ]
+      },
+      {
+        "text": "Precipitation averaged across the four states between September and November was the highest on record, according to NOAA’s National Center for Environmental Information.",
+        "evidence_ids": [
+          15
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "61b0b9c01b889fce094f",
+    "article_key": "e4c33527608dd8528ab086c6bc94973785e5b4c472df7a0aefbc81e240c2ba48",
+    "quick_facts": [
+      "RBI issued a notification on December 9, 2026, regarding the re-organisation of districts in the NCT of Delhi.",
+      "The Lead Bank responsibility for the North East Delhi district has been modified.",
+      "Canara Bank is the newly assigned Lead Bank for North East Delhi.",
+      "Punjab National Bank was the existing Lead Bank for North East Delhi.",
+      "There is no change in the Lead Banks of other districts in the NCT of Delhi."
+    ],
+    "fact_evidence": [
+      {
+        "text": "RBI issued a notification on December 9, 2026, regarding the re-organisation of districts in the NCT of Delhi.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The Lead Bank responsibility for the North East Delhi district has been modified.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "Canara Bank is the newly assigned Lead Bank for North East Delhi.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "Punjab National Bank was the existing Lead Bank for North East Delhi.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "There is no change in the Lead Banks of other districts in the NCT of Delhi.",
+        "evidence_ids": [
+          3
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "eeeca2275ef3b042e75b",
+    "article_key": "12bd5b96250ff87c3564f9568bc27698ab69fb109e319fc6749dc034a5ede4bf",
+    "quick_facts": [
+      "A spacesuit replica was seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026.",
+      "The agreement formalizes Italy’s role in supporting NASA’s Moon Base architecture."
+    ],
+    "fact_evidence": [
+      {
+        "text": "A spacesuit replica was seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The agreement formalizes Italy’s role in supporting NASA’s Moon Base architecture.",
+        "evidence_ids": [
+          1
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "eaece3eb70d3431ba1c1",
+    "article_key": "08de3ac921f27ff31efe0216c9df3b610b41d8f0882f0e05b94f61987c651311",
+    "quick_facts": [
+      "There are 300 million stars in the full resolution version of this image from the Galactic Center.",
+      "It is one of the first seven images from NASA‘s Roman Space Telescope released this week.",
+      "It is expected to discover around 100 thousand new worlds."
+    ],
+    "fact_evidence": [
+      {
+        "text": "There are 300 million stars in the full resolution version of this image from the Galactic Center.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "It is one of the first seven images from NASA‘s Roman Space Telescope released this week.",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "It is expected to discover around 100 thousand new worlds.",
+        "evidence_ids": [
+          10
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  }
+]

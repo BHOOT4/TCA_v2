@@ -1,0 +1,66 @@
+{
+  "group_hash": "79054651609da64c87474c4c43702b2de84fd4b16fcecbddbfcdae796a7ad1dd",
+  "groups": [
+    {
+      "id": "b9dc1964939786dafaa1",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172"
+      ]
+    },
+    {
+      "id": "8c0207abab5bb7ecfa47",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173"
+      ]
+    },
+    {
+      "id": "f34b083d556c533c4889",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177"
+      ]
+    },
+    {
+      "id": "ae1d81da4e33bc4be4e3",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170"
+      ]
+    },
+    {
+      "id": "2e651e49c9df446c134f",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0"
+      ]
+    },
+    {
+      "id": "662008f38d3006078809",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_SpeechesView.aspx?id=1596"
+      ]
+    },
+    {
+      "id": "61b0b9c01b889fce094f",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0"
+      ]
+    },
+    {
+      "id": "eeeca2275ef3b042e75b",
+      "urls": [
+        "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+      ]
+    },
+    {
+      "id": "0b09f004d031e527f3fa",
+      "urls": [
+        "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/"
+      ]
+    },
+    {
+      "id": "eaece3eb70d3431ba1c1",
+      "urls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
+      ]
+    }
+  ]
+}

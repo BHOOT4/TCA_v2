@@ -1,0 +1,2902 @@
+[
+  {
+    "id": "b9dc1964939786dafaa1",
+    "article_key": "6760696b2157b8cd3153216a8f0072d5746a8ee17b031c4af955c3de84434a34",
+    "vocabulary": [
+      {
+        "word": "Developments",
+        "lemma": "development",
+        "pos": "noun",
+        "sense": "changes or new events in a specific situation",
+        "key": "v8|development|noun|general change",
+        "hindi_meaning": "घटनाक्रम / विकास",
+        "english_meaning": "changes or new events in a specific situation",
+        "synonyms": [
+          "advancements",
+          "evolutions",
+          "progressions"
+        ],
+        "antonyms": [
+          "regressions",
+          "stagnations",
+          "declines"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Balance of Payments",
+        "lemma": "balance of payments",
+        "pos": "phrase",
+        "sense": "a statement of all transactions made between entities in one country and the rest of the world",
+        "key": "v8|balance of payments|phrase|macroeconomic term",
+        "hindi_meaning": "भुगतान संतुलन",
+        "english_meaning": "a statement of all transactions made between entities in one country and the rest of the world",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Preliminary",
+        "lemma": "preliminary",
+        "pos": "adjective",
+        "sense": "denoting an action or event preceding or done in preparation for something fuller or more important",
+        "key": "v8|preliminary|adjective|statistical status",
+        "hindi_meaning": "प्रारंभिक",
+        "english_meaning": "denoting an action or event preceding or done in preparation for something fuller or more important",
+        "synonyms": [
+          "introductory",
+          "preparatory",
+          "initial"
+        ],
+        "antonyms": [
+          "concluding",
+          "final",
+          "ultimate"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Current Account",
+        "lemma": "current account",
+        "pos": "phrase",
+        "sense": "a record of a country's international transactions involving goods, services, and income",
+        "key": "v8|current account|phrase|economic accounting",
+        "hindi_meaning": "चालू खाता",
+        "english_meaning": "a record of a country's international transactions involving goods, services, and income",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Merchandise",
+        "lemma": "merchandise",
+        "pos": "noun",
+        "sense": "goods that are bought and sold",
+        "key": "v8|merchandise|noun|trade term",
+        "hindi_meaning": "माल / व्यापारिक वस्तु",
+        "english_meaning": "goods that are bought and sold",
+        "synonyms": [
+          "commodities",
+          "products",
+          "wares"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Exports",
+        "lemma": "export",
+        "pos": "noun",
+        "sense": "goods or services produced in one country and sold to another",
+        "key": "v8|export|noun|trade term",
+        "hindi_meaning": "निर्यात",
+        "english_meaning": "goods or services produced in one country and sold to another",
+        "synonyms": [
+          "shipments",
+          "outbound goods",
+          "sales"
+        ],
+        "antonyms": [
+          "imports",
+          "inbound goods"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Imports",
+        "lemma": "import",
+        "pos": "noun",
+        "sense": "goods or services brought into a country from abroad for sale",
+        "key": "v8|import|noun|trade term",
+        "hindi_meaning": "आयात",
+        "english_meaning": "goods or services brought into a country from abroad for sale",
+        "synonyms": [
+          "inbound goods",
+          "purchases",
+          "acquisitions"
+        ],
+        "antonyms": [
+          "exports",
+          "outbound goods"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Transfers",
+        "lemma": "transfer",
+        "pos": "noun",
+        "sense": "one-way transactions such as gifts or aid without a direct exchange of goods or services",
+        "key": "v8|transfer|noun|economic transaction",
+        "hindi_meaning": "हस्तांतरण",
+        "english_meaning": "one-way transactions such as gifts or aid without a direct exchange of goods or services",
+        "synonyms": [
+          "grants",
+          "donations"
+        ],
+        "antonyms": [
+          "exchanges",
+          "trades"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Capital Account",
+        "lemma": "capital account",
+        "pos": "phrase",
+        "sense": "a record of all transactions between a country and the rest of the world that affect the level of its financial assets and liabilities",
+        "key": "v8|capital account|phrase|economic accounting",
+        "hindi_meaning": "पूंजीगत खाता",
+        "english_meaning": "a record of all transactions between a country and the rest of the world that affect the level of its financial assets and liabilities",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Foreign Direct Investment",
+        "lemma": "foreign direct investment",
+        "pos": "phrase",
+        "sense": "an investment made by a firm or individual in one country into business interests located in another country",
+        "key": "v8|foreign direct investment|phrase|investment term",
+        "hindi_meaning": "प्रत्यक्ष विदेशी निवेश",
+        "english_meaning": "an investment made by a firm or individual in one country into business interests located in another country",
+        "synonyms": [
+          "fdi"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Foreign Portfolio Investment",
+        "lemma": "foreign portfolio investment",
+        "pos": "phrase",
+        "sense": "investment in a country's financial assets, such as stocks and bonds, by foreign investors",
+        "key": "v8|foreign portfolio investment|phrase|investment term",
+        "hindi_meaning": "विदेशी पोर्टफोलियो निवेश",
+        "english_meaning": "investment in a country's financial assets, such as stocks and bonds, by foreign investors",
+        "synonyms": [
+          "fpi"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "External Commercial Borrowings",
+        "lemma": "external commercial borrowings",
+        "pos": "phrase",
+        "sense": "loans taken by domestic companies from foreign commercial banks or institutions",
+        "key": "v8|external commercial borrowings|phrase|finance term",
+        "hindi_meaning": "बाह्य वाणिज्यिक ऋण",
+        "english_meaning": "loans taken by domestic companies from foreign commercial banks or institutions",
+        "synonyms": [
+          "ecb"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Short-term Credit",
+        "lemma": "short-term credit",
+        "pos": "phrase",
+        "sense": "loans or financial arrangements that are expected to be repaid within a year",
+        "key": "v8|short-term credit|phrase|finance term",
+        "hindi_meaning": "अल्पकालिक ऋण",
+        "english_meaning": "loans or financial arrangements that are expected to be repaid within a year",
+        "synonyms": [
+          "short-term loan",
+          "working capital",
+          "temporary credit"
+        ],
+        "antonyms": [
+          "long-term credit",
+          "permanent financing",
+          "long-term debt"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Banking Capital",
+        "lemma": "banking capital",
+        "pos": "phrase",
+        "sense": "the amount of money a bank holds to cover its risks and operations",
+        "key": "v8|banking capital|phrase|banking term",
+        "hindi_meaning": "बैंकिंग पूंजी",
+        "english_meaning": "the amount of money a bank holds to cover its risks and operations",
+        "synonyms": [
+          "bank capital",
+          "equity capital",
+          "regulatory capital"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Monetary Movements",
+        "lemma": "monetary movement",
+        "pos": "phrase",
+        "sense": "changes in the money supply or the flow of money within an economy",
+        "key": "v8|monetary movement|phrase|monetary policy",
+        "hindi_meaning": "मौद्रिक हलचल",
+        "english_meaning": "changes in the money supply or the flow of money within an economy",
+        "synonyms": [
+          "monetary flow",
+          "monetary flux",
+          "monetary circulation"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Partially Revised",
+        "lemma": "partially revise",
+        "pos": "phrase",
+        "sense": "data that has undergone some changes from its original form but is not yet final",
+        "key": "v8|partially revise|phrase|statistical status",
+        "hindi_meaning": "आंशिक रूप से संशोधित",
+        "english_meaning": "data that has undergone some changes from its original form but is not yet final",
+        "synonyms": [
+          "partly amended",
+          "semi-revised",
+          "partially modified"
+        ],
+        "antonyms": [
+          "fully revised",
+          "unchanged",
+          "original"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      }
+    ],
+    "vocabulary_pending": [],
+    "status": "complete"
+  },
+  {
+    "id": "8c0207abab5bb7ecfa47",
+    "article_key": "5bf4db9ee1ad6d97ea365a8c86538635ab3fb2ddfb5d78f7e607acdcb81cd738",
+    "vocabulary": [
+      {
+        "word": "Concentration Risk Management",
+        "lemma": "concentration risk management",
+        "pos": "phrase",
+        "sense": "The process of managing the risk arising from having too much exposure to a single counterparty or sector",
+        "key": "v8|concentration risk management|phrase|finance risk management",
+        "hindi_meaning": "एकाग्रता जोखिम प्रबंधन",
+        "english_meaning": "The process of managing the risk arising from having too much exposure to a single counterparty or sector",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "exposures",
+        "lemma": "exposure",
+        "pos": "noun",
+        "sense": "The amount of money at risk in a particular investment or loan",
+        "key": "v8|exposure|noun|banking risk",
+        "hindi_meaning": "जोखिम में डाली गई राशि",
+        "english_meaning": "The amount of money at risk in a particular investment or loan",
+        "synonyms": [
+          "risk",
+          "vulnerability",
+          "liability"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "counterparties",
+        "lemma": "counterparty",
+        "pos": "noun",
+        "sense": "The other party involved in a financial transaction",
+        "key": "v8|counterparty|noun|finance legal",
+        "hindi_meaning": "प्रतिपक्ष",
+        "english_meaning": "The other party involved in a financial transaction",
+        "synonyms": [
+          "contractor",
+          "participant",
+          "signatory"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "interconnected",
+        "lemma": "interconnected",
+        "pos": "adjective",
+        "sense": "Mutually joined or related, often used to describe complex financial networks",
+        "key": "v8|interconnected|adjective|economic complexity",
+        "hindi_meaning": "परस्पर जुड़ा हुआ",
+        "english_meaning": "Mutually joined or related, often used to describe complex financial networks",
+        "synonyms": [
+          "interlinked",
+          "intertwined"
+        ],
+        "antonyms": [
+          "disconnected",
+          "separate",
+          "detached"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "balance sheets",
+        "lemma": "balance sheet",
+        "pos": "noun",
+        "sense": "Financial statements that report a company's assets, liabilities, and shareholder equity",
+        "key": "v8|balance sheet|noun|accounting",
+        "hindi_meaning": "तुलन पत्र",
+        "english_meaning": "Financial statements that report a company's assets, liabilities, and shareholder equity",
+        "synonyms": [
+          "financial statement",
+          "statement of financial position",
+          "accounting record"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "commencement",
+        "lemma": "commencement",
+        "pos": "noun",
+        "sense": "The beginning or start of a legal regulation or period",
+        "key": "v8|commencement|noun|legal term",
+        "hindi_meaning": "प्रारंभ",
+        "english_meaning": "The beginning or start of a legal regulation or period",
+        "synonyms": [
+          "beginning",
+          "inception",
+          "initiation"
+        ],
+        "antonyms": [
+          "conclusion",
+          "termination",
+          "cessation"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "sanctioned limit",
+        "lemma": "sanctioned limit",
+        "pos": "phrase",
+        "sense": "The maximum amount of credit approved by a lender",
+        "key": "v8|sanctioned limit|phrase|banking credit",
+        "hindi_meaning": "स्वीकृत सीमा",
+        "english_meaning": "The maximum amount of credit approved by a lender",
+        "synonyms": [
+          "approved limit",
+          "credit ceiling",
+          "authorized amount"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "outstanding amount",
+        "lemma": "outstanding amount",
+        "pos": "phrase",
+        "sense": "The unpaid balance of a loan or debt",
+        "key": "v8|outstanding amount|phrase|finance debt",
+        "hindi_meaning": "बकाया राशि",
+        "english_meaning": "The unpaid balance of a loan or debt",
+        "synonyms": [
+          "unpaid balance",
+          "arrears",
+          "debt"
+        ],
+        "antonyms": [
+          "payment",
+          "settlement",
+          "remittance"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "funded and non-funded credit facilities",
+        "lemma": "funded and non-funded credit facilities",
+        "pos": "phrase",
+        "sense": "Types of credit involving direct cash outflow versus contingent liabilities like guarantees",
+        "key": "v8|funded and non-funded credit facilities|phrase|banking products",
+        "hindi_meaning": "निधि-आधारित और गैर-निधि-आधारित ऋण सुविधाएं",
+        "english_meaning": "Credit facilities involving direct cash outflow versus contingent liabilities like guarantees",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "underwriting",
+        "lemma": "underwriting",
+        "pos": "noun",
+        "sense": "The process of assessing risk and guaranteeing payment in financial transactions",
+        "key": "v8|underwriting|noun|finance insurance",
+        "hindi_meaning": "बीमाकरण या जोखिम मूल्यांकन",
+        "english_meaning": "The process of assessing risk and guaranteeing payment in financial transactions",
+        "synonyms": [
+          "guaranteeing",
+          "insurance",
+          "assessment"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "commitments",
+        "lemma": "commitment",
+        "pos": "noun",
+        "sense": "Obligations to provide credit or services in the future",
+        "key": "v8|commitment|noun|finance obligation",
+        "hindi_meaning": "प्रतिबद्धताएं",
+        "english_meaning": "Obligations to provide credit or services in the future",
+        "synonyms": [
+          "obligations",
+          "pledges",
+          "promises"
+        ],
+        "antonyms": [
+          "disclaimers",
+          "refusals",
+          "rejections"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "effective control",
+        "lemma": "effective control",
+        "pos": "phrase",
+        "sense": "The power to direct the management and policies of an entity",
+        "key": "v8|effective control|phrase|corporate governance",
+        "hindi_meaning": "प्रभावी नियंत्रण",
+        "english_meaning": "The power to direct the management and policies of an entity",
+        "synonyms": [
+          "dominance",
+          "authority",
+          "command"
+        ],
+        "antonyms": [
+          "subordination",
+          "impotence",
+          "helplessness"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "non-SLR securities",
+        "lemma": "non-slr securities",
+        "pos": "phrase",
+        "sense": "Securities that do not fall under the Statutory Liquidity Ratio requirement",
+        "key": "v8|non-slr securities|phrase|banking regulation",
+        "hindi_meaning": "गैर-एसएलआर प्रतिभूतियां",
+        "english_meaning": "Securities that do not fall under the Statutory Liquidity Ratio requirement",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Prudential Norms",
+        "lemma": "prudential norms",
+        "pos": "phrase",
+        "sense": "Guidelines designed to ensure the safety and soundness of financial institutions",
+        "key": "v8|prudential norms|phrase|banking policy",
+        "hindi_meaning": "प्रूडेंशियल मानदंड",
+        "english_meaning": "Guidelines designed to ensure the safety and soundness of financial institutions",
+        "synonyms": [
+          "regulations",
+          "standards",
+          "guidelines"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Capital Adequacy",
+        "lemma": "capital adequacy",
+        "pos": "noun",
+        "sense": "The amount of capital a bank must hold relative to its risk-weighted assets",
+        "key": "v8|capital adequacy|noun|banking regulation",
+        "hindi_meaning": "पूंजी पर्याप्तता",
+        "english_meaning": "The amount of capital a bank must hold relative to its risk-weighted assets",
+        "synonyms": [
+          "solvency",
+          "sufficiency",
+          "adequacy"
+        ],
+        "antonyms": [
+          "insolvency",
+          "deficiency",
+          "insufficiency"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Unsecured Advances",
+        "lemma": "unsecured advances",
+        "pos": "phrase",
+        "sense": "Loans granted without any collateral or security",
+        "key": "v8|unsecured advances|phrase|banking credit",
+        "hindi_meaning": "असुरक्षित अग्रिम",
+        "english_meaning": "Loans granted without any collateral or security",
+        "synonyms": [
+          "uncollateralized loans",
+          "unsecured credit",
+          "unbacked advances"
+        ],
+        "antonyms": [
+          "secured loans",
+          "collateralized credit",
+          "backed advances"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "realisable value",
+        "lemma": "realisable value",
+        "pos": "phrase",
+        "sense": "The amount for which an asset can be sold in the current market",
+        "key": "v8|realisable value|phrase|finance valuation",
+        "hindi_meaning": "वास्तविक वसूली योग्य मूल्य",
+        "english_meaning": "The amount for which an asset can be sold in the current market",
+        "synonyms": [
+          "market value",
+          "liquidation value",
+          "saleable value"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "collateral",
+        "lemma": "collateral",
+        "pos": "noun",
+        "sense": "An asset pledged by a borrower to secure a loan",
+        "key": "v8|collateral|noun|banking credit",
+        "hindi_meaning": "बंधक",
+        "english_meaning": "An asset pledged by a borrower to secure a loan",
+        "synonyms": [
+          "security",
+          "pledge",
+          "guarantee"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "legally enforceable agreement",
+        "lemma": "legally enforceable agreement",
+        "pos": "phrase",
+        "sense": "A contract that can be upheld in a court of law",
+        "key": "v8|legally enforceable agreement|phrase|legal term",
+        "hindi_meaning": "कानूनी रूप से लागू करने योग्य समझौता",
+        "english_meaning": "A contract that can be upheld in a court of law",
+        "synonyms": [
+          "binding contract",
+          "enforceable contract",
+          "valid agreement"
+        ],
+        "antonyms": [
+          "void agreement",
+          "unenforceable contract",
+          "invalid pact"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "receivables",
+        "lemma": "receivable",
+        "pos": "noun",
+        "sense": "Money owed to a business by its customers",
+        "key": "v8|receivable|noun|accounting",
+        "hindi_meaning": "प्राप्य राशि",
+        "english_meaning": "Money owed to a business by its customers",
+        "synonyms": [
+          "accounts receivable",
+          "debts due",
+          "outstanding amounts"
+        ],
+        "antonyms": [
+          "payables",
+          "debts owed",
+          "liabilities"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "ab initio",
+        "lemma": "ab initio",
+        "pos": "adverb",
+        "sense": "From the beginning",
+        "key": "v8|ab initio|adverb|legal term",
+        "hindi_meaning": "आरंभ से",
+        "english_meaning": "From the beginning",
+        "synonyms": [
+          "initially",
+          "from the start",
+          "originally"
+        ],
+        "antonyms": [
+          "finally",
+          "ultimately",
+          "concludingly"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "tenure",
+        "lemma": "tenure",
+        "pos": "noun",
+        "sense": "The period of time for which a loan or contract is valid",
+        "key": "v8|tenure|noun|finance term",
+        "hindi_meaning": "कार्यकाल या अवधि",
+        "english_meaning": "The period of time for which a loan or contract is valid",
+        "synonyms": [
+          "term",
+          "duration",
+          "period"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "purview",
+        "lemma": "purview",
+        "pos": "noun",
+        "sense": "The scope of influence or authority of a regulation",
+        "key": "v8|purview|noun|policy scope",
+        "hindi_meaning": "कार्यक्षेत्र या अधिकार क्षेत्र",
+        "english_meaning": "The scope of influence or authority of a regulation",
+        "synonyms": [
+          "scope",
+          "jurisdiction",
+          "range"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "indebtedness",
+        "lemma": "indebtedness",
+        "pos": "noun",
+        "sense": "The condition of owing money",
+        "key": "v8|indebtedness|noun|finance debt",
+        "hindi_meaning": "ऋणग्रस्तता",
+        "english_meaning": "The condition of owing money",
+        "synonyms": [
+          "debt",
+          "liability",
+          "obligation"
+        ],
+        "antonyms": [
+          "solvency",
+          "wealth",
+          "asset"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "share capital",
+        "lemma": "share capital",
+        "pos": "phrase",
+        "sense": "The money a company raises by issuing shares",
+        "key": "v8|share capital|phrase|corporate finance",
+        "hindi_meaning": "शेयर पूंजी",
+        "english_meaning": "The money a company raises by issuing shares",
+        "synonyms": [
+          "equity capital",
+          "stock capital",
+          "issued capital"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "accumulated losses",
+        "lemma": "accumulated losses",
+        "pos": "phrase",
+        "sense": "The total sum of losses incurred by a company over time",
+        "key": "v8|accumulated losses|phrase|accounting",
+        "hindi_meaning": "संचित हानियाँ",
+        "english_meaning": "The total sum of losses incurred by a company over time",
+        "synonyms": [
+          "accumulated deficits",
+          "carried forward losses",
+          "total losses"
+        ],
+        "antonyms": [
+          "accumulated profits",
+          "retained earnings",
+          "surplus"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "absolute ceilings",
+        "lemma": "absolute ceiling",
+        "pos": "phrase",
+        "sense": "Maximum limits that cannot be exceeded",
+        "key": "v8|absolute ceiling|phrase|regulatory limits",
+        "hindi_meaning": "पूर्ण सीमाएँ",
+        "english_meaning": "Maximum limits that cannot be exceeded",
+        "synonyms": [
+          "ultimate limits",
+          "fixed caps",
+          "maximum thresholds"
+        ],
+        "antonyms": [
+          "flexible limits",
+          "minimum floors",
+          "open-ended ranges"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "pledged",
+        "lemma": "pledge",
+        "pos": "verb",
+        "sense": "To commit an asset as security for a debt",
+        "key": "v8|pledge|verb|banking credit",
+        "hindi_meaning": "गिरवी रखा हुआ",
+        "english_meaning": "To commit an asset as security for a debt",
+        "synonyms": [
+          "collateralized",
+          "mortgaged"
+        ],
+        "antonyms": [
+          "unencumbered",
+          "released",
+          "unpledged"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "aggregate credit exposure",
+        "lemma": "aggregate credit exposure",
+        "pos": "phrase",
+        "sense": "The total amount of credit risk a bank has toward a specific segment",
+        "key": "v8|aggregate credit exposure|phrase|banking risk",
+        "hindi_meaning": "कुल ऋण जोखिम",
+        "english_meaning": "The total amount of credit risk a bank has toward a specific segment",
+        "synonyms": [
+          "total credit risk",
+          "cumulative exposure",
+          "combined credit risk"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "maturity",
+        "lemma": "maturity",
+        "pos": "noun",
+        "sense": "The date on which a financial instrument becomes due for payment",
+        "key": "v8|maturity|noun|finance term",
+        "hindi_meaning": "परिपक्वता",
+        "english_meaning": "The date on which a financial instrument becomes due for payment",
+        "synonyms": [
+          "due date",
+          "expiration",
+          "termination"
+        ],
+        "antonyms": [
+          "inception",
+          "commencement",
+          "origination"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      }
+    ],
+    "vocabulary_pending": [],
+    "status": "complete"
+  },
+  {
+    "id": "2e651e49c9df446c134f",
+    "article_key": "61bd187e21d19f1f619e7e8a795a28cd29e10c84d050b85ee04a7c00aaca88ba",
+    "vocabulary": [
+      {
+        "word": "hereinafter referred to as",
+        "lemma": "hereinafter referred to as",
+        "pos": "phrase",
+        "sense": "used to introduce a term that will be used for the rest of the document",
+        "key": "v8|hereinafter referred to as|phrase|legal definition",
+        "hindi_meaning": "जिसे आगे कहा गया है",
+        "english_meaning": "used to introduce a term that will be used for the rest of the document",
+        "synonyms": [
+          "hereafter called",
+          "subsequently termed",
+          "designated as"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "conferred",
+        "lemma": "confer",
+        "pos": "verb",
+        "sense": "granted or bestowed (powers or rights)",
+        "key": "v8|confer|verb|legal authority",
+        "hindi_meaning": "प्रदान किया गया",
+        "english_meaning": "granted or bestowed (powers or rights)",
+        "synonyms": [
+          "bestowed",
+          "granted",
+          "accorded"
+        ],
+        "antonyms": [
+          "withdrawn",
+          "revoked",
+          "denied"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "enabling provisions",
+        "lemma": "enabling provision",
+        "pos": "phrase",
+        "sense": "legal clauses that grant power to perform certain acts",
+        "key": "v8|enabling provision|phrase|legal authority",
+        "hindi_meaning": "सक्षम करने वाले प्रावधान",
+        "english_meaning": "legal clauses that grant power to perform certain acts",
+        "synonyms": [
+          "authorizing provisions",
+          "empowering clauses",
+          "permissive provisions"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "expedient",
+        "lemma": "expedient",
+        "pos": "adjective",
+        "sense": "convenient and practical although possibly improper or immoral",
+        "key": "v8|expedient|adjective|policy decision",
+        "hindi_meaning": "सुविधाजनक या अवसरवादी",
+        "english_meaning": "convenient and practical although possibly improper or immoral",
+        "synonyms": [
+          "advantageous",
+          "pragmatic",
+          "opportunistic"
+        ],
+        "antonyms": [
+          "unsuitable",
+          "improper",
+          "ineffectual"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "modifies",
+        "lemma": "modify",
+        "pos": "verb",
+        "sense": "to make partial changes to a document or rule",
+        "key": "v8|modify|verb|regulatory change",
+        "hindi_meaning": "संशोधित करना",
+        "english_meaning": "to make partial changes to a document or rule",
+        "synonyms": [
+          "amend",
+          "alter",
+          "adjust"
+        ],
+        "antonyms": [
+          "preserve",
+          "maintain",
+          "fix"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "effected",
+        "lemma": "effect",
+        "pos": "verb",
+        "sense": "to bring about or make happen",
+        "key": "v8|effect|verb|implementation",
+        "hindi_meaning": "कार्यान्वित करना",
+        "english_meaning": "to bring about or make happen",
+        "synonyms": [
+          "execute",
+          "implement",
+          "accomplish"
+        ],
+        "antonyms": [
+          "prevent",
+          "thwart",
+          "stymie"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "tenor",
+        "lemma": "tenor",
+        "pos": "noun",
+        "sense": "the period of time for which a loan or contract is valid",
+        "key": "v8|tenor|noun|finance term",
+        "hindi_meaning": "अवधि",
+        "english_meaning": "the period of time for which a loan or contract is valid",
+        "synonyms": [
+          "duration",
+          "term",
+          "span"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "moratorium",
+        "lemma": "moratorium",
+        "pos": "noun",
+        "sense": "a temporary prohibition of an activity or a delay in repayment",
+        "key": "v8|moratorium|noun|finance term",
+        "hindi_meaning": "रोक या स्थगन",
+        "english_meaning": "a temporary prohibition of an activity or a delay in repayment",
+        "synonyms": [
+          "suspension",
+          "deferment"
+        ],
+        "antonyms": [
+          "continuation",
+          "resumption",
+          "extension"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "substituted",
+        "lemma": "substitute",
+        "pos": "verb",
+        "sense": "to replace one thing with another",
+        "key": "v8|substitute|verb|regulatory change",
+        "hindi_meaning": "प्रतिस्थापित किया गया",
+        "english_meaning": "to replace one thing with another",
+        "synonyms": [
+          "replaced",
+          "exchanged",
+          "swapped"
+        ],
+        "antonyms": [
+          "retained",
+          "kept",
+          "maintained"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "preceding",
+        "lemma": "preceding",
+        "pos": "adjective",
+        "sense": "coming before in time or order",
+        "key": "v8|preceding|adjective|temporal relation",
+        "hindi_meaning": "पूर्ववर्ती",
+        "english_meaning": "coming before in time or order",
+        "synonyms": [
+          "previous",
+          "prior",
+          "antecedent"
+        ],
+        "antonyms": [
+          "following",
+          "subsequent",
+          "succeeding"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "disbursement",
+        "lemma": "disbursement",
+        "pos": "noun",
+        "sense": "the payment of money from a fund",
+        "key": "v8|disbursement|noun|finance term",
+        "hindi_meaning": "भुगतान, संवितरण",
+        "english_meaning": "the payment of money from a fund",
+        "synonyms": [
+          "payment",
+          "expenditure",
+          "outlay"
+        ],
+        "antonyms": [
+          "collection",
+          "receipt",
+          "income"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "acquisition",
+        "lemma": "acquisition",
+        "pos": "noun",
+        "sense": "the act of acquiring or gaining possession of something",
+        "key": "v8|acquisition|noun|property term",
+        "hindi_meaning": "अधिग्रहण, प्राप्ति",
+        "english_meaning": "the act of acquiring or gaining possession of something",
+        "synonyms": [
+          "procurement",
+          "attainment"
+        ],
+        "antonyms": [
+          "loss",
+          "forfeiture",
+          "relinquishment"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "supplementary finance",
+        "lemma": "supplementary finance",
+        "pos": "phrase",
+        "sense": "additional funding provided to meet requirements",
+        "key": "v8|supplementary finance|phrase|finance term",
+        "hindi_meaning": "पूरक वित्त, अतिरिक्त वित्त",
+        "english_meaning": "additional funding provided to meet requirements",
+        "synonyms": [
+          "additional funding",
+          "extra financing",
+          "supplemental funding"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "pari passu",
+        "lemma": "pari passu",
+        "pos": "phrase",
+        "sense": "on an equal footing; with equal rights and status",
+        "key": "v8|pari passu|phrase|legal term",
+        "hindi_meaning": "समान स्तर पर, समान अधिकार के साथ",
+        "english_meaning": "on an equal footing; with equal rights and status",
+        "synonyms": [
+          "equally",
+          "proportionately",
+          "simultaneously"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "mortgage charge",
+        "lemma": "mortgage charge",
+        "pos": "phrase",
+        "sense": "a legal right to a property as security for a loan",
+        "key": "v8|mortgage charge|phrase|legal term",
+        "hindi_meaning": "बंधक शुल्क, गिरवी का भार",
+        "english_meaning": "a legal right to a property as security for a loan",
+        "synonyms": [
+          "lien",
+          "encumbrance",
+          "security interest"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "deem appropriate",
+        "lemma": "deem appropriate",
+        "pos": "phrase",
+        "sense": "to consider something to be suitable or right",
+        "key": "v8|deem appropriate|phrase|discretionary power",
+        "hindi_meaning": "उचित समझना",
+        "english_meaning": "to consider something to be suitable or right",
+        "synonyms": [
+          "consider suitable",
+          "judge appropriate",
+          "deem fit"
+        ],
+        "antonyms": [
+          "deem inappropriate",
+          "reject",
+          "disapprove"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "owner occupied",
+        "lemma": "owner occupied",
+        "pos": "adjective",
+        "sense": "a property that is lived in by its owner",
+        "key": "v8|owner occupied|adjective|real estate term",
+        "hindi_meaning": "स्वामी के कब्जे में, स्वयं के निवास हेतु",
+        "english_meaning": "a property that is lived in by its owner",
+        "synonyms": [
+          "owner-occupied",
+          "self-occupied",
+          "owner-resident"
+        ],
+        "antonyms": [
+          "tenant-occupied",
+          "rented",
+          "leased"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "tenant occupied",
+        "lemma": "tenant occupied",
+        "pos": "adjective",
+        "sense": "a property that is lived in by a renter",
+        "key": "v8|tenant occupied|adjective|real estate term",
+        "hindi_meaning": "किरायेदार के कब्जे में, किराये पर",
+        "english_meaning": "a property that is lived in by a renter",
+        "synonyms": [
+          "tenant-occupied",
+          "rented",
+          "leased"
+        ],
+        "antonyms": [
+          "owner-occupied",
+          "self-occupied",
+          "owner-resident"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "having regard to",
+        "lemma": "have regard to",
+        "pos": "phrase",
+        "sense": "taking into consideration",
+        "key": "v8|have regard to|phrase|formal consideration",
+        "hindi_meaning": "को ध्यान में रखते हुए",
+        "english_meaning": "taking into consideration",
+        "synonyms": [
+          "considering",
+          "bearing in mind",
+          "noting"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "sanctioned",
+        "lemma": "sanction",
+        "pos": "verb",
+        "sense": "officially approved or allowed",
+        "key": "v8|sanction|verb|banking process",
+        "hindi_meaning": "अनुमोदित",
+        "english_meaning": "officially approved or allowed",
+        "synonyms": [
+          "authorized",
+          "approved",
+          "permitted"
+        ],
+        "antonyms": [
+          "prohibited",
+          "forbidden",
+          "denied"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "prescribed",
+        "lemma": "prescribe",
+        "pos": "verb",
+        "sense": "stated as a rule or guide",
+        "key": "v8|prescribe|verb|regulatory term",
+        "hindi_meaning": "निर्धारित",
+        "english_meaning": "stated as a rule or guide",
+        "synonyms": [
+          "specified",
+          "stipulated",
+          "dictated"
+        ],
+        "antonyms": [
+          "optional",
+          "unregulated",
+          "discretionary"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "concentration risk management",
+        "lemma": "concentration risk management",
+        "pos": "phrase",
+        "sense": "strategies to manage the risk of having too much exposure to one sector or client",
+        "key": "v8|concentration risk management|phrase|banking risk",
+        "hindi_meaning": "एकाग्रता जोखिम प्रबंधन",
+        "english_meaning": "strategies to manage the risk of having too much exposure to one sector or client",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "unsecured advances",
+        "lemma": "unsecured advance",
+        "pos": "phrase",
+        "sense": "loans granted without collateral",
+        "key": "v8|unsecured advance|phrase|finance term",
+        "hindi_meaning": "असुरक्षित अग्रिम",
+        "english_meaning": "loans granted without collateral",
+        "synonyms": [
+          "uncollateralized loans",
+          "unsecured credit"
+        ],
+        "antonyms": [
+          "secured loans",
+          "collateralized advances"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "exposure limits",
+        "lemma": "exposure limit",
+        "pos": "phrase",
+        "sense": "the maximum amount a lender is allowed to lend to a specific sector or person",
+        "key": "v8|exposure limit|phrase|banking risk",
+        "hindi_meaning": "एक्सपोज़र सीमा",
+        "english_meaning": "the maximum amount a lender is allowed to lend to a specific sector or person",
+        "synonyms": [
+          "credit limits",
+          "exposure ceilings"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "aggregate",
+        "lemma": "aggregate",
+        "pos": "adjective",
+        "sense": "formed by combining several elements; total",
+        "key": "v8|aggregate|adjective|economic term",
+        "hindi_meaning": "कुल / समग्र",
+        "english_meaning": "formed by combining several elements; total",
+        "synonyms": [
+          "total",
+          "cumulative",
+          "combined"
+        ],
+        "antonyms": [
+          "individual",
+          "separate",
+          "disparate"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "real estate sector",
+        "lemma": "real estate sector",
+        "pos": "phrase",
+        "sense": "the industry involving the buying, selling, and renting of property",
+        "key": "v8|real estate sector|phrase|economic sector",
+        "hindi_meaning": "रियल एस्टेट क्षेत्र",
+        "english_meaning": "the industry involving the buying, selling, and renting of property",
+        "synonyms": [
+          "property sector",
+          "real estate industry"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "prior authorisation",
+        "lemma": "prior authorisation",
+        "pos": "phrase",
+        "sense": "permission obtained before an action is taken",
+        "key": "v8|prior authorisation|phrase|policy term",
+        "hindi_meaning": "पूर्व अनुमति",
+        "english_meaning": "permission obtained before an action is taken",
+        "synonyms": [
+          "advance approval",
+          "pre-authorization",
+          "prior consent"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "come into force",
+        "lemma": "come into force",
+        "pos": "phrase",
+        "sense": "to become legally valid or active",
+        "key": "v8|come into force|phrase|legal term",
+        "hindi_meaning": "लागू होना",
+        "english_meaning": "to become legally valid or active",
+        "synonyms": [
+          "take effect",
+          "become operative",
+          "be enacted"
+        ],
+        "antonyms": [
+          "expire",
+          "cease",
+          "lapse"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      }
+    ],
+    "vocabulary_pending": [],
+    "status": "complete"
+  },
+  {
+    "id": "662008f38d3006078809",
+    "article_key": "9bac0bf3694015f65276f1a4d5e17bf5c4032ae08c509ef5671d7498ca4930c0",
+    "vocabulary": [],
+    "vocabulary_pending": [],
+    "status": "pending"
+  },
+  {
+    "id": "ae1d81da4e33bc4be4e3",
+    "article_key": "779176ed81fdd1f2ddbd202034b6691c48abb430df414b2fc1aac339567eae2b",
+    "vocabulary": [
+      {
+        "word": "Guidance",
+        "lemma": "guidance",
+        "pos": "noun",
+        "sense": "instructions or advice on how to act or behave",
+        "key": "v8|guidance|noun|regulatory instruction",
+        "hindi_meaning": "मार्गदर्शन",
+        "english_meaning": "instructions or advice on how to act or behave",
+        "synonyms": [
+          "direction",
+          "instruction",
+          "counsel"
+        ],
+        "antonyms": [
+          "misdirection",
+          "confusion",
+          "disorientation"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Responsible Adoption",
+        "lemma": "responsible adoption",
+        "pos": "phrase",
+        "sense": "the ethical and careful implementation of new technology",
+        "key": "v8|responsible adoption|phrase|ethical implementation",
+        "hindi_meaning": "जिम्मेदार अपनाना",
+        "english_meaning": "the ethical and careful implementation of new technology",
+        "synonyms": [
+          "ethical implementation",
+          "conscientious adoption",
+          "prudent integration"
+        ],
+        "antonyms": [
+          "irresponsible adoption",
+          "reckless implementation",
+          "unethical deployment"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Financial Sector",
+        "lemma": "financial sector",
+        "pos": "noun",
+        "sense": "the part of the economy made up of companies providing financial services",
+        "key": "v8|financial sector|noun|economic sector",
+        "hindi_meaning": "वित्तीय क्षेत्र",
+        "english_meaning": "the part of the economy made up of companies providing financial services",
+        "synonyms": [
+          "financial industry",
+          "banking sector",
+          "finance realm"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Framework",
+        "lemma": "framework",
+        "pos": "noun",
+        "sense": "a basic structure underlying a system or concept",
+        "key": "v8|framework|noun|structural system",
+        "hindi_meaning": "ढांचा",
+        "english_meaning": "a basic structure underlying a system or concept",
+        "synonyms": [
+          "structure",
+          "skeleton",
+          "infrastructure"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Ethical Enablement",
+        "lemma": "ethical enablement",
+        "pos": "phrase",
+        "sense": "the process of making something possible through ethical means",
+        "key": "v8|ethical enablement|phrase|ethical practice",
+        "hindi_meaning": "नैतिक सशक्तिकरण",
+        "english_meaning": "the process of making something possible through ethical means",
+        "synonyms": [
+          "ethical facilitation",
+          "moral empowerment",
+          "principled enablement"
+        ],
+        "antonyms": [
+          "unethical facilitation",
+          "immoral enablement",
+          "deceptive empowerment"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "extensive deliberations",
+        "lemma": "extensive deliberation",
+        "pos": "phrase",
+        "sense": "long and careful discussions or debates",
+        "key": "v8|extensive deliberation|phrase|formal discussion",
+        "hindi_meaning": "व्यापक विचार-विमर्श",
+        "english_meaning": "long and careful discussions or debates",
+        "synonyms": [
+          "thorough consultation",
+          "protracted debate",
+          "comprehensive discussion"
+        ],
+        "antonyms": [
+          "brief discussion",
+          "hasty decision",
+          "cursory glance"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "stakeholders",
+        "lemma": "stakeholder",
+        "pos": "noun",
+        "sense": "parties that have an interest or concern in an organization or project",
+        "key": "v8|stakeholder|noun|interested parties",
+        "hindi_meaning": "हितधारक",
+        "english_meaning": "parties that have an interest or concern in an organization or project",
+        "synonyms": [
+          "interested parties",
+          "investors",
+          "participants"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "consultation",
+        "lemma": "consultation",
+        "pos": "noun",
+        "sense": "the action or process of formally discussing something to reach a decision",
+        "key": "v8|consultation|noun|formal discussion",
+        "hindi_meaning": "परामर्श",
+        "english_meaning": "the action or process of formally discussing something to reach a decision",
+        "synonyms": [
+          "discussion",
+          "deliberation",
+          "conference"
+        ],
+        "antonyms": [
+          "dictation",
+          "unilateralism",
+          "silence"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "principle-based framework",
+        "lemma": "principle-based framework",
+        "pos": "phrase",
+        "sense": "a regulatory structure based on general principles rather than specific rules",
+        "key": "v8|principle-based framework|phrase|regulatory approach",
+        "hindi_meaning": "सिद्धांत-आधारित ढांचा",
+        "english_meaning": "a regulatory structure based on general principles rather than specific rules",
+        "synonyms": [
+          "principle-based approach",
+          "normative framework",
+          "guideline-based system"
+        ],
+        "antonyms": [
+          "rule-based framework",
+          "prescriptive regulation",
+          "rigid structure"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "best-practices",
+        "lemma": "best practice",
+        "pos": "noun",
+        "sense": "commercial or professional procedures that are accepted as being most effective",
+        "key": "v8|best practice|noun|industry standard",
+        "hindi_meaning": "सर्वोत्तम प्रथाएं",
+        "english_meaning": "commercial or professional procedures that are accepted as being most effective",
+        "synonyms": [
+          "industry standards",
+          "optimal procedures",
+          "standard practices"
+        ],
+        "antonyms": [
+          "malpractices",
+          "inefficient methods",
+          "substandard procedures"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "institutional AI strategy",
+        "lemma": "institutional ai strategy",
+        "pos": "phrase",
+        "sense": "the high-level plan of an organization regarding artificial intelligence",
+        "key": "v8|institutional ai strategy|phrase|corporate strategy",
+        "hindi_meaning": "संस्थागत एआई रणनीति",
+        "english_meaning": "the high-level plan of an organization regarding artificial intelligence",
+        "synonyms": [
+          "corporate ai plan",
+          "organizational ai roadmap",
+          "institutional ai policy"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "innovation and experimentation",
+        "lemma": "innovation and experimentation",
+        "pos": "phrase",
+        "sense": "the process of creating new methods and testing them",
+        "key": "v8|innovation and experimentation|phrase|research development",
+        "hindi_meaning": "नवाचार और प्रयोग",
+        "english_meaning": "the process of creating new methods and testing them",
+        "synonyms": [
+          "research and development",
+          "novelty and testing",
+          "creative experimentation"
+        ],
+        "antonyms": [
+          "stagnation",
+          "imitation",
+          "repetition"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "AI lifecycle management",
+        "lemma": "ai lifecycle management",
+        "pos": "phrase",
+        "sense": "the process of managing an AI system from development to retirement",
+        "key": "v8|ai lifecycle management|phrase|technical management",
+        "hindi_meaning": "एआई जीवनचक्र प्रबंधन",
+        "english_meaning": "the process of managing an AI system from development to retirement",
+        "synonyms": [
+          "ai lifecycle administration",
+          "ai system governance",
+          "ai lifecycle oversight"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "third-party AI",
+        "lemma": "third-party ai",
+        "pos": "phrase",
+        "sense": "artificial intelligence provided by an external vendor or entity",
+        "key": "v8|third-party ai|phrase|external technology",
+        "hindi_meaning": "तृतीय-पक्ष एआई",
+        "english_meaning": "artificial intelligence provided by an external vendor or entity",
+        "synonyms": [
+          "external ai",
+          "outsourced ai",
+          "vendor-provided ai"
+        ],
+        "antonyms": [
+          "in-house ai",
+          "proprietary ai",
+          "internal ai"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "dependencies",
+        "lemma": "dependency",
+        "pos": "noun",
+        "sense": "the state of relying on something else for support or function",
+        "key": "v8|dependency|noun|technical reliance",
+        "hindi_meaning": "निर्भरताएँ",
+        "english_meaning": "states of relying on something or someone for support or function",
+        "synonyms": [
+          "reliance",
+          "contingencies",
+          "interdependencies"
+        ],
+        "antonyms": [
+          "independence",
+          "self-sufficiency",
+          "autonomy"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "evolving AI capabilities",
+        "lemma": "evolving ai capability",
+        "pos": "phrase",
+        "sense": "the changing and advancing powers of artificial intelligence",
+        "key": "v8|evolving ai capability|phrase|technological advancement",
+        "hindi_meaning": "विकसित होती एआई क्षमताएं",
+        "english_meaning": "the changing and advancing powers of artificial intelligence",
+        "synonyms": [
+          "advancing ai powers",
+          "developing ai capacities",
+          "progressing ai abilities"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "customer protection",
+        "lemma": "customer protection",
+        "pos": "phrase",
+        "sense": "measures taken to safeguard the interests of consumers",
+        "key": "v8|customer protection|phrase|consumer rights",
+        "hindi_meaning": "ग्राहक संरक्षण",
+        "english_meaning": "measures taken to safeguard the interests of consumers",
+        "synonyms": [
+          "consumer protection",
+          "customer safeguarding",
+          "buyer defense"
+        ],
+        "antonyms": [
+          "consumer exploitation",
+          "customer neglect",
+          "consumer vulnerability"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "security and resilience",
+        "lemma": "security and resilience",
+        "pos": "phrase",
+        "sense": "the ability to protect systems and recover from disruptions",
+        "key": "v8|security and resilience|phrase|system robustness",
+        "hindi_meaning": "सुरक्षा और लचीलापन",
+        "english_meaning": "the ability to protect systems and recover from disruptions",
+        "synonyms": [
+          "safety and robustness",
+          "protection and adaptability",
+          "security and durability"
+        ],
+        "antonyms": [
+          "vulnerability and fragility",
+          "insecurity and weakness",
+          "exposure and instability"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "independent oversight",
+        "lemma": "independent oversight",
+        "pos": "phrase",
+        "sense": "supervision by a body that is not part of the organization being watched",
+        "key": "v8|independent oversight|phrase|regulatory supervision",
+        "hindi_meaning": "स्वतंत्र निरीक्षण",
+        "english_meaning": "supervision by a body that is not part of the organization being watched",
+        "synonyms": [
+          "impartial supervision",
+          "autonomous oversight",
+          "unbiased monitoring"
+        ],
+        "antonyms": [
+          "biased supervision",
+          "internal monitoring",
+          "controlled oversight"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "AI value chain",
+        "lemma": "ai value chain",
+        "pos": "phrase",
+        "sense": "the full range of activities required to bring an AI product to market",
+        "key": "v8|ai value chain|phrase|economic process",
+        "hindi_meaning": "एआई मूल्य श्रृंखला",
+        "english_meaning": "the full range of activities required to bring an AI product to market",
+        "synonyms": [
+          "ai production sequence",
+          "ai value stream",
+          "ai lifecycle"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      }
+    ],
+    "vocabulary_pending": [],
+    "status": "complete"
+  },
+  {
+    "id": "f34b083d556c533c4889",
+    "article_key": "179cf43645744850a5f1296555200b87da2c77437275912fe58f463a3292a43d",
+    "vocabulary": [
+      {
+        "word": "Extension",
+        "lemma": "extension",
+        "pos": "noun",
+        "sense": "the act of making something last longer in time",
+        "key": "v8|extension|noun|temporal prolongation",
+        "hindi_meaning": "विस्तार",
+        "english_meaning": "the act of making something last longer in time",
+        "synonyms": [
+          "prolongation",
+          "expansion",
+          "protraction"
+        ],
+        "antonyms": [
+          "shortening",
+          "reduction",
+          "contraction"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "issued",
+        "lemma": "issue",
+        "pos": "verb",
+        "sense": "to officially give or make something available",
+        "key": "v8|issue|verb|official distribution",
+        "hindi_meaning": "जारी किया गया",
+        "english_meaning": "to officially give or make something available",
+        "synonyms": [
+          "distributed",
+          "released",
+          "published"
+        ],
+        "antonyms": [
+          "withheld",
+          "recalled",
+          "suppressed"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Directions",
+        "lemma": "direction",
+        "pos": "noun",
+        "sense": "official instructions or orders given by an authority",
+        "key": "v8|direction|noun|regulatory instructions",
+        "hindi_meaning": "निर्देश",
+        "english_meaning": "official instructions or orders given by an authority",
+        "synonyms": [
+          "instructions",
+          "orders",
+          "directives"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "read with",
+        "lemma": "read with",
+        "pos": "phrase",
+        "sense": "used in legal contexts to indicate that one section should be interpreted in conjunction with another",
+        "key": "v8|read with|phrase|legal interpretation",
+        "hindi_meaning": "के साथ पढ़ा जाना",
+        "english_meaning": "used in legal contexts to indicate that one section should be interpreted in conjunction with another",
+        "synonyms": [
+          "interpreted alongside",
+          "read in conjunction with",
+          "construed with"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Banking Regulation Act",
+        "lemma": "banking regulation act",
+        "pos": "noun",
+        "sense": "the specific law governing the activities of banks",
+        "key": "v8|banking regulation act|noun|legal framework",
+        "hindi_meaning": "बैंकिंग विनियमन अधिनियम",
+        "english_meaning": "the specific law governing the activities of banks",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "vide",
+        "lemma": "vide",
+        "pos": "adverb",
+        "sense": "see; refer to",
+        "key": "v8|vide|adverb|formal reference",
+        "hindi_meaning": "देखें",
+        "english_meaning": "see; refer to",
+        "synonyms": [
+          "see",
+          "refer to",
+          "consult"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "close of business",
+        "lemma": "close of business",
+        "pos": "phrase",
+        "sense": "the end of the working day or period",
+        "key": "v8|close of business|phrase|business timing",
+        "hindi_meaning": "व्यापारिक कार्य समाप्ति",
+        "english_meaning": "the end of the working day or period",
+        "synonyms": [
+          "end of business day",
+          "close of trading",
+          "business conclusion"
+        ],
+        "antonyms": [
+          "opening of business",
+          "start of business"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "satisfied",
+        "lemma": "satisfied",
+        "pos": "adjective",
+        "sense": "convinced or having sufficient grounds for a decision",
+        "key": "v8|satisfied|adjective|legal certainty",
+        "hindi_meaning": "संतुष्ट / आश्वस्त",
+        "english_meaning": "convinced or having sufficient grounds for a decision",
+        "synonyms": [
+          "convinced",
+          "assured",
+          "persuaded"
+        ],
+        "antonyms": [
+          "unsatisfied",
+          "doubtful",
+          "uncertain"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "public interest",
+        "lemma": "public interest",
+        "pos": "noun",
+        "sense": "the welfare or well-being of the general public",
+        "key": "v8|public interest|noun|policy principle",
+        "hindi_meaning": "जनहित",
+        "english_meaning": "the welfare or well-being of the general public",
+        "synonyms": [
+          "public welfare",
+          "common good",
+          "public benefit"
+        ],
+        "antonyms": [
+          "private interest",
+          "self-interest"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "period of operation",
+        "lemma": "period of operation",
+        "pos": "phrase",
+        "sense": "the duration during which a directive or entity is active",
+        "key": "v8|period of operation|phrase|operational duration",
+        "hindi_meaning": "संचालन अवधि",
+        "english_meaning": "the duration during which a directive or entity is active",
+        "synonyms": [
+          "operational period",
+          "duration of activity",
+          "term of operation"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      }
+    ],
+    "vocabulary_pending": [
+      {
+        "word": "exercise of powers",
+        "lemma": "exercise of powers",
+        "pos": "phrase",
+        "sense": "the act of using legal authority or rights",
+        "key": "v8|exercise of powers|phrase|legal authority"
+      },
+      {
+        "word": "vested in",
+        "lemma": "vest in",
+        "pos": "phrase",
+        "sense": "given or assigned to a person or entity as a legal right",
+        "key": "v8|vest in|phrase|legal endowment"
+      },
+      {
+        "word": "subject to review",
+        "lemma": "subject to review",
+        "pos": "phrase",
+        "sense": "conditional upon being examined or reconsidered later",
+        "key": "v8|subject to review|phrase|conditional clause"
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "0b09f004d031e527f3fa",
+    "article_key": "5489ad3b3c2cdd471b5c98ae49c83db52bec7014966d382a24338f65a420000e",
+    "vocabulary": [
+      {
+        "word": "threshold",
+        "lemma": "threshold",
+        "pos": "noun",
+        "sense": "the level or point at which something begins to happen or take effect",
+        "key": "v8|threshold|noun|limit boundary",
+        "hindi_meaning": "दहलीज, सीमा",
+        "english_meaning": "the level or point at which something begins to happen or take effect",
+        "synonyms": [
+          "boundary",
+          "limit"
+        ],
+        "antonyms": [
+          "extremity",
+          "peak"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "incorporates",
+        "lemma": "incorporate",
+        "pos": "verb",
+        "sense": "takes in or includes something as part of a whole",
+        "key": "v8|incorporate|verb|integration process",
+        "hindi_meaning": "शामिल करना, सम्मिलित करना",
+        "english_meaning": "takes in or includes something as part of a whole",
+        "synonyms": [
+          "include",
+          "integrate",
+          "absorb"
+        ],
+        "antonyms": [
+          "exclude",
+          "separate",
+          "remove"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "successor",
+        "lemma": "successor",
+        "pos": "noun",
+        "sense": "a person or thing that succeeds another",
+        "key": "v8|successor|noun|sequential entity",
+        "hindi_meaning": "उत्तराधिकारी",
+        "english_meaning": "a person or thing that succeeds another",
+        "synonyms": [
+          "heir",
+          "descendant"
+        ],
+        "antonyms": [
+          "predecessor",
+          "ancestor"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "meteorological",
+        "lemma": "meteorological",
+        "pos": "adjective",
+        "sense": "relating to the branch of science concerned with the processes and phenomena of the atmosphere",
+        "key": "v8|meteorological|adjective|scientific field",
+        "hindi_meaning": "मौसम संबंधी",
+        "english_meaning": "relating to the branch of science concerned with the processes and phenomena of the atmosphere",
+        "synonyms": [
+          "atmospheric",
+          "weather-related"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "precipitation",
+        "lemma": "precipitation",
+        "pos": "noun",
+        "sense": "rain, snow, sleet, or hail that falls to the ground",
+        "key": "v8|precipitation|noun|weather phenomenon",
+        "hindi_meaning": "वर्षण, वर्षा",
+        "english_meaning": "rain, snow, sleet, or hail that falls to the ground",
+        "synonyms": [
+          "rainfall",
+          "downpour"
+        ],
+        "antonyms": [
+          "evaporation"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "solar radiation",
+        "lemma": "solar radiation",
+        "pos": "phrase",
+        "sense": "the energy emitted by the sun in the form of electromagnetic waves",
+        "key": "v8|solar radiation|phrase|physical energy",
+        "hindi_meaning": "सौर विकिरण",
+        "english_meaning": "the energy emitted by the sun in the form of electromagnetic waves",
+        "synonyms": [
+          "solar energy"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "soil moisture",
+        "lemma": "soil moisture",
+        "pos": "phrase",
+        "sense": "the water content held in the spaces between soil particles",
+        "key": "v8|soil moisture|phrase|environmental metric",
+        "hindi_meaning": "मृदा नमी",
+        "english_meaning": "the water content held in the spaces between soil particles",
+        "synonyms": [
+          "soil water content"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "groundwater",
+        "lemma": "groundwater",
+        "pos": "noun",
+        "sense": "water held underground in the soil or in pores and crevices in rock",
+        "key": "v8|groundwater|noun|hydrological resource",
+        "hindi_meaning": "भूजल",
+        "english_meaning": "water held underground in the soil or in pores and crevices in rock",
+        "synonyms": [
+          "subsurface water",
+          "aquifer water"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "abruptly",
+        "lemma": "abruptly",
+        "pos": "adverb",
+        "sense": "suddenly and unexpectedly",
+        "key": "v8|abruptly|adverb|sudden change",
+        "hindi_meaning": "अचानक",
+        "english_meaning": "suddenly and unexpectedly",
+        "synonyms": [
+          "suddenly",
+          "unexpectedly"
+        ],
+        "antonyms": [
+          "gradually",
+          "expectedly",
+          "leisurely"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "back-to-back",
+        "lemma": "back-to-back",
+        "pos": "adjective",
+        "sense": "happening one after another without interruption",
+        "key": "v8|back-to-back|adjective|sequential occurrence",
+        "hindi_meaning": "लगातार",
+        "english_meaning": "happening one after another without interruption",
+        "synonyms": [
+          "consecutive",
+          "successive",
+          "sequential"
+        ],
+        "antonyms": [
+          "intermittent",
+          "sporadic",
+          "separated"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "remnants",
+        "lemma": "remnant",
+        "pos": "noun",
+        "sense": "a small remaining quantity of something",
+        "key": "v8|remnant|noun|leftover parts",
+        "hindi_meaning": "अवशेष",
+        "english_meaning": "a small remaining quantity of something",
+        "synonyms": [
+          "remains",
+          "leftovers",
+          "residue"
+        ],
+        "antonyms": [
+          "whole",
+          "entirety",
+          "totality"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "atmospheric river",
+        "lemma": "atmospheric river",
+        "pos": "phrase",
+        "sense": "a long, narrow region in the atmosphere that transports most of the water vapor outside the tropics",
+        "key": "v8|atmospheric river|phrase|meteorological phenomenon",
+        "hindi_meaning": "वायुमंडलीय नदी",
+        "english_meaning": "a long, narrow region in the atmosphere that transports most of the water vapor outside the tropics",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "drenched",
+        "lemma": "drench",
+        "pos": "verb",
+        "sense": "wet thoroughly; soak",
+        "key": "v8|drench|verb|saturation action",
+        "hindi_meaning": "पूरी तरह से भीग जाना",
+        "english_meaning": "wet thoroughly; soak",
+        "synonyms": [
+          "soak",
+          "saturate",
+          "dampen"
+        ],
+        "antonyms": [
+          "dry",
+          "parch",
+          "dehydrate"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "depicted",
+        "lemma": "depict",
+        "pos": "verb",
+        "sense": "shown or represented by a drawing, painting, or other art form",
+        "key": "v8|depict|verb|visual representation",
+        "hindi_meaning": "चित्रित करना",
+        "english_meaning": "shown or represented by a drawing, painting, or other art form",
+        "synonyms": [
+          "portray",
+          "represent",
+          "illustrate"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "assimilating",
+        "lemma": "assimilate",
+        "pos": "verb",
+        "sense": "the process of taking in and fully understanding information or data",
+        "key": "v8|assimilate|verb|data integration",
+        "hindi_meaning": "आत्मसात करना",
+        "english_meaning": "the process of taking in and fully understanding information or data",
+        "synonyms": [
+          "absorb",
+          "comprehend",
+          "integrate"
+        ],
+        "antonyms": [
+          "reject",
+          "exclude",
+          "ignore"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "coarse resolution",
+        "lemma": "coarse resolution",
+        "pos": "phrase",
+        "sense": "a low level of detail in a digital image or model",
+        "key": "v8|coarse resolution|phrase|technical precision",
+        "hindi_meaning": "निम्न रिज़ॉल्यूशन",
+        "english_meaning": "a low level of detail in a digital image or model",
+        "synonyms": [
+          "low-resolution",
+          "blurry",
+          "unrefined"
+        ],
+        "antonyms": [
+          "high-resolution",
+          "fine",
+          "detailed"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      }
+    ],
+    "vocabulary_pending": [
+      {
+        "word": "abnormally",
+        "lemma": "abnormally",
+        "pos": "adverb",
+        "sense": "in a way that is not normal or expected",
+        "key": "v8|abnormally|adverb|unusual manner"
+      },
+      {
+        "word": "drought",
+        "lemma": "drought",
+        "pos": "noun",
+        "sense": "a prolonged period of abnormally low rainfall, leading to a shortage of water",
+        "key": "v8|drought|noun|environmental condition"
+      },
+      {
+        "word": "extreme",
+        "lemma": "extreme",
+        "pos": "adjective",
+        "sense": "reaching a high or the highest degree; very great",
+        "key": "v8|extreme|adjective|intensity level"
+      },
+      {
+        "word": "exceptional",
+        "lemma": "exceptional",
+        "pos": "adjective",
+        "sense": "unusually good or outstanding; unusually severe",
+        "key": "v8|exceptional|adjective|degree of severity"
+      },
+      {
+        "word": "intense",
+        "lemma": "intense",
+        "pos": "adjective",
+        "sense": "of extreme force, degree, or strength",
+        "key": "v8|intense|adjective|strength level"
+      },
+      {
+        "word": "grid cells",
+        "lemma": "grid cell",
+        "pos": "phrase",
+        "sense": "the individual units or squares that make up a grid in a model or map",
+        "key": "v8|grid cell|phrase|spatial unit"
+      },
+      {
+        "word": "localized",
+        "lemma": "localized",
+        "pos": "adjective",
+        "sense": "restricted or limited to a particular place",
+        "key": "v8|localized|adjective|spatial restriction"
+      },
+      {
+        "word": "tenfold",
+        "lemma": "tenfold",
+        "pos": "adverb",
+        "sense": "ten times as great or as many",
+        "key": "v8|tenfold|adverb|multiplicative factor"
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "61b0b9c01b889fce094f",
+    "article_key": "e4c33527608dd8528ab086c6bc94973785e5b4c472df7a0aefbc81e240c2ba48",
+    "vocabulary": [
+      {
+        "word": "In continuation of",
+        "lemma": "in continuation of",
+        "pos": "phrase",
+        "sense": "following on from something previously mentioned or done",
+        "key": "v8|in continuation of|phrase|sequential connection",
+        "hindi_meaning": "के क्रम में / के निरंतरता में",
+        "english_meaning": "following on from something previously mentioned or done",
+        "synonyms": [
+          "following",
+          "subsequent to",
+          "continuing"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "in respect of",
+        "lemma": "in respect of",
+        "pos": "phrase",
+        "sense": "concerning or relating to something",
+        "key": "v8|in respect of|phrase|relational preposition",
+        "hindi_meaning": "के संबंध में / के विषय में",
+        "english_meaning": "concerning or relating to something",
+        "synonyms": [
+          "regarding",
+          "concerning",
+          "with regard to"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "stands modified",
+        "lemma": "stand modified",
+        "pos": "phrase",
+        "sense": "is currently in a state of having been changed",
+        "key": "v8|stand modified|phrase|status of change",
+        "hindi_meaning": "संशोधित है",
+        "english_meaning": "is currently in a state of having been changed",
+        "synonyms": [
+          "is altered",
+          "is amended",
+          "is adjusted"
+        ],
+        "antonyms": [
+          "remains unchanged",
+          "is original",
+          "is constant"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Newly Assigned",
+        "lemma": "newly assigned",
+        "pos": "phrase",
+        "sense": "given a role or task recently",
+        "key": "v8|newly assigned|phrase|recent allocation",
+        "hindi_meaning": "नवनियुक्त / हाल ही में सौंपा गया",
+        "english_meaning": "given a role or task recently",
+        "synonyms": [
+          "recently allocated",
+          "newly appointed",
+          "freshly designated"
+        ],
+        "antonyms": [
+          "previously assigned",
+          "old",
+          "long-standing"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      }
+    ],
+    "vocabulary_pending": [
+      {
+        "word": "Re-organisation",
+        "lemma": "re-organisation",
+        "pos": "noun",
+        "sense": "the action of changing the way in which something is organized or structured",
+        "key": "v8|re-organisation|noun|administrative restructuring"
+      },
+      {
+        "word": "responsibility",
+        "lemma": "responsibility",
+        "pos": "noun",
+        "sense": "the state or fact of having a duty to deal with something or of having control over someone",
+        "key": "v8|responsibility|noun|duty or obligation"
+      },
+      {
+        "word": "circular",
+        "lemma": "circular",
+        "pos": "noun",
+        "sense": "a letter, advertisement, or notice that is distributed to many people",
+        "key": "v8|circular|noun|official communication"
+      },
+      {
+        "word": "assignment",
+        "lemma": "assignment",
+        "pos": "noun",
+        "sense": "the task or piece of work that is assigned to somebody",
+        "key": "v8|assignment|noun|allocation of task"
+      },
+      {
+        "word": "re-organised",
+        "lemma": "re-organise",
+        "pos": "adjective",
+        "sense": "having been restructured or arranged in a new way",
+        "key": "v8|re-organise|adjective|restructured state"
+      }
+    ],
+    "status": "pending"
+  },
+  {
+    "id": "eeeca2275ef3b042e75b",
+    "article_key": "12bd5b96250ff87c3564f9568bc27698ab69fb109e319fc6749dc034a5ede4bf",
+    "vocabulary": [
+      {
+        "word": "replica",
+        "lemma": "replica",
+        "pos": "noun",
+        "sense": "an exact copy or model of something",
+        "key": "v8|replica|noun|object reproduction",
+        "hindi_meaning": "प्रतिलिपि / प्रतिकृति",
+        "english_meaning": "an exact copy or model of something",
+        "synonyms": [
+          "duplicate",
+          "reproduction",
+          "copy"
+        ],
+        "antonyms": [
+          "original",
+          "prototype",
+          "archetype"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "signed an agreement",
+        "lemma": "sign an agreement",
+        "pos": "phrase",
+        "sense": "to formally execute a legal or official contract",
+        "key": "v8|sign an agreement|phrase|legal formalization",
+        "hindi_meaning": "समझौते पर हस्ताक्षर किए",
+        "english_meaning": "to formally execute a legal or official contract",
+        "synonyms": [
+          "executed a contract",
+          "formalized an agreement",
+          "entered into a pact"
+        ],
+        "antonyms": [
+          "breached an agreement",
+          "repudiated a contract",
+          "canceled an agreement"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Multi-Purpose",
+        "lemma": "multi-purpose",
+        "pos": "adjective",
+        "sense": "designed to be used for several different functions or tasks",
+        "key": "v8|multi-purpose|adjective|functional versatility",
+        "hindi_meaning": "बहुउद्देशीय",
+        "english_meaning": "designed to be used for several different functions or tasks",
+        "synonyms": [
+          "versatile",
+          "multifunctional",
+          "all-purpose"
+        ],
+        "antonyms": [
+          "single-purpose",
+          "specialized",
+          "unimodal"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Habitation",
+        "lemma": "habitation",
+        "pos": "noun",
+        "sense": "the act of living in a particular place or the place itself",
+        "key": "v8|habitation|noun|living environment",
+        "hindi_meaning": "आवास / निवास",
+        "english_meaning": "the act of living in a particular place or the place itself",
+        "synonyms": [
+          "residence",
+          "dwelling",
+          "abode"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "module",
+        "lemma": "module",
+        "pos": "noun",
+        "sense": "a self-contained unit or component of a larger structure",
+        "key": "v8|module|noun|technical component",
+        "hindi_meaning": "इकाई या घटक",
+        "english_meaning": "a self-contained unit or component of a larger structure",
+        "synonyms": [
+          "component",
+          "unit",
+          "section"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "formalizing",
+        "lemma": "formalize",
+        "pos": "verb",
+        "sense": "to give something official status or structure",
+        "key": "v8|formalize|verb|official procedure",
+        "hindi_meaning": "औपचारिक रूप देना",
+        "english_meaning": "to give something official status or structure",
+        "synonyms": [
+          "standardize",
+          "systematize",
+          "codify"
+        ],
+        "antonyms": [
+          "informalize",
+          "disorganize",
+          "vague"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "architecture",
+        "lemma": "architecture",
+        "pos": "noun",
+        "sense": "the complex structure or design of a system or organization",
+        "key": "v8|architecture|noun|system design",
+        "hindi_meaning": "संरचना या रूपरेखा",
+        "english_meaning": "the complex structure or design of a system or organization",
+        "synonyms": [
+          "structure",
+          "design",
+          "framework"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      }
+    ],
+    "vocabulary_pending": [],
+    "status": "complete"
+  },
+  {
+    "id": "eaece3eb70d3431ba1c1",
+    "article_key": "08de3ac921f27ff31efe0216c9df3b610b41d8f0882f0e05b94f61987c651311",
+    "vocabulary": [
+      {
+        "word": "full resolution",
+        "lemma": "full resolution",
+        "pos": "phrase",
+        "sense": "the highest level of detail possible in an image",
+        "key": "v8|full resolution|phrase|technical imaging term",
+        "hindi_meaning": "पूर्ण रिज़ॉल्यूशन",
+        "english_meaning": "the highest level of detail possible in an image",
+        "synonyms": [
+          "maximum detail",
+          "high definition"
+        ],
+        "antonyms": [
+          "low resolution"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Galactic Center",
+        "lemma": "galactic center",
+        "pos": "noun",
+        "sense": "the central region of a galaxy",
+        "key": "v8|galactic center|noun|astronomy term",
+        "hindi_meaning": "आकाशगंगा का केंद्र",
+        "english_meaning": "the central region of a galaxy",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "released",
+        "lemma": "release",
+        "pos": "verb",
+        "sense": "made available to the public",
+        "key": "v8|release|verb|information dissemination",
+        "hindi_meaning": "जारी किया गया",
+        "english_meaning": "made available to the public",
+        "synonyms": [
+          "published",
+          "issued",
+          "disseminated"
+        ],
+        "antonyms": [
+          "withheld",
+          "suppressed",
+          "concealed"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "launch",
+        "lemma": "launch",
+        "pos": "noun",
+        "sense": "the act of sending a rocket or spacecraft into space",
+        "key": "v8|launch|noun|aerospace term",
+        "hindi_meaning": "प्रक्षेपण",
+        "english_meaning": "the act of sending a rocket or spacecraft into space",
+        "synonyms": [
+          "liftoff",
+          "launching",
+          "deployment"
+        ],
+        "antonyms": [
+          "landing",
+          "descent"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "journey",
+        "lemma": "journey",
+        "pos": "noun",
+        "sense": "the act of traveling from one place to another",
+        "key": "v8|journey|noun|general movement",
+        "hindi_meaning": "यात्रा",
+        "english_meaning": "the act of traveling from one place to another",
+        "synonyms": [
+          "trip",
+          "voyage",
+          "expedition"
+        ],
+        "antonyms": [
+          "stay",
+          "stagnation"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      }
+    ],
+    "vocabulary_pending": [
+      {
+        "word": "Lagrange point",
+        "lemma": "lagrange point",
+        "pos": "noun",
+        "sense": "a position in space where the gravitational forces of two large bodies balance the centrifugal force",
+        "key": "v8|lagrange point|noun|astrophysics term"
+      },
+      {
+        "word": "repeatedly",
+        "lemma": "repeatedly",
+        "pos": "adverb",
+        "sense": "occurring many times",
+        "key": "v8|repeatedly|adverb|frequency adverb"
+      },
+      {
+        "word": "image",
+        "lemma": "image",
+        "pos": "verb",
+        "sense": "to capture a picture of something using a camera or sensor",
+        "key": "v8|image|verb|technical action"
+      },
+      {
+        "word": "discover",
+        "lemma": "discover",
+        "pos": "verb",
+        "sense": "to find unexpectedly or during a search",
+        "key": "v8|discover|verb|scientific process"
+      }
+    ],
+    "status": "pending"
+  }
+]

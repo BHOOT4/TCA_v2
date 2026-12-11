@@ -1,0 +1,274 @@
+[
+  {
+    "id": "b9dc1964939786dafaa1",
+    "article_key": "6760696b2157b8cd3153216a8f0072d5746a8ee17b031c4af955c3de84434a34",
+    "topic": "balance of payments",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "8c0207abab5bb7ecfa47",
+    "article_key": "5bf4db9ee1ad6d97ea365a8c86538635ab3fb2ddfb5d78f7e607acdcb81cd738",
+    "topic": "reserve bank of india",
+    "static_facts": [
+      {
+        "fact": "RBI began operations on 1 April 1935.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its founding statute was the Reserve Bank of India Act, 1934.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI was nationalised on 1 January 1949.",
+        "source": "https://www.rbi.org.in/scripts/his_Chro1935to1949.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its central office moved from Kolkata to Mumbai in 1937.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI acts as banker to the central and state governments.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      }
+    ],
+    "status": "curated_seed",
+    "count": 5,
+    "review_required": false
+  },
+  {
+    "id": "2e651e49c9df446c134f",
+    "article_key": "61bd187e21d19f1f619e7e8a795a28cd29e10c84d050b85ee04a7c00aaca88ba",
+    "topic": "reserve bank of india",
+    "static_facts": [
+      {
+        "fact": "RBI began operations on 1 April 1935.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its founding statute was the Reserve Bank of India Act, 1934.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI was nationalised on 1 January 1949.",
+        "source": "https://www.rbi.org.in/scripts/his_Chro1935to1949.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its central office moved from Kolkata to Mumbai in 1937.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI acts as banker to the central and state governments.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      }
+    ],
+    "status": "curated_seed",
+    "count": 5,
+    "review_required": false
+  },
+  {
+    "id": "662008f38d3006078809",
+    "article_key": "9bac0bf3694015f65276f1a4d5e17bf5c4032ae08c509ef5671d7498ca4930c0",
+    "topic": "reserve bank of india",
+    "static_facts": [
+      {
+        "fact": "RBI began operations on 1 April 1935.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its founding statute was the Reserve Bank of India Act, 1934.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI was nationalised on 1 January 1949.",
+        "source": "https://www.rbi.org.in/scripts/his_Chro1935to1949.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its central office moved from Kolkata to Mumbai in 1937.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI acts as banker to the central and state governments.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      }
+    ],
+    "status": "curated_seed",
+    "count": 5,
+    "review_required": false
+  },
+  {
+    "id": "ae1d81da4e33bc4be4e3",
+    "article_key": "779176ed81fdd1f2ddbd202034b6691c48abb430df414b2fc1aac339567eae2b",
+    "topic": "reserve bank of india",
+    "static_facts": [
+      {
+        "fact": "RBI began operations on 1 April 1935.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its founding statute was the Reserve Bank of India Act, 1934.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI was nationalised on 1 January 1949.",
+        "source": "https://www.rbi.org.in/scripts/his_Chro1935to1949.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its central office moved from Kolkata to Mumbai in 1937.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI acts as banker to the central and state governments.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      }
+    ],
+    "status": "curated_seed",
+    "count": 5,
+    "review_required": false
+  },
+  {
+    "id": "f34b083d556c533c4889",
+    "article_key": "179cf43645744850a5f1296555200b87da2c77437275912fe58f463a3292a43d",
+    "topic": "loknete r.d. (appa) kshirsagar sahakari bank ltd",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "0b09f004d031e527f3fa",
+    "article_key": "5489ad3b3c2cdd471b5c98ae49c83db52bec7014966d382a24338f65a420000e",
+    "topic": "national aeronautics and space administration",
+    "static_facts": [
+      {
+        "fact": "NASA commenced operations on 1 October 1958.",
+        "source": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "NASA was established under the National Aeronautics and Space Act of 1958.",
+        "source": "https://www.nasa.gov/history/",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "NASA incorporated the National Advisory Committee for Aeronautics (NACA) at its formation.",
+        "source": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "NACA had been founded in 1915.",
+        "source": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "NASA’s original remit included civilian spaceflight and aeronautical research.",
+        "source": "https://www.nasa.gov/image-article/nasas-origins/",
+        "verification": "curated_official"
+      }
+    ],
+    "status": "curated_seed",
+    "count": 5,
+    "review_required": false
+  },
+  {
+    "id": "61b0b9c01b889fce094f",
+    "article_key": "e4c33527608dd8528ab086c6bc94973785e5b4c472df7a0aefbc81e240c2ba48",
+    "topic": "reserve bank of india",
+    "static_facts": [
+      {
+        "fact": "RBI began operations on 1 April 1935.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its founding statute was the Reserve Bank of India Act, 1934.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI was nationalised on 1 January 1949.",
+        "source": "https://www.rbi.org.in/scripts/his_Chro1935to1949.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "Its central office moved from Kolkata to Mumbai in 1937.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "RBI acts as banker to the central and state governments.",
+        "source": "https://www.rbi.org.in/scripts/AboutUsDisplay.aspx",
+        "verification": "curated_official"
+      }
+    ],
+    "status": "curated_seed",
+    "count": 5,
+    "review_required": false
+  },
+  {
+    "id": "eeeca2275ef3b042e75b",
+    "article_key": "12bd5b96250ff87c3564f9568bc27698ab69fb109e319fc6749dc034a5ede4bf",
+    "topic": "italian space agency",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "eaece3eb70d3431ba1c1",
+    "article_key": "08de3ac921f27ff31efe0216c9df3b610b41d8f0882f0e05b94f61987c651311",
+    "topic": "national aeronautics and space administration",
+    "static_facts": [
+      {
+        "fact": "NASA commenced operations on 1 October 1958.",
+        "source": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "NASA was established under the National Aeronautics and Space Act of 1958.",
+        "source": "https://www.nasa.gov/history/",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "NASA incorporated the National Advisory Committee for Aeronautics (NACA) at its formation.",
+        "source": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "NACA had been founded in 1915.",
+        "source": "https://www.nasa.gov/history/65-years-ago-nasa-begins-operations/",
+        "verification": "curated_official"
+      },
+      {
+        "fact": "NASA’s original remit included civilian spaceflight and aeronautical research.",
+        "source": "https://www.nasa.gov/image-article/nasas-origins/",
+        "verification": "curated_official"
+      }
+    ],
+    "status": "curated_seed",
+    "count": 5,
+    "review_required": false
+  }
+]

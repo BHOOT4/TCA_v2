@@ -1,0 +1,1139 @@
+{
+  "f34b083d556c533c4889": {
+    "article_key": "179cf43645744850a5f1296555200b87da2c77437275912fe58f463a3292a43d",
+    "requests": [
+      {
+        "word": "Extension",
+        "lemma": "extension",
+        "pos": "noun",
+        "sense": "the act of making something last longer in time",
+        "key": "v8|extension|noun|temporal prolongation"
+      },
+      {
+        "word": "issued",
+        "lemma": "issue",
+        "pos": "verb",
+        "sense": "to officially give or make something available",
+        "key": "v8|issue|verb|official distribution"
+      },
+      {
+        "word": "Directions",
+        "lemma": "direction",
+        "pos": "noun",
+        "sense": "official instructions or orders given by an authority",
+        "key": "v8|direction|noun|regulatory instructions"
+      },
+      {
+        "word": "read with",
+        "lemma": "read with",
+        "pos": "phrase",
+        "sense": "used in legal contexts to indicate that one section should be interpreted in conjunction with another",
+        "key": "v8|read with|phrase|legal interpretation"
+      },
+      {
+        "word": "Banking Regulation Act",
+        "lemma": "banking regulation act",
+        "pos": "noun",
+        "sense": "the specific law governing the activities of banks",
+        "key": "v8|banking regulation act|noun|legal framework"
+      },
+      {
+        "word": "vide",
+        "lemma": "vide",
+        "pos": "adverb",
+        "sense": "see; refer to",
+        "key": "v8|vide|adverb|formal reference"
+      },
+      {
+        "word": "close of business",
+        "lemma": "close of business",
+        "pos": "phrase",
+        "sense": "the end of the working day or period",
+        "key": "v8|close of business|phrase|business timing"
+      },
+      {
+        "word": "satisfied",
+        "lemma": "satisfied",
+        "pos": "adjective",
+        "sense": "convinced or having sufficient grounds for a decision",
+        "key": "v8|satisfied|adjective|legal certainty"
+      },
+      {
+        "word": "public interest",
+        "lemma": "public interest",
+        "pos": "noun",
+        "sense": "the welfare or well-being of the general public",
+        "key": "v8|public interest|noun|policy principle"
+      },
+      {
+        "word": "period of operation",
+        "lemma": "period of operation",
+        "pos": "phrase",
+        "sense": "the duration during which a directive or entity is active",
+        "key": "v8|period of operation|phrase|operational duration"
+      },
+      {
+        "word": "exercise of powers",
+        "lemma": "exercise of powers",
+        "pos": "phrase",
+        "sense": "the act of using legal authority or rights",
+        "key": "v8|exercise of powers|phrase|legal authority"
+      },
+      {
+        "word": "vested in",
+        "lemma": "vest in",
+        "pos": "phrase",
+        "sense": "given or assigned to a person or entity as a legal right",
+        "key": "v8|vest in|phrase|legal endowment"
+      },
+      {
+        "word": "subject to review",
+        "lemma": "subject to review",
+        "pos": "phrase",
+        "sense": "conditional upon being examined or reconsidered later",
+        "key": "v8|subject to review|phrase|conditional clause"
+      }
+    ]
+  },
+  "ae1d81da4e33bc4be4e3": {
+    "article_key": "779176ed81fdd1f2ddbd202034b6691c48abb430df414b2fc1aac339567eae2b",
+    "requests": [
+      {
+        "word": "Guidance",
+        "lemma": "guidance",
+        "pos": "noun",
+        "sense": "instructions or advice on how to act or behave",
+        "key": "v8|guidance|noun|regulatory instruction"
+      },
+      {
+        "word": "Responsible Adoption",
+        "lemma": "responsible adoption",
+        "pos": "phrase",
+        "sense": "the ethical and careful implementation of new technology",
+        "key": "v8|responsible adoption|phrase|ethical implementation"
+      },
+      {
+        "word": "Financial Sector",
+        "lemma": "financial sector",
+        "pos": "noun",
+        "sense": "the part of the economy made up of companies providing financial services",
+        "key": "v8|financial sector|noun|economic sector"
+      },
+      {
+        "word": "Framework",
+        "lemma": "framework",
+        "pos": "noun",
+        "sense": "a basic structure underlying a system or concept",
+        "key": "v8|framework|noun|structural system"
+      },
+      {
+        "word": "Ethical Enablement",
+        "lemma": "ethical enablement",
+        "pos": "phrase",
+        "sense": "the process of making something possible through ethical means",
+        "key": "v8|ethical enablement|phrase|ethical practice"
+      },
+      {
+        "word": "extensive deliberations",
+        "lemma": "extensive deliberation",
+        "pos": "phrase",
+        "sense": "long and careful discussions or debates",
+        "key": "v8|extensive deliberation|phrase|formal discussion"
+      },
+      {
+        "word": "stakeholders",
+        "lemma": "stakeholder",
+        "pos": "noun",
+        "sense": "parties that have an interest or concern in an organization or project",
+        "key": "v8|stakeholder|noun|interested parties"
+      },
+      {
+        "word": "consultation",
+        "lemma": "consultation",
+        "pos": "noun",
+        "sense": "the action or process of formally discussing something to reach a decision",
+        "key": "v8|consultation|noun|formal discussion"
+      },
+      {
+        "word": "principle-based framework",
+        "lemma": "principle-based framework",
+        "pos": "phrase",
+        "sense": "a regulatory structure based on general principles rather than specific rules",
+        "key": "v8|principle-based framework|phrase|regulatory approach"
+      },
+      {
+        "word": "best-practices",
+        "lemma": "best practice",
+        "pos": "noun",
+        "sense": "commercial or professional procedures that are accepted as being most effective",
+        "key": "v8|best practice|noun|industry standard"
+      },
+      {
+        "word": "institutional AI strategy",
+        "lemma": "institutional ai strategy",
+        "pos": "phrase",
+        "sense": "the high-level plan of an organization regarding artificial intelligence",
+        "key": "v8|institutional ai strategy|phrase|corporate strategy"
+      },
+      {
+        "word": "innovation and experimentation",
+        "lemma": "innovation and experimentation",
+        "pos": "phrase",
+        "sense": "the process of creating new methods and testing them",
+        "key": "v8|innovation and experimentation|phrase|research development"
+      },
+      {
+        "word": "AI lifecycle management",
+        "lemma": "ai lifecycle management",
+        "pos": "phrase",
+        "sense": "the process of managing an AI system from development to retirement",
+        "key": "v8|ai lifecycle management|phrase|technical management"
+      },
+      {
+        "word": "third-party AI",
+        "lemma": "third-party ai",
+        "pos": "phrase",
+        "sense": "artificial intelligence provided by an external vendor or entity",
+        "key": "v8|third-party ai|phrase|external technology"
+      },
+      {
+        "word": "dependencies",
+        "lemma": "dependency",
+        "pos": "noun",
+        "sense": "the state of relying on something else for support or function",
+        "key": "v8|dependency|noun|technical reliance"
+      },
+      {
+        "word": "evolving AI capabilities",
+        "lemma": "evolving ai capability",
+        "pos": "phrase",
+        "sense": "the changing and advancing powers of artificial intelligence",
+        "key": "v8|evolving ai capability|phrase|technological advancement"
+      },
+      {
+        "word": "customer protection",
+        "lemma": "customer protection",
+        "pos": "phrase",
+        "sense": "measures taken to safeguard the interests of consumers",
+        "key": "v8|customer protection|phrase|consumer rights"
+      },
+      {
+        "word": "security and resilience",
+        "lemma": "security and resilience",
+        "pos": "phrase",
+        "sense": "the ability to protect systems and recover from disruptions",
+        "key": "v8|security and resilience|phrase|system robustness"
+      },
+      {
+        "word": "independent oversight",
+        "lemma": "independent oversight",
+        "pos": "phrase",
+        "sense": "supervision by a body that is not part of the organization being watched",
+        "key": "v8|independent oversight|phrase|regulatory supervision"
+      },
+      {
+        "word": "AI value chain",
+        "lemma": "ai value chain",
+        "pos": "phrase",
+        "sense": "the full range of activities required to bring an AI product to market",
+        "key": "v8|ai value chain|phrase|economic process"
+      }
+    ]
+  },
+  "b9dc1964939786dafaa1": {
+    "article_key": "6760696b2157b8cd3153216a8f0072d5746a8ee17b031c4af955c3de84434a34",
+    "requests": [
+      {
+        "word": "Developments",
+        "lemma": "development",
+        "pos": "noun",
+        "sense": "changes or new events in a specific situation",
+        "key": "v8|development|noun|general change"
+      },
+      {
+        "word": "Balance of Payments",
+        "lemma": "balance of payments",
+        "pos": "phrase",
+        "sense": "a statement of all transactions made between entities in one country and the rest of the world",
+        "key": "v8|balance of payments|phrase|macroeconomic term"
+      },
+      {
+        "word": "Preliminary",
+        "lemma": "preliminary",
+        "pos": "adjective",
+        "sense": "denoting an action or event preceding or done in preparation for something fuller or more important",
+        "key": "v8|preliminary|adjective|statistical status"
+      },
+      {
+        "word": "Current Account",
+        "lemma": "current account",
+        "pos": "phrase",
+        "sense": "a record of a country's international transactions involving goods, services, and income",
+        "key": "v8|current account|phrase|economic accounting"
+      },
+      {
+        "word": "Merchandise",
+        "lemma": "merchandise",
+        "pos": "noun",
+        "sense": "goods that are bought and sold",
+        "key": "v8|merchandise|noun|trade term"
+      },
+      {
+        "word": "Exports",
+        "lemma": "export",
+        "pos": "noun",
+        "sense": "goods or services produced in one country and sold to another",
+        "key": "v8|export|noun|trade term"
+      },
+      {
+        "word": "Imports",
+        "lemma": "import",
+        "pos": "noun",
+        "sense": "goods or services brought into a country from abroad for sale",
+        "key": "v8|import|noun|trade term"
+      },
+      {
+        "word": "Transfers",
+        "lemma": "transfer",
+        "pos": "noun",
+        "sense": "one-way transactions such as gifts or aid without a direct exchange of goods or services",
+        "key": "v8|transfer|noun|economic transaction"
+      },
+      {
+        "word": "Capital Account",
+        "lemma": "capital account",
+        "pos": "phrase",
+        "sense": "a record of all transactions between a country and the rest of the world that affect the level of its financial assets and liabilities",
+        "key": "v8|capital account|phrase|economic accounting"
+      },
+      {
+        "word": "Foreign Direct Investment",
+        "lemma": "foreign direct investment",
+        "pos": "phrase",
+        "sense": "an investment made by a firm or individual in one country into business interests located in another country",
+        "key": "v8|foreign direct investment|phrase|investment term"
+      },
+      {
+        "word": "Foreign Portfolio Investment",
+        "lemma": "foreign portfolio investment",
+        "pos": "phrase",
+        "sense": "investment in a country's financial assets, such as stocks and bonds, by foreign investors",
+        "key": "v8|foreign portfolio investment|phrase|investment term"
+      },
+      {
+        "word": "External Commercial Borrowings",
+        "lemma": "external commercial borrowings",
+        "pos": "phrase",
+        "sense": "loans taken by domestic companies from foreign commercial banks or institutions",
+        "key": "v8|external commercial borrowings|phrase|finance term"
+      },
+      {
+        "word": "Short-term Credit",
+        "lemma": "short-term credit",
+        "pos": "phrase",
+        "sense": "loans or financial arrangements that are expected to be repaid within a year",
+        "key": "v8|short-term credit|phrase|finance term"
+      },
+      {
+        "word": "Banking Capital",
+        "lemma": "banking capital",
+        "pos": "phrase",
+        "sense": "the amount of money a bank holds to cover its risks and operations",
+        "key": "v8|banking capital|phrase|banking term"
+      },
+      {
+        "word": "Monetary Movements",
+        "lemma": "monetary movement",
+        "pos": "phrase",
+        "sense": "changes in the money supply or the flow of money within an economy",
+        "key": "v8|monetary movement|phrase|monetary policy"
+      },
+      {
+        "word": "Partially Revised",
+        "lemma": "partially revise",
+        "pos": "phrase",
+        "sense": "data that has undergone some changes from its original form but is not yet final",
+        "key": "v8|partially revise|phrase|statistical status"
+      }
+    ]
+  },
+  "eeeca2275ef3b042e75b": {
+    "article_key": "12bd5b96250ff87c3564f9568bc27698ab69fb109e319fc6749dc034a5ede4bf",
+    "requests": [
+      {
+        "word": "replica",
+        "lemma": "replica",
+        "pos": "noun",
+        "sense": "an exact copy or model of something",
+        "key": "v8|replica|noun|object reproduction"
+      },
+      {
+        "word": "signed an agreement",
+        "lemma": "sign an agreement",
+        "pos": "phrase",
+        "sense": "to formally execute a legal or official contract",
+        "key": "v8|sign an agreement|phrase|legal formalization"
+      },
+      {
+        "word": "Multi-Purpose",
+        "lemma": "multi-purpose",
+        "pos": "adjective",
+        "sense": "designed to be used for several different functions or tasks",
+        "key": "v8|multi-purpose|adjective|functional versatility"
+      },
+      {
+        "word": "Habitation",
+        "lemma": "habitation",
+        "pos": "noun",
+        "sense": "the act of living in a particular place or the place itself",
+        "key": "v8|habitation|noun|living environment"
+      },
+      {
+        "word": "module",
+        "lemma": "module",
+        "pos": "noun",
+        "sense": "a self-contained unit or component of a larger structure",
+        "key": "v8|module|noun|technical component"
+      },
+      {
+        "word": "formalizing",
+        "lemma": "formalize",
+        "pos": "verb",
+        "sense": "to give something official status or structure",
+        "key": "v8|formalize|verb|official procedure"
+      },
+      {
+        "word": "architecture",
+        "lemma": "architecture",
+        "pos": "noun",
+        "sense": "the complex structure or design of a system or organization",
+        "key": "v8|architecture|noun|system design"
+      }
+    ]
+  },
+  "61b0b9c01b889fce094f": {
+    "article_key": "e4c33527608dd8528ab086c6bc94973785e5b4c472df7a0aefbc81e240c2ba48",
+    "requests": [
+      {
+        "word": "Re-organisation",
+        "lemma": "re-organisation",
+        "pos": "noun",
+        "sense": "the action of changing the way in which something is organized or structured",
+        "key": "v8|re-organisation|noun|administrative restructuring"
+      },
+      {
+        "word": "responsibility",
+        "lemma": "responsibility",
+        "pos": "noun",
+        "sense": "the state or fact of having a duty to deal with something or of having control over someone",
+        "key": "v8|responsibility|noun|duty or obligation"
+      },
+      {
+        "word": "circular",
+        "lemma": "circular",
+        "pos": "noun",
+        "sense": "a letter, advertisement, or notice that is distributed to many people",
+        "key": "v8|circular|noun|official communication"
+      },
+      {
+        "word": "assignment",
+        "lemma": "assignment",
+        "pos": "noun",
+        "sense": "the task or piece of work that is assigned to somebody",
+        "key": "v8|assignment|noun|allocation of task"
+      },
+      {
+        "word": "re-organised",
+        "lemma": "re-organise",
+        "pos": "adjective",
+        "sense": "having been restructured or arranged in a new way",
+        "key": "v8|re-organise|adjective|restructured state"
+      },
+      {
+        "word": "In continuation of",
+        "lemma": "in continuation of",
+        "pos": "phrase",
+        "sense": "following on from something previously mentioned or done",
+        "key": "v8|in continuation of|phrase|sequential connection"
+      },
+      {
+        "word": "in respect of",
+        "lemma": "in respect of",
+        "pos": "phrase",
+        "sense": "concerning or relating to something",
+        "key": "v8|in respect of|phrase|relational preposition"
+      },
+      {
+        "word": "stands modified",
+        "lemma": "stand modified",
+        "pos": "phrase",
+        "sense": "is currently in a state of having been changed",
+        "key": "v8|stand modified|phrase|status of change"
+      },
+      {
+        "word": "Newly Assigned",
+        "lemma": "newly assigned",
+        "pos": "phrase",
+        "sense": "given a role or task recently",
+        "key": "v8|newly assigned|phrase|recent allocation"
+      }
+    ]
+  },
+  "2e651e49c9df446c134f": {
+    "article_key": "61bd187e21d19f1f619e7e8a795a28cd29e10c84d050b85ee04a7c00aaca88ba",
+    "requests": [
+      {
+        "word": "hereinafter referred to as",
+        "lemma": "hereinafter referred to as",
+        "pos": "phrase",
+        "sense": "used to introduce a term that will be used for the rest of the document",
+        "key": "v8|hereinafter referred to as|phrase|legal definition"
+      },
+      {
+        "word": "conferred",
+        "lemma": "confer",
+        "pos": "verb",
+        "sense": "granted or bestowed (powers or rights)",
+        "key": "v8|confer|verb|legal authority"
+      },
+      {
+        "word": "enabling provisions",
+        "lemma": "enabling provision",
+        "pos": "phrase",
+        "sense": "legal clauses that grant power to perform certain acts",
+        "key": "v8|enabling provision|phrase|legal authority"
+      },
+      {
+        "word": "expedient",
+        "lemma": "expedient",
+        "pos": "adjective",
+        "sense": "convenient and practical although possibly improper or immoral",
+        "key": "v8|expedient|adjective|policy decision"
+      },
+      {
+        "word": "modifies",
+        "lemma": "modify",
+        "pos": "verb",
+        "sense": "to make partial changes to a document or rule",
+        "key": "v8|modify|verb|regulatory change"
+      },
+      {
+        "word": "effected",
+        "lemma": "effect",
+        "pos": "verb",
+        "sense": "to bring about or make happen",
+        "key": "v8|effect|verb|implementation"
+      },
+      {
+        "word": "tenor",
+        "lemma": "tenor",
+        "pos": "noun",
+        "sense": "the period of time for which a loan or contract is valid",
+        "key": "v8|tenor|noun|finance term"
+      },
+      {
+        "word": "moratorium",
+        "lemma": "moratorium",
+        "pos": "noun",
+        "sense": "a temporary prohibition of an activity or a delay in repayment",
+        "key": "v8|moratorium|noun|finance term"
+      },
+      {
+        "word": "substituted",
+        "lemma": "substitute",
+        "pos": "verb",
+        "sense": "to replace one thing with another",
+        "key": "v8|substitute|verb|regulatory change"
+      },
+      {
+        "word": "preceding",
+        "lemma": "preceding",
+        "pos": "adjective",
+        "sense": "coming before in time or order",
+        "key": "v8|preceding|adjective|temporal relation"
+      },
+      {
+        "word": "disbursement",
+        "lemma": "disbursement",
+        "pos": "noun",
+        "sense": "the payment of money from a fund",
+        "key": "v8|disbursement|noun|finance term"
+      },
+      {
+        "word": "acquisition",
+        "lemma": "acquisition",
+        "pos": "noun",
+        "sense": "the act of acquiring or gaining possession of something",
+        "key": "v8|acquisition|noun|property term"
+      },
+      {
+        "word": "supplementary finance",
+        "lemma": "supplementary finance",
+        "pos": "phrase",
+        "sense": "additional funding provided to meet requirements",
+        "key": "v8|supplementary finance|phrase|finance term"
+      },
+      {
+        "word": "pari passu",
+        "lemma": "pari passu",
+        "pos": "phrase",
+        "sense": "on an equal footing; with equal rights and status",
+        "key": "v8|pari passu|phrase|legal term"
+      },
+      {
+        "word": "mortgage charge",
+        "lemma": "mortgage charge",
+        "pos": "phrase",
+        "sense": "a legal right to a property as security for a loan",
+        "key": "v8|mortgage charge|phrase|legal term"
+      },
+      {
+        "word": "deem appropriate",
+        "lemma": "deem appropriate",
+        "pos": "phrase",
+        "sense": "to consider something to be suitable or right",
+        "key": "v8|deem appropriate|phrase|discretionary power"
+      },
+      {
+        "word": "owner occupied",
+        "lemma": "owner occupied",
+        "pos": "adjective",
+        "sense": "a property that is lived in by its owner",
+        "key": "v8|owner occupied|adjective|real estate term"
+      },
+      {
+        "word": "tenant occupied",
+        "lemma": "tenant occupied",
+        "pos": "adjective",
+        "sense": "a property that is lived in by a renter",
+        "key": "v8|tenant occupied|adjective|real estate term"
+      },
+      {
+        "word": "having regard to",
+        "lemma": "have regard to",
+        "pos": "phrase",
+        "sense": "taking into consideration",
+        "key": "v8|have regard to|phrase|formal consideration"
+      },
+      {
+        "word": "sanctioned",
+        "lemma": "sanction",
+        "pos": "verb",
+        "sense": "officially approved or allowed",
+        "key": "v8|sanction|verb|banking process"
+      },
+      {
+        "word": "prescribed",
+        "lemma": "prescribe",
+        "pos": "verb",
+        "sense": "stated as a rule or guide",
+        "key": "v8|prescribe|verb|regulatory term"
+      },
+      {
+        "word": "concentration risk management",
+        "lemma": "concentration risk management",
+        "pos": "phrase",
+        "sense": "strategies to manage the risk of having too much exposure to one sector or client",
+        "key": "v8|concentration risk management|phrase|banking risk"
+      },
+      {
+        "word": "unsecured advances",
+        "lemma": "unsecured advance",
+        "pos": "phrase",
+        "sense": "loans granted without collateral",
+        "key": "v8|unsecured advance|phrase|finance term"
+      },
+      {
+        "word": "exposure limits",
+        "lemma": "exposure limit",
+        "pos": "phrase",
+        "sense": "the maximum amount a lender is allowed to lend to a specific sector or person",
+        "key": "v8|exposure limit|phrase|banking risk"
+      },
+      {
+        "word": "aggregate",
+        "lemma": "aggregate",
+        "pos": "adjective",
+        "sense": "formed by combining several elements; total",
+        "key": "v8|aggregate|adjective|economic term"
+      },
+      {
+        "word": "real estate sector",
+        "lemma": "real estate sector",
+        "pos": "phrase",
+        "sense": "the industry involving the buying, selling, and renting of property",
+        "key": "v8|real estate sector|phrase|economic sector"
+      },
+      {
+        "word": "prior authorisation",
+        "lemma": "prior authorisation",
+        "pos": "phrase",
+        "sense": "permission obtained before an action is taken",
+        "key": "v8|prior authorisation|phrase|policy term"
+      },
+      {
+        "word": "come into force",
+        "lemma": "come into force",
+        "pos": "phrase",
+        "sense": "to become legally valid or active",
+        "key": "v8|come into force|phrase|legal term"
+      }
+    ]
+  },
+  "eaece3eb70d3431ba1c1": {
+    "article_key": "08de3ac921f27ff31efe0216c9df3b610b41d8f0882f0e05b94f61987c651311",
+    "requests": [
+      {
+        "word": "full resolution",
+        "lemma": "full resolution",
+        "pos": "phrase",
+        "sense": "the highest level of detail possible in an image",
+        "key": "v8|full resolution|phrase|technical imaging term"
+      },
+      {
+        "word": "Galactic Center",
+        "lemma": "galactic center",
+        "pos": "noun",
+        "sense": "the central region of a galaxy",
+        "key": "v8|galactic center|noun|astronomy term"
+      },
+      {
+        "word": "released",
+        "lemma": "release",
+        "pos": "verb",
+        "sense": "made available to the public",
+        "key": "v8|release|verb|information dissemination"
+      },
+      {
+        "word": "launch",
+        "lemma": "launch",
+        "pos": "noun",
+        "sense": "the act of sending a rocket or spacecraft into space",
+        "key": "v8|launch|noun|aerospace term"
+      },
+      {
+        "word": "journey",
+        "lemma": "journey",
+        "pos": "noun",
+        "sense": "the act of traveling from one place to another",
+        "key": "v8|journey|noun|general movement"
+      },
+      {
+        "word": "Lagrange point",
+        "lemma": "lagrange point",
+        "pos": "noun",
+        "sense": "a position in space where the gravitational forces of two large bodies balance the centrifugal force",
+        "key": "v8|lagrange point|noun|astrophysics term"
+      },
+      {
+        "word": "repeatedly",
+        "lemma": "repeatedly",
+        "pos": "adverb",
+        "sense": "occurring many times",
+        "key": "v8|repeatedly|adverb|frequency adverb"
+      },
+      {
+        "word": "image",
+        "lemma": "image",
+        "pos": "verb",
+        "sense": "to capture a picture of something using a camera or sensor",
+        "key": "v8|image|verb|technical action"
+      },
+      {
+        "word": "discover",
+        "lemma": "discover",
+        "pos": "verb",
+        "sense": "to find unexpectedly or during a search",
+        "key": "v8|discover|verb|scientific process"
+      }
+    ]
+  },
+  "8c0207abab5bb7ecfa47": {
+    "article_key": "5bf4db9ee1ad6d97ea365a8c86538635ab3fb2ddfb5d78f7e607acdcb81cd738",
+    "requests": [
+      {
+        "word": "Concentration Risk Management",
+        "lemma": "concentration risk management",
+        "pos": "phrase",
+        "sense": "The process of managing the risk arising from having too much exposure to a single counterparty or sector",
+        "key": "v8|concentration risk management|phrase|finance risk management"
+      },
+      {
+        "word": "exposures",
+        "lemma": "exposure",
+        "pos": "noun",
+        "sense": "The amount of money at risk in a particular investment or loan",
+        "key": "v8|exposure|noun|banking risk"
+      },
+      {
+        "word": "counterparties",
+        "lemma": "counterparty",
+        "pos": "noun",
+        "sense": "The other party involved in a financial transaction",
+        "key": "v8|counterparty|noun|finance legal"
+      },
+      {
+        "word": "interconnected",
+        "lemma": "interconnected",
+        "pos": "adjective",
+        "sense": "Mutually joined or related, often used to describe complex financial networks",
+        "key": "v8|interconnected|adjective|economic complexity"
+      },
+      {
+        "word": "balance sheets",
+        "lemma": "balance sheet",
+        "pos": "noun",
+        "sense": "Financial statements that report a company's assets, liabilities, and shareholder equity",
+        "key": "v8|balance sheet|noun|accounting"
+      },
+      {
+        "word": "commencement",
+        "lemma": "commencement",
+        "pos": "noun",
+        "sense": "The beginning or start of a legal regulation or period",
+        "key": "v8|commencement|noun|legal term"
+      },
+      {
+        "word": "sanctioned limit",
+        "lemma": "sanctioned limit",
+        "pos": "phrase",
+        "sense": "The maximum amount of credit approved by a lender",
+        "key": "v8|sanctioned limit|phrase|banking credit"
+      },
+      {
+        "word": "outstanding amount",
+        "lemma": "outstanding amount",
+        "pos": "phrase",
+        "sense": "The unpaid balance of a loan or debt",
+        "key": "v8|outstanding amount|phrase|finance debt"
+      },
+      {
+        "word": "funded and non-funded credit facilities",
+        "lemma": "funded and non-funded credit facilities",
+        "pos": "phrase",
+        "sense": "Types of credit involving direct cash outflow versus contingent liabilities like guarantees",
+        "key": "v8|funded and non-funded credit facilities|phrase|banking products"
+      },
+      {
+        "word": "underwriting",
+        "lemma": "underwriting",
+        "pos": "noun",
+        "sense": "The process of assessing risk and guaranteeing payment in financial transactions",
+        "key": "v8|underwriting|noun|finance insurance"
+      },
+      {
+        "word": "commitments",
+        "lemma": "commitment",
+        "pos": "noun",
+        "sense": "Obligations to provide credit or services in the future",
+        "key": "v8|commitment|noun|finance obligation"
+      },
+      {
+        "word": "effective control",
+        "lemma": "effective control",
+        "pos": "phrase",
+        "sense": "The power to direct the management and policies of an entity",
+        "key": "v8|effective control|phrase|corporate governance"
+      },
+      {
+        "word": "non-SLR securities",
+        "lemma": "non-slr securities",
+        "pos": "phrase",
+        "sense": "Securities that do not fall under the Statutory Liquidity Ratio requirement",
+        "key": "v8|non-slr securities|phrase|banking regulation"
+      },
+      {
+        "word": "Prudential Norms",
+        "lemma": "prudential norms",
+        "pos": "phrase",
+        "sense": "Guidelines designed to ensure the safety and soundness of financial institutions",
+        "key": "v8|prudential norms|phrase|banking policy"
+      },
+      {
+        "word": "Capital Adequacy",
+        "lemma": "capital adequacy",
+        "pos": "noun",
+        "sense": "The amount of capital a bank must hold relative to its risk-weighted assets",
+        "key": "v8|capital adequacy|noun|banking regulation"
+      },
+      {
+        "word": "Unsecured Advances",
+        "lemma": "unsecured advances",
+        "pos": "phrase",
+        "sense": "Loans granted without any collateral or security",
+        "key": "v8|unsecured advances|phrase|banking credit"
+      },
+      {
+        "word": "realisable value",
+        "lemma": "realisable value",
+        "pos": "phrase",
+        "sense": "The amount for which an asset can be sold in the current market",
+        "key": "v8|realisable value|phrase|finance valuation"
+      },
+      {
+        "word": "collateral",
+        "lemma": "collateral",
+        "pos": "noun",
+        "sense": "An asset pledged by a borrower to secure a loan",
+        "key": "v8|collateral|noun|banking credit"
+      },
+      {
+        "word": "legally enforceable agreement",
+        "lemma": "legally enforceable agreement",
+        "pos": "phrase",
+        "sense": "A contract that can be upheld in a court of law",
+        "key": "v8|legally enforceable agreement|phrase|legal term"
+      },
+      {
+        "word": "receivables",
+        "lemma": "receivable",
+        "pos": "noun",
+        "sense": "Money owed to a business by its customers",
+        "key": "v8|receivable|noun|accounting"
+      },
+      {
+        "word": "ab initio",
+        "lemma": "ab initio",
+        "pos": "adverb",
+        "sense": "From the beginning",
+        "key": "v8|ab initio|adverb|legal term"
+      },
+      {
+        "word": "tenure",
+        "lemma": "tenure",
+        "pos": "noun",
+        "sense": "The period of time for which a loan or contract is valid",
+        "key": "v8|tenure|noun|finance term"
+      },
+      {
+        "word": "purview",
+        "lemma": "purview",
+        "pos": "noun",
+        "sense": "The scope of influence or authority of a regulation",
+        "key": "v8|purview|noun|policy scope"
+      },
+      {
+        "word": "indebtedness",
+        "lemma": "indebtedness",
+        "pos": "noun",
+        "sense": "The condition of owing money",
+        "key": "v8|indebtedness|noun|finance debt"
+      },
+      {
+        "word": "share capital",
+        "lemma": "share capital",
+        "pos": "phrase",
+        "sense": "The money a company raises by issuing shares",
+        "key": "v8|share capital|phrase|corporate finance"
+      },
+      {
+        "word": "accumulated losses",
+        "lemma": "accumulated losses",
+        "pos": "phrase",
+        "sense": "The total sum of losses incurred by a company over time",
+        "key": "v8|accumulated losses|phrase|accounting"
+      },
+      {
+        "word": "absolute ceilings",
+        "lemma": "absolute ceiling",
+        "pos": "phrase",
+        "sense": "Maximum limits that cannot be exceeded",
+        "key": "v8|absolute ceiling|phrase|regulatory limits"
+      },
+      {
+        "word": "pledged",
+        "lemma": "pledge",
+        "pos": "verb",
+        "sense": "To commit an asset as security for a debt",
+        "key": "v8|pledge|verb|banking credit"
+      },
+      {
+        "word": "aggregate credit exposure",
+        "lemma": "aggregate credit exposure",
+        "pos": "phrase",
+        "sense": "The total amount of credit risk a bank has toward a specific segment",
+        "key": "v8|aggregate credit exposure|phrase|banking risk"
+      },
+      {
+        "word": "maturity",
+        "lemma": "maturity",
+        "pos": "noun",
+        "sense": "The date on which a financial instrument becomes due for payment",
+        "key": "v8|maturity|noun|finance term"
+      }
+    ]
+  },
+  "0b09f004d031e527f3fa": {
+    "article_key": "5489ad3b3c2cdd471b5c98ae49c83db52bec7014966d382a24338f65a420000e",
+    "requests": [
+      {
+        "word": "abnormally",
+        "lemma": "abnormally",
+        "pos": "adverb",
+        "sense": "in a way that is not normal or expected",
+        "key": "v8|abnormally|adverb|unusual manner"
+      },
+      {
+        "word": "drought",
+        "lemma": "drought",
+        "pos": "noun",
+        "sense": "a prolonged period of abnormally low rainfall, leading to a shortage of water",
+        "key": "v8|drought|noun|environmental condition"
+      },
+      {
+        "word": "extreme",
+        "lemma": "extreme",
+        "pos": "adjective",
+        "sense": "reaching a high or the highest degree; very great",
+        "key": "v8|extreme|adjective|intensity level"
+      },
+      {
+        "word": "exceptional",
+        "lemma": "exceptional",
+        "pos": "adjective",
+        "sense": "unusually good or outstanding; unusually severe",
+        "key": "v8|exceptional|adjective|degree of severity"
+      },
+      {
+        "word": "intense",
+        "lemma": "intense",
+        "pos": "adjective",
+        "sense": "of extreme force, degree, or strength",
+        "key": "v8|intense|adjective|strength level"
+      },
+      {
+        "word": "threshold",
+        "lemma": "threshold",
+        "pos": "noun",
+        "sense": "the level or point at which something begins to happen or take effect",
+        "key": "v8|threshold|noun|limit boundary"
+      },
+      {
+        "word": "incorporates",
+        "lemma": "incorporate",
+        "pos": "verb",
+        "sense": "takes in or includes something as part of a whole",
+        "key": "v8|incorporate|verb|integration process"
+      },
+      {
+        "word": "successor",
+        "lemma": "successor",
+        "pos": "noun",
+        "sense": "a person or thing that succeeds another",
+        "key": "v8|successor|noun|sequential entity"
+      },
+      {
+        "word": "meteorological",
+        "lemma": "meteorological",
+        "pos": "adjective",
+        "sense": "relating to the branch of science concerned with the processes and phenomena of the atmosphere",
+        "key": "v8|meteorological|adjective|scientific field"
+      },
+      {
+        "word": "precipitation",
+        "lemma": "precipitation",
+        "pos": "noun",
+        "sense": "rain, snow, sleet, or hail that falls to the ground",
+        "key": "v8|precipitation|noun|weather phenomenon"
+      },
+      {
+        "word": "solar radiation",
+        "lemma": "solar radiation",
+        "pos": "phrase",
+        "sense": "the energy emitted by the sun in the form of electromagnetic waves",
+        "key": "v8|solar radiation|phrase|physical energy"
+      },
+      {
+        "word": "soil moisture",
+        "lemma": "soil moisture",
+        "pos": "phrase",
+        "sense": "the water content held in the spaces between soil particles",
+        "key": "v8|soil moisture|phrase|environmental metric"
+      },
+      {
+        "word": "groundwater",
+        "lemma": "groundwater",
+        "pos": "noun",
+        "sense": "water held underground in the soil or in pores and crevices in rock",
+        "key": "v8|groundwater|noun|hydrological resource"
+      },
+      {
+        "word": "abruptly",
+        "lemma": "abruptly",
+        "pos": "adverb",
+        "sense": "suddenly and unexpectedly",
+        "key": "v8|abruptly|adverb|sudden change"
+      },
+      {
+        "word": "back-to-back",
+        "lemma": "back-to-back",
+        "pos": "adjective",
+        "sense": "happening one after another without interruption",
+        "key": "v8|back-to-back|adjective|sequential occurrence"
+      },
+      {
+        "word": "remnants",
+        "lemma": "remnant",
+        "pos": "noun",
+        "sense": "a small remaining quantity of something",
+        "key": "v8|remnant|noun|leftover parts"
+      },
+      {
+        "word": "atmospheric river",
+        "lemma": "atmospheric river",
+        "pos": "phrase",
+        "sense": "a long, narrow region in the atmosphere that transports most of the water vapor outside the tropics",
+        "key": "v8|atmospheric river|phrase|meteorological phenomenon"
+      },
+      {
+        "word": "drenched",
+        "lemma": "drench",
+        "pos": "verb",
+        "sense": "wet thoroughly; soak",
+        "key": "v8|drench|verb|saturation action"
+      },
+      {
+        "word": "depicted",
+        "lemma": "depict",
+        "pos": "verb",
+        "sense": "shown or represented by a drawing, painting, or other art form",
+        "key": "v8|depict|verb|visual representation"
+      },
+      {
+        "word": "assimilating",
+        "lemma": "assimilate",
+        "pos": "verb",
+        "sense": "the process of taking in and fully understanding information or data",
+        "key": "v8|assimilate|verb|data integration"
+      },
+      {
+        "word": "coarse resolution",
+        "lemma": "coarse resolution",
+        "pos": "phrase",
+        "sense": "a low level of detail in a digital image or model",
+        "key": "v8|coarse resolution|phrase|technical precision"
+      },
+      {
+        "word": "grid cells",
+        "lemma": "grid cell",
+        "pos": "phrase",
+        "sense": "the individual units or squares that make up a grid in a model or map",
+        "key": "v8|grid cell|phrase|spatial unit"
+      },
+      {
+        "word": "localized",
+        "lemma": "localized",
+        "pos": "adjective",
+        "sense": "restricted or limited to a particular place",
+        "key": "v8|localized|adjective|spatial restriction"
+      },
+      {
+        "word": "tenfold",
+        "lemma": "tenfold",
+        "pos": "adverb",
+        "sense": "ten times as great or as many",
+        "key": "v8|tenfold|adverb|multiplicative factor"
+      }
+    ]
+  }
+}
