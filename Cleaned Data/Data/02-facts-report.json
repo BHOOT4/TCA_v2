@@ -1,15 +1,15 @@
 {
-  "day": "2026-12-11",
+  "day": "2026-12-12",
   "status": "partial",
-  "api_calls": 31,
-  "article_errors": 1,
+  "api_calls": 4,
+  "article_errors": 0,
   "classification_errors": 0,
   "vocabulary_errors": 0,
   "generated_this_run": 0,
-  "input_count": 11,
-  "quick_complete": 4,
-  "static_seed_complete": 5,
-  "neurons_local": 2995.015,
-  "stage_neurons": 317.382,
-  "elapsed_seconds": 23.98
+  "input_count": 1,
+  "quick_complete": 0,
+  "static_seed_complete": 0,
+  "neurons_local": 182.164,
+  "stage_neurons": 71.473,
+  "elapsed_seconds": 13.1
 }

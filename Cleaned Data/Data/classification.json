@@ -1,195 +1,115 @@
 {
-  "sha256": "f6c53f732ff966ac8bcc55356bc1a9f7c0cfcb09d7d4e3484f63d53817b68441",
+  "sha256": "9b506b837830fbdfba2866403142e5831962405f00e3eae2d38055e22909fbf8",
   "scores": {
-    "0b09f004d031e527f3fa": {
-      "id": "0b09f004d031e527f3fa",
-      "upsc": 75,
+    "c078c6b604de9ebdb7ec": {
+      "id": "c078c6b604de9ebdb7ec",
+      "upsc": 0,
       "banking": 0,
-      "ssc": 65,
-      "category": "Science & Environment",
-      "eligible": true,
-      "event": "NASA GRACE-FO data analysis on groundwater and drought reversal in US Four Corners region (Sept-Dec 2026)",
+      "ssc": 0,
+      "category": "Educational/Textbook Content",
+      "eligible": false,
+      "event": "Physics tutorial on aerodynamics and falling objects",
       "entity": "NASA"
     },
-    "984053df56f4e264a894": {
-      "id": "984053df56f4e264a894",
-      "upsc": 40,
+    "81b4377814b27bd46ed2": {
+      "id": "81b4377814b27bd46ed2",
+      "upsc": 0,
       "banking": 0,
-      "ssc": 30,
-      "category": "Science & Technology",
+      "ssc": 0,
+      "category": "Educational/Textbook Content",
       "eligible": false,
-      "event": "Observation of NGC 1316 by Roman Space Telescope",
-      "entity": "Nancy Grace Roman Space Telescope"
-    },
-    "d509c6c2d72b4a5f9e75": {
-      "id": "d509c6c2d72b4a5f9e75",
-      "upsc": 85,
-      "banking": 0,
-      "ssc": 75,
-      "category": "Geography/Environment",
-      "eligible": true,
-      "event": "Occurrence of twin tropical cyclones Kaani and Bertrand in Indian Ocean",
-      "entity": "Indian Ocean"
-    },
-    "dc2375790e15020b6d67": {
-      "id": "dc2375790e15020b6d67",
-      "upsc": 20,
-      "banking": 0,
-      "ssc": 10,
-      "category": "General Awareness",
-      "eligible": false,
-      "event": "NASA citizen science volunteer contributions",
+      "event": "Physics tutorial on Newton's Laws of Motion in aviation",
       "entity": "NASA"
     },
-    "eeeca2275ef3b042e75b": {
-      "id": "eeeca2275ef3b042e75b",
-      "upsc": 50,
+    "dbad8821f6b15b40ee32": {
+      "id": "dbad8821f6b15b40ee32",
+      "upsc": 0,
       "banking": 0,
-      "ssc": 40,
-      "category": "International Relations",
+      "ssc": 0,
+      "category": "Educational/Textbook Content",
       "eligible": false,
-      "event": "Italy-NASA agreement for Moon Base architecture",
-      "entity": "Italian Space Agency"
+      "event": "Physics tutorial on aircraft translation and velocity",
+      "entity": "NASA"
     },
-    "4442b4d62dc90334e6ec": {
-      "id": "4442b4d62dc90334e6ec",
-      "upsc": 65,
+    "44b467047ef621f4b5d1": {
+      "id": "44b467047ef621f4b5d1",
+      "upsc": 0,
       "banking": 0,
-      "ssc": 55,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Milestone in HiCAM project for composite aircraft manufacturing",
-      "entity": "NASA Langley Research Center"
+      "ssc": 0,
+      "category": "Educational/Textbook Content",
+      "eligible": false,
+      "event": "Educational guide on airplane components and functions",
+      "entity": "NASA"
     },
-    "eaece3eb70d3431ba1c1": {
-      "id": "eaece3eb70d3431ba1c1",
-      "upsc": 75,
+    "2a26528de0413ae3858e": {
+      "id": "2a26528de0413ae3858e",
+      "upsc": 0,
       "banking": 0,
-      "ssc": 60,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Release of first images from Roman Space Telescope",
-      "entity": "Nancy Grace Roman Space Telescope"
+      "ssc": 0,
+      "category": "Educational/Textbook Content",
+      "eligible": false,
+      "event": "Educational guide on fuselage design and weight distribution",
+      "entity": "NASA"
     },
     "8ec12e63e91254a29fe6": {
       "id": "8ec12e63e91254a29fe6",
       "upsc": 90,
-      "banking": 60,
-      "ssc": 75,
-      "category": "Government Scheme",
+      "banking": 75,
+      "ssc": 85,
+      "category": "Government Schemes",
       "eligible": true,
       "event": "Approval of Sagarmala 2.0 Scheme, Dec 2026",
       "entity": "Ministry of Ports, Shipping and Waterways"
     },
-    "83d728508249565201e4": {
-      "id": "83d728508249565201e4",
-      "upsc": 85,
-      "banking": 50,
-      "ssc": 70,
-      "category": "Policy",
-      "eligible": true,
-      "event": "Approval of National Policy for Heritage Public-Private Partnerships, Dec 2026",
-      "entity": "Ministry of Culture"
-    },
-    "5f8c3d5b12d717155f09": {
-      "id": "5f8c3d5b12d717155f09",
-      "upsc": 80,
-      "banking": 55,
-      "ssc": 75,
-      "category": "Agriculture Policy",
-      "eligible": true,
-      "event": "Fixing of Minimum Support Price (MSP) for Copra for 2027 season",
-      "entity": "Ministry of Agriculture and Farmers Welfare"
-    },
-    "9451fa3bbc6cd1345dc6": {
-      "id": "9451fa3bbc6cd1345dc6",
-      "upsc": 85,
-      "banking": 65,
-      "ssc": 80,
-      "category": "Industrial Policy",
-      "eligible": true,
-      "event": "Approval of ₹11,000 crore Scheme for CIE Manufacturing Ecosystem, Nov 2026",
-      "entity": "Ministry of Heavy Industries"
-    },
-    "b2df2eb5edd0929ca91c": {
-      "id": "b2df2eb5edd0929ca91c",
-      "upsc": 75,
+    "e03642c0e30006854bd7": {
+      "id": "e03642c0e30006854bd7",
+      "upsc": 40,
       "banking": 0,
-      "ssc": 60,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "NASA ISS research on in-space manufacturing and construction technologies",
+      "ssc": 30,
+      "category": "Science & Astronomy",
+      "eligible": false,
+      "event": "Geminid Meteor Shower peak and 3200 Phaethon observation",
+      "entity": "3200 Phaethon"
+    },
+    "6e8372986f92f2281f7c": {
+      "id": "6e8372986f92f2281f7c",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "General Interest",
+      "eligible": false,
+      "event": "NASA Historical Wind Tunnel Gallery",
+      "entity": "NASA Glenn Research Center"
+    },
+    "48dca8410a46db70857e": {
+      "id": "48dca8410a46db70857e",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Educational",
+      "eligible": false,
+      "event": "Educational guide on basic object motion",
       "entity": "NASA"
     },
-    "f34b083d556c533c4889": {
-      "id": "f34b083d556c533c4889",
+    "702295d202587eb35753": {
+      "id": "702295d202587eb35753",
       "upsc": 0,
-      "banking": 10,
+      "banking": 0,
       "ssc": 0,
-      "category": "Regulatory Order",
+      "category": "Educational",
       "eligible": false,
-      "event": "Extension of RBI directions for Loknete R.D. (Appa) Kshirsagar Sahakari Bank",
-      "entity": "Reserve Bank of India"
+      "event": "Educational guide on free falling objects",
+      "entity": "NASA"
     },
-    "13c376bdfe0afe5f7904": {
-      "id": "13c376bdfe0afe5f7904",
-      "upsc": 20,
-      "banking": 40,
-      "ssc": 20,
-      "category": "Government Schemes",
-      "eligible": true,
-      "event": "SGB 2019-20 Series I premature redemption price announcement, Dec 2026",
-      "entity": "Sovereign Gold Bond Scheme"
-    },
-    "2afbc1556ad1cf12cc30": {
-      "id": "2afbc1556ad1cf12cc30",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "RBI issues Final Directions on Concentration Risk Management for Rural Co-operative Banks, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "7463888ef3d8abcb5a8e": {
-      "id": "7463888ef3d8abcb5a8e",
-      "upsc": 60,
-      "banking": 50,
-      "ssc": 40,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "Repeal of RBI (Rural Co-operative Banks – Concentration Risk Management) Directions, 2025",
-      "entity": "Reserve Bank of India"
-    },
-    "2e651e49c9df446c134f": {
-      "id": "2e651e49c9df446c134f",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "Amendment to RBI (Rural Co-operative Banks – Credit Facilities) Directions, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "8c0207abab5bb7ecfa47": {
-      "id": "8c0207abab5bb7ecfa47",
-      "upsc": 80,
-      "banking": 95,
-      "ssc": 75,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "Issuance of new RBI (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "662008f38d3006078809": {
-      "id": "662008f38d3006078809",
-      "upsc": 65,
-      "banking": 60,
-      "ssc": 30,
-      "category": "Monetary Policy",
-      "eligible": true,
-      "event": "RBI Post-Monetary Policy Press Conference, Dec 2026",
-      "entity": "Reserve Bank of India"
+    "07785aad337902bcdd64": {
+      "id": "07785aad337902bcdd64",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Educational",
+      "eligible": false,
+      "event": "Educational guide on free fall physics",
+      "entity": "NASA"
     }
   }
 }
