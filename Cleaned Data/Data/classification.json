@@ -1,14 +1,14 @@
 {
-  "sha256": "9b506b837830fbdfba2866403142e5831962405f00e3eae2d38055e22909fbf8",
+  "sha256": "6756a8809110156660a2e63d63fa4f4f248e7296f10d5e8693a3512369eaed8e",
   "scores": {
     "c078c6b604de9ebdb7ec": {
       "id": "c078c6b604de9ebdb7ec",
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Educational/Textbook Content",
+      "category": "Educational/Science",
       "eligible": false,
-      "event": "Physics tutorial on aerodynamics and falling objects",
+      "event": "Educational guide on aerodynamics and physics",
       "entity": "NASA"
     },
     "81b4377814b27bd46ed2": {
@@ -16,9 +16,9 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Educational/Textbook Content",
+      "category": "Educational/Science",
       "eligible": false,
-      "event": "Physics tutorial on Newton's Laws of Motion in aviation",
+      "event": "Educational guide on Newton's Laws and aircraft motion",
       "entity": "NASA"
     },
     "dbad8821f6b15b40ee32": {
@@ -26,9 +26,9 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Educational/Textbook Content",
+      "category": "Educational/Science",
       "eligible": false,
-      "event": "Physics tutorial on aircraft translation and velocity",
+      "event": "Educational guide on aircraft translation and kinematics",
       "entity": "NASA"
     },
     "44b467047ef621f4b5d1": {
@@ -36,39 +36,29 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Educational/Textbook Content",
+      "category": "Educational/Science",
       "eligible": false,
       "event": "Educational guide on airplane components and functions",
       "entity": "NASA"
     },
-    "2a26528de0413ae3858e": {
-      "id": "2a26528de0413ae3858e",
-      "upsc": 0,
+    "f51bebbbf3b60b9547bf": {
+      "id": "f51bebbbf3b60b9547bf",
+      "upsc": 20,
       "banking": 0,
-      "ssc": 0,
-      "category": "Educational/Textbook Content",
+      "ssc": 20,
+      "category": "Science & Technology",
       "eligible": false,
-      "event": "Educational guide on fuselage design and weight distribution",
-      "entity": "NASA"
-    },
-    "8ec12e63e91254a29fe6": {
-      "id": "8ec12e63e91254a29fe6",
-      "upsc": 90,
-      "banking": 75,
-      "ssc": 85,
-      "category": "Government Schemes",
-      "eligible": true,
-      "event": "Approval of Sagarmala 2.0 Scheme, Dec 2026",
-      "entity": "Ministry of Ports, Shipping and Waterways"
+      "event": "Geminid Meteor Shower observation via MAGIC telescopes",
+      "entity": "MAGIC Telescopes"
     },
     "e03642c0e30006854bd7": {
       "id": "e03642c0e30006854bd7",
-      "upsc": 40,
+      "upsc": 20,
       "banking": 0,
-      "ssc": 30,
-      "category": "Science & Astronomy",
+      "ssc": 20,
+      "category": "Science & Technology",
       "eligible": false,
-      "event": "Geminid Meteor Shower peak and 3200 Phaethon observation",
+      "event": "Asteroid 3200 Phaethon orbit and meteoroid source",
       "entity": "3200 Phaethon"
     },
     "6e8372986f92f2281f7c": {
@@ -76,19 +66,19 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "General Interest",
+      "category": "General",
       "eligible": false,
-      "event": "NASA Historical Wind Tunnel Gallery",
-      "entity": "NASA Glenn Research Center"
+      "event": "NASA Wind Tunnel Gallery",
+      "entity": "NASA"
     },
     "48dca8410a46db70857e": {
       "id": "48dca8410a46db70857e",
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Educational",
+      "category": "Education",
       "eligible": false,
-      "event": "Educational guide on basic object motion",
+      "event": "Educational guide on object motion",
       "entity": "NASA"
     },
     "702295d202587eb35753": {
@@ -96,7 +86,7 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Educational",
+      "category": "Education",
       "eligible": false,
       "event": "Educational guide on free falling objects",
       "entity": "NASA"
@@ -106,9 +96,9 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Educational",
+      "category": "Education",
       "eligible": false,
-      "event": "Educational guide on free fall physics",
+      "event": "Educational guide on physics of free fall",
       "entity": "NASA"
     }
   }
