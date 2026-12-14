@@ -1,74 +1,24 @@
 {
-  "sha256": "6756a8809110156660a2e63d63fa4f4f248e7296f10d5e8693a3512369eaed8e",
+  "sha256": "a55072eaebbac3554c4d7f9ef58c9fde8dae927530825933b347a854ac737579",
   "scores": {
-    "c078c6b604de9ebdb7ec": {
-      "id": "c078c6b604de9ebdb7ec",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Educational/Science",
+    "949bd8399d51838c456e": {
+      "id": "949bd8399d51838c456e",
+      "upsc": 10,
+      "banking": 15,
+      "ssc": 5,
+      "category": "Banking/Monetary Policy",
       "eligible": false,
-      "event": "Educational guide on aerodynamics and physics",
-      "entity": "NASA"
-    },
-    "81b4377814b27bd46ed2": {
-      "id": "81b4377814b27bd46ed2",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Educational/Science",
-      "eligible": false,
-      "event": "Educational guide on Newton's Laws and aircraft motion",
-      "entity": "NASA"
-    },
-    "dbad8821f6b15b40ee32": {
-      "id": "dbad8821f6b15b40ee32",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Educational/Science",
-      "eligible": false,
-      "event": "Educational guide on aircraft translation and kinematics",
-      "entity": "NASA"
-    },
-    "44b467047ef621f4b5d1": {
-      "id": "44b467047ef621f4b5d1",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Educational/Science",
-      "eligible": false,
-      "event": "Educational guide on airplane components and functions",
-      "entity": "NASA"
-    },
-    "f51bebbbf3b60b9547bf": {
-      "id": "f51bebbbf3b60b9547bf",
-      "upsc": 20,
-      "banking": 0,
-      "ssc": 20,
-      "category": "Science & Technology",
-      "eligible": false,
-      "event": "Geminid Meteor Shower observation via MAGIC telescopes",
-      "entity": "MAGIC Telescopes"
-    },
-    "e03642c0e30006854bd7": {
-      "id": "e03642c0e30006854bd7",
-      "upsc": 20,
-      "banking": 0,
-      "ssc": 20,
-      "category": "Science & Technology",
-      "eligible": false,
-      "event": "Asteroid 3200 Phaethon orbit and meteoroid source",
-      "entity": "3200 Phaethon"
+      "event": "Routine 14-day Variable Rate Repo (VRR) auction results",
+      "entity": "Reserve Bank of India"
     },
     "6e8372986f92f2281f7c": {
       "id": "6e8372986f92f2281f7c",
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "General",
+      "category": "Education/Science",
       "eligible": false,
-      "event": "NASA Wind Tunnel Gallery",
+      "event": "NASA Aeronautics Educational Gallery",
       "entity": "NASA"
     },
     "48dca8410a46db70857e": {
@@ -76,9 +26,9 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Education",
+      "category": "Education/Science",
       "eligible": false,
-      "event": "Educational guide on object motion",
+      "event": "Aeronautics Physics Lesson",
       "entity": "NASA"
     },
     "702295d202587eb35753": {
@@ -86,9 +36,9 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Education",
+      "category": "Education/Science",
       "eligible": false,
-      "event": "Educational guide on free falling objects",
+      "event": "Physics of Free Fall Lesson",
       "entity": "NASA"
     },
     "07785aad337902bcdd64": {
@@ -96,9 +46,89 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Education",
+      "category": "Education/Science",
       "eligible": false,
-      "event": "Educational guide on physics of free fall",
+      "event": "Physics of Free Fall Lesson",
+      "entity": "NASA"
+    },
+    "c078c6b604de9ebdb7ec": {
+      "id": "c078c6b604de9ebdb7ec",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Education/Science",
+      "eligible": false,
+      "event": "Aerodynamic Drag Lesson",
+      "entity": "NASA"
+    },
+    "656c96a994e3437a0c24": {
+      "id": "656c96a994e3437a0c24",
+      "upsc": 85,
+      "banking": 95,
+      "ssc": 80,
+      "category": "Economy/Government Securities",
+      "eligible": true,
+      "event": "Auction of Government of India Dated Securities worth ₹33,000 crore",
+      "entity": "Reserve Bank of India"
+    },
+    "cccb78056b113843c329": {
+      "id": "cccb78056b113843c329",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Government Schemes",
+      "eligible": true,
+      "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
+      "entity": "Ministry of Tribal Affairs"
+    },
+    "54b4333cadadf8c2b4c2": {
+      "id": "54b4333cadadf8c2b4c2",
+      "upsc": 20,
+      "banking": 0,
+      "ssc": 10,
+      "category": "Science & Astronomy",
+      "eligible": false,
+      "event": "Astronomy Picture of the Day: Seagull Nebula",
+      "entity": "NASA"
+    },
+    "4e73fd5640d6763fbae1": {
+      "id": "4e73fd5640d6763fbae1",
+      "upsc": 65,
+      "banking": 0,
+      "ssc": 40,
+      "category": "Environment",
+      "eligible": true,
+      "event": "Record marine heat wave and sea level rise in California coastal waters (2026)",
+      "entity": "NOAA"
+    },
+    "c10962271c1e4b9532f0": {
+      "id": "c10962271c1e4b9532f0",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 60,
+      "category": "International Relations",
+      "eligible": true,
+      "event": "Kazakhstan joins Artemis Accords as 79th signatory",
+      "entity": "Artemis Accords"
+    },
+    "f51bebbbf3b60b9547bf": {
+      "id": "f51bebbbf3b60b9547bf",
+      "upsc": 15,
+      "banking": 0,
+      "ssc": 10,
+      "category": "Science & Astronomy",
+      "eligible": false,
+      "event": "Astronomy Picture of the Day: Geminid Meteors",
+      "entity": "NASA"
+    },
+    "e03642c0e30006854bd7": {
+      "id": "e03642c0e30006854bd7",
+      "upsc": 15,
+      "banking": 0,
+      "ssc": 10,
+      "category": "Science & Astronomy",
+      "eligible": false,
+      "event": "Astronomy Picture of the Day: Asteroid 3200 Phaethon",
       "entity": "NASA"
     }
   }

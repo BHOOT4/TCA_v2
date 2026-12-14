@@ -1,1 +1,501 @@
-[]
+[
+  {
+    "id": "656c96a994e3437a0c24",
+    "article_key": "603bf2fa8a3c9fba82e6251aa269cd3ba9e43fedc02b947ff73bff4a5ed7414f",
+    "vocabulary": [
+      {
+        "word": "Auction",
+        "lemma": "auction",
+        "pos": "noun",
+        "sense": "a public sale in which goods or assets are sold to the highest bidder",
+        "key": "v8|auction|noun|financial transaction",
+        "hindi_meaning": "नीलाम",
+        "english_meaning": "a public sale in which goods or assets are sold to the highest bidder",
+        "synonyms": [
+          "sale",
+          "bidding",
+          "vendue"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Dated Securities",
+        "lemma": "dated securities",
+        "pos": "phrase",
+        "sense": "debt instruments with a specific maturity date",
+        "key": "v8|dated securities|phrase|financial instrument",
+        "hindi_meaning": "नियत अवधि वाली प्रतिभूतियाँ",
+        "english_meaning": "debt instruments with a specific maturity date",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "re-issue",
+        "lemma": "re-issue",
+        "pos": "verb",
+        "sense": "to issue again, specifically in the context of debt instruments",
+        "key": "v8|re-issue|verb|financial action",
+        "hindi_meaning": "पुनः जारी करना",
+        "english_meaning": "to issue again, specifically in the context of debt instruments",
+        "synonyms": [
+          "republish",
+          "reiterate",
+          "reprint"
+        ],
+        "antonyms": [
+          "withdraw",
+          "cancel",
+          "retract"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "notified amount",
+        "lemma": "notified amount",
+        "pos": "phrase",
+        "sense": "the specific sum of money officially announced for sale",
+        "key": "v8|notified amount|phrase|economic term",
+        "hindi_meaning": "अधिसूचित राशि",
+        "english_meaning": "the specific sum of money officially announced for sale",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "retain",
+        "lemma": "retain",
+        "pos": "verb",
+        "sense": "to keep possession of something",
+        "key": "v8|retain|verb|general verb",
+        "hindi_meaning": "बनाए रखना / रखना",
+        "english_meaning": "to keep possession of something",
+        "synonyms": [
+          "keep",
+          "maintain",
+          "preserve"
+        ],
+        "antonyms": [
+          "lose",
+          "release",
+          "relinquish"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "additional subscription",
+        "lemma": "additional subscription",
+        "pos": "phrase",
+        "sense": "extra amount of securities taken up by an investor",
+        "key": "v8|additional subscription|phrase|investment term",
+        "hindi_meaning": "अतिरिक्त अभिदान",
+        "english_meaning": "extra amount of securities taken up by an investor",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "multiple price method",
+        "lemma": "multiple price method",
+        "pos": "phrase",
+        "sense": "an auction mechanism where different bidders pay different prices",
+        "key": "v8|multiple price method|phrase|auction mechanism",
+        "hindi_meaning": "बहु-मूल्य विधि",
+        "english_meaning": "an auction mechanism where different bidders pay different prices",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "competitive bids",
+        "lemma": "competitive bid",
+        "pos": "phrase",
+        "sense": "offers made by bidders that compete against each other on price",
+        "key": "v8|competitive bid|phrase|bidding process",
+        "hindi_meaning": "प्रतिस्पर्धी बोलियाँ",
+        "english_meaning": "offers made by bidders that compete against each other on price",
+        "synonyms": [
+          "competing bids",
+          "rival offers",
+          "contending bids"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "non-competitive bids",
+        "lemma": "non-competitive bid",
+        "pos": "phrase",
+        "sense": "offers made without specifying a price, usually accepting the average rate",
+        "key": "v8|non-competitive bid|phrase|bidding process",
+        "hindi_meaning": "गैर-प्रतिस्पर्धी बोलियाँ",
+        "english_meaning": "offers made without specifying a price, usually accepting the average rate",
+        "synonyms": [
+          "non-competitive offers",
+          "uncontested bids",
+          "automatic bids"
+        ],
+        "antonyms": [
+          "competitive bids",
+          "contested bids",
+          "price-specified bids"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "underwriting",
+        "lemma": "underwrite",
+        "pos": "noun",
+        "sense": "the process of guaranteeing the sale of a security",
+        "key": "v8|underwrite|noun|financial service",
+        "hindi_meaning": "अंडरराइटिंग (बीमा या प्रतिभूति गारंटी)",
+        "english_meaning": "the process of guaranteeing the sale of a security",
+        "synonyms": [
+          "guarantee",
+          "subscription",
+          "insurance"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Primary Dealers",
+        "lemma": "primary dealer",
+        "pos": "phrase",
+        "sense": "financial institutions authorized to participate in government auctions",
+        "key": "v8|primary dealer|phrase|financial institution",
+        "hindi_meaning": "प्राथमिक डीलर",
+        "english_meaning": "financial institutions authorized to participate in government auctions",
+        "synonyms": [
+          "authorized dealers",
+          "market makers"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "When Issued",
+        "lemma": "when issued",
+        "pos": "phrase",
+        "sense": "trading of a security before it has been officially issued",
+        "key": "v8|when issued|phrase|trading term",
+        "hindi_meaning": "जारी होने पर (ट्रेडिंग शब्द)",
+        "english_meaning": "trading of a security before it has been officially issued",
+        "synonyms": [
+          "pre-issue trading",
+          "pre-release trading",
+          "anticipatory trading"
+        ],
+        "antonyms": [
+          "post-issue trading",
+          "secondary market trading"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "nominal",
+        "lemma": "nominal",
+        "pos": "adjective",
+        "sense": "the face value of a security",
+        "key": "v8|nominal|adjective|financial value",
+        "hindi_meaning": "नाममात्र का / अंकित मूल्य",
+        "english_meaning": "the face value of a security",
+        "synonyms": [
+          "face value",
+          "stated value",
+          "par value"
+        ],
+        "antonyms": [
+          "actual value",
+          "market value",
+          "real value"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "allotted",
+        "lemma": "allot",
+        "pos": "verb",
+        "sense": "to assign or distribute a portion of something",
+        "key": "v8|allot|verb|distribution action",
+        "hindi_meaning": "आवंटित किया गया",
+        "english_meaning": "to assign or distribute a portion of something",
+        "synonyms": [
+          "assigned",
+          "allocated",
+          "apportioned"
+        ],
+        "antonyms": [
+          "withheld",
+          "withdrawn",
+          "reclaimed"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Non-Residents",
+        "lemma": "non-resident",
+        "pos": "noun",
+        "sense": "individuals or entities not residing in the country of the security",
+        "key": "v8|non-resident|noun|legal status",
+        "hindi_meaning": "अनिवासी",
+        "english_meaning": "individuals or entities not residing in the country of the security",
+        "synonyms": [
+          "foreigners",
+          "expatriates",
+          "outsiders"
+        ],
+        "antonyms": [
+          "residents",
+          "citizens",
+          "natives"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Fully Accessible Route",
+        "lemma": "fully accessible route",
+        "pos": "phrase",
+        "sense": "a regulatory framework allowing foreign investment in certain securities",
+        "key": "v8|fully accessible route|phrase|policy term",
+        "hindi_meaning": "पूर्णतः सुलभ मार्ग (नीतिगत संदर्भ)",
+        "english_meaning": "a regulatory framework allowing foreign investment in certain securities",
+        "synonyms": [
+          "open access",
+          "unrestricted route",
+          "liberalized pathway"
+        ],
+        "antonyms": [
+          "restricted route",
+          "closed access",
+          "regulated pathway"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Settlement Date",
+        "lemma": "settlement date",
+        "pos": "phrase",
+        "sense": "the date on which the transfer of funds and securities is completed",
+        "key": "v8|settlement date|phrase|transaction term",
+        "hindi_meaning": "निपटान तिथि",
+        "english_meaning": "the date on which the transfer of funds and securities is completed",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      }
+    ],
+    "vocabulary_pending": [],
+    "status": "complete"
+  },
+  {
+    "id": "cccb78056b113843c329",
+    "article_key": "d3a8480ae992264296cf5c84b4a67e83f6a7f42b23028920ce70b4e52d541fc7",
+    "vocabulary": [],
+    "vocabulary_pending": [],
+    "status": "pending"
+  },
+  {
+    "id": "c10962271c1e4b9532f0",
+    "article_key": "68daaab30e85bcfce0d39ceb1c7fd39ee10cb818e8df4742f06638656b83aaf7",
+    "vocabulary": [
+      {
+        "word": "signatory",
+        "lemma": "signatory",
+        "pos": "noun",
+        "sense": "a person or party that has signed an official document or agreement",
+        "key": "v8|signatory|noun|legal status",
+        "hindi_meaning": "हस्ताक्षरकर्ता",
+        "english_meaning": "a person or party that has signed an official document or agreement",
+        "synonyms": [
+          "signer",
+          "endorser",
+          "subscriber"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "expanding",
+        "lemma": "expand",
+        "pos": "verb",
+        "sense": "making something larger in size, number, or importance",
+        "key": "v8|expand|verb|growth process",
+        "hindi_meaning": "विस्तार कर रहा",
+        "english_meaning": "making something larger in size, number, or importance",
+        "synonyms": [
+          "enlarging",
+          "increasing"
+        ],
+        "antonyms": [
+          "shrinking",
+          "contracting",
+          "diminishing"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "coalition",
+        "lemma": "coalition",
+        "pos": "noun",
+        "sense": "an alliance for combined action, especially a temporary alliance of political parties or nations",
+        "key": "v8|coalition|noun|political alliance",
+        "hindi_meaning": "गठबंधन",
+        "english_meaning": "an alliance for combined action, especially a temporary alliance of political parties or nations",
+        "synonyms": [
+          "alliance",
+          "union"
+        ],
+        "antonyms": [
+          "division",
+          "separation",
+          "discord"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "like-minded",
+        "lemma": "like-minded",
+        "pos": "adjective",
+        "sense": "having similar opinions, dispositions, or interests",
+        "key": "v8|like-minded|adjective|shared perspective",
+        "hindi_meaning": "समान विचारधारा वाला",
+        "english_meaning": "having similar opinions, dispositions, or interests",
+        "synonyms": [
+          "sympathetic",
+          "agreeable",
+          "concordant"
+        ],
+        "antonyms": [
+          "conflicting",
+          "disagreeing",
+          "opposing"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "advance",
+        "lemma": "advance",
+        "pos": "verb",
+        "sense": "to move forward or make progress in a particular field",
+        "key": "v8|advance|verb|progress movement",
+        "hindi_meaning": "आगे बढ़ना",
+        "english_meaning": "to move forward or make progress in a particular field",
+        "synonyms": [
+          "progress",
+          "proceed"
+        ],
+        "antonyms": [
+          "retreat",
+          "regress",
+          "recede"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "transparent",
+        "lemma": "transparent",
+        "pos": "adjective",
+        "sense": "operating in such a way that it is easy for others to see what actions are being performed",
+        "key": "v8|transparent|adjective|governance quality",
+        "hindi_meaning": "पारदर्शी",
+        "english_meaning": "operating in such a way that it is easy for others to see what actions are being performed",
+        "synonyms": [
+          "clear",
+          "open",
+          "lucid"
+        ],
+        "antonyms": [
+          "opaque",
+          "secretive",
+          "obscure"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "space exploration",
+        "lemma": "space exploration",
+        "pos": "phrase",
+        "sense": "the discovery and investigation of celestial structures in outer space",
+        "key": "v8|space exploration|phrase|scientific field",
+        "hindi_meaning": "अंतरिक्ष अन्वेषण",
+        "english_meaning": "the discovery and investigation of celestial structures in outer space",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "on the sidelines of",
+        "lemma": "on the sidelines of",
+        "pos": "phrase",
+        "sense": "occurring in conjunction with a major event but not as part of its main program",
+        "key": "v8|on the sidelines of|phrase|event context",
+        "hindi_meaning": "किसी मुख्य कार्यक्रम के इतर या समानांतर",
+        "english_meaning": "occurring in conjunction with a major event but not as part of its main program",
+        "synonyms": [
+          "alongside",
+          "concurrently with",
+          "in conjunction with"
+        ],
+        "antonyms": [
+          "as part of",
+          "within"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      }
+    ],
+    "vocabulary_pending": [],
+    "status": "complete"
+  }
+]

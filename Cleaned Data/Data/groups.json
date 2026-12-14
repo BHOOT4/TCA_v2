@@ -1,4 +1,23 @@
 {
-  "group_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "groups": []
+  "group_hash": "a8d38b9e5fb198d8aad17c755f8db836ecae2aaeb3bdc4e0ffafb977b75ecb4a",
+  "groups": [
+    {
+      "id": "656c96a994e3437a0c24",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194"
+      ]
+    },
+    {
+      "id": "cccb78056b113843c329",
+      "urls": [
+        "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151297"
+      ]
+    },
+    {
+      "id": "c10962271c1e4b9532f0",
+      "urls": [
+        "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+      ]
+    }
+  ]
 }

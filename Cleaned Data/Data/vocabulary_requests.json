@@ -1,1 +1,187 @@
-{}
+{
+  "c10962271c1e4b9532f0": {
+    "article_key": "68daaab30e85bcfce0d39ceb1c7fd39ee10cb818e8df4742f06638656b83aaf7",
+    "requests": [
+      {
+        "word": "signatory",
+        "lemma": "signatory",
+        "pos": "noun",
+        "sense": "a person or party that has signed an official document or agreement",
+        "key": "v8|signatory|noun|legal status"
+      },
+      {
+        "word": "expanding",
+        "lemma": "expand",
+        "pos": "verb",
+        "sense": "making something larger in size, number, or importance",
+        "key": "v8|expand|verb|growth process"
+      },
+      {
+        "word": "coalition",
+        "lemma": "coalition",
+        "pos": "noun",
+        "sense": "an alliance for combined action, especially a temporary alliance of political parties or nations",
+        "key": "v8|coalition|noun|political alliance"
+      },
+      {
+        "word": "like-minded",
+        "lemma": "like-minded",
+        "pos": "adjective",
+        "sense": "having similar opinions, dispositions, or interests",
+        "key": "v8|like-minded|adjective|shared perspective"
+      },
+      {
+        "word": "advance",
+        "lemma": "advance",
+        "pos": "verb",
+        "sense": "to move forward or make progress in a particular field",
+        "key": "v8|advance|verb|progress movement"
+      },
+      {
+        "word": "transparent",
+        "lemma": "transparent",
+        "pos": "adjective",
+        "sense": "operating in such a way that it is easy for others to see what actions are being performed",
+        "key": "v8|transparent|adjective|governance quality"
+      },
+      {
+        "word": "space exploration",
+        "lemma": "space exploration",
+        "pos": "phrase",
+        "sense": "the discovery and investigation of celestial structures in outer space",
+        "key": "v8|space exploration|phrase|scientific field"
+      },
+      {
+        "word": "on the sidelines of",
+        "lemma": "on the sidelines of",
+        "pos": "phrase",
+        "sense": "occurring in conjunction with a major event but not as part of its main program",
+        "key": "v8|on the sidelines of|phrase|event context"
+      }
+    ]
+  },
+  "656c96a994e3437a0c24": {
+    "article_key": "603bf2fa8a3c9fba82e6251aa269cd3ba9e43fedc02b947ff73bff4a5ed7414f",
+    "requests": [
+      {
+        "word": "Auction",
+        "lemma": "auction",
+        "pos": "noun",
+        "sense": "a public sale in which goods or assets are sold to the highest bidder",
+        "key": "v8|auction|noun|financial transaction"
+      },
+      {
+        "word": "Dated Securities",
+        "lemma": "dated securities",
+        "pos": "phrase",
+        "sense": "debt instruments with a specific maturity date",
+        "key": "v8|dated securities|phrase|financial instrument"
+      },
+      {
+        "word": "re-issue",
+        "lemma": "re-issue",
+        "pos": "verb",
+        "sense": "to issue again, specifically in the context of debt instruments",
+        "key": "v8|re-issue|verb|financial action"
+      },
+      {
+        "word": "notified amount",
+        "lemma": "notified amount",
+        "pos": "phrase",
+        "sense": "the specific sum of money officially announced for sale",
+        "key": "v8|notified amount|phrase|economic term"
+      },
+      {
+        "word": "retain",
+        "lemma": "retain",
+        "pos": "verb",
+        "sense": "to keep possession of something",
+        "key": "v8|retain|verb|general verb"
+      },
+      {
+        "word": "additional subscription",
+        "lemma": "additional subscription",
+        "pos": "phrase",
+        "sense": "extra amount of securities taken up by an investor",
+        "key": "v8|additional subscription|phrase|investment term"
+      },
+      {
+        "word": "multiple price method",
+        "lemma": "multiple price method",
+        "pos": "phrase",
+        "sense": "an auction mechanism where different bidders pay different prices",
+        "key": "v8|multiple price method|phrase|auction mechanism"
+      },
+      {
+        "word": "competitive bids",
+        "lemma": "competitive bid",
+        "pos": "phrase",
+        "sense": "offers made by bidders that compete against each other on price",
+        "key": "v8|competitive bid|phrase|bidding process"
+      },
+      {
+        "word": "non-competitive bids",
+        "lemma": "non-competitive bid",
+        "pos": "phrase",
+        "sense": "offers made without specifying a price, usually accepting the average rate",
+        "key": "v8|non-competitive bid|phrase|bidding process"
+      },
+      {
+        "word": "underwriting",
+        "lemma": "underwrite",
+        "pos": "noun",
+        "sense": "the process of guaranteeing the sale of a security",
+        "key": "v8|underwrite|noun|financial service"
+      },
+      {
+        "word": "Primary Dealers",
+        "lemma": "primary dealer",
+        "pos": "phrase",
+        "sense": "financial institutions authorized to participate in government auctions",
+        "key": "v8|primary dealer|phrase|financial institution"
+      },
+      {
+        "word": "When Issued",
+        "lemma": "when issued",
+        "pos": "phrase",
+        "sense": "trading of a security before it has been officially issued",
+        "key": "v8|when issued|phrase|trading term"
+      },
+      {
+        "word": "nominal",
+        "lemma": "nominal",
+        "pos": "adjective",
+        "sense": "the face value of a security",
+        "key": "v8|nominal|adjective|financial value"
+      },
+      {
+        "word": "allotted",
+        "lemma": "allot",
+        "pos": "verb",
+        "sense": "to assign or distribute a portion of something",
+        "key": "v8|allot|verb|distribution action"
+      },
+      {
+        "word": "Non-Residents",
+        "lemma": "non-resident",
+        "pos": "noun",
+        "sense": "individuals or entities not residing in the country of the security",
+        "key": "v8|non-resident|noun|legal status"
+      },
+      {
+        "word": "Fully Accessible Route",
+        "lemma": "fully accessible route",
+        "pos": "phrase",
+        "sense": "a regulatory framework allowing foreign investment in certain securities",
+        "key": "v8|fully accessible route|phrase|policy term"
+      },
+      {
+        "word": "Settlement Date",
+        "lemma": "settlement date",
+        "pos": "phrase",
+        "sense": "the date on which the transfer of funds and securities is completed",
+        "key": "v8|settlement date|phrase|transaction term"
+      }
+    ]
+  }
+}

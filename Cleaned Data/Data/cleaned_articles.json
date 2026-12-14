@@ -1,1 +1,211 @@
-[]
+[
+  {
+    "id": "656c96a994e3437a0c24",
+    "title": "Auction of Government of India Dated Securities",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+    "source_urls": [
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194"
+    ],
+    "published": "2026-12-14T19:15:00+05:30",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "656c96a994e3437a0c24",
+      "upsc": 85,
+      "banking": 95,
+      "ssc": 80,
+      "category": "Economy/Government Securities",
+      "eligible": true,
+      "event": "Auction of Government of India Dated Securities worth ₹33,000 crore",
+      "entity": "Reserve Bank of India"
+    },
+    "exam_labels": [
+      "upsc",
+      "banking",
+      "ssc"
+    ],
+    "primary_exam": "banking",
+    "article": "Press Releases\n| () | \n| Date : Dec 14, 2026 | \n| Auction of Government of India Dated Securities | \n| Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore as per the following details: 2.\n\nGoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above.\n\nThe auction will be conducted using multiple price method.\n\nBoth competitive and non-competitive bids for the auction should be submitted in electronic format on the Reserve Bank of India Core Banking Solution (e-Kuber system) on December 18, 2026 (Friday).\n\nThe non-competitive bids should be submitted between 10:30 a.m. and 11:00 a.m. and the competitive bids should be submitted between 10:30 a.m. and 11:30 a.m. The result will be announced on the same day and payment by successful bidders will have to be made on December 21, 2026 (Monday).\n\nBids for underwriting of the Additional Competitive Underwriting (ACU) portion can be submitted by ‘Primary Dealers’ from 09:00 a.m. up to 09:30 a.m. on December 18, 2026 (Friday) on the Reserve Bank of India Core Banking Solution (e-Kuber system).\n\nThe securities will be eligible for “When Issued” trading for a period commencing from December 15, 2026 – December 18, 2026.\n\nThe securities will be issued for a minimum amount of ₹10,000/- (nominal) and in multiples of ₹10,000/- thereafter.\n\nIn all the auctions, Government security up to 5% of the notified amount for sale of individual security will be allotted to the eligible individuals and institutions under the Scheme for Non-competitive Bidding Facility in the Auctions of Government Securities.\n\nAllotment under the non-competitive segment will be at the weighted average rate of yield/price of the successful bids that will emerge in the auction on the basis of the competitive bidding.\n\nInvestments by Non-Residents are subject to the guidelines on ‘Fully Accessible Route’ for Investment by Non-residents in Government Securities and other related guidelines as issued by the Reserve Bank from time to time. | \n| Sr No | Security | Date of Repayment | Notified Amount (₹ Crore) | GoI specific Notification | Auction Date | Settlement Date | \n| 1 | 6.53% GS 2031 | Sep 07, 2031 | 19,000 | F.No.4(1)-B(W&M)/2026 dated December 14, 2026 | December 18, 2026 (Friday) | December 21, 2026 (Monday) | \n| 2 | 7.71% GS 2066 | May 18, 2066 | 14,000 |  |  |  | \n|  | Total |  | 33,000 |  |  |  |",
+    "article_method": "extractive_modular",
+    "source_hash": "2e06cddf4c128496fa73a8690a71926910602b084cc3a4db6836c400ca489067",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "Press Releases\n| () | \n| Date : Dec 14, 2026 | \n| Auction of Government of India Dated Securities | \n| Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore as per the following details: 2."
+      },
+      {
+        "id": 1,
+        "text": "GoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above."
+      },
+      {
+        "id": 6,
+        "text": "The auction will be conducted using multiple price method."
+      },
+      {
+        "id": 7,
+        "text": "Both competitive and non-competitive bids for the auction should be submitted in electronic format on the Reserve Bank of India Core Banking Solution (e-Kuber system) on December 18, 2026 (Friday)."
+      },
+      {
+        "id": 8,
+        "text": "The non-competitive bids should be submitted between 10:30 a.m. and 11:00 a.m. and the competitive bids should be submitted between 10:30 a.m. and 11:30 a.m. The result will be announced on the same day and payment by successful bidders will have to be made on December 21, 2026 (Monday)."
+      },
+      {
+        "id": 10,
+        "text": "Bids for underwriting of the Additional Competitive Underwriting (ACU) portion can be submitted by ‘Primary Dealers’ from 09:00 a.m. up to 09:30 a.m. on December 18, 2026 (Friday) on the Reserve Bank of India Core Banking Solution (e-Kuber system)."
+      },
+      {
+        "id": 12,
+        "text": "The securities will be eligible for “When Issued” trading for a period commencing from December 15, 2026 – December 18, 2026."
+      },
+      {
+        "id": 24,
+        "text": "The securities will be issued for a minimum amount of ₹10,000/- (nominal) and in multiples of ₹10,000/- thereafter."
+      },
+      {
+        "id": 26,
+        "text": "In all the auctions, Government security up to 5% of the notified amount for sale of individual security will be allotted to the eligible individuals and institutions under the Scheme for Non-competitive Bidding Facility in the Auctions of Government Securities."
+      },
+      {
+        "id": 31,
+        "text": "Allotment under the non-competitive segment will be at the weighted average rate of yield/price of the successful bids that will emerge in the auction on the basis of the competitive bidding."
+      },
+      {
+        "id": 65,
+        "text": "Investments by Non-Residents are subject to the guidelines on ‘Fully Accessible Route’ for Investment by Non-residents in Government Securities and other related guidelines as issued by the Reserve Bank from time to time. | \n| Sr No | Security | Date of Repayment | Notified Amount (₹ Crore) | GoI specific Notification | Auction Date | Settlement Date | \n| 1 | 6.53% GS 2031 | Sep 07, 2031 | 19,000 | F.No.4(1)-B(W&M)/2026 dated December 14, 2026 | December 18, 2026 (Friday) | December 21, 2026 (Monday) | \n| 2 | 7.71% GS 2066 | May 18, 2066 | 14,000 |  |  |  | \n|  | Total |  | 33,000 |  |  |  |"
+      }
+    ],
+    "topic": "Reserve Bank of India",
+    "event": "Auction of Government of India Dated Securities worth ₹33,000 crore",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "cccb78056b113843c329",
+    "title": "Eklavya Model Residential Schools",
+    "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151297",
+    "source_urls": [
+      "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151297"
+    ],
+    "published": "2026-12-14T00:00:00+05:30",
+    "date_status": "listing_date",
+    "classification": {
+      "id": "cccb78056b113843c329",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Government Schemes",
+      "eligible": true,
+      "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
+      "entity": "Ministry of Tribal Affairs"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "Recognising the need to expand educational opportunities for tribal children, Eklavya Model Residential Schools (EMRSs) were introduced in 1997-98 to provide quality education to Scheduled Tribe (ST) students in remote areas.\n\nImplemented by the Ministry of Tribal Affairs, the EMRS scheme seeks to provide tribal students with quality education in their own environment, while preserving local art and culture.\n\nEMRSs are established in tribal-dominated blocks having more than 50 per cent ST population and at least 20,000 tribal persons, as per Census 2011.\n\nIn 2025-26, 346 EMRS students qualified JEE (Main), 41 qualified JEE (Advanced) and 436 qualified NEET.\n\nAs on 11 December 2026:\n- 728 EMRSs have been sanctioned across the country.\n- Of the total sanctioned schools, 539 are functional.\n- Student enrolment has crossed 1.73 lakh, with 84,807 boys and 88,440 girls.\n\nState/UT-wise Number of Sanctioned EMRSs\nAs on 31 July 2026\n| SL NO | STATE/UTs | TOTAL SANCTIONED EMRSs | \n|---|---|---|\n| 1 | Andhra Pradesh | 28 | \n| 2 | Arunachal Pradesh | 11 | \n| 3 | Assam | 17 | \n| 4 | Bihar | 3 | \n| 5 | Chhattisgarh | 75 | \n| 6 | Dadra and Nagar Haveli and Daman and Diu | 1 | \n| 7 | Gujarat | 47 | \n| 8 | Himachal Pradesh | 4 | \n| 9 | Jammu and Kashmir | 6 | \n| 10 | Jharkhand | 91 | \n| 11 | Karnataka | 12 | \n| 12 | Keralam | 4 | \n| 13 | Ladakh | 3 | \n| 14 | Madhya Pradesh | 71 | \n| 15 | Maharashtra | 39 | \n| 16 | Manipur | 21 | \n| 17 | Meghalaya | 38 | \n| 18 | Mizoram | 17 | \n| 19 | Nagaland | 22 | \n| 20 | Odisha | 114 | \n| 21 | Rajasthan | 31 | \n| 22 | Sikkim | 4 | \n| 23 | Tamil Nadu | 8 | \n| 24 | Telangana | 23 | \n| 25 | Tripura | 21 | \n| 26 | Uttar Pradesh | 4 | \n| 27 | Uttarakhand | 4 | \n| 28 | West Bengal | 9 | \nFrom Access to Achievement: Academic Outcomes of EMRSs\nThe expanding reach of EMRSs is complemented by encouraging academic outcomes, with students registering high pass percentages in the Class X and XII examinations during the academic year 2025-26.\n\nDuring the same year, EMRS students qualified in various national-level competitive examinations as detailed below:\n| S. No. | EXAMINATION | NO. OF STUDENTS QUALIFIED (2025-26) | \n|---|---|---|\n| 1 | JEE (Main) | 346 | \n| 2 | JEE (Advanced) | 41 | \n| 3 | NEET | 436 | \n| 4 | NIFT | 9 | \n| 5 | CLAT | 1 | \nDuring Janjatiya Gaurav Pakhwada 2026, the President of India, Smt.\n\nDroupadi Murmu, interacted with 146 meritorious students and alumni of EMRSs at Rashtrapati Bhavan on 12 November 2026.\n\nBeyond Classrooms: Building a Holistic Learning Environment\nEMRSs combine quality education with modern facilities and diverse learning opportunities to support the holistic development of tribal students.\n| Medha AI: Strengthening Technology-Enabled Teaching | \n| Introduced on 22 June 2026 as a two-year initiative, Medha AI is a cloud-based academic support platform available across all functional Eklavya Model Residential Schools (EMRSs).\n\nA dedicated training module and capacity-building programmes equip EMRS teachers with the skills to use Medha AI effectively. | \nEklavya Model Residential School at Kuliana, Mayurbhanj, Odisha\nStrengthening Governance and Institutional Framework\nTo strengthen the governance, management and operation of Eklavya Model Residential Schools (EMRSs), several institutional reforms have been undertaken, including:\n- Establishment of National Education Society for Tribal Students (NESTS) as an autonomous organization under the Ministry of Tribal Affairs to provide overall policy direction, academic support, monitoring, capacity building, recruitment, standardization of processes and implementation of the EMRS Scheme across the country.\n- State EMRS Societies to oversee the implementation, administration and day-to-day management of EMRSs within their jurisdictions.\n- District Level EMRS Committees under the Chairmanship of the District Collector/District Magistrates to strengthen local oversight and resolve local implementation issues.\n- Comprehensive operational guidelines and circulars covering academic administration, financial management, procurement, student welfare, health and safety, hostel management, and grievance redressal to ensure uniform standards across all EMRSs.\n- Centralized recruitment mechanism through the EMRS Staff Selection Examination (ESSE) to ensure the appointment of qualified and competent teaching and non-teaching personnel across EMRSs.\n- Structured induction programmes, regular in-service training, and continuous capacity-building initiatives to enhance professional competencies and strengthen institutional effectiveness.\n\nAs on 11 December 2026, EMRSs have a total staff of 14,380, comprising 9,736 teaching and 4,644 non-teaching staff.",
+    "article_method": "extractive_modular",
+    "source_hash": "58c8297a2e7e8d5897b2483aa179b4bea137c45fb0b8d2034481d1cf943adfd3",
+    "selected_sentences": [
+      {
+        "id": 1,
+        "text": "Recognising the need to expand educational opportunities for tribal children, Eklavya Model Residential Schools (EMRSs) were introduced in 1997-98 to provide quality education to Scheduled Tribe (ST) students in remote areas."
+      },
+      {
+        "id": 2,
+        "text": "Implemented by the Ministry of Tribal Affairs, the EMRS scheme seeks to provide tribal students with quality education in their own environment, while preserving local art and culture."
+      },
+      {
+        "id": 3,
+        "text": "EMRSs are established in tribal-dominated blocks having more than 50 per cent ST population and at least 20,000 tribal persons, as per Census 2011."
+      },
+      {
+        "id": 7,
+        "text": "In 2025-26, 346 EMRS students qualified JEE (Main), 41 qualified JEE (Advanced) and 436 qualified NEET."
+      },
+      {
+        "id": 10,
+        "text": "As on 11 December 2026:\n- 728 EMRSs have been sanctioned across the country.\n- Of the total sanctioned schools, 539 are functional.\n- Student enrolment has crossed 1.73 lakh, with 84,807 boys and 88,440 girls."
+      },
+      {
+        "id": 11,
+        "text": "State/UT-wise Number of Sanctioned EMRSs\nAs on 31 July 2026\n| SL NO | STATE/UTs | TOTAL SANCTIONED EMRSs | \n|---|---|---|\n| 1 | Andhra Pradesh | 28 | \n| 2 | Arunachal Pradesh | 11 | \n| 3 | Assam | 17 | \n| 4 | Bihar | 3 | \n| 5 | Chhattisgarh | 75 | \n| 6 | Dadra and Nagar Haveli and Daman and Diu | 1 | \n| 7 | Gujarat | 47 | \n| 8 | Himachal Pradesh | 4 | \n| 9 | Jammu and Kashmir | 6 | \n| 10 | Jharkhand | 91 | \n| 11 | Karnataka | 12 | \n| 12 | Keralam | 4 | \n| 13 | Ladakh | 3 | \n| 14 | Madhya Pradesh | 71 | \n| 15 | Maharashtra | 39 | \n| 16 | Manipur | 21 | \n| 17 | Meghalaya | 38 | \n| 18 | Mizoram | 17 | \n| 19 | Nagaland | 22 | \n| 20 | Odisha | 114 | \n| 21 | Rajasthan | 31 | \n| 22 | Sikkim | 4 | \n| 23 | Tamil Nadu | 8 | \n| 24 | Telangana | 23 | \n| 25 | Tripura | 21 | \n| 26 | Uttar Pradesh | 4 | \n| 27 | Uttarakhand | 4 | \n| 28 | West Bengal | 9 | \nFrom Access to Achievement: Academic Outcomes of EMRSs\nThe expanding reach of EMRSs is complemented by encouraging academic outcomes, with students registering high pass percentages in the Class X and XII examinations during the academic year 2025-26."
+      },
+      {
+        "id": 12,
+        "text": "During the same year, EMRS students qualified in various national-level competitive examinations as detailed below:\n| S. No. | EXAMINATION | NO. OF STUDENTS QUALIFIED (2025-26) | \n|---|---|---|\n| 1 | JEE (Main) | 346 | \n| 2 | JEE (Advanced) | 41 | \n| 3 | NEET | 436 | \n| 4 | NIFT | 9 | \n| 5 | CLAT | 1 | \nDuring Janjatiya Gaurav Pakhwada 2026, the President of India, Smt."
+      },
+      {
+        "id": 13,
+        "text": "Droupadi Murmu, interacted with 146 meritorious students and alumni of EMRSs at Rashtrapati Bhavan on 12 November 2026."
+      },
+      {
+        "id": 15,
+        "text": "Beyond Classrooms: Building a Holistic Learning Environment\nEMRSs combine quality education with modern facilities and diverse learning opportunities to support the holistic development of tribal students.\n| Medha AI: Strengthening Technology-Enabled Teaching | \n| Introduced on 22 June 2026 as a two-year initiative, Medha AI is a cloud-based academic support platform available across all functional Eklavya Model Residential Schools (EMRSs)."
+      },
+      {
+        "id": 19,
+        "text": "A dedicated training module and capacity-building programmes equip EMRS teachers with the skills to use Medha AI effectively. | \nEklavya Model Residential School at Kuliana, Mayurbhanj, Odisha\nStrengthening Governance and Institutional Framework\nTo strengthen the governance, management and operation of Eklavya Model Residential Schools (EMRSs), several institutional reforms have been undertaken, including:\n- Establishment of National Education Society for Tribal Students (NESTS) as an autonomous organization under the Ministry of Tribal Affairs to provide overall policy direction, academic support, monitoring, capacity building, recruitment, standardization of processes and implementation of the EMRS Scheme across the country.\n- State EMRS Societies to oversee the implementation, administration and day-to-day management of EMRSs within their jurisdictions.\n- District Level EMRS Committees under the Chairmanship of the District Collector/District Magistrates to strengthen local oversight and resolve local implementation issues.\n- Comprehensive operational guidelines and circulars covering academic administration, financial management, procurement, student welfare, health and safety, hostel management, and grievance redressal to ensure uniform standards across all EMRSs.\n- Centralized recruitment mechanism through the EMRS Staff Selection Examination (ESSE) to ensure the appointment of qualified and competent teaching and non-teaching personnel across EMRSs.\n- Structured induction programmes, regular in-service training, and continuous capacity-building initiatives to enhance professional competencies and strengthen institutional effectiveness."
+      },
+      {
+        "id": 20,
+        "text": "As on 11 December 2026, EMRSs have a total staff of 14,380, comprising 9,736 teaching and 4,644 non-teaching staff."
+      }
+    ],
+    "topic": "Ministry of Tribal Affairs",
+    "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "c10962271c1e4b9532f0",
+    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+    "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "source_urls": [
+      "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+    ],
+    "published": "2026-12-13T16:59:26+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "c10962271c1e4b9532f0",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 60,
+      "category": "International Relations",
+      "eligible": true,
+      "event": "Kazakhstan joins Artemis Accords as 79th signatory",
+      "entity": "Artemis Accords"
+    },
+    "exam_labels": [
+      "upsc"
+    ],
+    "primary_exam": "upsc",
+    "article": "NASA/Joel Kowsky The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.\n\nThis signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.\n\nKazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit.\n\nNASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present.",
+    "article_method": "extractive_modular",
+    "source_hash": "5e7c953cb91324821b5ac7bdd0d09eb78efa36f6a9cbdbbc38d2d17561912808",
+    "selected_sentences": [
+      {
+        "id": 1,
+        "text": "NASA/Joel Kowsky The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration."
+      },
+      {
+        "id": 2,
+        "text": "This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year."
+      },
+      {
+        "id": 3,
+        "text": "Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit."
+      },
+      {
+        "id": 4,
+        "text": "NASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present."
+      }
+    ],
+    "topic": "Artemis Accords",
+    "event": "Kazakhstan joins Artemis Accords as 79th signatory",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  }
+]

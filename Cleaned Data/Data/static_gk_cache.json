@@ -2,5 +2,24 @@
   "ministry of ports, shipping and waterways": {
     "facts": [],
     "status": "pending"
+  },
+  "reserve bank of india": {
+    "facts": [],
+    "status": "pending"
+  },
+  "ministry of tribal affairs": {
+    "facts": [],
+    "status": "pending"
+  },
+  "artemis accords": {
+    "facts": [
+      {
+        "fact": "Artemis Accords — Part of: Artemis program.",
+        "source": "https://www.wikidata.org/wiki/Q94568413",
+        "reference_url": "https://www.nasa.gov/specials/artemis-accords/index.html",
+        "verification": "reference_present_not_independently_checked"
+      }
+    ],
+    "status": "reference_review_required"
   }
 }

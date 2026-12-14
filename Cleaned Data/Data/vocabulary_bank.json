@@ -4231,5 +4231,331 @@
     ],
     "antonym_status": "complete",
     "synonym_status": "complete"
+  },
+  "v8|on the sidelines of|phrase|event context": {
+    "hindi_meaning": "किसी मुख्य कार्यक्रम के इतर या समानांतर",
+    "english_meaning": "occurring in conjunction with a major event but not as part of its main program",
+    "synonyms": [
+      "alongside",
+      "concurrently with",
+      "in conjunction with"
+    ],
+    "antonyms": [
+      "as part of",
+      "within"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|auction|noun|financial transaction": {
+    "hindi_meaning": "नीलाम",
+    "english_meaning": "a public sale in which goods or assets are sold to the highest bidder",
+    "synonyms": [
+      "sale",
+      "bidding",
+      "vendue"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|dated securities|phrase|financial instrument": {
+    "hindi_meaning": "नियत अवधि वाली प्रतिभूतियाँ",
+    "english_meaning": "debt instruments with a specific maturity date",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|re-issue|verb|financial action": {
+    "hindi_meaning": "पुनः जारी करना",
+    "english_meaning": "to issue again, specifically in the context of debt instruments",
+    "synonyms": [
+      "republish",
+      "reiterate",
+      "reprint"
+    ],
+    "antonyms": [
+      "withdraw",
+      "cancel",
+      "retract"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|notified amount|phrase|economic term": {
+    "hindi_meaning": "अधिसूचित राशि",
+    "english_meaning": "the specific sum of money officially announced for sale",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|retain|verb|general verb": {
+    "hindi_meaning": "बनाए रखना / रखना",
+    "english_meaning": "to keep possession of something",
+    "synonyms": [
+      "keep",
+      "maintain",
+      "preserve"
+    ],
+    "antonyms": [
+      "lose",
+      "release",
+      "relinquish"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|additional subscription|phrase|investment term": {
+    "hindi_meaning": "अतिरिक्त अभिदान",
+    "english_meaning": "extra amount of securities taken up by an investor",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|multiple price method|phrase|auction mechanism": {
+    "hindi_meaning": "बहु-मूल्य विधि",
+    "english_meaning": "an auction mechanism where different bidders pay different prices",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|competitive bid|phrase|bidding process": {
+    "hindi_meaning": "प्रतिस्पर्धी बोलियाँ",
+    "english_meaning": "offers made by bidders that compete against each other on price",
+    "synonyms": [
+      "competing bids",
+      "rival offers",
+      "contending bids"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|non-competitive bid|phrase|bidding process": {
+    "hindi_meaning": "गैर-प्रतिस्पर्धी बोलियाँ",
+    "english_meaning": "offers made without specifying a price, usually accepting the average rate",
+    "synonyms": [
+      "non-competitive offers",
+      "uncontested bids",
+      "automatic bids"
+    ],
+    "antonyms": [
+      "competitive bids",
+      "contested bids",
+      "price-specified bids"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|underwrite|noun|financial service": {
+    "hindi_meaning": "अंडरराइटिंग (बीमा या प्रतिभूति गारंटी)",
+    "english_meaning": "the process of guaranteeing the sale of a security",
+    "synonyms": [
+      "guarantee",
+      "subscription",
+      "insurance"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|primary dealer|phrase|financial institution": {
+    "hindi_meaning": "प्राथमिक डीलर",
+    "english_meaning": "financial institutions authorized to participate in government auctions",
+    "synonyms": [
+      "authorized dealers",
+      "market makers"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|when issued|phrase|trading term": {
+    "hindi_meaning": "जारी होने पर (ट्रेडिंग शब्द)",
+    "english_meaning": "trading of a security before it has been officially issued",
+    "synonyms": [
+      "pre-issue trading",
+      "pre-release trading",
+      "anticipatory trading"
+    ],
+    "antonyms": [
+      "post-issue trading",
+      "secondary market trading"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|nominal|adjective|financial value": {
+    "hindi_meaning": "नाममात्र का / अंकित मूल्य",
+    "english_meaning": "the face value of a security",
+    "synonyms": [
+      "face value",
+      "stated value",
+      "par value"
+    ],
+    "antonyms": [
+      "actual value",
+      "market value",
+      "real value"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|allot|verb|distribution action": {
+    "hindi_meaning": "आवंटित किया गया",
+    "english_meaning": "to assign or distribute a portion of something",
+    "synonyms": [
+      "assigned",
+      "allocated",
+      "apportioned"
+    ],
+    "antonyms": [
+      "withheld",
+      "withdrawn",
+      "reclaimed"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|non-resident|noun|legal status": {
+    "hindi_meaning": "अनिवासी",
+    "english_meaning": "individuals or entities not residing in the country of the security",
+    "synonyms": [
+      "foreigners",
+      "expatriates",
+      "outsiders"
+    ],
+    "antonyms": [
+      "residents",
+      "citizens",
+      "natives"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|fully accessible route|phrase|policy term": {
+    "hindi_meaning": "पूर्णतः सुलभ मार्ग (नीतिगत संदर्भ)",
+    "english_meaning": "a regulatory framework allowing foreign investment in certain securities",
+    "synonyms": [
+      "open access",
+      "unrestricted route",
+      "liberalized pathway"
+    ],
+    "antonyms": [
+      "restricted route",
+      "closed access",
+      "regulated pathway"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|settlement date|phrase|transaction term": {
+    "hindi_meaning": "निपटान तिथि",
+    "english_meaning": "the date on which the transfer of funds and securities is completed",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|signatory|noun|legal status": {
+    "hindi_meaning": "हस्ताक्षरकर्ता",
+    "english_meaning": "a person or party that has signed an official document or agreement",
+    "synonyms": [
+      "signer",
+      "endorser",
+      "subscriber"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|expand|verb|growth process": {
+    "hindi_meaning": "विस्तार कर रहा",
+    "english_meaning": "making something larger in size, number, or importance",
+    "synonyms": [
+      "enlarging",
+      "increasing"
+    ],
+    "antonyms": [
+      "shrinking",
+      "contracting",
+      "diminishing"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|coalition|noun|political alliance": {
+    "hindi_meaning": "गठबंधन",
+    "english_meaning": "an alliance for combined action, especially a temporary alliance of political parties or nations",
+    "synonyms": [
+      "alliance",
+      "union"
+    ],
+    "antonyms": [
+      "division",
+      "separation",
+      "discord"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|like-minded|adjective|shared perspective": {
+    "hindi_meaning": "समान विचारधारा वाला",
+    "english_meaning": "having similar opinions, dispositions, or interests",
+    "synonyms": [
+      "sympathetic",
+      "agreeable",
+      "concordant"
+    ],
+    "antonyms": [
+      "conflicting",
+      "disagreeing",
+      "opposing"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|advance|verb|progress movement": {
+    "hindi_meaning": "आगे बढ़ना",
+    "english_meaning": "to move forward or make progress in a particular field",
+    "synonyms": [
+      "progress",
+      "proceed"
+    ],
+    "antonyms": [
+      "retreat",
+      "regress",
+      "recede"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|transparent|adjective|governance quality": {
+    "hindi_meaning": "पारदर्शी",
+    "english_meaning": "operating in such a way that it is easy for others to see what actions are being performed",
+    "synonyms": [
+      "clear",
+      "open",
+      "lucid"
+    ],
+    "antonyms": [
+      "opaque",
+      "secretive",
+      "obscure"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|space exploration|phrase|scientific field": {
+    "hindi_meaning": "अंतरिक्ष अन्वेषण",
+    "english_meaning": "the discovery and investigation of celestial structures in outer space",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
   }
 }

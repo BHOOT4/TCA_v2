@@ -1,1 +1,36 @@
-[]
+[
+  {
+    "id": "656c96a994e3437a0c24",
+    "article_key": "603bf2fa8a3c9fba82e6251aa269cd3ba9e43fedc02b947ff73bff4a5ed7414f",
+    "topic": "reserve bank of india",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "cccb78056b113843c329",
+    "article_key": "d3a8480ae992264296cf5c84b4a67e83f6a7f42b23028920ce70b4e52d541fc7",
+    "topic": "ministry of tribal affairs",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "c10962271c1e4b9532f0",
+    "article_key": "68daaab30e85bcfce0d39ceb1c7fd39ee10cb818e8df4742f06638656b83aaf7",
+    "topic": "artemis accords",
+    "static_facts": [
+      {
+        "fact": "Artemis Accords — Part of: Artemis program.",
+        "source": "https://www.wikidata.org/wiki/Q94568413",
+        "reference_url": "https://www.nasa.gov/specials/artemis-accords/index.html",
+        "verification": "reference_present_not_independently_checked"
+      }
+    ],
+    "status": "reference_review_required",
+    "count": 1,
+    "review_required": true
+  }
+]

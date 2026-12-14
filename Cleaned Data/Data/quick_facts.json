@@ -1,1 +1,127 @@
-[]
+[
+  {
+    "id": "656c96a994e3437a0c24",
+    "article_key": "603bf2fa8a3c9fba82e6251aa269cd3ba9e43fedc02b947ff73bff4a5ed7414f",
+    "quick_facts": [
+      "Government of India (GoI) announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore.",
+      "The securities include 6.53% GS 2031 for ₹19,000 crore and 7.71% GS 2066 for ₹14,000 crore.",
+      "Competitive and non-competitive bids must be submitted on the Reserve Bank of India Core Banking Solution (e-Kuber system) on December 18, 2026 (Friday).",
+      "The auction will be conducted using multiple price method.",
+      "Payment by successful bidders will have to be made on December 21, 2026 (Monday)."
+    ],
+    "fact_evidence": [
+      {
+        "text": "Government of India (GoI) announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore.",
+        "evidence_ids": [
+          0,
+          65
+        ]
+      },
+      {
+        "text": "The securities include 6.53% GS 2031 for ₹19,000 crore and 7.71% GS 2066 for ₹14,000 crore.",
+        "evidence_ids": [
+          65
+        ]
+      },
+      {
+        "text": "Competitive and non-competitive bids must be submitted on the Reserve Bank of India Core Banking Solution (e-Kuber system) on December 18, 2026 (Friday).",
+        "evidence_ids": [
+          7,
+          10
+        ]
+      },
+      {
+        "text": "The auction will be conducted using multiple price method.",
+        "evidence_ids": [
+          6
+        ]
+      },
+      {
+        "text": "Payment by successful bidders will have to be made on December 21, 2026 (Monday).",
+        "evidence_ids": [
+          8,
+          65
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "cccb78056b113843c329",
+    "article_key": "d3a8480ae992264296cf5c84b4a67e83f6a7f42b23028920ce70b4e52d541fc7",
+    "quick_facts": [
+      "Eklavya Model Residential Schools (EMRSs) were introduced in 1997-98 to provide quality education to Scheduled Tribe (ST) students in remote areas.",
+      "Implemented by the Ministry of Tribal Affairs, the EMRS scheme seeks to provide tribal students with quality education in their own environment, while preserving local art and culture.",
+      "In 2025-26, 346 EMRS students qualified JEE (Main), 41 qualified JEE (Advanced) and 436 qualified NEET.",
+      "As on 11 December 2026, 728 EMRSs have been sanctioned across the country, with 539 being functional and student enrolment crossing 1.73 lakh.",
+      "On 12 November 2026, the President of India, Smt. Droupadi Murmu, interacted with 146 meritorious students and alumni of EMRSs at Rashtrapati Bhavan."
+    ],
+    "fact_evidence": [
+      {
+        "text": "Eklavya Model Residential Schools (EMRSs) were introduced in 1997-98 to provide quality education to Scheduled Tribe (ST) students in remote areas.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "Implemented by the Ministry of Tribal Affairs, the EMRS scheme seeks to provide tribal students with quality education in their own environment, while preserving local art and culture.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "In 2025-26, 346 EMRS students qualified JEE (Main), 41 qualified JEE (Advanced) and 436 qualified NEET.",
+        "evidence_ids": [
+          7,
+          12
+        ]
+      },
+      {
+        "text": "As on 11 December 2026, 728 EMRSs have been sanctioned across the country, with 539 being functional and student enrolment crossing 1.73 lakh.",
+        "evidence_ids": [
+          10
+        ]
+      },
+      {
+        "text": "On 12 November 2026, the President of India, Smt. Droupadi Murmu, interacted with 146 meritorious students and alumni of EMRSs at Rashtrapati Bhavan.",
+        "evidence_ids": [
+          13
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "c10962271c1e4b9532f0",
+    "article_key": "68daaab30e85bcfce0d39ceb1c7fd39ee10cb818e8df4742f06638656b83aaf7",
+    "quick_facts": [
+      "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday.",
+      "Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach.",
+      "The signing occurred on the sidelines of the Group of 20 Leaders’ Summit."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach.",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "The signing occurred on the sidelines of the Group of 20 Leaders’ Summit.",
+        "evidence_ids": [
+          3
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  }
+]
