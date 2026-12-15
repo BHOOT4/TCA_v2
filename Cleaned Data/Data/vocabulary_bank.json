@@ -4557,5 +4557,1561 @@
     "antonyms": [],
     "antonym_status": "fewer_genuine_equivalents",
     "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|review|verb|formal examination": {
+    "hindi_meaning": "समीक्षा की",
+    "english_meaning": "examined formally to assess or change",
+    "synonyms": [
+      "examined",
+      "analyzed",
+      "appraised"
+    ],
+    "antonyms": [
+      "ignored",
+      "neglected"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|business correspondent|phrase|banking model": {
+    "hindi_meaning": "बिजनेस कॉरेस्पोंडेंट",
+    "english_meaning": "an individual or entity providing banking services on behalf of a bank",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|framework|noun|regulatory structure": {
+    "hindi_meaning": "ढांचा या रूपरेखा",
+    "english_meaning": "a supporting structure or a set of rules/principles",
+    "synonyms": [
+      "structure",
+      "skeleton"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|issue|verb|official publication": {
+    "hindi_meaning": "जारी किया",
+    "english_meaning": "officially made available or public",
+    "synonyms": [
+      "published",
+      "released",
+      "circulated"
+    ],
+    "antonyms": [
+      "withheld",
+      "recalled",
+      "suppressed"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|draft|noun|preliminary document": {
+    "hindi_meaning": "प्रारूप",
+    "english_meaning": "a preliminary version of a document",
+    "synonyms": [
+      "outline",
+      "prototype",
+      "sketch"
+    ],
+    "antonyms": [
+      "final version",
+      "finished product"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|amendment directions|phrase|legal instruction": {
+    "hindi_meaning": "संशोधन निर्देश",
+    "english_meaning": "official instructions that modify existing rules or laws",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|seek feedback|phrase|consultation process": {
+    "hindi_meaning": "प्रतिक्रिया मांगना",
+    "english_meaning": "the process of asking for opinions or information from others",
+    "synonyms": [
+      "soliciting input",
+      "requesting comments",
+      "consulting"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|accordingly|adverb|logical transition": {
+    "hindi_meaning": "तदनुसार",
+    "english_meaning": "in a way that is appropriate to the particular circumstances",
+    "synonyms": [
+      "consequently",
+      "therefore",
+      "appropriately"
+    ],
+    "antonyms": [
+      "inappropriately",
+      "unsuitably"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|rural co-operative bank|phrase|banking sector": {
+    "hindi_meaning": "ग्रामीण सहकारी बैंक",
+    "english_meaning": "cooperative banking institutions serving rural populations",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|recognise|verb|cognitive process": {
+    "hindi_meaning": "पहचानना या स्वीकार करना",
+    "english_meaning": "identifying or acknowledging a specific need or fact",
+    "synonyms": [
+      "acknowledge",
+      "identify",
+      "perceive"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook",
+      "disregard"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|expand|verb|growth and scale": {
+    "hindi_meaning": "विस्तार करना",
+    "english_meaning": "to increase the scope or reach of something",
+    "synonyms": [
+      "enlarge",
+      "extend",
+      "broaden"
+    ],
+    "antonyms": [
+      "shrink",
+      "contract",
+      "condense"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|implement|verb|execution of policy": {
+    "hindi_meaning": "लागू किया गया",
+    "english_meaning": "put a decision, plan, or agreement into effect",
+    "synonyms": [
+      "executed",
+      "applied",
+      "enforced"
+    ],
+    "antonyms": [
+      "neglected",
+      "halted",
+      "suspended"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|preserve|verb|cultural conservation": {
+    "hindi_meaning": "संरक्षित करना",
+    "english_meaning": "maintaining something in its original or existing state",
+    "synonyms": [
+      "maintain",
+      "conserve",
+      "protect"
+    ],
+    "antonyms": [
+      "destroy",
+      "damage",
+      "neglect"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|tribal-dominated|adjective|demographic description": {
+    "hindi_meaning": "जनजाति बहुल",
+    "english_meaning": "areas where a specific tribal population is the majority",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|sanction|verb|administrative approval": {
+    "hindi_meaning": "अनुमोदित",
+    "english_meaning": "officially approved or authorized",
+    "synonyms": [
+      "approved",
+      "authorized",
+      "permitted"
+    ],
+    "antonyms": [
+      "forbidden",
+      "prohibited",
+      "denied"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|functional|adjective|operational status": {
+    "hindi_meaning": "कार्यात्मक",
+    "english_meaning": "actually in use or operating",
+    "synonyms": [
+      "operational",
+      "working",
+      "active"
+    ],
+    "antonyms": [
+      "nonfunctional",
+      "broken",
+      "defective"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|institutional reform|phrase|structural change": {
+    "hindi_meaning": "संस्थागत सुधार",
+    "english_meaning": "changes made to improve the structure of an organization",
+    "synonyms": [
+      "structural reorganization",
+      "organizational restructuring",
+      "systemic reform"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|autonomous|adjective|organizational independence": {
+    "hindi_meaning": "स्वायत्त",
+    "english_meaning": "acting independently or having the freedom to do so",
+    "synonyms": [
+      "independent",
+      "self-governing",
+      "free"
+    ],
+    "antonyms": [
+      "dependent",
+      "subordinate",
+      "controlled"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|standardization|noun|process uniformity": {
+    "hindi_meaning": "मानकीकरण",
+    "english_meaning": "the process of making something conform to a standard",
+    "synonyms": [
+      "uniformity",
+      "regularization",
+      "normalization"
+    ],
+    "antonyms": [
+      "variation",
+      "diversification",
+      "deviation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|jurisdiction|noun|legal authority": {
+    "hindi_meaning": "क्षेत्राधिकार",
+    "english_meaning": "the official power to make legal decisions and judgments",
+    "synonyms": [
+      "authority",
+      "control",
+      "command"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|oversight|noun|supervisory control": {
+    "hindi_meaning": "निगरानी",
+    "english_meaning": "the action of overseeing something; supervision",
+    "synonyms": [
+      "supervision",
+      "surveillance",
+      "monitoring"
+    ],
+    "antonyms": [
+      "neglect",
+      "disregard",
+      "ignorance"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|grievance redressal|phrase|legal/administrative remedy": {
+    "hindi_meaning": "शिकायत निवारण",
+    "english_meaning": "the process of resolving complaints or grievances",
+    "synonyms": [
+      "complaint resolution",
+      "remedy",
+      "redress"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|procurement|noun|supply chain management": {
+    "hindi_meaning": "खरीद/प्राप्ति",
+    "english_meaning": "the action of obtaining goods or services",
+    "synonyms": [
+      "acquisition",
+      "procuring",
+      "obtaining"
+    ],
+    "antonyms": [
+      "sale",
+      "disposal",
+      "distribution"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|mechanism|noun|procedural system": {
+    "hindi_meaning": "तंत्र/प्रक्रिया",
+    "english_meaning": "a system of parts working together in a process",
+    "synonyms": [
+      "system",
+      "procedure",
+      "apparatus"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|competent|adjective|skill proficiency": {
+    "hindi_meaning": "सक्षम",
+    "english_meaning": "having the necessary ability, knowledge, or skill to do something successfully",
+    "synonyms": [
+      "capable",
+      "proficient",
+      "adept"
+    ],
+    "antonyms": [
+      "incompetent",
+      "inept",
+      "unskilled"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|induction|noun|onboarding process": {
+    "hindi_meaning": "परिचय या नियुक्ति प्रक्रिया",
+    "english_meaning": "the process of introducing someone to a new job or organization",
+    "synonyms": [
+      "orientation",
+      "initiation",
+      "onboarding"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|in-service|adjective|professional training": {
+    "hindi_meaning": "सेवा के दौरान प्रशिक्षण",
+    "english_meaning": "training provided to employees while they are employed",
+    "synonyms": [
+      "on-the-job",
+      "professional development",
+      "continuing education"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|competency|noun|skill sets": {
+    "hindi_meaning": "क्षमताएँ",
+    "english_meaning": "the ability to do something successfully or efficiently",
+    "synonyms": [
+      "abilities",
+      "capabilities",
+      "proficiencies"
+    ],
+    "antonyms": [
+      "inabilities",
+      "incapacities",
+      "weaknesses"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|effectiveness|noun|performance metric": {
+    "hindi_meaning": "प्रभावशीलता",
+    "english_meaning": "the degree to which something is successful in producing a desired result",
+    "synonyms": [
+      "efficacy",
+      "efficiency",
+      "potency"
+    ],
+    "antonyms": [
+      "ineffectiveness",
+      "inefficiency",
+      "failure"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|harvest|noun|agricultural process": {
+    "hindi_meaning": "कटाई",
+    "english_meaning": "the act of gathering a crop",
+    "synonyms": [
+      "reaping",
+      "gathering",
+      "collection"
+    ],
+    "antonyms": [
+      "sowing",
+      "planting",
+      "cultivation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|germination|noun|biological process": {
+    "hindi_meaning": "अंकुरण",
+    "english_meaning": "the process by which a plant grows from a seed",
+    "synonyms": [
+      "sprouting",
+      "growth"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|long-duration|adjective|temporal description": {
+    "hindi_meaning": "दीर्घकालिक",
+    "english_meaning": "lasting for a long period of time",
+    "synonyms": [
+      "prolonged",
+      "extended",
+      "enduring"
+    ],
+    "antonyms": [
+      "short-term",
+      "brief",
+      "transient"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|enrolment|noun|educational statistics": {
+    "hindi_meaning": "नामांकन",
+    "english_meaning": "the action of enrolling or being enrolled in a school",
+    "synonyms": [
+      "registration",
+      "inscription",
+      "admission"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|complement|verb|synergistic addition": {
+    "hindi_meaning": "पूरक बनाना",
+    "english_meaning": "added to something in a way that enhances or improves it",
+    "synonyms": [
+      "supplement",
+      "enhance",
+      "complete"
+    ],
+    "antonyms": [
+      "diminish",
+      "undermine",
+      "deplete"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|meritorious|adjective|achievement quality": {
+    "hindi_meaning": "योग्यतापूर्ण",
+    "english_meaning": "deserving reward or praise",
+    "synonyms": [
+      "praiseworthy",
+      "commendable",
+      "admirable"
+    ],
+    "antonyms": [
+      "deserving",
+      "reprehensible",
+      "blameworthy"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|alumnus|noun|educational status": {
+    "hindi_meaning": "पूर्व छात्र",
+    "english_meaning": "former students of a particular school or college",
+    "synonyms": [
+      "graduates",
+      "old boys"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|holistic|adjective|comprehensive approach": {
+    "hindi_meaning": "समग्र",
+    "english_meaning": "dealing with the whole of something rather than just parts",
+    "synonyms": [
+      "comprehensive",
+      "integrated",
+      "all-inclusive"
+    ],
+    "antonyms": [
+      "fragmentary",
+      "partial",
+      "sectional"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|capacity-building|adjective|professional development": {
+    "hindi_meaning": "क्षमता निर्माण",
+    "english_meaning": "the process of developing and strengthening skills and abilities",
+    "synonyms": [
+      "empowerment",
+      "developmental",
+      "strengthening"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|equip|verb|resource provision": {
+    "hindi_meaning": "सुसज्जित करना",
+    "english_meaning": "provide with the necessary tools or skills",
+    "synonyms": [
+      "furnish",
+      "supply",
+      "arm"
+    ],
+    "antonyms": [
+      "deprive",
+      "strip",
+      "divest"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|governance|noun|administrative management": {
+    "hindi_meaning": "शासन",
+    "english_meaning": "the action or manner of governing an organization or state",
+    "synonyms": [
+      "administration",
+      "management",
+      "rule"
+    ],
+    "antonyms": [
+      "anarchy",
+      "lawlessness",
+      "disorder"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|come into effect|phrase|legal commencement": {
+    "hindi_meaning": "लागू होना",
+    "english_meaning": "to become legally valid or operational",
+    "synonyms": [
+      "take effect",
+      "become operative",
+      "be implemented"
+    ],
+    "antonyms": [
+      "expire",
+      "cease",
+      "lapse"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|branch authorisation|phrase|regulatory permission": {
+    "hindi_meaning": "शाखा प्राधिकरण",
+    "english_meaning": "the official permission granted to open or operate a bank branch",
+    "synonyms": [
+      "branch permit",
+      "branch license",
+      "branch approval"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|commercial bank|phrase|banking sector": {
+    "hindi_meaning": "वाणिज्यिक बैंक",
+    "english_meaning": "financial institutions that provide services to the general public and businesses",
+    "synonyms": [
+      "retail banks",
+      "commercial banking institutions",
+      "business banks"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|small finance bank|phrase|banking sector": {
+    "hindi_meaning": "लघु वित्त बैंक",
+    "english_meaning": "niche banks providing financial services to underserved sections",
+    "synonyms": [
+      "microfinance banks",
+      "niche banks",
+      "specialized finance banks"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|payments bank|phrase|banking sector": {
+    "hindi_meaning": "भुगतान बैंक",
+    "english_meaning": "banks that can accept deposits but cannot issue loans or credit cards",
+    "synonyms": [
+      "deposit-only banks",
+      "payment service providers",
+      "non-lending banks"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|local area bank|phrase|banking sector": {
+    "hindi_meaning": "स्थानीय क्षेत्र के बैंक",
+    "english_meaning": "banks operating within a specific limited geographical area",
+    "synonyms": [
+      "community banks",
+      "local banks",
+      "area-specific banks"
+    ],
+    "antonyms": [
+      "multinational banks",
+      "global banks",
+      "national banks"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|regional rural bank|phrase|banking sector": {
+    "hindi_meaning": "क्षेत्रीय ग्रामीण बैंक",
+    "english_meaning": "specialized banks providing credit to rural areas and agriculture",
+    "synonyms": [
+      "rural banks",
+      "agricultural banks",
+      "regional development banks"
+    ],
+    "antonyms": [
+      "urban banks",
+      "metropolitan banks",
+      "city banks"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|urban co-operative bank|phrase|banking sector": {
+    "hindi_meaning": "शहरी सहकारी बैंक",
+    "english_meaning": "banks owned and operated by members in urban areas",
+    "synonyms": [
+      "urban cooperative institutions",
+      "city cooperative banks",
+      "member-owned urban banks"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|yield|noun|agricultural output": {
+    "hindi_meaning": "पैदावार, उपज",
+    "english_meaning": "the amount of an agricultural product produced",
+    "synonyms": [
+      "output",
+      "production",
+      "harvest"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|eligibility|noun|legal/administrative term": {
+    "hindi_meaning": "पात्रता",
+    "english_meaning": "the state of being qualified or entitled to something",
+    "synonyms": [
+      "qualification",
+      "entitlement",
+      "suitability"
+    ],
+    "antonyms": [
+      "ineligibility",
+      "disqualification",
+      "unsuitability"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|variable rate repo|phrase|monetary policy instrument": {
+    "hindi_meaning": "परिवर्तनीय दर रेपो",
+    "english_meaning": "A type of repurchase agreement where the interest rate is not fixed",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|laf|noun|monetary policy tool": {
+    "hindi_meaning": "तरलता समायोजन सुविधा",
+    "english_meaning": "Liquidity Adjustment Facility used by central banks to manage liquidity",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|evolve|adjective|describing change": {
+    "hindi_meaning": "क्रमिक विकसित होता हुआ",
+    "english_meaning": "Developing gradually or changing over time",
+    "synonyms": [
+      "developing",
+      "progressing",
+      "advancing"
+    ],
+    "antonyms": [
+      "stagnant",
+      "static",
+      "declining"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|liquidity conditions|phrase|economic state": {
+    "hindi_meaning": "तरलता की स्थिति",
+    "english_meaning": "The state of available cash or easily convertible assets in the market",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|operational guidelines|phrase|procedural instructions": {
+    "hindi_meaning": "परिचालन दिशा-निर्देश",
+    "english_meaning": "Rules and procedures for carrying out specific tasks or processes",
+    "synonyms": [
+      "procedures",
+      "protocols",
+      "regulations"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|notified amount|phrase|financial disclosure": {
+    "hindi_meaning": "अधिसूचित राशि",
+    "english_meaning": "The specific sum of money officially announced for a transaction",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|sustain|verb|maintenance action": {
+    "hindi_meaning": "बनाए रखना / सहारा देना",
+    "english_meaning": "to maintain or keep something going over time",
+    "synonyms": [
+      "maintain",
+      "uphold",
+      "preserve"
+    ],
+    "antonyms": [
+      "abandon",
+      "cease",
+      "discontinue"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|citizen scientist|noun|scientific participation": {
+    "hindi_meaning": "नागरिक वैज्ञानिक",
+    "english_meaning": "members of the general public who participate in scientific research",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|biomarker|noun|medical indicator": {
+    "hindi_meaning": "जैविक संकेतक",
+    "english_meaning": "biological molecules found in blood or tissues that are signs of a condition",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|predictive model|noun|statistical modeling": {
+    "hindi_meaning": "पूर्वानुमानित मॉडल",
+    "english_meaning": "mathematical representations used to forecast future outcomes",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|countermeasure|noun|risk mitigation": {
+    "hindi_meaning": "प्रतिवाद / निवारक उपाय",
+    "english_meaning": "an action taken to counteract a danger or threat",
+    "synonyms": [
+      "counteraction",
+      "remedy",
+      "safeguard"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|risk assessment|noun|safety management": {
+    "hindi_meaning": "जोखिम मूल्यांकन",
+    "english_meaning": "the process of evaluating potential risks",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|resilience|noun|biological/psychological trait": {
+    "hindi_meaning": "लचीलापन / पुनरुत्थान क्षमता",
+    "english_meaning": "the capacity to recover quickly from difficulties",
+    "synonyms": [
+      "resiliency",
+      "toughness",
+      "adaptability"
+    ],
+    "antonyms": [
+      "fragility",
+      "vulnerability",
+      "weakness"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|systems-level|adjective|scientific perspective": {
+    "hindi_meaning": "प्रणाली-स्तरीय",
+    "english_meaning": "relating to the whole system rather than individual parts",
+    "synonyms": [
+      "holistic",
+      "comprehensive",
+      "integrated"
+    ],
+    "antonyms": [
+      "individual",
+      "fragmented",
+      "partial"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|tenor|noun|financial duration": {
+    "hindi_meaning": "अवधि (वित्तीय)",
+    "english_meaning": "The period of time until a financial contract expires",
+    "synonyms": [
+      "duration",
+      "term",
+      "period"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|date of reversal|phrase|transaction timing": {
+    "hindi_meaning": "पलटाव की तिथि",
+    "english_meaning": "The date on which a transaction is undone or funds are returned",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|star formation|phrase|astrophysics process": {
+    "hindi_meaning": "तारा निर्माण",
+    "english_meaning": "the process by which stars are created from gas and dust",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|concentration|noun|physical density": {
+    "hindi_meaning": "सांद्रता",
+    "english_meaning": "large amounts of a particular substance gathered in one place",
+    "synonyms": [
+      "density",
+      "accumulation",
+      "mass"
+    ],
+    "antonyms": [
+      "dilution",
+      "dispersion",
+      "scarcity"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|absorption nebula|noun|astronomy term": {
+    "hindi_meaning": "अवशोषण निहारिका",
+    "english_meaning": "a cloud of gas and dust that blocks light from stars behind it",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|emit|verb|physical emission": {
+    "hindi_meaning": "उत्सर्जित करना",
+    "english_meaning": "producing and sending out light or radiation",
+    "synonyms": [
+      "radiate",
+      "discharge",
+      "release"
+    ],
+    "antonyms": [
+      "absorb",
+      "consume",
+      "retain"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|molecular cloud|noun|astronomy term": {
+    "hindi_meaning": "आणविक बादल",
+    "english_meaning": "large clouds of gas and dust containing molecules where stars form",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|luminous|adjective|light intensity": {
+    "hindi_meaning": "प्रकाशमान",
+    "english_meaning": "giving off or shedding light; bright or shining",
+    "synonyms": [
+      "radiant",
+      "brilliant",
+      "shining"
+    ],
+    "antonyms": [
+      "dim",
+      "dark",
+      "obscure"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|supergiant star|noun|astronomy term": {
+    "hindi_meaning": "महादानव तारा",
+    "english_meaning": "a star that is much larger and more luminous than the Sun",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|massive|adjective|physical scale": {
+    "hindi_meaning": "विशालकाय / भारी",
+    "english_meaning": "having great mass; very large and heavy",
+    "synonyms": [
+      "huge",
+      "immense",
+      "colossal"
+    ],
+    "antonyms": [
+      "tiny",
+      "slight",
+      "weightless"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|stellar wind|noun|astrophysics term": {
+    "hindi_meaning": "तारकीय पवन",
+    "english_meaning": "a stream of charged particles released from a star",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|ultraviolet radiation|noun|physics term": {
+    "hindi_meaning": "पराबैंगनी विकिरण",
+    "english_meaning": "electromagnetic radiation with a wavelength shorter than visible light",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|ionize|verb|chemical process": {
+    "hindi_meaning": "आयनित करना",
+    "english_meaning": "to convert an atom or molecule into an ion by adding or removing electrons",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|disperse|verb|physical movement": {
+    "hindi_meaning": "बिखेरना / फैलाना",
+    "english_meaning": "to distribute or spread over a wide area",
+    "synonyms": [
+      "scatter",
+      "diffuse",
+      "disseminate"
+    ],
+    "antonyms": [
+      "collect",
+      "gather",
+      "accumulate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|globule|noun|physical shape": {
+    "hindi_meaning": "बूंदें / गोलाकार पिंड",
+    "english_meaning": "small spherical masses of matter",
+    "synonyms": [
+      "droplet",
+      "bead"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|characteristic|adjective|descriptive quality": {
+    "hindi_meaning": "विशिष्ट / खास",
+    "english_meaning": "typical of a particular person, place, or thing",
+    "synonyms": [
+      "distinctive",
+      "typical",
+      "peculiar"
+    ],
+    "antonyms": [
+      "unusual",
+      "atypical",
+      "uncommon"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|spaceflight|noun|aerospace term": {
+    "hindi_meaning": "अंतरिक्ष उड़ान",
+    "english_meaning": "the activity or process of flying in space",
+    "synonyms": [
+      "astronautics",
+      "cosmonautics",
+      "space travel"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|simulate|adjective|scientific method": {
+    "hindi_meaning": "कृत्रिम या अनुकरण किया हुआ",
+    "english_meaning": "imitation of a real-world process or condition",
+    "synonyms": [
+      "artificial",
+      "mock",
+      "replicated"
+    ],
+    "antonyms": [
+      "authentic",
+      "genuine",
+      "real"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|microbe|noun|biological entity": {
+    "hindi_meaning": "सूक्ष्मजीव",
+    "english_meaning": "microscopic organisms",
+    "synonyms": [
+      "microorganism",
+      "germ",
+      "bacteria"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|mine|verb|data processing": {
+    "hindi_meaning": "डेटा निकालना या खोजना",
+    "english_meaning": "to extract or search through large amounts of data",
+    "synonyms": [
+      "extract",
+      "excavate",
+      "unearth"
+    ],
+    "antonyms": [
+      "deposit",
+      "plant",
+      "bury"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|integrate|verb|data analysis": {
+    "hindi_meaning": "एकीकृत करना",
+    "english_meaning": "to combine various elements into a whole",
+    "synonyms": [
+      "combine",
+      "unite",
+      "merge"
+    ],
+    "antonyms": [
+      "separate",
+      "divide",
+      "disintegrate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|interpret|verb|analytical skill": {
+    "hindi_meaning": "व्याख्या करना",
+    "english_meaning": "to explain the meaning of information or data",
+    "synonyms": [
+      "explain",
+      "clarify",
+      "elucidate"
+    ],
+    "antonyms": [
+      "misinterpret",
+      "obscure",
+      "confuse"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|publishable|adjective|academic standard": {
+    "hindi_meaning": "प्रकाशन योग्य",
+    "english_meaning": "suitable for being printed or released to the public",
+    "synonyms": [
+      "printable",
+      "releasable",
+      "fit"
+    ],
+    "antonyms": [
+      "unpublishable",
+      "unsuitable",
+      "unfit"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|finding|noun|research outcome": {
+    "hindi_meaning": "निष्कर्ष या परिणाम",
+    "english_meaning": "results or conclusions reached after an investigation",
+    "synonyms": [
+      "results",
+      "conclusions",
+      "outcomes"
+    ],
+    "antonyms": [
+      "questions",
+      "hypotheses",
+      "premises"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|drift away|verb|physical movement": {
+    "hindi_meaning": "धीरे-धीरे दूर बहना या खिसकना",
+    "english_meaning": "to move slowly away from a specific point",
+    "synonyms": [
+      "stray",
+      "wander",
+      "float"
+    ],
+    "antonyms": [
+      "approach",
+      "converge",
+      "draw near"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|erode away|verb|geological process": {
+    "hindi_meaning": "धीरे-धीरे घिसकर नष्ट होना",
+    "english_meaning": "to be gradually worn away by natural forces",
+    "synonyms": [
+      "corrode",
+      "wear away",
+      "abrade"
+    ],
+    "antonyms": [
+      "build up",
+      "accumulate",
+      "accrete"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|embed|adjective|physical position": {
+    "hindi_meaning": "जमा हुआ या गहराई से धंसा हुआ",
+    "english_meaning": "fixed firmly and deeply in a surrounding mass",
+    "synonyms": [
+      "implanted",
+      "lodged",
+      "fixed"
+    ],
+    "antonyms": [
+      "detached",
+      "loose",
+      "dislodged"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|expanse|noun|spatial description": {
+    "hindi_meaning": "विस्तार या फैला हुआ क्षेत्र",
+    "english_meaning": "a wide continuous area of something",
+    "synonyms": [
+      "stretch",
+      "extent",
+      "vastness"
+    ],
+    "antonyms": [
+      "narrowness",
+      "limitation",
+      "restriction"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|carry out|verb|action phrase": {
+    "hindi_meaning": "निष्पादित करना या पूरा करना",
+    "english_meaning": "to perform or complete a task or program",
+    "synonyms": [
+      "execute",
+      "implement",
+      "perform"
+    ],
+    "antonyms": [
+      "abandon",
+      "neglect",
+      "halt"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|observing program|noun|scientific research": {
+    "hindi_meaning": "अवलोकन कार्यक्रम",
+    "english_meaning": "a planned series of astronomical observations",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|sensitive|adjective|instrument capability": {
+    "hindi_meaning": "संवेदनशील (सूक्ष्म संकेतों को पकड़ने में सक्षम)",
+    "english_meaning": "capable of detecting very small amounts of light or signal",
+    "synonyms": [
+      "responsive",
+      "acute",
+      "delicate"
+    ],
+    "antonyms": [
+      "insensitive",
+      "unresponsive",
+      "oblivious"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|pick out|verb|identification": {
+    "hindi_meaning": "पहचानना या चुनना",
+    "english_meaning": "to distinguish or identify something from a group",
+    "synonyms": [
+      "identify",
+      "select",
+      "discern"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook",
+      "miss"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|aforesaid|adjective|formal legal": {
+    "hindi_meaning": "उपरोक्त, पूर्वोक्त",
+    "english_meaning": "previously mentioned in the text",
+    "synonyms": [
+      "aforementioned",
+      "said",
+      "preceding"
+    ],
+    "antonyms": [
+      "following",
+      "subsequent",
+      "succeeding"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|clarify|verb|formal communication": {
+    "hindi_meaning": "स्पष्ट किया गया",
+    "english_meaning": "to make a statement or situation less confused and more comprehensible",
+    "synonyms": [
+      "explained",
+      "elucidated",
+      "illuminated"
+    ],
+    "antonyms": [
+      "obscured",
+      "confused",
+      "muddled"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|lock-in period|noun|financial constraint": {
+    "hindi_meaning": "लॉक-इन अवधि",
+    "english_meaning": "a period during which an investment or deposit cannot be withdrawn",
+    "synonyms": [
+      "restriction period",
+      "holding period",
+      "commitment period"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|settle the claim|phrase|legal settlement": {
+    "hindi_meaning": "दावे का निपटान करना",
+    "english_meaning": "to resolve or pay out a demand for money or compensation",
+    "synonyms": [
+      "resolve the claim",
+      "liquidate the claim",
+      "discharge the claim"
+    ],
+    "antonyms": [
+      "contest the claim",
+      "dispute the claim",
+      "reject the claim"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|mobilize|verb|economic activity": {
+    "hindi_meaning": "लामबंद किया गया / जुटाया गया",
+    "english_meaning": "to raise or collect funds for a specific purpose",
+    "synonyms": [
+      "assembled",
+      "marshaled",
+      "arrayed"
+    ],
+    "antonyms": [
+      "disbanded",
+      "dispersed",
+      "dismantled"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|undertake a swap|phrase|financial transaction": {
+    "hindi_meaning": "किया गया विनिमय",
+    "english_meaning": "a financial exchange transaction that has been entered into or performed",
+    "synonyms": [
+      "executed swap",
+      "performed exchange",
+      "concluded swap"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|faint glow|noun|light intensity": {
+    "hindi_meaning": "धुंधली चमक",
+    "english_meaning": "a weak or dim emission of light",
+    "synonyms": [
+      "glimmer",
+      "gleam",
+      "shimmer"
+    ],
+    "antonyms": [
+      "brilliance",
+      "radiance",
+      "blaze"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|premature redemption|phrase|financial term": {
+    "hindi_meaning": "समयपूर्व शोधन",
+    "english_meaning": "The act of reclaiming or paying back a financial instrument before its scheduled maturity date",
+    "synonyms": [
+      "early repayment",
+      "early redemption",
+      "prepayment"
+    ],
+    "antonyms": [
+      "delayed redemption",
+      "maturity"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|sovereign gold bond|noun|financial instrument": {
+    "hindi_meaning": "सॉवरेन गोल्ड बॉन्ड",
+    "english_meaning": "A government-backed security denominated in grams of gold",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|scheme|noun|policy term": {
+    "hindi_meaning": "योजना",
+    "english_meaning": "A large-scale systematic plan or program, often government-led",
+    "synonyms": [
+      "program",
+      "initiative",
+      "strategy"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|redemption price|noun|financial term": {
+    "hindi_meaning": "शोधन मूल्य",
+    "english_meaning": "The specific price at which a bond or security is bought back by the issuer",
+    "synonyms": [
+      "repayment price",
+      "buyback price",
+      "settlement price"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|notification|noun|legal term": {
+    "hindi_meaning": "अधिसूचना",
+    "english_meaning": "An official announcement or formal notice issued by an authority",
+    "synonyms": [
+      "announcement",
+      "declaration",
+      "notice"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|issue date|noun|financial term": {
+    "hindi_meaning": "जारी करने की तिथि",
+    "english_meaning": "The specific date on which a financial instrument is officially released or created",
+    "synonyms": [
+      "release date",
+      "inception date",
+      "effective date"
+    ],
+    "antonyms": [
+      "expiry date",
+      "maturity date"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|interest is payable|phrase|banking term": {
+    "hindi_meaning": "ब्याज देय है",
+    "english_meaning": "The state where the earned interest on a bond is due to be paid to the holder",
+    "synonyms": [
+      "interest due",
+      "interest owed",
+      "interest payable"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|tranche|noun|finance term": {
+    "hindi_meaning": "किस्त या हिस्सा",
+    "english_meaning": "A portion or slice of a larger financial issue or series",
+    "synonyms": [
+      "portion",
+      "installment",
+      "segment"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|simple average|noun|mathematical term": {
+    "hindi_meaning": "साधारण औसत",
+    "english_meaning": "The arithmetic mean calculated by summing values and dividing by the count",
+    "synonyms": [
+      "arithmetic mean",
+      "average",
+      "mean"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|closing price|noun|market term": {
+    "hindi_meaning": "अंतिम भाव",
+    "english_meaning": "The final price at which a security or commodity is traded during a specific business day",
+    "synonyms": [
+      "closing rate",
+      "settlement price",
+      "final price"
+    ],
+    "antonyms": [
+      "opening price"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|purity|noun|technical term": {
+    "hindi_meaning": "शुद्धता",
+    "english_meaning": "The degree to which a metal contains only the specified precious element",
+    "synonyms": [
+      "refinement",
+      "clarity",
+      "cleanness"
+    ],
+    "antonyms": [
+      "impurity",
+      "contamination",
+      "adulteration"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|business day|noun|economic term": {
+    "hindi_meaning": "कार्य दिवस",
+    "english_meaning": "Days during which financial markets and banks are open for operation",
+    "synonyms": [
+      "working day"
+    ],
+    "antonyms": [
+      "weekend",
+      "holiday"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|swap facility|phrase|financial mechanism": {
+    "hindi_meaning": "स्वैप सुविधा",
+    "english_meaning": "A financial arrangement allowing for the exchange of one type of asset or currency for another",
+    "synonyms": [
+      "exchange arrangement",
+      "swap agreement"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|authorised dealer|noun|financial regulation": {
+    "hindi_meaning": "अधिकृत डीलर",
+    "english_meaning": "A financial institution licensed to deal in foreign exchange",
+    "synonyms": [
+      "licensed dealer",
+      "authorized agent"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|captioned subject|phrase|formal correspondence": {
+    "hindi_meaning": "उपरोक्त विषय",
+    "english_meaning": "The subject matter mentioned in the heading or title of the document",
+    "synonyms": [
+      "aforementioned subject",
+      "stated subject",
+      "titled matter"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
   }
 }

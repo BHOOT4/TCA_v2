@@ -1,135 +1,175 @@
 {
-  "sha256": "a55072eaebbac3554c4d7f9ef58c9fde8dae927530825933b347a854ac737579",
+  "sha256": "b83501b384521b7416e937d02d2bbf553bf72d30238e66d75c34a2fd6dac4d96",
   "scores": {
-    "949bd8399d51838c456e": {
-      "id": "949bd8399d51838c456e",
-      "upsc": 10,
-      "banking": 15,
-      "ssc": 5,
-      "category": "Banking/Monetary Policy",
-      "eligible": false,
-      "event": "Routine 14-day Variable Rate Repo (VRR) auction results",
-      "entity": "Reserve Bank of India"
-    },
-    "6e8372986f92f2281f7c": {
-      "id": "6e8372986f92f2281f7c",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Education/Science",
-      "eligible": false,
-      "event": "NASA Aeronautics Educational Gallery",
-      "entity": "NASA"
-    },
-    "48dca8410a46db70857e": {
-      "id": "48dca8410a46db70857e",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Education/Science",
-      "eligible": false,
-      "event": "Aeronautics Physics Lesson",
-      "entity": "NASA"
-    },
-    "702295d202587eb35753": {
-      "id": "702295d202587eb35753",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Education/Science",
-      "eligible": false,
-      "event": "Physics of Free Fall Lesson",
-      "entity": "NASA"
-    },
-    "07785aad337902bcdd64": {
-      "id": "07785aad337902bcdd64",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Education/Science",
-      "eligible": false,
-      "event": "Physics of Free Fall Lesson",
-      "entity": "NASA"
-    },
-    "c078c6b604de9ebdb7ec": {
-      "id": "c078c6b604de9ebdb7ec",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Education/Science",
-      "eligible": false,
-      "event": "Aerodynamic Drag Lesson",
-      "entity": "NASA"
-    },
-    "656c96a994e3437a0c24": {
-      "id": "656c96a994e3437a0c24",
-      "upsc": 85,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Economy/Government Securities",
-      "eligible": true,
-      "event": "Auction of Government of India Dated Securities worth ₹33,000 crore",
-      "entity": "Reserve Bank of India"
-    },
-    "cccb78056b113843c329": {
-      "id": "cccb78056b113843c329",
-      "upsc": 85,
-      "banking": 0,
-      "ssc": 75,
-      "category": "Government Schemes",
-      "eligible": true,
-      "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
-      "entity": "Ministry of Tribal Affairs"
-    },
     "54b4333cadadf8c2b4c2": {
       "id": "54b4333cadadf8c2b4c2",
       "upsc": 20,
       "banking": 0,
-      "ssc": 10,
-      "category": "Science & Astronomy",
+      "ssc": 20,
+      "category": "Science",
       "eligible": false,
-      "event": "Astronomy Picture of the Day: Seagull Nebula",
+      "event": "Astronomy feature: Seagull Nebula (Sh2-296) observation",
       "entity": "NASA"
     },
-    "4e73fd5640d6763fbae1": {
-      "id": "4e73fd5640d6763fbae1",
-      "upsc": 65,
+    "5ff24ac6ab91c8948807": {
+      "id": "5ff24ac6ab91c8948807",
+      "upsc": 0,
+      "banking": 75,
+      "ssc": 0,
+      "category": "Banking/Economy",
+      "eligible": true,
+      "event": "RBI 14-day Variable Rate Repo (VRR) auction under LAF",
+      "entity": "Reserve Bank of India"
+    },
+    "f48c8f12c4904529809b": {
+      "id": "f48c8f12c4904529809b",
+      "upsc": 0,
+      "banking": 70,
+      "ssc": 0,
+      "category": "Banking/Policy",
+      "eligible": true,
+      "event": "Clarification on Swap Facility for FCNR (B) Deposits",
+      "entity": "Reserve Bank of India"
+    },
+    "4d17f8d7820c25ef5610": {
+      "id": "4d17f8d7820c25ef5610",
+      "upsc": 0,
+      "banking": 40,
+      "ssc": 0,
+      "category": "Banking/Reports",
+      "eligible": false,
+      "event": "Scheduled Banks’ Statement of Position in India",
+      "entity": "Reserve Bank of India"
+    },
+    "656c96a994e3437a0c24": {
+      "id": "656c96a994e3437a0c24",
+      "upsc": 0,
+      "banking": 50,
+      "ssc": 0,
+      "category": "Banking/Economy",
+      "eligible": false,
+      "event": "Auction of Government of India Dated Securities",
+      "entity": "Government of India"
+    },
+    "d720a0df737082810288": {
+      "id": "d720a0df737082810288",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Policy/Regulation",
+      "eligible": true,
+      "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs (Oct 2026)",
+      "entity": "Ministry of Health and Family Welfare"
+    },
+    "cccb78056b113843c329": {
+      "id": "cccb78056b113843c329",
+      "upsc": 80,
+      "banking": 0,
+      "ssc": 70,
+      "category": "Scheme/Education",
+      "eligible": true,
+      "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
+      "entity": "Ministry of Tribal Affairs"
+    },
+    "f713cad26e4481b829f0": {
+      "id": "f713cad26e4481b829f0",
+      "upsc": 60,
       "banking": 0,
       "ssc": 40,
-      "category": "Environment",
-      "eligible": true,
-      "event": "Record marine heat wave and sea level rise in California coastal waters (2026)",
-      "entity": "NOAA"
+      "category": "Science/Space",
+      "eligible": false,
+      "event": "NASA Boeing Starliner-1 uncrewed mission planning",
+      "entity": "NASA"
     },
-    "c10962271c1e4b9532f0": {
-      "id": "c10962271c1e4b9532f0",
-      "upsc": 75,
+    "f66937d94665667496ae": {
+      "id": "f66937d94665667496ae",
+      "upsc": 50,
+      "banking": 0,
+      "ssc": 40,
+      "category": "Science/Environment",
+      "eligible": false,
+      "event": "Observation of twin tropical cyclones Kaani and Bertrand",
+      "entity": "NASA"
+    },
+    "1d4cbd2f322434060dfe": {
+      "id": "1d4cbd2f322434060dfe",
+      "upsc": 0,
+      "banking": 90,
+      "ssc": 85,
+      "category": "Banking Regulation",
+      "eligible": true,
+      "event": "RBI Amendment Directions on Branch Authorisation for various bank types (effective April 2027)",
+      "entity": "Reserve Bank of India"
+    },
+    "9564458218feac893c89": {
+      "id": "9564458218feac893c89",
+      "upsc": 0,
+      "banking": 75,
+      "ssc": 65,
+      "category": "Finance/Scheme",
+      "eligible": true,
+      "event": "Premature redemption price announcement for SGB 2020-21 Series III",
+      "entity": "Sovereign Gold Bond Scheme"
+    },
+    "78fd77c2905aa798c1fd": {
+      "id": "78fd77c2905aa798c1fd",
+      "upsc": 65,
       "banking": 0,
       "ssc": 60,
-      "category": "International Relations",
+      "category": "Science & Technology",
       "eligible": true,
-      "event": "Kazakhstan joins Artemis Accords as 79th signatory",
-      "entity": "Artemis Accords"
-    },
-    "f51bebbbf3b60b9547bf": {
-      "id": "f51bebbbf3b60b9547bf",
-      "upsc": 15,
-      "banking": 0,
-      "ssc": 10,
-      "category": "Science & Astronomy",
-      "eligible": false,
-      "event": "Astronomy Picture of the Day: Geminid Meteors",
+      "event": "SpaceX Dragon Crew-13 port relocation and Boeing Starliner-1 mission preparation, Dec 2026",
       "entity": "NASA"
     },
-    "e03642c0e30006854bd7": {
-      "id": "e03642c0e30006854bd7",
-      "upsc": 15,
+    "6fda7b351f3c12d2de0d": {
+      "id": "6fda7b351f3c12d2de0d",
+      "upsc": 0,
       "banking": 0,
-      "ssc": 10,
-      "category": "Science & Astronomy",
+      "ssc": 0,
+      "category": "Environment",
       "eligible": false,
-      "event": "Astronomy Picture of the Day: Asteroid 3200 Phaethon",
-      "entity": "NASA"
+      "event": "Wildlife observation at Kennedy Space Center",
+      "entity": "NASA Kennedy Space Center"
+    },
+    "823a3d02e3213066254d": {
+      "id": "823a3d02e3213066254d",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 65,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Hubble Space Telescope discovery of Free-floating Evaporating Gaseous Globules (frEGGs)",
+      "entity": "Hubble Space Telescope"
+    },
+    "42cef52d9ffa73746922": {
+      "id": "42cef52d9ffa73746922",
+      "upsc": 40,
+      "banking": 0,
+      "ssc": 40,
+      "category": "Science & Technology",
+      "eligible": false,
+      "event": "Solar differential rotation and magnetic filaments observation",
+      "entity": "Sun"
+    },
+    "c842bad561ef3d51862f": {
+      "id": "c842bad561ef3d51862f",
+      "upsc": 65,
+      "banking": 0,
+      "ssc": 50,
+      "category": "Geography/Environment",
+      "eligible": false,
+      "event": "Geological and biological study of Lake Magadi, Kenya",
+      "entity": "Lake Magadi"
+    },
+    "3bc6db398811c499b47d": {
+      "id": "3bc6db398811c499b47d",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 70,
+      "category": "Science & Technology/Space Research",
+      "eligible": true,
+      "event": "NASA Data to Discovery Challenge for spaceflight research",
+      "entity": "NASA Open Science Data Repository"
     }
   }
 }

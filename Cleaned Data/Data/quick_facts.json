@@ -1,50 +1,89 @@
 [
   {
-    "id": "656c96a994e3437a0c24",
-    "article_key": "603bf2fa8a3c9fba82e6251aa269cd3ba9e43fedc02b947ff73bff4a5ed7414f",
+    "id": "1d4cbd2f322434060dfe",
+    "article_key": "d1468139572db34e2c65d0d5753e3e4e5ed94b97963bea1c27ce378db95ba147",
     "quick_facts": [
-      "Government of India (GoI) announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore.",
-      "The securities include 6.53% GS 2031 for ₹19,000 crore and 7.71% GS 2066 for ₹14,000 crore.",
-      "Competitive and non-competitive bids must be submitted on the Reserve Bank of India Core Banking Solution (e-Kuber system) on December 18, 2026 (Friday).",
-      "The auction will be conducted using multiple price method.",
-      "Payment by successful bidders will have to be made on December 21, 2026 (Monday)."
+      "The Reserve Bank issued draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, to seek stakeholder feedback.",
+      "The Reserve Bank has issued Amendment Directions for various bank types including Commercial Banks, Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, and Rural Co-operative Banks.",
+      "The Amendment Directions are titled Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026, and several others for different bank categories.",
+      "The issued Amendment Directions shall come into effect from April 1, 2027.",
+      "The Reserve Bank had reviewed the Business Correspondent framework for banks."
     ],
     "fact_evidence": [
       {
-        "text": "Government of India (GoI) announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore.",
+        "text": "The Reserve Bank issued draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, to seek stakeholder feedback.",
         "evidence_ids": [
-          0,
-          65
+          0
         ]
       },
       {
-        "text": "The securities include 6.53% GS 2031 for ₹19,000 crore and 7.71% GS 2066 for ₹14,000 crore.",
+        "text": "The Reserve Bank has issued Amendment Directions for various bank types including Commercial Banks, Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, and Rural Co-operative Banks.",
         "evidence_ids": [
-          65
+          4
         ]
       },
       {
-        "text": "Competitive and non-competitive bids must be submitted on the Reserve Bank of India Core Banking Solution (e-Kuber system) on December 18, 2026 (Friday).",
+        "text": "The Amendment Directions are titled Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026, and several others for different bank categories.",
         "evidence_ids": [
-          7,
-          10
+          4
         ]
       },
       {
-        "text": "The auction will be conducted using multiple price method.",
+        "text": "The issued Amendment Directions shall come into effect from April 1, 2027.",
         "evidence_ids": [
-          6
+          4
         ]
       },
       {
-        "text": "Payment by successful bidders will have to be made on December 21, 2026 (Monday).",
+        "text": "The Reserve Bank had reviewed the Business Correspondent framework for banks.",
         "evidence_ids": [
-          8,
-          65
+          0
         ]
       }
     ],
     "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "d720a0df737082810288",
+    "article_key": "aa62ba13e83bc7f210e9846a9578af93e453821e0d4e712176be7bf47428b824",
+    "quick_facts": [
+      "Risk-based inspections have covered more than 1,400 premises since December 2022.",
+      "Draft rules issued on 28 October 2026 propose immediate suspension of a manufacturing licence when a Government Analyst declares a drug Not of Standard Quality on five specified parameters.",
+      "As on 27 March 2026, ₹756 crore had been released to States and Union Territories as part of the Central Share for the Strengthening of States’ Drug Regulatory System (SSDRS) scheme.",
+      "As on 24 July 2026, more than 1,100 cough syrup manufacturers and 420 blood centres have been subjected to intensive audits."
+    ],
+    "fact_evidence": [
+      {
+        "text": "Risk-based inspections have covered more than 1,400 premises since December 2022.",
+        "evidence_ids": [
+          5,
+          32
+        ]
+      },
+      {
+        "text": "Draft rules issued on 28 October 2026 propose immediate suspension of a manufacturing licence when a Government Analyst declares a drug Not of Standard Quality on five specified parameters.",
+        "evidence_ids": [
+          6,
+          7,
+          59
+        ]
+      },
+      {
+        "text": "As on 27 March 2026, ₹756 crore had been released to States and Union Territories as part of the Central Share for the Strengthening of States’ Drug Regulatory System (SSDRS) scheme.",
+        "evidence_ids": [
+          35,
+          36
+        ]
+      },
+      {
+        "text": "As on 24 July 2026, more than 1,100 cough syrup manufacturers and 420 blood centres have been subjected to intensive audits.",
+        "evidence_ids": [
+          34
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
     "verification": "ai_source_check_not_independent"
   },
   {
@@ -94,28 +133,213 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "c10962271c1e4b9532f0",
-    "article_key": "68daaab30e85bcfce0d39ceb1c7fd39ee10cb818e8df4742f06638656b83aaf7",
+    "id": "3bc6db398811c499b47d",
+    "article_key": "0f351b301e3b6e5cbcab826d5d7666e08931225589b440f06e7754b211948816",
     "quick_facts": [
-      "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday.",
-      "Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach.",
-      "The signing occurred on the sidelines of the Group of 20 Leaders’ Summit."
+      "Crew-3 performed the second harvest of chiles aboard the International Space Station for the Plant Habitat-04 experiment.",
+      "Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "The challenge has two tracks: Precision Health Track and Space Crops Track.",
+      "The challenge offers $380,000 in prizes with Phase 1 Submission Open Date: December 10, 2026 and Phase 1 Submission Deadline: February 23, 2027."
     ],
     "fact_evidence": [
       {
-        "text": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday.",
+        "text": "Crew-3 performed the second harvest of chiles aboard the International Space Station for the Plant Habitat-04 experiment.",
         "evidence_ids": [
           1
         ]
       },
       {
-        "text": "Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach.",
+        "text": "Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+        "evidence_ids": [
+          7
+        ]
+      },
+      {
+        "text": "The challenge has two tracks: Precision Health Track and Space Crops Track.",
+        "evidence_ids": [
+          9,
+          11,
+          12
+        ]
+      },
+      {
+        "text": "The challenge offers $380,000 in prizes with Phase 1 Submission Open Date: December 10, 2026 and Phase 1 Submission Deadline: February 23, 2027.",
+        "evidence_ids": [
+          13
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "5ff24ac6ab91c8948807",
+    "article_key": "d4cc49fc5736dd618c7cadae4608c44ddf811ffe8a1e145ab315caf7902d3696",
+    "quick_facts": [
+      "RBI will conduct a 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026.",
+      "The auction is being conducted following a review of current and evolving liquidity conditions.",
+      "The notified amount for the auction is ₹ 2,00,000 crore.",
+      "The auction window timing is 09:30 AM to 10:00 AM.",
+      "The date of reversal is December 30, 2026 (Wednesday)."
+    ],
+    "fact_evidence": [
+      {
+        "text": "RBI will conduct a 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The auction is being conducted following a review of current and evolving liquidity conditions.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The notified amount for the auction is ₹ 2,00,000 crore.",
         "evidence_ids": [
           3
         ]
       },
       {
-        "text": "The signing occurred on the sidelines of the Group of 20 Leaders’ Summit.",
+        "text": "The auction window timing is 09:30 AM to 10:00 AM.",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "The date of reversal is December 30, 2026 (Wednesday).",
+        "evidence_ids": [
+          3
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "823a3d02e3213066254d",
+    "article_key": "59f4303541b87cc25942f0e03c775a6187656525e606d0f33ccc124ca5ed272a",
+    "quick_facts": [
+      "NASA, ESA/Hubble, and R. Sahai released a new image from the Hubble Space Telescope featuring a rarely seen site of star formation.",
+      "The Northern Coalsack Nebula is an absorption nebula in the constellation Cygnus (The Swan) that is visible by an absence of light.",
+      "The scene contains two dark globules named “Free-floating Evaporating Gaseous Globules”, or “frEGGs”, where new stars are forming.",
+      "Astronomers used Hubble to carry out an observing program (#15208; PI: Sahai) to study two dozen frEGGs.",
+      "Researchers aim to understand how frEGGs form and how their formation shapes the birth of stars within them."
+    ],
+    "fact_evidence": [
+      {
+        "text": "NASA, ESA/Hubble, and R. Sahai released a new image from the Hubble Space Telescope featuring a rarely seen site of star formation.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "The Northern Coalsack Nebula is an absorption nebula in the constellation Cygnus (The Swan) that is visible by an absence of light.",
+        "evidence_ids": [
+          3,
+          4
+        ]
+      },
+      {
+        "text": "The scene contains two dark globules named “Free-floating Evaporating Gaseous Globules”, or “frEGGs”, where new stars are forming.",
+        "evidence_ids": [
+          12,
+          15
+        ]
+      },
+      {
+        "text": "Astronomers used Hubble to carry out an observing program (#15208; PI: Sahai) to study two dozen frEGGs.",
+        "evidence_ids": [
+          23
+        ]
+      },
+      {
+        "text": "Researchers aim to understand how frEGGs form and how their formation shapes the birth of stars within them.",
+        "evidence_ids": [
+          24
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "9564458218feac893c89",
+    "article_key": "0e2741321f47e4a0a065d65f5c778ae71eef80e4e43638efe6b544e38c06ea9a",
+    "quick_facts": [
+      "The premature redemption of SGB 2020-21 Series III is due on December 16, 2026.",
+      "The SGB 2020-21 Series III was issued on June 16, 2020.",
+      "The redemption price of SGB is based on the simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA).",
+      "The redemption price for premature redemption due on December 16, 2026, shall be ₹12,624/- per unit of SGB.",
+      "The redemption price is based on the simple average of closing price of gold for December 11, December 14, and December 15, 2026."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The premature redemption of SGB 2020-21 Series III is due on December 16, 2026.",
+        "evidence_ids": [
+          0,
+          1
+        ]
+      },
+      {
+        "text": "The SGB 2020-21 Series III was issued on June 16, 2020.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The redemption price of SGB is based on the simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA).",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "The redemption price for premature redemption due on December 16, 2026, shall be ₹12,624/- per unit of SGB.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "The redemption price is based on the simple average of closing price of gold for December 11, December 14, and December 15, 2026.",
+        "evidence_ids": [
+          4
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "f48c8f12c4904529809b",
+    "article_key": "b5b6318dacbcc3834bfdb4edb497518e1da7a35d62fff83666c1f49d3a8d8605",
+    "quick_facts": [
+      "RBI issued a notification regarding the Swap Facility for FCNR (B) Deposits on December 15, 2026.",
+      "The notification is addressed to All Authorised Dealer Category-I Banks.",
+      "In the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim in respect of the FCNR(B) deposit mobilized under the swap scheme and held in the deceased depositor’s name.",
+      "The swap undertaken by the bank with the Reserve Bank against such mobilized FCNR (B) deposits would not be cancelled."
+    ],
+    "fact_evidence": [
+      {
+        "text": "RBI issued a notification regarding the Swap Facility for FCNR (B) Deposits on December 15, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The notification is addressed to All Authorised Dealer Category-I Banks.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "In the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim in respect of the FCNR(B) deposit mobilized under the swap scheme and held in the deceased depositor’s name.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "The swap undertaken by the bank with the Reserve Bank against such mobilized FCNR (B) deposits would not be cancelled.",
         "evidence_ids": [
           3
         ]

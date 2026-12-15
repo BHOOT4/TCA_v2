@@ -1,80 +1,266 @@
 [
   {
-    "id": "656c96a994e3437a0c24",
-    "title": "Auction of Government of India Dated Securities",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194",
+    "id": "1d4cbd2f322434060dfe",
+    "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
     "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64194"
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201"
     ],
-    "published": "2026-12-14T19:15:00+05:30",
+    "published": "2026-12-15T19:20:00+05:30",
     "date_status": "feed_date",
     "classification": {
-      "id": "656c96a994e3437a0c24",
-      "upsc": 85,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Economy/Government Securities",
+      "id": "1d4cbd2f322434060dfe",
+      "upsc": 0,
+      "banking": 90,
+      "ssc": 85,
+      "category": "Banking Regulation",
       "eligible": true,
-      "event": "Auction of Government of India Dated Securities worth ₹33,000 crore",
+      "event": "RBI Amendment Directions on Branch Authorisation for various bank types (effective April 2027)",
       "entity": "Reserve Bank of India"
     },
     "exam_labels": [
-      "upsc",
       "banking",
       "ssc"
     ],
     "primary_exam": "banking",
-    "article": "Press Releases\n| () | \n| Date : Dec 14, 2026 | \n| Auction of Government of India Dated Securities | \n| Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore as per the following details: 2.\n\nGoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above.\n\nThe auction will be conducted using multiple price method.\n\nBoth competitive and non-competitive bids for the auction should be submitted in electronic format on the Reserve Bank of India Core Banking Solution (e-Kuber system) on December 18, 2026 (Friday).\n\nThe non-competitive bids should be submitted between 10:30 a.m. and 11:00 a.m. and the competitive bids should be submitted between 10:30 a.m. and 11:30 a.m. The result will be announced on the same day and payment by successful bidders will have to be made on December 21, 2026 (Monday).\n\nBids for underwriting of the Additional Competitive Underwriting (ACU) portion can be submitted by ‘Primary Dealers’ from 09:00 a.m. up to 09:30 a.m. on December 18, 2026 (Friday) on the Reserve Bank of India Core Banking Solution (e-Kuber system).\n\nThe securities will be eligible for “When Issued” trading for a period commencing from December 15, 2026 – December 18, 2026.\n\nThe securities will be issued for a minimum amount of ₹10,000/- (nominal) and in multiples of ₹10,000/- thereafter.\n\nIn all the auctions, Government security up to 5% of the notified amount for sale of individual security will be allotted to the eligible individuals and institutions under the Scheme for Non-competitive Bidding Facility in the Auctions of Government Securities.\n\nAllotment under the non-competitive segment will be at the weighted average rate of yield/price of the successful bids that will emerge in the auction on the basis of the competitive bidding.\n\nInvestments by Non-Residents are subject to the guidelines on ‘Fully Accessible Route’ for Investment by Non-residents in Government Securities and other related guidelines as issued by the Reserve Bank from time to time. | \n| Sr No | Security | Date of Repayment | Notified Amount (₹ Crore) | GoI specific Notification | Auction Date | Settlement Date | \n| 1 | 6.53% GS 2031 | Sep 07, 2031 | 19,000 | F.No.4(1)-B(W&M)/2026 dated December 14, 2026 | December 18, 2026 (Friday) | December 21, 2026 (Monday) | \n| 2 | 7.71% GS 2066 | May 18, 2066 | 14,000 |  |  |  | \n|  | Total |  | 33,000 |  |  |  |",
+    "article": "| | The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, for seeking feedback from stakeholders.\n\nAccordingly, the Reserve Bank has today issued the following Amendment Directions, which shall come into effect from April 1, 2027:       Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 (Brij Raj)            Chief General Manager Press Release: 2026-2027/1723 |  |",
     "article_method": "extractive_modular",
-    "source_hash": "2e06cddf4c128496fa73a8690a71926910602b084cc3a4db6836c400ca489067",
+    "source_hash": "a2f95e86764877e9429c9790efe3f47f86ff3b8a938232a456e7d2ae9cc61d7d",
     "selected_sentences": [
       {
         "id": 0,
-        "text": "Press Releases\n| () | \n| Date : Dec 14, 2026 | \n| Auction of Government of India Dated Securities | \n| Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹33,000 crore as per the following details: 2."
+        "text": "| | The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, for seeking feedback from stakeholders."
       },
       {
-        "id": 1,
-        "text": "GoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above."
-      },
-      {
-        "id": 6,
-        "text": "The auction will be conducted using multiple price method."
-      },
-      {
-        "id": 7,
-        "text": "Both competitive and non-competitive bids for the auction should be submitted in electronic format on the Reserve Bank of India Core Banking Solution (e-Kuber system) on December 18, 2026 (Friday)."
-      },
-      {
-        "id": 8,
-        "text": "The non-competitive bids should be submitted between 10:30 a.m. and 11:00 a.m. and the competitive bids should be submitted between 10:30 a.m. and 11:30 a.m. The result will be announced on the same day and payment by successful bidders will have to be made on December 21, 2026 (Monday)."
-      },
-      {
-        "id": 10,
-        "text": "Bids for underwriting of the Additional Competitive Underwriting (ACU) portion can be submitted by ‘Primary Dealers’ from 09:00 a.m. up to 09:30 a.m. on December 18, 2026 (Friday) on the Reserve Bank of India Core Banking Solution (e-Kuber system)."
-      },
-      {
-        "id": 12,
-        "text": "The securities will be eligible for “When Issued” trading for a period commencing from December 15, 2026 – December 18, 2026."
-      },
-      {
-        "id": 24,
-        "text": "The securities will be issued for a minimum amount of ₹10,000/- (nominal) and in multiples of ₹10,000/- thereafter."
-      },
-      {
-        "id": 26,
-        "text": "In all the auctions, Government security up to 5% of the notified amount for sale of individual security will be allotted to the eligible individuals and institutions under the Scheme for Non-competitive Bidding Facility in the Auctions of Government Securities."
-      },
-      {
-        "id": 31,
-        "text": "Allotment under the non-competitive segment will be at the weighted average rate of yield/price of the successful bids that will emerge in the auction on the basis of the competitive bidding."
-      },
-      {
-        "id": 65,
-        "text": "Investments by Non-Residents are subject to the guidelines on ‘Fully Accessible Route’ for Investment by Non-residents in Government Securities and other related guidelines as issued by the Reserve Bank from time to time. | \n| Sr No | Security | Date of Repayment | Notified Amount (₹ Crore) | GoI specific Notification | Auction Date | Settlement Date | \n| 1 | 6.53% GS 2031 | Sep 07, 2031 | 19,000 | F.No.4(1)-B(W&M)/2026 dated December 14, 2026 | December 18, 2026 (Friday) | December 21, 2026 (Monday) | \n| 2 | 7.71% GS 2066 | May 18, 2066 | 14,000 |  |  |  | \n|  | Total |  | 33,000 |  |  |  |"
+        "id": 4,
+        "text": "Accordingly, the Reserve Bank has today issued the following Amendment Directions, which shall come into effect from April 1, 2027:       Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 (Brij Raj)            Chief General Manager Press Release: 2026-2027/1723 |  |"
       }
     ],
     "topic": "Reserve Bank of India",
-    "event": "Auction of Government of India Dated Securities worth ₹33,000 crore",
+    "event": "RBI Amendment Directions on Branch Authorisation for various bank types (effective April 2027)",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "d720a0df737082810288",
+    "title": "Maintaining Drugs Standards",
+    "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151300",
+    "source_urls": [
+      "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151300"
+    ],
+    "published": "2026-12-15T00:00:00+05:30",
+    "date_status": "listing_date",
+    "classification": {
+      "id": "d720a0df737082810288",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Policy/Regulation",
+      "eligible": true,
+      "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs (Oct 2026)",
+      "entity": "Ministry of Health and Family Welfare"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "India regulates the quality of medicines under the Drugs and Cosmetics Act, 1940 and the Drugs Rules, 1945, through licensing and inspection by State Licensing Authorities.\n\nStates and Union Territories tested more than 1.41 lakh drug samples in 2025-26, against 84,874 in 2020-21.\n\nRisk-based inspections, which select drug manufacturing and testing firms on criteria such as the number of drugs declared Not of Standard Quality, complaints and the criticality of the products, have covered more than 1,400 premises since December 2022.\n\nDraft rules of the Ministry of Health and Family Welfare propose immediate suspension of a manufacturing licence when a Government Analyst declares a drug Not of Standard Quality on five specified parameters.\n\nThe draft rules, issued on 28 October 2026, follow deliberations of the Drugs Consultative Committee and recommendations of the Drugs Technical Advisory Board, and aim to strengthen regulatory oversight and ensure prompt action against substandard medicines.\n\nThe Drugs and Cosmetics Act, 1940 provides the legal framework for regulating imported and domestically manufactured drugs, including standards for their safety, quality, and efficacy.\n\nThe Drugs Rules, 1945, made under the Act, set out the licensing, inspection, manufacturing and compliance requirements.\n\nAt the national level, the Central Drugs Standard Control Organisation (CDSCO) is the national drugs regulatory authority of India and coordinates the work of State Drug Control Organisations.\n\nThe Drugs Technical Advisory Board (DTAB) advises the Central and State Governments on technical matters under the Act.\n\nThe Drugs Consultative Committee (DCC) advises on uniformity in the administration of the Act across the country.\n\nAs on 24 July 2026, 80 drugs testing laboratories function in States and Union Territories.\n| Three Terms in the Act | \n|---|\n| Not of Standard Quality (NSQ): A drug that does not meet the standard in the Second Schedule of the Act.\n\nSpurious: A drug is considered spurious if it is manufactured under the name of another drug, is an imitation intended to deceive, bears a false manufacturer’s name, claims to be produced by a non-existent manufacturer, or has been wholly or partly substituted with another substance.\n\nAdulterated: A drug is “adulterated” if it is filthy, decomposed, contaminated or insanitary, has a harmful container or toxic substance, uses a non-prescribed colour, or has been diluted/mixed so as to reduce its quality or strength. | \nThe Indian Pharmacopoeia: The Book of Standards\nThe Indian Pharmacopoeia (IP) prescribes the official standards for drugs produced or marketed in India, and these standards are legally enforceable.\n\nIt is published by the Indian Pharmacopoeia Commission (IPC), an autonomous institution under the Ministry of Health and Family Welfare, on the Ministry’s behalf.\n\nThe tenth edition, IP 2026, added 121 new monographs, taking the total to 3,340.\n\nAs on 2 January 2026, the IP is recognised in 19 countries of the global South.\n\nIt covers tests for identity, impurities and assay or potency and, for injectables, tests including sterility. | \nTesting and Surveillance of Medicines\nDrug samples tested by States and Union Territories rose from 84,874 in 2020-21 to 1,41,322 in 2025-26.\n\nSUGAM Labs, an online portal in place since September 2023, integrates the drug testing labs of CDSCO and automates the entire testing workflow, including tracking the testing status in the laboratories.\n\nIn February 2024, CDSCO published guidelines providing Central and State drug inspectors with a uniform drug-sampling methodology.\n\nCDSCO, in collaboration with State regulators, initiated risk-based inspections of drug manufacturing and testing firms in December 2022.\n\nAs on 30 November 2026, CDSCO and State Drugs Controllers had inspected more than 1,400 premises since December 2022.\n\nOn the findings, State Licensing Authorities took more than 1,050 actions, including warning letters, show cause notices, stop production orders, and suspension or cancellation of licences or product licences.\n\nMore than 1,100 cough syrup manufacturers and 420 blood centres have been subjected to intensive audits, as on 24 July 2026, with increased market surveillance sampling of syrup formulations by Central and State drug regulators.\n\nTesting capacity: Strengthening of States’ Drug Regulatory System (SSDRS)\nThe SSDRS scheme upgrades existing State laboratories, sets up new drug testing laboratories and upgrades drug control offices.\n\nAs on 27 March 2026, ₹756 crore had been released to States and Union Territories as part of the Central Share.\n\nNineteen new drug testing labs have been constructed and 28 existing labs have been upgraded.\n\nAfter the sale: Pharmacovigilance Programme of India (PvPI)\nPvPI collects adverse event reports on medical products from Adverse Drug Reaction Monitoring Centres across the country.\n\nIndia rose from 123rd in 2009-2014 to 8th in 2025 in contributions to the World Health Organization (WHO) pharmacovigilance database.\n\nBuilding Quality: Revised Schedule M\nSchedule M is the part of the Drugs Rules, 1945 that sets out Good Manufacturing Practices and the requirements of premises, plant and equipment for pharmaceutical products.\n\nIt was revised on 28 December 2023, in line with WHO international standards.\n\nThe revised Schedule came into effect from 29 June 2024 for manufacturers with turnover of more than ₹250 crore, and from 1 January 2026 for those with turnover of less than ₹250 crore.\n\nQR Codes and Traceability of Medicines\nSchedule H2 provides for the affixation of a Bar Code or Quick Response (QR) Code on the packaging of specified drug products to facilitate their authentication and traceability across the supply chain.\n\nSince 1 August 2023, Schedule H2 has covered the top-300 drug formulation brands.\n\nSchedule H2 will also cover all vaccines, narcotic and psychotropic drugs and anti-cancer drugs from 1 July 2027, and all antimicrobials from 1 July 2028.\n\nUnder a separate amendment of 18 January 2022, every active pharmaceutical ingredient, whether manufactured or imported, must carry a QR code on each level of packaging.\n\nPenalties for Spurious and Adulterated Drugs\nThe Act was amended by the Drugs and Cosmetics (Amendment) Act, 2008 to provide stricter penalties for the manufacture of spurious and adulterated drugs.\n\nManufacturing or sale of an adulterated or spurious drug likely to cause death or grievous hurt carries imprisonment of not less than 10 years, extendable to life.\n\nThe fine is at least ₹10 lakh or three times the value of the drugs confiscated, whichever is more.\n\nFor other spurious drugs, imprisonment is not less than 7 years, extendable to life, with a fine of at least ₹3 lakh or three times the value of the drugs confiscated, whichever is more.\n\nThe 2026 Proposal: Prompt Action on NSQ Findings\nDraft rules of 28 October 2026 propose faster action on a drug found Not of Standard Quality on key parameters.\n\nThe Proposed Changes at a Glance\n| Provision | Existing Rules | Draft Rules | \n|---|---|---|\n| Licence action | Suspension or cancellation after an opportunity to show cause. | Immediate suspension based on a Government Analyst’s Test report, declaring the drug NSQ on testing parameters: Assay, Dissolution, Related Substance/Impurity and Sterility. | \n| Duration | For such period as the authority thinks fit. | Until the licensee carries out an effective root cause analysis and implements Corrective Action and Preventive Action (CAPA).\n\nRevocation only after the licensing authority verifies CAPA. | \n| Test report (Form 13) | Delivered to the Inspector who submitted the sample. | Copy also to the Drugs Controller General of India, the State or Union Territory authority for the site, and the manufacturer and marketer on the label. | \n| Appeal | Within ninety days of receiving a copy of the order. | Extended to suspensions under the new provision. | \n| The Five Parameters | \n|---|\n| Assay: Measures the quantity of the active ingredient in the drug.\n\nSterility: A test applied to sterile products such as injectables/parenterals. | \nThe proposal follows deliberations at the 65th meeting of the Drugs Consultative Committee, held on 20 December 2024, and the recommendation of the 92nd meeting of the Drugs Technical Advisory Board, held on 24 April 2025.\n\nQuality for Every Citizen: Jan Aushadhi Safeguards\nUnder the Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP), only plants certified as WHO-GMP compliant by CDSCO after direct inspection are eligible to supply medicines.\n\nSamples are drawn from 100% of batches at warehouses, and medicines are dispatched only after passing tests.\n\nTesting is carried out only at laboratories accredited by the National Accreditation Board for Testing and Calibration Laboratories (NABL).\n\nAlthough Jan Aushadhi Kendras serve about 15 lakh consumers daily, 604 grievances were reported regarding quality related issues in FY 2025-26.",
+    "article_method": "extractive_modular",
+    "source_hash": "c0770462ee0bc2a0217b3797d8907ab469597f47b1363904b8005b46cb94d0d8",
+    "selected_sentences": [
+      {
+        "id": 2,
+        "text": "India regulates the quality of medicines under the Drugs and Cosmetics Act, 1940 and the Drugs Rules, 1945, through licensing and inspection by State Licensing Authorities."
+      },
+      {
+        "id": 3,
+        "text": "States and Union Territories tested more than 1.41 lakh drug samples in 2025-26, against 84,874 in 2020-21."
+      },
+      {
+        "id": 5,
+        "text": "Risk-based inspections, which select drug manufacturing and testing firms on criteria such as the number of drugs declared Not of Standard Quality, complaints and the criticality of the products, have covered more than 1,400 premises since December 2022."
+      },
+      {
+        "id": 6,
+        "text": "Draft rules of the Ministry of Health and Family Welfare propose immediate suspension of a manufacturing licence when a Government Analyst declares a drug Not of Standard Quality on five specified parameters."
+      },
+      {
+        "id": 7,
+        "text": "The draft rules, issued on 28 October 2026, follow deliberations of the Drugs Consultative Committee and recommendations of the Drugs Technical Advisory Board, and aim to strengthen regulatory oversight and ensure prompt action against substandard medicines."
+      },
+      {
+        "id": 9,
+        "text": "The Drugs and Cosmetics Act, 1940 provides the legal framework for regulating imported and domestically manufactured drugs, including standards for their safety, quality, and efficacy."
+      },
+      {
+        "id": 10,
+        "text": "The Drugs Rules, 1945, made under the Act, set out the licensing, inspection, manufacturing and compliance requirements."
+      },
+      {
+        "id": 14,
+        "text": "At the national level, the Central Drugs Standard Control Organisation (CDSCO) is the national drugs regulatory authority of India and coordinates the work of State Drug Control Organisations."
+      },
+      {
+        "id": 15,
+        "text": "The Drugs Technical Advisory Board (DTAB) advises the Central and State Governments on technical matters under the Act."
+      },
+      {
+        "id": 16,
+        "text": "The Drugs Consultative Committee (DCC) advises on uniformity in the administration of the Act across the country."
+      },
+      {
+        "id": 17,
+        "text": "As on 24 July 2026, 80 drugs testing laboratories function in States and Union Territories.\n| Three Terms in the Act | \n|---|\n| Not of Standard Quality (NSQ): A drug that does not meet the standard in the Second Schedule of the Act."
+      },
+      {
+        "id": 18,
+        "text": "Spurious: A drug is considered spurious if it is manufactured under the name of another drug, is an imitation intended to deceive, bears a false manufacturer’s name, claims to be produced by a non-existent manufacturer, or has been wholly or partly substituted with another substance."
+      },
+      {
+        "id": 19,
+        "text": "Adulterated: A drug is “adulterated” if it is filthy, decomposed, contaminated or insanitary, has a harmful container or toxic substance, uses a non-prescribed colour, or has been diluted/mixed so as to reduce its quality or strength. | \nThe Indian Pharmacopoeia: The Book of Standards\nThe Indian Pharmacopoeia (IP) prescribes the official standards for drugs produced or marketed in India, and these standards are legally enforceable."
+      },
+      {
+        "id": 20,
+        "text": "It is published by the Indian Pharmacopoeia Commission (IPC), an autonomous institution under the Ministry of Health and Family Welfare, on the Ministry’s behalf."
+      },
+      {
+        "id": 21,
+        "text": "The tenth edition, IP 2026, added 121 new monographs, taking the total to 3,340."
+      },
+      {
+        "id": 24,
+        "text": "As on 2 January 2026, the IP is recognised in 19 countries of the global South."
+      },
+      {
+        "id": 26,
+        "text": "It covers tests for identity, impurities and assay or potency and, for injectables, tests including sterility. | \nTesting and Surveillance of Medicines\nDrug samples tested by States and Union Territories rose from 84,874 in 2020-21 to 1,41,322 in 2025-26."
+      },
+      {
+        "id": 27,
+        "text": "SUGAM Labs, an online portal in place since September 2023, integrates the drug testing labs of CDSCO and automates the entire testing workflow, including tracking the testing status in the laboratories."
+      },
+      {
+        "id": 28,
+        "text": "In February 2024, CDSCO published guidelines providing Central and State drug inspectors with a uniform drug-sampling methodology."
+      },
+      {
+        "id": 31,
+        "text": "CDSCO, in collaboration with State regulators, initiated risk-based inspections of drug manufacturing and testing firms in December 2022."
+      },
+      {
+        "id": 32,
+        "text": "As on 30 November 2026, CDSCO and State Drugs Controllers had inspected more than 1,400 premises since December 2022."
+      },
+      {
+        "id": 33,
+        "text": "On the findings, State Licensing Authorities took more than 1,050 actions, including warning letters, show cause notices, stop production orders, and suspension or cancellation of licences or product licences."
+      },
+      {
+        "id": 34,
+        "text": "More than 1,100 cough syrup manufacturers and 420 blood centres have been subjected to intensive audits, as on 24 July 2026, with increased market surveillance sampling of syrup formulations by Central and State drug regulators."
+      },
+      {
+        "id": 35,
+        "text": "Testing capacity: Strengthening of States’ Drug Regulatory System (SSDRS)\nThe SSDRS scheme upgrades existing State laboratories, sets up new drug testing laboratories and upgrades drug control offices."
+      },
+      {
+        "id": 36,
+        "text": "As on 27 March 2026, ₹756 crore had been released to States and Union Territories as part of the Central Share."
+      },
+      {
+        "id": 37,
+        "text": "Nineteen new drug testing labs have been constructed and 28 existing labs have been upgraded."
+      },
+      {
+        "id": 38,
+        "text": "After the sale: Pharmacovigilance Programme of India (PvPI)\nPvPI collects adverse event reports on medical products from Adverse Drug Reaction Monitoring Centres across the country."
+      },
+      {
+        "id": 40,
+        "text": "India rose from 123rd in 2009-2014 to 8th in 2025 in contributions to the World Health Organization (WHO) pharmacovigilance database."
+      },
+      {
+        "id": 41,
+        "text": "Building Quality: Revised Schedule M\nSchedule M is the part of the Drugs Rules, 1945 that sets out Good Manufacturing Practices and the requirements of premises, plant and equipment for pharmaceutical products."
+      },
+      {
+        "id": 42,
+        "text": "It was revised on 28 December 2023, in line with WHO international standards."
+      },
+      {
+        "id": 43,
+        "text": "The revised Schedule came into effect from 29 June 2024 for manufacturers with turnover of more than ₹250 crore, and from 1 January 2026 for those with turnover of less than ₹250 crore."
+      },
+      {
+        "id": 46,
+        "text": "QR Codes and Traceability of Medicines\nSchedule H2 provides for the affixation of a Bar Code or Quick Response (QR) Code on the packaging of specified drug products to facilitate their authentication and traceability across the supply chain."
+      },
+      {
+        "id": 47,
+        "text": "Since 1 August 2023, Schedule H2 has covered the top-300 drug formulation brands."
+      },
+      {
+        "id": 49,
+        "text": "Schedule H2 will also cover all vaccines, narcotic and psychotropic drugs and anti-cancer drugs from 1 July 2027, and all antimicrobials from 1 July 2028."
+      },
+      {
+        "id": 51,
+        "text": "Under a separate amendment of 18 January 2022, every active pharmaceutical ingredient, whether manufactured or imported, must carry a QR code on each level of packaging."
+      },
+      {
+        "id": 53,
+        "text": "Penalties for Spurious and Adulterated Drugs\nThe Act was amended by the Drugs and Cosmetics (Amendment) Act, 2008 to provide stricter penalties for the manufacture of spurious and adulterated drugs."
+      },
+      {
+        "id": 54,
+        "text": "Manufacturing or sale of an adulterated or spurious drug likely to cause death or grievous hurt carries imprisonment of not less than 10 years, extendable to life."
+      },
+      {
+        "id": 55,
+        "text": "The fine is at least ₹10 lakh or three times the value of the drugs confiscated, whichever is more."
+      },
+      {
+        "id": 56,
+        "text": "For other spurious drugs, imprisonment is not less than 7 years, extendable to life, with a fine of at least ₹3 lakh or three times the value of the drugs confiscated, whichever is more."
+      },
+      {
+        "id": 59,
+        "text": "The 2026 Proposal: Prompt Action on NSQ Findings\nDraft rules of 28 October 2026 propose faster action on a drug found Not of Standard Quality on key parameters."
+      },
+      {
+        "id": 61,
+        "text": "The Proposed Changes at a Glance\n| Provision | Existing Rules | Draft Rules | \n|---|---|---|\n| Licence action | Suspension or cancellation after an opportunity to show cause. | Immediate suspension based on a Government Analyst’s Test report, declaring the drug NSQ on testing parameters: Assay, Dissolution, Related Substance/Impurity and Sterility. | \n| Duration | For such period as the authority thinks fit. | Until the licensee carries out an effective root cause analysis and implements Corrective Action and Preventive Action (CAPA)."
+      },
+      {
+        "id": 62,
+        "text": "Revocation only after the licensing authority verifies CAPA. | \n| Test report (Form 13) | Delivered to the Inspector who submitted the sample. | Copy also to the Drugs Controller General of India, the State or Union Territory authority for the site, and the manufacturer and marketer on the label. | \n| Appeal | Within ninety days of receiving a copy of the order. | Extended to suspensions under the new provision. | \n| The Five Parameters | \n|---|\n| Assay: Measures the quantity of the active ingredient in the drug."
+      },
+      {
+        "id": 65,
+        "text": "Sterility: A test applied to sterile products such as injectables/parenterals. | \nThe proposal follows deliberations at the 65th meeting of the Drugs Consultative Committee, held on 20 December 2024, and the recommendation of the 92nd meeting of the Drugs Technical Advisory Board, held on 24 April 2025."
+      },
+      {
+        "id": 70,
+        "text": "Quality for Every Citizen: Jan Aushadhi Safeguards\nUnder the Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP), only plants certified as WHO-GMP compliant by CDSCO after direct inspection are eligible to supply medicines."
+      },
+      {
+        "id": 71,
+        "text": "Samples are drawn from 100% of batches at warehouses, and medicines are dispatched only after passing tests."
+      },
+      {
+        "id": 72,
+        "text": "Testing is carried out only at laboratories accredited by the National Accreditation Board for Testing and Calibration Laboratories (NABL)."
+      },
+      {
+        "id": 75,
+        "text": "Although Jan Aushadhi Kendras serve about 15 lakh consumers daily, 604 grievances were reported regarding quality related issues in FY 2025-26."
+      }
+    ],
+    "topic": "Ministry of Health and Family Welfare",
+    "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs (Oct 2026)",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -90,10 +276,10 @@
     "date_status": "listing_date",
     "classification": {
       "id": "cccb78056b113843c329",
-      "upsc": 85,
+      "upsc": 80,
       "banking": 0,
-      "ssc": 75,
-      "category": "Government Schemes",
+      "ssc": 70,
+      "category": "Scheme/Education",
       "eligible": true,
       "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
       "entity": "Ministry of Tribal Affairs"
@@ -159,51 +345,304 @@
     "publication_ready": false
   },
   {
-    "id": "c10962271c1e4b9532f0",
-    "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-    "source_url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "id": "3bc6db398811c499b47d",
+    "title": "NASA Data to Discovery Challenge",
+    "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
     "source_urls": [
-      "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+      "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
     ],
-    "published": "2026-12-13T16:59:26+00:00",
+    "published": "2026-12-14T14:44:48+00:00",
     "date_status": "feed_date",
     "classification": {
-      "id": "c10962271c1e4b9532f0",
+      "id": "3bc6db398811c499b47d",
       "upsc": 75,
       "banking": 0,
-      "ssc": 60,
-      "category": "International Relations",
+      "ssc": 70,
+      "category": "Science & Technology/Space Research",
       "eligible": true,
-      "event": "Kazakhstan joins Artemis Accords as 79th signatory",
-      "entity": "Artemis Accords"
+      "event": "NASA Data to Discovery Challenge for spaceflight research",
+      "entity": "NASA Open Science Data Repository"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "Crew-3 performed the second harvest of chiles aboard the International Space Station for the Plant Habitat-04 experiment.\n\nThis plant experiment, one of the station’s most complex to date because of the long germination and growing times, will add to NASA’s knowledge of growing food crops for long-duration space missions.\n\nNASA NASA’s Open Science Data Repository (OSDR) holds biological and environmental data from experiments in spaceflight and in simulated space conditions, covering mice, fruit flies, plants, humans, and microbes.\n\nThe NASA Data to Discovery Challenge invites researchers to put that data to work.\n\nParticipants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.\n\nThe challenge is open to researchers at any career stage and in any relevant field, as well as independent and citizen scientists.\n\nThe challenge has two tracks.\n\nPrecision Health Track: Find biomarkers, predictive models, or countermeasure targets that improve individual risk assessment and resilience in spaceflight.\n\nSpace Crops Track: Uncover genetic, environmental, or systems-level insights that improve the reliability, nutrition, or yield of crops grown on long missions.\n\nAward: $380,000 in prizes Phase 1 Submission Open Date: December 10, 2026 Phase 1 Submission Deadline: February 23, 2027 For more information including rules, eligibility, and registration, visit: https://osdr.datatodiscoverychallenge.com/",
+    "article_method": "extractive_modular",
+    "source_hash": "3539c053baada83f829bdb3109393e75ff23b8fc7b32dc2f78d993bcda5b3026",
+    "selected_sentences": [
+      {
+        "id": 1,
+        "text": "Crew-3 performed the second harvest of chiles aboard the International Space Station for the Plant Habitat-04 experiment."
+      },
+      {
+        "id": 2,
+        "text": "This plant experiment, one of the station’s most complex to date because of the long germination and growing times, will add to NASA’s knowledge of growing food crops for long-duration space missions."
+      },
+      {
+        "id": 3,
+        "text": "NASA NASA’s Open Science Data Repository (OSDR) holds biological and environmental data from experiments in spaceflight and in simulated space conditions, covering mice, fruit flies, plants, humans, and microbes."
+      },
+      {
+        "id": 6,
+        "text": "The NASA Data to Discovery Challenge invites researchers to put that data to work."
+      },
+      {
+        "id": 7,
+        "text": "Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions."
+      },
+      {
+        "id": 8,
+        "text": "The challenge is open to researchers at any career stage and in any relevant field, as well as independent and citizen scientists."
+      },
+      {
+        "id": 9,
+        "text": "The challenge has two tracks."
+      },
+      {
+        "id": 11,
+        "text": "Precision Health Track: Find biomarkers, predictive models, or countermeasure targets that improve individual risk assessment and resilience in spaceflight."
+      },
+      {
+        "id": 12,
+        "text": "Space Crops Track: Uncover genetic, environmental, or systems-level insights that improve the reliability, nutrition, or yield of crops grown on long missions."
+      },
+      {
+        "id": 13,
+        "text": "Award: $380,000 in prizes Phase 1 Submission Open Date: December 10, 2026 Phase 1 Submission Deadline: February 23, 2027 For more information including rules, eligibility, and registration, visit: https://osdr.datatodiscoverychallenge.com/"
+      }
+    ],
+    "topic": "NASA Open Science Data Repository",
+    "event": "NASA Data to Discovery Challenge for spaceflight research",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "5ff24ac6ab91c8948807",
+    "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
+    "source_urls": [
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200"
+    ],
+    "published": "2026-12-15T19:00:00+05:30",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "5ff24ac6ab91c8948807",
+      "upsc": 0,
+      "banking": 75,
+      "ssc": 0,
+      "category": "Banking/Economy",
+      "eligible": true,
+      "event": "RBI 14-day Variable Rate Repo (VRR) auction under LAF",
+      "entity": "Reserve Bank of India"
+    },
+    "exam_labels": [
+      "banking"
+    ],
+    "primary_exam": "banking",
+    "article": "Press Releases\n| () | \n| Date : Dec 15, 2026 | \n| RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026 | \n| On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 16, 2026, as under: 2.\n\nThe operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022.\n\nNo. | Notified Amount (₹ crore) | Tenor (day) | Window Timing | Date of Reversal | \n| 1 | 2,00,000 | 14 | 09:30 AM to 10:00 AM | December 30, 2026 (Wednesday) |",
+    "article_method": "extractive_modular",
+    "source_hash": "f06435341c5e81a67e96dcc0f7f23e5d6392044e6d1cc47edbb29f3c5dbb0fe9",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "Press Releases\n| () | \n| Date : Dec 15, 2026 | \n| RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026 | \n| On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 16, 2026, as under: 2."
+      },
+      {
+        "id": 1,
+        "text": "The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022."
+      },
+      {
+        "id": 3,
+        "text": "No. | Notified Amount (₹ crore) | Tenor (day) | Window Timing | Date of Reversal | \n| 1 | 2,00,000 | 14 | 09:30 AM to 10:00 AM | December 30, 2026 (Wednesday) |"
+      }
+    ],
+    "topic": "Reserve Bank of India",
+    "event": "RBI 14-day Variable Rate Repo (VRR) auction under LAF",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "823a3d02e3213066254d",
+    "title": "Hubble Reveals the Darker Side of Star Formation",
+    "source_url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+    "source_urls": [
+      "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+    ],
+    "published": "2026-12-15T13:25:33+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "823a3d02e3213066254d",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 65,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Hubble Space Telescope discovery of Free-floating Evaporating Gaseous Globules (frEGGs)",
+      "entity": "Hubble Space Telescope"
     },
     "exam_labels": [
       "upsc"
     ],
     "primary_exam": "upsc",
-    "article": "NASA/Joel Kowsky The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration.\n\nThis signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.\n\nKazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit.\n\nNASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present.",
+    "article": "NASA, ESA/Hubble, and R. Sahai This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation.\n\nFirst identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan), and it’s inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image.\n\nThe Northern Coalsack Nebula, where these small packets of dust and gas reside, is an absorption nebula that is visible not by emitting light, but by an absence of light.\n\nSuch “dark nebulae” appear as holes in the endless field of stars in the sky — in reality, they block and absorb light emitted by the stars within and behind them. (Some holes, however, really are just holes.) They are a natural part of molecular clouds, which are regions filled with cold hydrogen molecules in which stars can form.\n\nThe smaller star is an O-type star, the hottest and most luminous class of star; the larger is a star of the slightly cooler B type, but it is a supergiant star and even more massive.\n\nThese types of stars live relatively short lives, but they emit intense stellar winds and ultraviolet radiation that ionizes and disperses gas clouds.\n\nThe two dark globules, which would normally be nearly invisible, are revealed by the strong ultraviolet radiation falling on them — this powerful radiation ionizes the hydrogen atoms in the clouds, which then emit light in a characteristic red color and drift away from the globules.\n\nAstronomers have named these clumps “Free-floating Evaporating Gaseous Globules”, or “frEGGs”!\n\nThe frEGGs have not yet eroded away because they are denser than the rest of the cloud they were once embedded in.\n\nWithin these dense clumps, new stars are forming.\n\nThe Northern Coalsack sits near one end of the so-called “Great Rift”, an expanse of dark nebula that crosses through the center of the Milky Way galaxy as we see it from Earth.\n\nAstronomers used Hubble to carry out an observing program (#15208; PI: Sahai) to study two dozen frEGGs.\n\nWith Hubble’s sensitive Advanced Camera for Surveys working to pick out the faint glow of frEGGs, researchers aim to understand how frEGGs form and how their formation shapes the birth of stars within them.",
     "article_method": "extractive_modular",
-    "source_hash": "5e7c953cb91324821b5ac7bdd0d09eb78efa36f6a9cbdbbc38d2d17561912808",
+    "source_hash": "ddb1d3e54d33a935c7550403dca49e7f3d04dd0294b745eb027c19299402d891",
     "selected_sentences": [
       {
-        "id": 1,
-        "text": "NASA/Joel Kowsky The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration."
-      },
-      {
         "id": 2,
-        "text": "This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year."
+        "text": "NASA, ESA/Hubble, and R. Sahai This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation."
       },
       {
         "id": 3,
-        "text": "Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit."
+        "text": "First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan), and it’s inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image."
       },
       {
         "id": 4,
-        "text": "NASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present."
+        "text": "The Northern Coalsack Nebula, where these small packets of dust and gas reside, is an absorption nebula that is visible not by emitting light, but by an absence of light."
+      },
+      {
+        "id": 5,
+        "text": "Such “dark nebulae” appear as holes in the endless field of stars in the sky — in reality, they block and absorb light emitted by the stars within and behind them. (Some holes, however, really are just holes.) They are a natural part of molecular clouds, which are regions filled with cold hydrogen molecules in which stars can form."
+      },
+      {
+        "id": 8,
+        "text": "The smaller star is an O-type star, the hottest and most luminous class of star; the larger is a star of the slightly cooler B type, but it is a supergiant star and even more massive."
+      },
+      {
+        "id": 9,
+        "text": "These types of stars live relatively short lives, but they emit intense stellar winds and ultraviolet radiation that ionizes and disperses gas clouds."
+      },
+      {
+        "id": 11,
+        "text": "The two dark globules, which would normally be nearly invisible, are revealed by the strong ultraviolet radiation falling on them — this powerful radiation ionizes the hydrogen atoms in the clouds, which then emit light in a characteristic red color and drift away from the globules."
+      },
+      {
+        "id": 12,
+        "text": "Astronomers have named these clumps “Free-floating Evaporating Gaseous Globules”, or “frEGGs”!"
+      },
+      {
+        "id": 14,
+        "text": "The frEGGs have not yet eroded away because they are denser than the rest of the cloud they were once embedded in."
+      },
+      {
+        "id": 15,
+        "text": "Within these dense clumps, new stars are forming."
+      },
+      {
+        "id": 17,
+        "text": "The Northern Coalsack sits near one end of the so-called “Great Rift”, an expanse of dark nebula that crosses through the center of the Milky Way galaxy as we see it from Earth."
+      },
+      {
+        "id": 23,
+        "text": "Astronomers used Hubble to carry out an observing program (#15208; PI: Sahai) to study two dozen frEGGs."
+      },
+      {
+        "id": 24,
+        "text": "With Hubble’s sensitive Advanced Camera for Surveys working to pick out the faint glow of frEGGs, researchers aim to understand how frEGGs form and how their formation shapes the birth of stars within them."
       }
     ],
-    "topic": "Artemis Accords",
-    "event": "Kazakhstan joins Artemis Accords as 79th signatory",
+    "topic": "Hubble Space Telescope",
+    "event": "Hubble Space Telescope discovery of Free-floating Evaporating Gaseous Globules (frEGGs)",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "9564458218feac893c89",
+    "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
+    "source_urls": [
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199"
+    ],
+    "published": "2026-12-15T18:20:00+05:30",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "9564458218feac893c89",
+      "upsc": 0,
+      "banking": 75,
+      "ssc": 65,
+      "category": "Finance/Scheme",
+      "eligible": true,
+      "event": "Premature redemption price announcement for SGB 2020-21 Series III",
+      "entity": "Sovereign Gold Bond Scheme"
+    },
+    "exam_labels": [
+      "banking"
+    ],
+    "primary_exam": "banking",
+    "article": "Press Releases\n| () | \n| Date : Dec 15, 2026 | \n| Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026 | \n| In terms of GOI notification F.No. 4(4)-B(W&M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable.\n\nAccordingly, the next due date of premature redemption of the above tranche shall be on December 16, 2026.\n\nFurther, the redemption price of SGB shall be based on simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA).\n\nAccordingly, the redemption price for premature redemption due on December 16, 2026, shall be ₹12,624/- (Rupees Twelve Thousand Six Hundred and Twenty-Four Only) per unit of SGB based on the simple average of closing price of gold for the three business days i.e., December 11, December 14, and December 15, 2026.",
+    "article_method": "extractive_modular",
+    "source_hash": "70968c2c16969c8bffbcad5a6449bdb7792f1329e8b2bd2a55f77c636c8d01bc",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "Press Releases\n| () | \n| Date : Dec 15, 2026 | \n| Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026 | \n| In terms of GOI notification F.No. 4(4)-B(W&M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable."
+      },
+      {
+        "id": 1,
+        "text": "Accordingly, the next due date of premature redemption of the above tranche shall be on December 16, 2026."
+      },
+      {
+        "id": 3,
+        "text": "Further, the redemption price of SGB shall be based on simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA)."
+      },
+      {
+        "id": 4,
+        "text": "Accordingly, the redemption price for premature redemption due on December 16, 2026, shall be ₹12,624/- (Rupees Twelve Thousand Six Hundred and Twenty-Four Only) per unit of SGB based on the simple average of closing price of gold for the three business days i.e., December 11, December 14, and December 15, 2026."
+      }
+    ],
+    "topic": "Sovereign Gold Bond Scheme",
+    "event": "Premature redemption price announcement for SGB 2020-21 Series III",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "f48c8f12c4904529809b",
+    "title": "Swap Facility for FCNR (B) Deposits",
+    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+    "source_urls": [
+      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0"
+    ],
+    "published": "2026-12-15T17:05:00+05:30",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "f48c8f12c4904529809b",
+      "upsc": 0,
+      "banking": 70,
+      "ssc": 0,
+      "category": "Banking/Policy",
+      "eligible": true,
+      "event": "Clarification on Swap Facility for FCNR (B) Deposits",
+      "entity": "Reserve Bank of India"
+    },
+    "exam_labels": [
+      "banking"
+    ],
+    "primary_exam": "banking",
+    "article": "Notifications\n| () | \n| Swap Facility for FCNR (B) Deposits | \n| RBI/2026-27/331 FMOD.MAOG.No.S292/01.06.016/2026-27 December 15, 2026 All Authorised Dealer Category-I Banks Madam / Sir, Swap Facility for FCNR (B) Deposits Please refer to the Reserve Bank notification FMOD.MAOG.NO.S-56/01.06016/2026-27 dated June 8, 2026 on the captioned subject.\n\nWith reference to paragraph 3(j) of the aforesaid notification, it is clarified that in the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim in respect of the FCNR(B) deposit mobilized under the swap scheme and held in the deceased depositor’s name.\n\nThe swap undertaken by the bank with the Reserve Bank against such mobilized FCNR (B) deposits would, however, not be cancelled.",
+    "article_method": "extractive_modular",
+    "source_hash": "245003d029bb3e52cc41e03364733cb1a3bd8462f91f44552fc21c082ed73dd5",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "Notifications\n| () | \n| Swap Facility for FCNR (B) Deposits | \n| RBI/2026-27/331 FMOD.MAOG.No.S292/01.06.016/2026-27 December 15, 2026 All Authorised Dealer Category-I Banks Madam / Sir, Swap Facility for FCNR (B) Deposits Please refer to the Reserve Bank notification FMOD.MAOG.NO.S-56/01.06016/2026-27 dated June 8, 2026 on the captioned subject."
+      },
+      {
+        "id": 2,
+        "text": "With reference to paragraph 3(j) of the aforesaid notification, it is clarified that in the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim in respect of the FCNR(B) deposit mobilized under the swap scheme and held in the deceased depositor’s name."
+      },
+      {
+        "id": 3,
+        "text": "The swap undertaken by the bank with the Reserve Bank against such mobilized FCNR (B) deposits would, however, not be cancelled."
+      }
+    ],
+    "topic": "Reserve Bank of India",
+    "event": "Clarification on Swap Facility for FCNR (B) Deposits",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
