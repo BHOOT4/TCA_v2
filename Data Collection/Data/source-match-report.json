@@ -1,8 +1,8 @@
 {
   "topics": 2,
-  "indexed": 49,
+  "indexed": 189,
   "matched_topics": 2,
   "unmatched_topic_ids": [],
   "curated_candidates": 2,
-  "fallback_candidates": 26
+  "fallback_candidates": 40
 }
