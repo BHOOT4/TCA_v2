@@ -25,50 +25,5 @@
     "status": "pending",
     "count": 0,
     "review_required": true
-  },
-  {
-    "id": "3bc6db398811c499b47d",
-    "article_key": "0f351b301e3b6e5cbcab826d5d7666e08931225589b440f06e7754b211948816",
-    "topic": "national aeronautics and space administration",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "5ff24ac6ab91c8948807",
-    "article_key": "d4cc49fc5736dd618c7cadae4608c44ddf811ffe8a1e145ab315caf7902d3696",
-    "topic": "reserve bank of india",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "823a3d02e3213066254d",
-    "article_key": "59f4303541b87cc25942f0e03c775a6187656525e606d0f33ccc124ca5ed272a",
-    "topic": "hubble space telescope",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "9564458218feac893c89",
-    "article_key": "0e2741321f47e4a0a065d65f5c778ae71eef80e4e43638efe6b544e38c06ea9a",
-    "topic": "sovereign gold bond scheme",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "f48c8f12c4904529809b",
-    "article_key": "b5b6318dacbcc3834bfdb4edb497518e1da7a35d62fff83666c1f49d3a8d8605",
-    "topic": "reserve bank of india",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
   }
 ]

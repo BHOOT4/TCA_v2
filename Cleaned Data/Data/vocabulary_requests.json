@@ -1,69 +1,132 @@
 {
-  "5ff24ac6ab91c8948807": {
-    "article_key": "d4cc49fc5736dd618c7cadae4608c44ddf811ffe8a1e145ab315caf7902d3696",
+  "1d4cbd2f322434060dfe": {
+    "article_key": "d1468139572db34e2c65d0d5753e3e4e5ed94b97963bea1c27ce378db95ba147",
     "requests": [
       {
-        "word": "Variable Rate Repo",
-        "lemma": "variable rate repo",
-        "pos": "phrase",
-        "sense": "A type of repurchase agreement where the interest rate is not fixed",
-        "key": "v8|variable rate repo|phrase|monetary policy instrument"
+        "word": "reviewed",
+        "lemma": "review",
+        "pos": "verb",
+        "sense": "to examine something formally with the possibility of making changes",
+        "key": "v8|review|verb|formal examination"
       },
       {
-        "word": "auction",
-        "lemma": "auction",
+        "word": "Business Correspondent",
+        "lemma": "business correspondent",
+        "pos": "phrase",
+        "sense": "an individual or entity providing banking services on behalf of a bank",
+        "key": "v8|business correspondent|phrase|banking model"
+      },
+      {
+        "word": "framework",
+        "lemma": "framework",
         "pos": "noun",
-        "sense": "A public sale in which goods or assets are sold to the highest bidder",
-        "key": "v8|auction|noun|financial transaction"
+        "sense": "a supporting structure or a set of rules/principles",
+        "key": "v8|framework|noun|regulatory structure"
       },
       {
-        "word": "LAF",
-        "lemma": "laf",
+        "word": "issued",
+        "lemma": "issue",
+        "pos": "verb",
+        "sense": "to officially make something available or public",
+        "key": "v8|issue|verb|official publication"
+      },
+      {
+        "word": "draft",
+        "lemma": "draft",
         "pos": "noun",
-        "sense": "Liquidity Adjustment Facility used by central banks to manage liquidity",
-        "key": "v8|laf|noun|monetary policy tool"
+        "sense": "a preliminary version of a document",
+        "key": "v8|draft|noun|preliminary document"
       },
       {
-        "word": "evolving",
-        "lemma": "evolve",
-        "pos": "adjective",
-        "sense": "Developing gradually or changing over time",
-        "key": "v8|evolve|adjective|describing change"
-      },
-      {
-        "word": "liquidity conditions",
-        "lemma": "liquidity conditions",
+        "word": "Amendment Directions",
+        "lemma": "amendment directions",
         "pos": "phrase",
-        "sense": "The state of available cash or easily convertible assets in the market",
-        "key": "v8|liquidity conditions|phrase|economic state"
+        "sense": "official instructions that modify existing rules or laws",
+        "key": "v8|amendment directions|phrase|legal instruction"
       },
       {
-        "word": "operational guidelines",
-        "lemma": "operational guidelines",
+        "word": "seeking feedback",
+        "lemma": "seek feedback",
         "pos": "phrase",
-        "sense": "Rules and procedures for carrying out specific tasks or processes",
-        "key": "v8|operational guidelines|phrase|procedural instructions"
+        "sense": "the process of asking for opinions or information from others",
+        "key": "v8|seek feedback|phrase|consultation process"
       },
       {
-        "word": "Notified Amount",
-        "lemma": "notified amount",
-        "pos": "phrase",
-        "sense": "The specific sum of money officially announced for a transaction",
-        "key": "v8|notified amount|phrase|financial disclosure"
-      },
-      {
-        "word": "Tenor",
-        "lemma": "tenor",
+        "word": "stakeholders",
+        "lemma": "stakeholder",
         "pos": "noun",
-        "sense": "The period of time until a financial contract expires",
-        "key": "v8|tenor|noun|financial duration"
+        "sense": "parties that have an interest or concern in an organization or decision",
+        "key": "v8|stakeholder|noun|interested parties"
       },
       {
-        "word": "Date of Reversal",
-        "lemma": "date of reversal",
+        "word": "Accordingly",
+        "lemma": "accordingly",
+        "pos": "adverb",
+        "sense": "in a way that is appropriate to the particular circumstances",
+        "key": "v8|accordingly|adverb|logical transition"
+      },
+      {
+        "word": "come into effect",
+        "lemma": "come into effect",
         "pos": "phrase",
-        "sense": "The date on which a transaction is undone or funds are returned",
-        "key": "v8|date of reversal|phrase|transaction timing"
+        "sense": "to become legally valid or operational",
+        "key": "v8|come into effect|phrase|legal commencement"
+      },
+      {
+        "word": "Branch Authorisation",
+        "lemma": "branch authorisation",
+        "pos": "phrase",
+        "sense": "the official permission granted to open or operate a bank branch",
+        "key": "v8|branch authorisation|phrase|regulatory permission"
+      },
+      {
+        "word": "Commercial Banks",
+        "lemma": "commercial bank",
+        "pos": "phrase",
+        "sense": "financial institutions that provide services to the general public and businesses",
+        "key": "v8|commercial bank|phrase|banking sector"
+      },
+      {
+        "word": "Small Finance Banks",
+        "lemma": "small finance bank",
+        "pos": "phrase",
+        "sense": "niche banks providing financial services to underserved sections",
+        "key": "v8|small finance bank|phrase|banking sector"
+      },
+      {
+        "word": "Payments Banks",
+        "lemma": "payments bank",
+        "pos": "phrase",
+        "sense": "banks that can accept deposits but cannot issue loans or credit cards",
+        "key": "v8|payments bank|phrase|banking sector"
+      },
+      {
+        "word": "Local Area Banks",
+        "lemma": "local area bank",
+        "pos": "phrase",
+        "sense": "banks operating within a specific limited geographical area",
+        "key": "v8|local area bank|phrase|banking sector"
+      },
+      {
+        "word": "Regional Rural Banks",
+        "lemma": "regional rural bank",
+        "pos": "phrase",
+        "sense": "specialized banks providing credit to rural areas and agriculture",
+        "key": "v8|regional rural bank|phrase|banking sector"
+      },
+      {
+        "word": "Urban Co-operative Banks",
+        "lemma": "urban co-operative bank",
+        "pos": "phrase",
+        "sense": "banks owned and operated by members in urban areas",
+        "key": "v8|urban co-operative bank|phrase|banking sector"
+      },
+      {
+        "word": "Rural Co-operative Banks",
+        "lemma": "rural co-operative bank",
+        "pos": "phrase",
+        "sense": "cooperative banking institutions serving rural populations",
+        "key": "v8|rural co-operative bank|phrase|banking sector"
       }
     ]
   },
@@ -265,612 +328,6 @@
         "pos": "noun",
         "sense": "the degree to which something is successful in producing a desired result",
         "key": "v8|effectiveness|noun|performance metric"
-      }
-    ]
-  },
-  "1d4cbd2f322434060dfe": {
-    "article_key": "d1468139572db34e2c65d0d5753e3e4e5ed94b97963bea1c27ce378db95ba147",
-    "requests": [
-      {
-        "word": "reviewed",
-        "lemma": "review",
-        "pos": "verb",
-        "sense": "to examine something formally with the possibility of making changes",
-        "key": "v8|review|verb|formal examination"
-      },
-      {
-        "word": "Business Correspondent",
-        "lemma": "business correspondent",
-        "pos": "phrase",
-        "sense": "an individual or entity providing banking services on behalf of a bank",
-        "key": "v8|business correspondent|phrase|banking model"
-      },
-      {
-        "word": "framework",
-        "lemma": "framework",
-        "pos": "noun",
-        "sense": "a supporting structure or a set of rules/principles",
-        "key": "v8|framework|noun|regulatory structure"
-      },
-      {
-        "word": "issued",
-        "lemma": "issue",
-        "pos": "verb",
-        "sense": "to officially make something available or public",
-        "key": "v8|issue|verb|official publication"
-      },
-      {
-        "word": "draft",
-        "lemma": "draft",
-        "pos": "noun",
-        "sense": "a preliminary version of a document",
-        "key": "v8|draft|noun|preliminary document"
-      },
-      {
-        "word": "Amendment Directions",
-        "lemma": "amendment directions",
-        "pos": "phrase",
-        "sense": "official instructions that modify existing rules or laws",
-        "key": "v8|amendment directions|phrase|legal instruction"
-      },
-      {
-        "word": "seeking feedback",
-        "lemma": "seek feedback",
-        "pos": "phrase",
-        "sense": "the process of asking for opinions or information from others",
-        "key": "v8|seek feedback|phrase|consultation process"
-      },
-      {
-        "word": "stakeholders",
-        "lemma": "stakeholder",
-        "pos": "noun",
-        "sense": "parties that have an interest or concern in an organization or decision",
-        "key": "v8|stakeholder|noun|interested parties"
-      },
-      {
-        "word": "Accordingly",
-        "lemma": "accordingly",
-        "pos": "adverb",
-        "sense": "in a way that is appropriate to the particular circumstances",
-        "key": "v8|accordingly|adverb|logical transition"
-      },
-      {
-        "word": "come into effect",
-        "lemma": "come into effect",
-        "pos": "phrase",
-        "sense": "to become legally valid or operational",
-        "key": "v8|come into effect|phrase|legal commencement"
-      },
-      {
-        "word": "Branch Authorisation",
-        "lemma": "branch authorisation",
-        "pos": "phrase",
-        "sense": "the official permission granted to open or operate a bank branch",
-        "key": "v8|branch authorisation|phrase|regulatory permission"
-      },
-      {
-        "word": "Commercial Banks",
-        "lemma": "commercial bank",
-        "pos": "phrase",
-        "sense": "financial institutions that provide services to the general public and businesses",
-        "key": "v8|commercial bank|phrase|banking sector"
-      },
-      {
-        "word": "Small Finance Banks",
-        "lemma": "small finance bank",
-        "pos": "phrase",
-        "sense": "niche banks providing financial services to underserved sections",
-        "key": "v8|small finance bank|phrase|banking sector"
-      },
-      {
-        "word": "Payments Banks",
-        "lemma": "payments bank",
-        "pos": "phrase",
-        "sense": "banks that can accept deposits but cannot issue loans or credit cards",
-        "key": "v8|payments bank|phrase|banking sector"
-      },
-      {
-        "word": "Local Area Banks",
-        "lemma": "local area bank",
-        "pos": "phrase",
-        "sense": "banks operating within a specific limited geographical area",
-        "key": "v8|local area bank|phrase|banking sector"
-      },
-      {
-        "word": "Regional Rural Banks",
-        "lemma": "regional rural bank",
-        "pos": "phrase",
-        "sense": "specialized banks providing credit to rural areas and agriculture",
-        "key": "v8|regional rural bank|phrase|banking sector"
-      },
-      {
-        "word": "Urban Co-operative Banks",
-        "lemma": "urban co-operative bank",
-        "pos": "phrase",
-        "sense": "banks owned and operated by members in urban areas",
-        "key": "v8|urban co-operative bank|phrase|banking sector"
-      },
-      {
-        "word": "Rural Co-operative Banks",
-        "lemma": "rural co-operative bank",
-        "pos": "phrase",
-        "sense": "cooperative banking institutions serving rural populations",
-        "key": "v8|rural co-operative bank|phrase|banking sector"
-      }
-    ]
-  },
-  "3bc6db398811c499b47d": {
-    "article_key": "0f351b301e3b6e5cbcab826d5d7666e08931225589b440f06e7754b211948816",
-    "requests": [
-      {
-        "word": "harvest",
-        "lemma": "harvest",
-        "pos": "noun",
-        "sense": "the act of gathering a crop",
-        "key": "v8|harvest|noun|agricultural process"
-      },
-      {
-        "word": "germination",
-        "lemma": "germination",
-        "pos": "noun",
-        "sense": "the process by which a plant grows from a seed",
-        "key": "v8|germination|noun|biological process"
-      },
-      {
-        "word": "long-duration",
-        "lemma": "long-duration",
-        "pos": "adjective",
-        "sense": "lasting for a long period of time",
-        "key": "v8|long-duration|adjective|temporal description"
-      },
-      {
-        "word": "spaceflight",
-        "lemma": "spaceflight",
-        "pos": "noun",
-        "sense": "the activity or process of flying in space",
-        "key": "v8|spaceflight|noun|aerospace term"
-      },
-      {
-        "word": "simulated",
-        "lemma": "simulate",
-        "pos": "adjective",
-        "sense": "imitation of a real-world process or condition",
-        "key": "v8|simulate|adjective|scientific method"
-      },
-      {
-        "word": "microbes",
-        "lemma": "microbe",
-        "pos": "noun",
-        "sense": "microscopic organisms",
-        "key": "v8|microbe|noun|biological entity"
-      },
-      {
-        "word": "mine",
-        "lemma": "mine",
-        "pos": "verb",
-        "sense": "to extract or search through large amounts of data",
-        "key": "v8|mine|verb|data processing"
-      },
-      {
-        "word": "integrate",
-        "lemma": "integrate",
-        "pos": "verb",
-        "sense": "to combine various elements into a whole",
-        "key": "v8|integrate|verb|data analysis"
-      },
-      {
-        "word": "interpret",
-        "lemma": "interpret",
-        "pos": "verb",
-        "sense": "to explain the meaning of information or data",
-        "key": "v8|interpret|verb|analytical skill"
-      },
-      {
-        "word": "publishable",
-        "lemma": "publishable",
-        "pos": "adjective",
-        "sense": "suitable for being printed or released to the public",
-        "key": "v8|publishable|adjective|academic standard"
-      },
-      {
-        "word": "findings",
-        "lemma": "finding",
-        "pos": "noun",
-        "sense": "results or conclusions reached after an investigation",
-        "key": "v8|finding|noun|research outcome"
-      },
-      {
-        "word": "sustain",
-        "lemma": "sustain",
-        "pos": "verb",
-        "sense": "to maintain or keep something going over time",
-        "key": "v8|sustain|verb|maintenance action"
-      },
-      {
-        "word": "citizen scientists",
-        "lemma": "citizen scientist",
-        "pos": "noun",
-        "sense": "members of the general public who participate in scientific research",
-        "key": "v8|citizen scientist|noun|scientific participation"
-      },
-      {
-        "word": "biomarkers",
-        "lemma": "biomarker",
-        "pos": "noun",
-        "sense": "biological molecules found in blood or tissues that are signs of a condition",
-        "key": "v8|biomarker|noun|medical indicator"
-      },
-      {
-        "word": "predictive models",
-        "lemma": "predictive model",
-        "pos": "noun",
-        "sense": "mathematical representations used to forecast future outcomes",
-        "key": "v8|predictive model|noun|statistical modeling"
-      },
-      {
-        "word": "countermeasure",
-        "lemma": "countermeasure",
-        "pos": "noun",
-        "sense": "an action taken to counteract a danger or threat",
-        "key": "v8|countermeasure|noun|risk mitigation"
-      },
-      {
-        "word": "risk assessment",
-        "lemma": "risk assessment",
-        "pos": "noun",
-        "sense": "the process of evaluating potential risks",
-        "key": "v8|risk assessment|noun|safety management"
-      },
-      {
-        "word": "resilience",
-        "lemma": "resilience",
-        "pos": "noun",
-        "sense": "the capacity to recover quickly from difficulties",
-        "key": "v8|resilience|noun|biological/psychological trait"
-      },
-      {
-        "word": "systems-level",
-        "lemma": "systems-level",
-        "pos": "adjective",
-        "sense": "relating to the whole system rather than individual parts",
-        "key": "v8|systems-level|adjective|scientific perspective"
-      },
-      {
-        "word": "yield",
-        "lemma": "yield",
-        "pos": "noun",
-        "sense": "the amount of an agricultural product produced",
-        "key": "v8|yield|noun|agricultural output"
-      },
-      {
-        "word": "eligibility",
-        "lemma": "eligibility",
-        "pos": "noun",
-        "sense": "the state of being qualified or entitled to something",
-        "key": "v8|eligibility|noun|legal/administrative term"
-      }
-    ]
-  },
-  "823a3d02e3213066254d": {
-    "article_key": "59f4303541b87cc25942f0e03c775a6187656525e606d0f33ccc124ca5ed272a",
-    "requests": [
-      {
-        "word": "star formation",
-        "lemma": "star formation",
-        "pos": "phrase",
-        "sense": "the process by which stars are created from gas and dust",
-        "key": "v8|star formation|phrase|astrophysics process"
-      },
-      {
-        "word": "concentrations",
-        "lemma": "concentration",
-        "pos": "noun",
-        "sense": "large amounts of a particular substance gathered in one place",
-        "key": "v8|concentration|noun|physical density"
-      },
-      {
-        "word": "absorption nebula",
-        "lemma": "absorption nebula",
-        "pos": "noun",
-        "sense": "a cloud of gas and dust that blocks light from stars behind it",
-        "key": "v8|absorption nebula|noun|astronomy term"
-      },
-      {
-        "word": "emitting",
-        "lemma": "emit",
-        "pos": "verb",
-        "sense": "producing and sending out light or radiation",
-        "key": "v8|emit|verb|physical emission"
-      },
-      {
-        "word": "molecular clouds",
-        "lemma": "molecular cloud",
-        "pos": "noun",
-        "sense": "large clouds of gas and dust containing molecules where stars form",
-        "key": "v8|molecular cloud|noun|astronomy term"
-      },
-      {
-        "word": "luminous",
-        "lemma": "luminous",
-        "pos": "adjective",
-        "sense": "giving off or shedding light; bright or shining",
-        "key": "v8|luminous|adjective|light intensity"
-      },
-      {
-        "word": "supergiant star",
-        "lemma": "supergiant star",
-        "pos": "noun",
-        "sense": "a star that is much larger and more luminous than the Sun",
-        "key": "v8|supergiant star|noun|astronomy term"
-      },
-      {
-        "word": "massive",
-        "lemma": "massive",
-        "pos": "adjective",
-        "sense": "having great mass; very large and heavy",
-        "key": "v8|massive|adjective|physical scale"
-      },
-      {
-        "word": "stellar winds",
-        "lemma": "stellar wind",
-        "pos": "noun",
-        "sense": "a stream of charged particles released from a star",
-        "key": "v8|stellar wind|noun|astrophysics term"
-      },
-      {
-        "word": "ultraviolet radiation",
-        "lemma": "ultraviolet radiation",
-        "pos": "noun",
-        "sense": "electromagnetic radiation with a wavelength shorter than visible light",
-        "key": "v8|ultraviolet radiation|noun|physics term"
-      },
-      {
-        "word": "ionizes",
-        "lemma": "ionize",
-        "pos": "verb",
-        "sense": "to convert an atom or molecule into an ion by adding or removing electrons",
-        "key": "v8|ionize|verb|chemical process"
-      },
-      {
-        "word": "disperses",
-        "lemma": "disperse",
-        "pos": "verb",
-        "sense": "to distribute or spread over a wide area",
-        "key": "v8|disperse|verb|physical movement"
-      },
-      {
-        "word": "globules",
-        "lemma": "globule",
-        "pos": "noun",
-        "sense": "small spherical masses of matter",
-        "key": "v8|globule|noun|physical shape"
-      },
-      {
-        "word": "characteristic",
-        "lemma": "characteristic",
-        "pos": "adjective",
-        "sense": "typical of a particular person, place, or thing",
-        "key": "v8|characteristic|adjective|descriptive quality"
-      },
-      {
-        "word": "drift away",
-        "lemma": "drift away",
-        "pos": "verb",
-        "sense": "to move slowly away from a specific point",
-        "key": "v8|drift away|verb|physical movement"
-      },
-      {
-        "word": "eroded away",
-        "lemma": "erode away",
-        "pos": "verb",
-        "sense": "to be gradually worn away by natural forces",
-        "key": "v8|erode away|verb|geological process"
-      },
-      {
-        "word": "embedded",
-        "lemma": "embed",
-        "pos": "adjective",
-        "sense": "fixed firmly and deeply in a surrounding mass",
-        "key": "v8|embed|adjective|physical position"
-      },
-      {
-        "word": "expanse",
-        "lemma": "expanse",
-        "pos": "noun",
-        "sense": "a wide continuous area of something",
-        "key": "v8|expanse|noun|spatial description"
-      },
-      {
-        "word": "carry out",
-        "lemma": "carry out",
-        "pos": "verb",
-        "sense": "to perform or complete a task or program",
-        "key": "v8|carry out|verb|action phrase"
-      },
-      {
-        "word": "observing program",
-        "lemma": "observing program",
-        "pos": "noun",
-        "sense": "a planned series of astronomical observations",
-        "key": "v8|observing program|noun|scientific research"
-      },
-      {
-        "word": "sensitive",
-        "lemma": "sensitive",
-        "pos": "adjective",
-        "sense": "capable of detecting very small amounts of light or signal",
-        "key": "v8|sensitive|adjective|instrument capability"
-      },
-      {
-        "word": "pick out",
-        "lemma": "pick out",
-        "pos": "verb",
-        "sense": "to distinguish or identify something from a group",
-        "key": "v8|pick out|verb|identification"
-      },
-      {
-        "word": "faint glow",
-        "lemma": "faint glow",
-        "pos": "noun",
-        "sense": "a weak or dim emission of light",
-        "key": "v8|faint glow|noun|light intensity"
-      }
-    ]
-  },
-  "9564458218feac893c89": {
-    "article_key": "0e2741321f47e4a0a065d65f5c778ae71eef80e4e43638efe6b544e38c06ea9a",
-    "requests": [
-      {
-        "word": "Premature redemption",
-        "lemma": "premature redemption",
-        "pos": "phrase",
-        "sense": "The act of reclaiming or paying back a financial instrument before its scheduled maturity date",
-        "key": "v8|premature redemption|phrase|financial term"
-      },
-      {
-        "word": "Sovereign Gold Bond",
-        "lemma": "sovereign gold bond",
-        "pos": "noun",
-        "sense": "A government-backed security denominated in grams of gold",
-        "key": "v8|sovereign gold bond|noun|financial instrument"
-      },
-      {
-        "word": "Scheme",
-        "lemma": "scheme",
-        "pos": "noun",
-        "sense": "A large-scale systematic plan or program, often government-led",
-        "key": "v8|scheme|noun|policy term"
-      },
-      {
-        "word": "Redemption Price",
-        "lemma": "redemption price",
-        "pos": "noun",
-        "sense": "The specific price at which a bond or security is bought back by the issuer",
-        "key": "v8|redemption price|noun|financial term"
-      },
-      {
-        "word": "notification",
-        "lemma": "notification",
-        "pos": "noun",
-        "sense": "An official announcement or formal notice issued by an authority",
-        "key": "v8|notification|noun|legal term"
-      },
-      {
-        "word": "issue date",
-        "lemma": "issue date",
-        "pos": "noun",
-        "sense": "The specific date on which a financial instrument is officially released or created",
-        "key": "v8|issue date|noun|financial term"
-      },
-      {
-        "word": "interest is payable",
-        "lemma": "interest is payable",
-        "pos": "phrase",
-        "sense": "The state where the earned interest on a bond is due to be paid to the holder",
-        "key": "v8|interest is payable|phrase|banking term"
-      },
-      {
-        "word": "tranche",
-        "lemma": "tranche",
-        "pos": "noun",
-        "sense": "A portion or slice of a larger financial issue or series",
-        "key": "v8|tranche|noun|finance term"
-      },
-      {
-        "word": "simple average",
-        "lemma": "simple average",
-        "pos": "noun",
-        "sense": "The arithmetic mean calculated by summing values and dividing by the count",
-        "key": "v8|simple average|noun|mathematical term"
-      },
-      {
-        "word": "closing price",
-        "lemma": "closing price",
-        "pos": "noun",
-        "sense": "The final price at which a security or commodity is traded during a specific business day",
-        "key": "v8|closing price|noun|market term"
-      },
-      {
-        "word": "purity",
-        "lemma": "purity",
-        "pos": "noun",
-        "sense": "The degree to which a metal contains only the specified precious element",
-        "key": "v8|purity|noun|technical term"
-      },
-      {
-        "word": "business days",
-        "lemma": "business day",
-        "pos": "noun",
-        "sense": "Days during which financial markets and banks are open for operation",
-        "key": "v8|business day|noun|economic term"
-      }
-    ]
-  },
-  "f48c8f12c4904529809b": {
-    "article_key": "b5b6318dacbcc3834bfdb4edb497518e1da7a35d62fff83666c1f49d3a8d8605",
-    "requests": [
-      {
-        "word": "Swap Facility",
-        "lemma": "swap facility",
-        "pos": "phrase",
-        "sense": "a financial arrangement allowing for the exchange of one type of asset or currency for another",
-        "key": "v8|swap facility|phrase|financial mechanism"
-      },
-      {
-        "word": "Authorised Dealer",
-        "lemma": "authorised dealer",
-        "pos": "noun",
-        "sense": "a financial institution licensed to deal in foreign exchange",
-        "key": "v8|authorised dealer|noun|financial regulation"
-      },
-      {
-        "word": "captioned subject",
-        "lemma": "captioned subject",
-        "pos": "phrase",
-        "sense": "the subject matter mentioned in the heading or title of the document",
-        "key": "v8|captioned subject|phrase|formal correspondence"
-      },
-      {
-        "word": "aforesaid",
-        "lemma": "aforesaid",
-        "pos": "adjective",
-        "sense": "previously mentioned in the text",
-        "key": "v8|aforesaid|adjective|formal legal"
-      },
-      {
-        "word": "clarified",
-        "lemma": "clarify",
-        "pos": "verb",
-        "sense": "to make a statement or situation less confused and more comprehensible",
-        "key": "v8|clarify|verb|formal communication"
-      },
-      {
-        "word": "lock-in period",
-        "lemma": "lock-in period",
-        "pos": "noun",
-        "sense": "a period during which an investment or deposit cannot be withdrawn",
-        "key": "v8|lock-in period|noun|financial constraint"
-      },
-      {
-        "word": "settle the claim",
-        "lemma": "settle the claim",
-        "pos": "phrase",
-        "sense": "to resolve or pay out a demand for money or compensation",
-        "key": "v8|settle the claim|phrase|legal settlement"
-      },
-      {
-        "word": "mobilized",
-        "lemma": "mobilize",
-        "pos": "verb",
-        "sense": "to raise or collect funds for a specific purpose",
-        "key": "v8|mobilize|verb|economic activity"
-      },
-      {
-        "word": "swap undertaken",
-        "lemma": "undertake a swap",
-        "pos": "phrase",
-        "sense": "a financial exchange transaction that has been entered into or performed",
-        "key": "v8|undertake a swap|phrase|financial transaction"
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "group_hash": "0167a1ad43bb5c4e9dabfc9835fecdd104b6508d0310c2390045bbf779c969c3",
+  "group_hash": "10efbee514f8c55590b7ff9fcd6db2cf1462d2bb7b8f4970c3b57e76df2d175d",
   "groups": [
     {
       "id": "1d4cbd2f322434060dfe",
@@ -17,36 +17,6 @@
       "id": "cccb78056b113843c329",
       "urls": [
         "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151297"
-      ]
-    },
-    {
-      "id": "9564458218feac893c89",
-      "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199"
-      ]
-    },
-    {
-      "id": "823a3d02e3213066254d",
-      "urls": [
-        "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
-      ]
-    },
-    {
-      "id": "3bc6db398811c499b47d",
-      "urls": [
-        "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
-      ]
-    },
-    {
-      "id": "5ff24ac6ab91c8948807",
-      "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200"
-      ]
-    },
-    {
-      "id": "f48c8f12c4904529809b",
-      "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0"
       ]
     }
   ]

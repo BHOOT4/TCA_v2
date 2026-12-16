@@ -10,15 +10,16 @@
     "date_status": "feed_date",
     "classification": {
       "id": "1d4cbd2f322434060dfe",
-      "upsc": 0,
+      "upsc": 75,
       "banking": 90,
-      "ssc": 85,
+      "ssc": 70,
       "category": "Banking Regulation",
       "eligible": true,
-      "event": "RBI Amendment Directions on Branch Authorisation for various bank types (effective April 2027)",
+      "event": "RBI Amendment Directions on Branch Authorisation for various banks, effective April 2027",
       "entity": "Reserve Bank of India"
     },
     "exam_labels": [
+      "upsc",
       "banking",
       "ssc"
     ],
@@ -37,7 +38,7 @@
       }
     ],
     "topic": "Reserve Bank of India",
-    "event": "RBI Amendment Directions on Branch Authorisation for various bank types (effective April 2027)",
+    "event": "RBI Amendment Directions on Branch Authorisation for various banks, effective April 2027",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -56,9 +57,9 @@
       "upsc": 85,
       "banking": 0,
       "ssc": 75,
-      "category": "Policy/Regulation",
+      "category": "Policy & Regulation",
       "eligible": true,
-      "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs (Oct 2026)",
+      "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs, Oct 2026",
       "entity": "Ministry of Health and Family Welfare"
     },
     "exam_labels": [
@@ -260,7 +261,7 @@
       }
     ],
     "topic": "Ministry of Health and Family Welfare",
-    "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs (Oct 2026)",
+    "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs, Oct 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -279,7 +280,7 @@
       "upsc": 80,
       "banking": 0,
       "ssc": 70,
-      "category": "Scheme/Education",
+      "category": "Government Scheme",
       "eligible": true,
       "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
       "entity": "Ministry of Tribal Affairs"
@@ -340,309 +341,6 @@
     ],
     "topic": "Ministry of Tribal Affairs",
     "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "3bc6db398811c499b47d",
-    "title": "NASA Data to Discovery Challenge",
-    "source_url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-    "source_urls": [
-      "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/"
-    ],
-    "published": "2026-12-14T14:44:48+00:00",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "3bc6db398811c499b47d",
-      "upsc": 75,
-      "banking": 0,
-      "ssc": 70,
-      "category": "Science & Technology/Space Research",
-      "eligible": true,
-      "event": "NASA Data to Discovery Challenge for spaceflight research",
-      "entity": "NASA Open Science Data Repository"
-    },
-    "exam_labels": [
-      "upsc",
-      "ssc"
-    ],
-    "primary_exam": "upsc",
-    "article": "Crew-3 performed the second harvest of chiles aboard the International Space Station for the Plant Habitat-04 experiment.\n\nThis plant experiment, one of the station’s most complex to date because of the long germination and growing times, will add to NASA’s knowledge of growing food crops for long-duration space missions.\n\nNASA NASA’s Open Science Data Repository (OSDR) holds biological and environmental data from experiments in spaceflight and in simulated space conditions, covering mice, fruit flies, plants, humans, and microbes.\n\nThe NASA Data to Discovery Challenge invites researchers to put that data to work.\n\nParticipants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.\n\nThe challenge is open to researchers at any career stage and in any relevant field, as well as independent and citizen scientists.\n\nThe challenge has two tracks.\n\nPrecision Health Track: Find biomarkers, predictive models, or countermeasure targets that improve individual risk assessment and resilience in spaceflight.\n\nSpace Crops Track: Uncover genetic, environmental, or systems-level insights that improve the reliability, nutrition, or yield of crops grown on long missions.\n\nAward: $380,000 in prizes Phase 1 Submission Open Date: December 10, 2026 Phase 1 Submission Deadline: February 23, 2027 For more information including rules, eligibility, and registration, visit: https://osdr.datatodiscoverychallenge.com/",
-    "article_method": "extractive_modular",
-    "source_hash": "3539c053baada83f829bdb3109393e75ff23b8fc7b32dc2f78d993bcda5b3026",
-    "selected_sentences": [
-      {
-        "id": 1,
-        "text": "Crew-3 performed the second harvest of chiles aboard the International Space Station for the Plant Habitat-04 experiment."
-      },
-      {
-        "id": 2,
-        "text": "This plant experiment, one of the station’s most complex to date because of the long germination and growing times, will add to NASA’s knowledge of growing food crops for long-duration space missions."
-      },
-      {
-        "id": 3,
-        "text": "NASA NASA’s Open Science Data Repository (OSDR) holds biological and environmental data from experiments in spaceflight and in simulated space conditions, covering mice, fruit flies, plants, humans, and microbes."
-      },
-      {
-        "id": 6,
-        "text": "The NASA Data to Discovery Challenge invites researchers to put that data to work."
-      },
-      {
-        "id": 7,
-        "text": "Participants will mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions."
-      },
-      {
-        "id": 8,
-        "text": "The challenge is open to researchers at any career stage and in any relevant field, as well as independent and citizen scientists."
-      },
-      {
-        "id": 9,
-        "text": "The challenge has two tracks."
-      },
-      {
-        "id": 11,
-        "text": "Precision Health Track: Find biomarkers, predictive models, or countermeasure targets that improve individual risk assessment and resilience in spaceflight."
-      },
-      {
-        "id": 12,
-        "text": "Space Crops Track: Uncover genetic, environmental, or systems-level insights that improve the reliability, nutrition, or yield of crops grown on long missions."
-      },
-      {
-        "id": 13,
-        "text": "Award: $380,000 in prizes Phase 1 Submission Open Date: December 10, 2026 Phase 1 Submission Deadline: February 23, 2027 For more information including rules, eligibility, and registration, visit: https://osdr.datatodiscoverychallenge.com/"
-      }
-    ],
-    "topic": "NASA Open Science Data Repository",
-    "event": "NASA Data to Discovery Challenge for spaceflight research",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "5ff24ac6ab91c8948807",
-    "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200"
-    ],
-    "published": "2026-12-15T19:00:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "5ff24ac6ab91c8948807",
-      "upsc": 0,
-      "banking": 75,
-      "ssc": 0,
-      "category": "Banking/Economy",
-      "eligible": true,
-      "event": "RBI 14-day Variable Rate Repo (VRR) auction under LAF",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "banking"
-    ],
-    "primary_exam": "banking",
-    "article": "Press Releases\n| () | \n| Date : Dec 15, 2026 | \n| RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026 | \n| On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 16, 2026, as under: 2.\n\nThe operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022.\n\nNo. | Notified Amount (₹ crore) | Tenor (day) | Window Timing | Date of Reversal | \n| 1 | 2,00,000 | 14 | 09:30 AM to 10:00 AM | December 30, 2026 (Wednesday) |",
-    "article_method": "extractive_modular",
-    "source_hash": "f06435341c5e81a67e96dcc0f7f23e5d6392044e6d1cc47edbb29f3c5dbb0fe9",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Press Releases\n| () | \n| Date : Dec 15, 2026 | \n| RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 16, 2026 | \n| On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Wednesday, December 16, 2026, as under: 2."
-      },
-      {
-        "id": 1,
-        "text": "The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022."
-      },
-      {
-        "id": 3,
-        "text": "No. | Notified Amount (₹ crore) | Tenor (day) | Window Timing | Date of Reversal | \n| 1 | 2,00,000 | 14 | 09:30 AM to 10:00 AM | December 30, 2026 (Wednesday) |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "RBI 14-day Variable Rate Repo (VRR) auction under LAF",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "823a3d02e3213066254d",
-    "title": "Hubble Reveals the Darker Side of Star Formation",
-    "source_url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-    "source_urls": [
-      "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
-    ],
-    "published": "2026-12-15T13:25:33+00:00",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "823a3d02e3213066254d",
-      "upsc": 75,
-      "banking": 0,
-      "ssc": 65,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Hubble Space Telescope discovery of Free-floating Evaporating Gaseous Globules (frEGGs)",
-      "entity": "Hubble Space Telescope"
-    },
-    "exam_labels": [
-      "upsc"
-    ],
-    "primary_exam": "upsc",
-    "article": "NASA, ESA/Hubble, and R. Sahai This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation.\n\nFirst identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan), and it’s inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image.\n\nThe Northern Coalsack Nebula, where these small packets of dust and gas reside, is an absorption nebula that is visible not by emitting light, but by an absence of light.\n\nSuch “dark nebulae” appear as holes in the endless field of stars in the sky — in reality, they block and absorb light emitted by the stars within and behind them. (Some holes, however, really are just holes.) They are a natural part of molecular clouds, which are regions filled with cold hydrogen molecules in which stars can form.\n\nThe smaller star is an O-type star, the hottest and most luminous class of star; the larger is a star of the slightly cooler B type, but it is a supergiant star and even more massive.\n\nThese types of stars live relatively short lives, but they emit intense stellar winds and ultraviolet radiation that ionizes and disperses gas clouds.\n\nThe two dark globules, which would normally be nearly invisible, are revealed by the strong ultraviolet radiation falling on them — this powerful radiation ionizes the hydrogen atoms in the clouds, which then emit light in a characteristic red color and drift away from the globules.\n\nAstronomers have named these clumps “Free-floating Evaporating Gaseous Globules”, or “frEGGs”!\n\nThe frEGGs have not yet eroded away because they are denser than the rest of the cloud they were once embedded in.\n\nWithin these dense clumps, new stars are forming.\n\nThe Northern Coalsack sits near one end of the so-called “Great Rift”, an expanse of dark nebula that crosses through the center of the Milky Way galaxy as we see it from Earth.\n\nAstronomers used Hubble to carry out an observing program (#15208; PI: Sahai) to study two dozen frEGGs.\n\nWith Hubble’s sensitive Advanced Camera for Surveys working to pick out the faint glow of frEGGs, researchers aim to understand how frEGGs form and how their formation shapes the birth of stars within them.",
-    "article_method": "extractive_modular",
-    "source_hash": "ddb1d3e54d33a935c7550403dca49e7f3d04dd0294b745eb027c19299402d891",
-    "selected_sentences": [
-      {
-        "id": 2,
-        "text": "NASA, ESA/Hubble, and R. Sahai This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation."
-      },
-      {
-        "id": 3,
-        "text": "First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan), and it’s inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image."
-      },
-      {
-        "id": 4,
-        "text": "The Northern Coalsack Nebula, where these small packets of dust and gas reside, is an absorption nebula that is visible not by emitting light, but by an absence of light."
-      },
-      {
-        "id": 5,
-        "text": "Such “dark nebulae” appear as holes in the endless field of stars in the sky — in reality, they block and absorb light emitted by the stars within and behind them. (Some holes, however, really are just holes.) They are a natural part of molecular clouds, which are regions filled with cold hydrogen molecules in which stars can form."
-      },
-      {
-        "id": 8,
-        "text": "The smaller star is an O-type star, the hottest and most luminous class of star; the larger is a star of the slightly cooler B type, but it is a supergiant star and even more massive."
-      },
-      {
-        "id": 9,
-        "text": "These types of stars live relatively short lives, but they emit intense stellar winds and ultraviolet radiation that ionizes and disperses gas clouds."
-      },
-      {
-        "id": 11,
-        "text": "The two dark globules, which would normally be nearly invisible, are revealed by the strong ultraviolet radiation falling on them — this powerful radiation ionizes the hydrogen atoms in the clouds, which then emit light in a characteristic red color and drift away from the globules."
-      },
-      {
-        "id": 12,
-        "text": "Astronomers have named these clumps “Free-floating Evaporating Gaseous Globules”, or “frEGGs”!"
-      },
-      {
-        "id": 14,
-        "text": "The frEGGs have not yet eroded away because they are denser than the rest of the cloud they were once embedded in."
-      },
-      {
-        "id": 15,
-        "text": "Within these dense clumps, new stars are forming."
-      },
-      {
-        "id": 17,
-        "text": "The Northern Coalsack sits near one end of the so-called “Great Rift”, an expanse of dark nebula that crosses through the center of the Milky Way galaxy as we see it from Earth."
-      },
-      {
-        "id": 23,
-        "text": "Astronomers used Hubble to carry out an observing program (#15208; PI: Sahai) to study two dozen frEGGs."
-      },
-      {
-        "id": 24,
-        "text": "With Hubble’s sensitive Advanced Camera for Surveys working to pick out the faint glow of frEGGs, researchers aim to understand how frEGGs form and how their formation shapes the birth of stars within them."
-      }
-    ],
-    "topic": "Hubble Space Telescope",
-    "event": "Hubble Space Telescope discovery of Free-floating Evaporating Gaseous Globules (frEGGs)",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "9564458218feac893c89",
-    "title": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199"
-    ],
-    "published": "2026-12-15T18:20:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "9564458218feac893c89",
-      "upsc": 0,
-      "banking": 75,
-      "ssc": 65,
-      "category": "Finance/Scheme",
-      "eligible": true,
-      "event": "Premature redemption price announcement for SGB 2020-21 Series III",
-      "entity": "Sovereign Gold Bond Scheme"
-    },
-    "exam_labels": [
-      "banking"
-    ],
-    "primary_exam": "banking",
-    "article": "Press Releases\n| () | \n| Date : Dec 15, 2026 | \n| Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026 | \n| In terms of GOI notification F.No. 4(4)-B(W&M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable.\n\nAccordingly, the next due date of premature redemption of the above tranche shall be on December 16, 2026.\n\nFurther, the redemption price of SGB shall be based on simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA).\n\nAccordingly, the redemption price for premature redemption due on December 16, 2026, shall be ₹12,624/- (Rupees Twelve Thousand Six Hundred and Twenty-Four Only) per unit of SGB based on the simple average of closing price of gold for the three business days i.e., December 11, December 14, and December 15, 2026.",
-    "article_method": "extractive_modular",
-    "source_hash": "70968c2c16969c8bffbcad5a6449bdb7792f1329e8b2bd2a55f77c636c8d01bc",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Press Releases\n| () | \n| Date : Dec 15, 2026 | \n| Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series III due on December 16, 2026 | \n| In terms of GOI notification F.No. 4(4)-B(W&M)/2020 dated April 13, 2020 (SGB 2020-21 Series III - Issue date June 16, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue of such Gold Bond on the date on which interest is payable."
-      },
-      {
-        "id": 1,
-        "text": "Accordingly, the next due date of premature redemption of the above tranche shall be on December 16, 2026."
-      },
-      {
-        "id": 3,
-        "text": "Further, the redemption price of SGB shall be based on simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA)."
-      },
-      {
-        "id": 4,
-        "text": "Accordingly, the redemption price for premature redemption due on December 16, 2026, shall be ₹12,624/- (Rupees Twelve Thousand Six Hundred and Twenty-Four Only) per unit of SGB based on the simple average of closing price of gold for the three business days i.e., December 11, December 14, and December 15, 2026."
-      }
-    ],
-    "topic": "Sovereign Gold Bond Scheme",
-    "event": "Premature redemption price announcement for SGB 2020-21 Series III",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "f48c8f12c4904529809b",
-    "title": "Swap Facility for FCNR (B) Deposits",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0"
-    ],
-    "published": "2026-12-15T17:05:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "f48c8f12c4904529809b",
-      "upsc": 0,
-      "banking": 70,
-      "ssc": 0,
-      "category": "Banking/Policy",
-      "eligible": true,
-      "event": "Clarification on Swap Facility for FCNR (B) Deposits",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "banking"
-    ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Swap Facility for FCNR (B) Deposits | \n| RBI/2026-27/331 FMOD.MAOG.No.S292/01.06.016/2026-27 December 15, 2026 All Authorised Dealer Category-I Banks Madam / Sir, Swap Facility for FCNR (B) Deposits Please refer to the Reserve Bank notification FMOD.MAOG.NO.S-56/01.06016/2026-27 dated June 8, 2026 on the captioned subject.\n\nWith reference to paragraph 3(j) of the aforesaid notification, it is clarified that in the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim in respect of the FCNR(B) deposit mobilized under the swap scheme and held in the deceased depositor’s name.\n\nThe swap undertaken by the bank with the Reserve Bank against such mobilized FCNR (B) deposits would, however, not be cancelled.",
-    "article_method": "extractive_modular",
-    "source_hash": "245003d029bb3e52cc41e03364733cb1a3bd8462f91f44552fc21c082ed73dd5",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Swap Facility for FCNR (B) Deposits | \n| RBI/2026-27/331 FMOD.MAOG.No.S292/01.06.016/2026-27 December 15, 2026 All Authorised Dealer Category-I Banks Madam / Sir, Swap Facility for FCNR (B) Deposits Please refer to the Reserve Bank notification FMOD.MAOG.NO.S-56/01.06016/2026-27 dated June 8, 2026 on the captioned subject."
-      },
-      {
-        "id": 2,
-        "text": "With reference to paragraph 3(j) of the aforesaid notification, it is clarified that in the event of the death of the depositor before completion of the one-year lock-in period, the bank may settle the claim in respect of the FCNR(B) deposit mobilized under the swap scheme and held in the deceased depositor’s name."
-      },
-      {
-        "id": 3,
-        "text": "The swap undertaken by the bank with the Reserve Bank against such mobilized FCNR (B) deposits would, however, not be cancelled."
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "Clarification on Swap Facility for FCNR (B) Deposits",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
