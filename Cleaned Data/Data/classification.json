@@ -1,6 +1,26 @@
 {
-  "sha256": "3f05d6d61f24299dce038c28d0eabc6ce84485605ea729aad40ec57530c1416c",
+  "sha256": "23677660a826986f0d27a4cd3ef2169a3de048de6b4c5af7626965a4c4d3acd3",
   "scores": {
+    "5c54b31f9f315e5a1f4d": {
+      "id": "5c54b31f9f315e5a1f4d",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 70,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Hubble observation of Type Ia supernova 2023ONO for Hubble Constant measurement",
+      "entity": "NASA Hubble Space Telescope"
+    },
+    "02b589e44350dd09c0a8": {
+      "id": "02b589e44350dd09c0a8",
+      "upsc": 20,
+      "banking": 0,
+      "ssc": 20,
+      "category": "Science & Technology",
+      "eligible": false,
+      "event": "Astronomy Picture of the Day feature on LBN 777 nebula",
+      "entity": "LBN 777 Nebula"
+    },
     "d720a0df737082810288": {
       "id": "d720a0df737082810288",
       "upsc": 85,
@@ -8,58 +28,58 @@
       "ssc": 75,
       "category": "Policy & Regulation",
       "eligible": true,
-      "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs, Oct 2026",
+      "event": "Draft rules for immediate suspension of drug manufacturing licenses due to substandard quality (Oct 2026)",
       "entity": "Ministry of Health and Family Welfare"
     },
-    "cccb78056b113843c329": {
-      "id": "cccb78056b113843c329",
-      "upsc": 80,
+    "ac6c5b06fb20a371d7f4": {
+      "id": "ac6c5b06fb20a371d7f4",
+      "upsc": 40,
       "banking": 0,
-      "ssc": 70,
-      "category": "Government Scheme",
-      "eligible": true,
-      "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
-      "entity": "Ministry of Tribal Affairs"
+      "ssc": 30,
+      "category": "Science & Astronomy",
+      "eligible": false,
+      "event": "Geminids meteor shower peak (Dec 2026)",
+      "entity": "Asteroid 3200 Phaethon"
     },
-    "f713cad26e4481b829f0": {
-      "id": "f713cad26e4481b829f0",
+    "ca8660b6b6671a12c3c1": {
+      "id": "ca8660b6b6671a12c3c1",
+      "upsc": 65,
+      "banking": 0,
+      "ssc": 50,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "End of NASA Terra satellite mission after 27 years of Earth observation (Nov 2026)",
+      "entity": "NASA Terra Satellite"
+    },
+    "cd43f6d8e2cbdc0bd3e2": {
+      "id": "cd43f6d8e2cbdc0bd3e2",
       "upsc": 60,
       "banking": 0,
-      "ssc": 40,
-      "category": "Science & Technology",
-      "eligible": false,
-      "event": "NASA Boeing Starliner-1 uncrewed mission planning",
-      "entity": "NASA"
-    },
-    "2c6b94bbca4bed637d40": {
-      "id": "2c6b94bbca4bed637d40",
-      "upsc": 0,
-      "banking": 40,
-      "ssc": 30,
-      "category": "Market Operations",
-      "eligible": false,
-      "event": "T-Bill Auction Results Dec 16, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "1d4cbd2f322434060dfe": {
-      "id": "1d4cbd2f322434060dfe",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 70,
-      "category": "Banking Regulation",
+      "ssc": 45,
+      "category": "Science & Space",
       "eligible": true,
-      "event": "RBI Amendment Directions on Branch Authorisation for various banks, effective April 2027",
-      "entity": "Reserve Bank of India"
+      "event": "Geologic mapping of Jezero Crater rim for Mars exploration (Dec 2026)",
+      "entity": "Mars 2020 Perseverance Rover"
     },
-    "9564458218feac893c89": {
-      "id": "9564458218feac893c89",
-      "upsc": 0,
-      "banking": 50,
-      "ssc": 40,
-      "category": "Financial Instrument",
+    "7e1ae5dbca1fab4131be": {
+      "id": "7e1ae5dbca1fab4131be",
+      "upsc": 45,
+      "banking": 0,
+      "ssc": 35,
+      "category": "Science & Space",
       "eligible": false,
-      "event": "Premature redemption price for SGB 2020-21 Series III",
-      "entity": "Sovereign Gold Bond Scheme"
+      "event": "OSIRIS-APEX spacecraft imaging Earth (Sept 2025)",
+      "entity": "OSIRIS-APEX"
+    },
+    "e337042c10ce8f8494a8": {
+      "id": "e337042c10ce8f8494a8",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Human Interest",
+      "eligible": false,
+      "event": "Personnel transition from contractor to civil servant at NASA",
+      "entity": "NASA Stennis Space Center"
     }
   }
 }

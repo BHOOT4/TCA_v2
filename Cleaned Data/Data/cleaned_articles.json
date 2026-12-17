@@ -1,49 +1,5 @@
 [
   {
-    "id": "1d4cbd2f322434060dfe",
-    "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201"
-    ],
-    "published": "2026-12-15T19:20:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "1d4cbd2f322434060dfe",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 70,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "RBI Amendment Directions on Branch Authorisation for various banks, effective April 2027",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "| | The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, for seeking feedback from stakeholders.\n\nAccordingly, the Reserve Bank has today issued the following Amendment Directions, which shall come into effect from April 1, 2027:       Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 (Brij Raj)            Chief General Manager Press Release: 2026-2027/1723 |  |",
-    "article_method": "extractive_modular",
-    "source_hash": "a2f95e86764877e9429c9790efe3f47f86ff3b8a938232a456e7d2ae9cc61d7d",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "| | The Reserve Bank had reviewed the Business Correspondent framework for banks and had issued the draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, for seeking feedback from stakeholders."
-      },
-      {
-        "id": 4,
-        "text": "Accordingly, the Reserve Bank has today issued the following Amendment Directions, which shall come into effect from April 1, 2027:       Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Payments Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Local Area Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026 (Brij Raj)            Chief General Manager Press Release: 2026-2027/1723 |  |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "RBI Amendment Directions on Branch Authorisation for various banks, effective April 2027",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
     "id": "d720a0df737082810288",
     "title": "Maintaining Drugs Standards",
     "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151300",
@@ -59,7 +15,7 @@
       "ssc": 75,
       "category": "Policy & Regulation",
       "eligible": true,
-      "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs, Oct 2026",
+      "event": "Draft rules for immediate suspension of drug manufacturing licenses due to substandard quality (Oct 2026)",
       "entity": "Ministry of Health and Family Welfare"
     },
     "exam_labels": [
@@ -261,86 +217,78 @@
       }
     ],
     "topic": "Ministry of Health and Family Welfare",
-    "event": "Draft rules for immediate suspension of manufacturing licenses for substandard drugs, Oct 2026",
+    "event": "Draft rules for immediate suspension of drug manufacturing licenses due to substandard quality (Oct 2026)",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
   },
   {
-    "id": "cccb78056b113843c329",
-    "title": "Eklavya Model Residential Schools",
-    "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151297",
+    "id": "5c54b31f9f315e5a1f4d",
+    "title": "NASA’s Hubble Catches an Exploding Star",
+    "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
     "source_urls": [
-      "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151297"
+      "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
     ],
-    "published": "2026-12-14T00:00:00+05:30",
-    "date_status": "listing_date",
+    "published": "2026-12-16T13:06:22+00:00",
+    "date_status": "feed_date",
     "classification": {
-      "id": "cccb78056b113843c329",
-      "upsc": 80,
+      "id": "5c54b31f9f315e5a1f4d",
+      "upsc": 75,
       "banking": 0,
       "ssc": 70,
-      "category": "Government Scheme",
+      "category": "Science & Technology",
       "eligible": true,
-      "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
-      "entity": "Ministry of Tribal Affairs"
+      "event": "Hubble observation of Type Ia supernova 2023ONO for Hubble Constant measurement",
+      "entity": "NASA Hubble Space Telescope"
     },
     "exam_labels": [
       "upsc",
       "ssc"
     ],
     "primary_exam": "upsc",
-    "article": "Recognising the need to expand educational opportunities for tribal children, Eklavya Model Residential Schools (EMRSs) were introduced in 1997-98 to provide quality education to Scheduled Tribe (ST) students in remote areas.\n\nImplemented by the Ministry of Tribal Affairs, the EMRS scheme seeks to provide tribal students with quality education in their own environment, while preserving local art and culture.\n\nEMRSs are established in tribal-dominated blocks having more than 50 per cent ST population and at least 20,000 tribal persons, as per Census 2011.\n\nIn 2025-26, 346 EMRS students qualified JEE (Main), 41 qualified JEE (Advanced) and 436 qualified NEET.\n\nAs on 11 December 2026:\n- 728 EMRSs have been sanctioned across the country.\n- Of the total sanctioned schools, 539 are functional.\n- Student enrolment has crossed 1.73 lakh, with 84,807 boys and 88,440 girls.\n\nState/UT-wise Number of Sanctioned EMRSs\nAs on 31 July 2026\n| SL NO | STATE/UTs | TOTAL SANCTIONED EMRSs | \n|---|---|---|\n| 1 | Andhra Pradesh | 28 | \n| 2 | Arunachal Pradesh | 11 | \n| 3 | Assam | 17 | \n| 4 | Bihar | 3 | \n| 5 | Chhattisgarh | 75 | \n| 6 | Dadra and Nagar Haveli and Daman and Diu | 1 | \n| 7 | Gujarat | 47 | \n| 8 | Himachal Pradesh | 4 | \n| 9 | Jammu and Kashmir | 6 | \n| 10 | Jharkhand | 91 | \n| 11 | Karnataka | 12 | \n| 12 | Keralam | 4 | \n| 13 | Ladakh | 3 | \n| 14 | Madhya Pradesh | 71 | \n| 15 | Maharashtra | 39 | \n| 16 | Manipur | 21 | \n| 17 | Meghalaya | 38 | \n| 18 | Mizoram | 17 | \n| 19 | Nagaland | 22 | \n| 20 | Odisha | 114 | \n| 21 | Rajasthan | 31 | \n| 22 | Sikkim | 4 | \n| 23 | Tamil Nadu | 8 | \n| 24 | Telangana | 23 | \n| 25 | Tripura | 21 | \n| 26 | Uttar Pradesh | 4 | \n| 27 | Uttarakhand | 4 | \n| 28 | West Bengal | 9 | \nFrom Access to Achievement: Academic Outcomes of EMRSs\nThe expanding reach of EMRSs is complemented by encouraging academic outcomes, with students registering high pass percentages in the Class X and XII examinations during the academic year 2025-26.\n\nDuring the same year, EMRS students qualified in various national-level competitive examinations as detailed below:\n| S. No. | EXAMINATION | NO. OF STUDENTS QUALIFIED (2025-26) | \n|---|---|---|\n| 1 | JEE (Main) | 346 | \n| 2 | JEE (Advanced) | 41 | \n| 3 | NEET | 436 | \n| 4 | NIFT | 9 | \n| 5 | CLAT | 1 | \nDuring Janjatiya Gaurav Pakhwada 2026, the President of India, Smt.\n\nDroupadi Murmu, interacted with 146 meritorious students and alumni of EMRSs at Rashtrapati Bhavan on 12 November 2026.\n\nBeyond Classrooms: Building a Holistic Learning Environment\nEMRSs combine quality education with modern facilities and diverse learning opportunities to support the holistic development of tribal students.\n| Medha AI: Strengthening Technology-Enabled Teaching | \n| Introduced on 22 June 2026 as a two-year initiative, Medha AI is a cloud-based academic support platform available across all functional Eklavya Model Residential Schools (EMRSs).\n\nA dedicated training module and capacity-building programmes equip EMRS teachers with the skills to use Medha AI effectively. | \nEklavya Model Residential School at Kuliana, Mayurbhanj, Odisha\nStrengthening Governance and Institutional Framework\nTo strengthen the governance, management and operation of Eklavya Model Residential Schools (EMRSs), several institutional reforms have been undertaken, including:\n- Establishment of National Education Society for Tribal Students (NESTS) as an autonomous organization under the Ministry of Tribal Affairs to provide overall policy direction, academic support, monitoring, capacity building, recruitment, standardization of processes and implementation of the EMRS Scheme across the country.\n- State EMRS Societies to oversee the implementation, administration and day-to-day management of EMRSs within their jurisdictions.\n- District Level EMRS Committees under the Chairmanship of the District Collector/District Magistrates to strengthen local oversight and resolve local implementation issues.\n- Comprehensive operational guidelines and circulars covering academic administration, financial management, procurement, student welfare, health and safety, hostel management, and grievance redressal to ensure uniform standards across all EMRSs.\n- Centralized recruitment mechanism through the EMRS Staff Selection Examination (ESSE) to ensure the appointment of qualified and competent teaching and non-teaching personnel across EMRSs.\n- Structured induction programmes, regular in-service training, and continuous capacity-building initiatives to enhance professional competencies and strengthen institutional effectiveness.\n\nAs on 11 December 2026, EMRSs have a total staff of 14,380, comprising 9,736 teaching and 4,644 non-teaching staff.",
+    "article": "Hubble by the Numbers At the Museum FAQs Impact & Benefits Hubble’s Impact & Benefits Science Impacts Cultural Impact Technology Benefits Impact on Human Spaceflight Astro Community Impacts Science Hubble Science Science Themes Science Highlights Science Behind Discoveries Universe Uncovered Hubble’s Partners in Science Hubble & Citizen Science SI & Hubble Science Explore the Night Sky Observatory Hubble Observatory Hubble Design Mission Operations Science Operations Astronaut Missions to Hubble Hubble vs. Webb Hubble vs. Roman Team Hubble Team Career Aspirations Hubble Astronauts Multimedia Images Videos Online Activities e-Books Sonifications Podcasts 3D Hubble Models Lithographs Fact Sheets Posters Hubble on the NASA App Glossary News Hubble News Social Media Media Resources 35th Anniversary More Online Activities 2 min read NASA’s Hubble Catches an Exploding Star An image from NASA’s Hubble Space Telescope shows supernova 2023ONO with host galaxy ESO 480-G11.\n\nThe exploding star is the small blue dot below the galaxy’s bright center.\n\nNASA, ESA, STScI, R. Foley (UCSC); Image Processing: A. Pagan (STScI) This new image from NASA’s Hubble Space Telescope builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.\n\nThe observation is part of General Observer Program 17410, which takes advantage of the multiwavelength coverage of Hubble’s instruments to look at exploding stars in different types of light.\n\nCalled Type Ia supernovae, these exploding stars serve as reliable distance markers (or “standard candles”) that astronomers use to measure the Hubble Constant.\n\nBecause scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is.\n\nIn this program, Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light to help astronomers separate the effects of the galaxy’s dust from the true color, and in turn, true brightness, of the supernova.\n\nThis image shows an edge-on view of spiral galaxy ESO 480-G11 with Type Ia supernova 2023ONO—the small blue dot below the galaxy’s bright center.\n\nHubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color.",
     "article_method": "extractive_modular",
-    "source_hash": "58c8297a2e7e8d5897b2483aa179b4bea137c45fb0b8d2034481d1cf943adfd3",
+    "source_hash": "e378ff568f05154f9d1464287b04f78698b08e83e414b693bf08bf09dbf04abb",
     "selected_sentences": [
       {
         "id": 1,
-        "text": "Recognising the need to expand educational opportunities for tribal children, Eklavya Model Residential Schools (EMRSs) were introduced in 1997-98 to provide quality education to Scheduled Tribe (ST) students in remote areas."
+        "text": "Hubble by the Numbers At the Museum FAQs Impact & Benefits Hubble’s Impact & Benefits Science Impacts Cultural Impact Technology Benefits Impact on Human Spaceflight Astro Community Impacts Science Hubble Science Science Themes Science Highlights Science Behind Discoveries Universe Uncovered Hubble’s Partners in Science Hubble & Citizen Science SI & Hubble Science Explore the Night Sky Observatory Hubble Observatory Hubble Design Mission Operations Science Operations Astronaut Missions to Hubble Hubble vs. Webb Hubble vs. Roman Team Hubble Team Career Aspirations Hubble Astronauts Multimedia Images Videos Online Activities e-Books Sonifications Podcasts 3D Hubble Models Lithographs Fact Sheets Posters Hubble on the NASA App Glossary News Hubble News Social Media Media Resources 35th Anniversary More Online Activities 2 min read NASA’s Hubble Catches an Exploding Star An image from NASA’s Hubble Space Telescope shows supernova 2023ONO with host galaxy ESO 480-G11."
       },
       {
         "id": 2,
-        "text": "Implemented by the Ministry of Tribal Affairs, the EMRS scheme seeks to provide tribal students with quality education in their own environment, while preserving local art and culture."
+        "text": "The exploding star is the small blue dot below the galaxy’s bright center."
       },
       {
         "id": 3,
-        "text": "EMRSs are established in tribal-dominated blocks having more than 50 per cent ST population and at least 20,000 tribal persons, as per Census 2011."
+        "text": "NASA, ESA, STScI, R. Foley (UCSC); Image Processing: A. Pagan (STScI) This new image from NASA’s Hubble Space Telescope builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant."
+      },
+      {
+        "id": 4,
+        "text": "The observation is part of General Observer Program 17410, which takes advantage of the multiwavelength coverage of Hubble’s instruments to look at exploding stars in different types of light."
+      },
+      {
+        "id": 5,
+        "text": "Called Type Ia supernovae, these exploding stars serve as reliable distance markers (or “standard candles”) that astronomers use to measure the Hubble Constant."
+      },
+      {
+        "id": 6,
+        "text": "Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is."
       },
       {
         "id": 7,
-        "text": "In 2025-26, 346 EMRS students qualified JEE (Main), 41 qualified JEE (Advanced) and 436 qualified NEET."
+        "text": "In this program, Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light to help astronomers separate the effects of the galaxy’s dust from the true color, and in turn, true brightness, of the supernova."
+      },
+      {
+        "id": 9,
+        "text": "This image shows an edge-on view of spiral galaxy ESO 480-G11 with Type Ia supernova 2023ONO—the small blue dot below the galaxy’s bright center."
       },
       {
         "id": 10,
-        "text": "As on 11 December 2026:\n- 728 EMRSs have been sanctioned across the country.\n- Of the total sanctioned schools, 539 are functional.\n- Student enrolment has crossed 1.73 lakh, with 84,807 boys and 88,440 girls."
-      },
-      {
-        "id": 11,
-        "text": "State/UT-wise Number of Sanctioned EMRSs\nAs on 31 July 2026\n| SL NO | STATE/UTs | TOTAL SANCTIONED EMRSs | \n|---|---|---|\n| 1 | Andhra Pradesh | 28 | \n| 2 | Arunachal Pradesh | 11 | \n| 3 | Assam | 17 | \n| 4 | Bihar | 3 | \n| 5 | Chhattisgarh | 75 | \n| 6 | Dadra and Nagar Haveli and Daman and Diu | 1 | \n| 7 | Gujarat | 47 | \n| 8 | Himachal Pradesh | 4 | \n| 9 | Jammu and Kashmir | 6 | \n| 10 | Jharkhand | 91 | \n| 11 | Karnataka | 12 | \n| 12 | Keralam | 4 | \n| 13 | Ladakh | 3 | \n| 14 | Madhya Pradesh | 71 | \n| 15 | Maharashtra | 39 | \n| 16 | Manipur | 21 | \n| 17 | Meghalaya | 38 | \n| 18 | Mizoram | 17 | \n| 19 | Nagaland | 22 | \n| 20 | Odisha | 114 | \n| 21 | Rajasthan | 31 | \n| 22 | Sikkim | 4 | \n| 23 | Tamil Nadu | 8 | \n| 24 | Telangana | 23 | \n| 25 | Tripura | 21 | \n| 26 | Uttar Pradesh | 4 | \n| 27 | Uttarakhand | 4 | \n| 28 | West Bengal | 9 | \nFrom Access to Achievement: Academic Outcomes of EMRSs\nThe expanding reach of EMRSs is complemented by encouraging academic outcomes, with students registering high pass percentages in the Class X and XII examinations during the academic year 2025-26."
-      },
-      {
-        "id": 12,
-        "text": "During the same year, EMRS students qualified in various national-level competitive examinations as detailed below:\n| S. No. | EXAMINATION | NO. OF STUDENTS QUALIFIED (2025-26) | \n|---|---|---|\n| 1 | JEE (Main) | 346 | \n| 2 | JEE (Advanced) | 41 | \n| 3 | NEET | 436 | \n| 4 | NIFT | 9 | \n| 5 | CLAT | 1 | \nDuring Janjatiya Gaurav Pakhwada 2026, the President of India, Smt."
-      },
-      {
-        "id": 13,
-        "text": "Droupadi Murmu, interacted with 146 meritorious students and alumni of EMRSs at Rashtrapati Bhavan on 12 November 2026."
-      },
-      {
-        "id": 15,
-        "text": "Beyond Classrooms: Building a Holistic Learning Environment\nEMRSs combine quality education with modern facilities and diverse learning opportunities to support the holistic development of tribal students.\n| Medha AI: Strengthening Technology-Enabled Teaching | \n| Introduced on 22 June 2026 as a two-year initiative, Medha AI is a cloud-based academic support platform available across all functional Eklavya Model Residential Schools (EMRSs)."
-      },
-      {
-        "id": 19,
-        "text": "A dedicated training module and capacity-building programmes equip EMRS teachers with the skills to use Medha AI effectively. | \nEklavya Model Residential School at Kuliana, Mayurbhanj, Odisha\nStrengthening Governance and Institutional Framework\nTo strengthen the governance, management and operation of Eklavya Model Residential Schools (EMRSs), several institutional reforms have been undertaken, including:\n- Establishment of National Education Society for Tribal Students (NESTS) as an autonomous organization under the Ministry of Tribal Affairs to provide overall policy direction, academic support, monitoring, capacity building, recruitment, standardization of processes and implementation of the EMRS Scheme across the country.\n- State EMRS Societies to oversee the implementation, administration and day-to-day management of EMRSs within their jurisdictions.\n- District Level EMRS Committees under the Chairmanship of the District Collector/District Magistrates to strengthen local oversight and resolve local implementation issues.\n- Comprehensive operational guidelines and circulars covering academic administration, financial management, procurement, student welfare, health and safety, hostel management, and grievance redressal to ensure uniform standards across all EMRSs.\n- Centralized recruitment mechanism through the EMRS Staff Selection Examination (ESSE) to ensure the appointment of qualified and competent teaching and non-teaching personnel across EMRSs.\n- Structured induction programmes, regular in-service training, and continuous capacity-building initiatives to enhance professional competencies and strengthen institutional effectiveness."
-      },
-      {
-        "id": 20,
-        "text": "As on 11 December 2026, EMRSs have a total staff of 14,380, comprising 9,736 teaching and 4,644 non-teaching staff."
+        "text": "Hubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color."
       }
     ],
-    "topic": "Ministry of Tribal Affairs",
-    "event": "Status and academic outcomes of Eklavya Model Residential Schools (EMRS) 2025-26",
+    "topic": "NASA Hubble Space Telescope",
+    "event": "Hubble observation of Type Ia supernova 2023ONO for Hubble Constant measurement",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false

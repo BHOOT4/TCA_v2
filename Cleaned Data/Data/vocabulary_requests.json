@@ -1,333 +1,146 @@
 {
-  "1d4cbd2f322434060dfe": {
-    "article_key": "d1468139572db34e2c65d0d5753e3e4e5ed94b97963bea1c27ce378db95ba147",
+  "5c54b31f9f315e5a1f4d": {
+    "article_key": "6e037e7773fe3cbde047101bc054c045a459ebf1182157957cef84050024710f",
     "requests": [
       {
-        "word": "reviewed",
-        "lemma": "review",
-        "pos": "verb",
-        "sense": "to examine something formally with the possibility of making changes",
-        "key": "v8|review|verb|formal examination"
-      },
-      {
-        "word": "Business Correspondent",
-        "lemma": "business correspondent",
-        "pos": "phrase",
-        "sense": "an individual or entity providing banking services on behalf of a bank",
-        "key": "v8|business correspondent|phrase|banking model"
-      },
-      {
-        "word": "framework",
-        "lemma": "framework",
-        "pos": "noun",
-        "sense": "a supporting structure or a set of rules/principles",
-        "key": "v8|framework|noun|regulatory structure"
-      },
-      {
-        "word": "issued",
-        "lemma": "issue",
-        "pos": "verb",
-        "sense": "to officially make something available or public",
-        "key": "v8|issue|verb|official publication"
-      },
-      {
-        "word": "draft",
-        "lemma": "draft",
-        "pos": "noun",
-        "sense": "a preliminary version of a document",
-        "key": "v8|draft|noun|preliminary document"
-      },
-      {
-        "word": "Amendment Directions",
-        "lemma": "amendment directions",
-        "pos": "phrase",
-        "sense": "official instructions that modify existing rules or laws",
-        "key": "v8|amendment directions|phrase|legal instruction"
-      },
-      {
-        "word": "seeking feedback",
-        "lemma": "seek feedback",
-        "pos": "phrase",
-        "sense": "the process of asking for opinions or information from others",
-        "key": "v8|seek feedback|phrase|consultation process"
-      },
-      {
-        "word": "stakeholders",
-        "lemma": "stakeholder",
-        "pos": "noun",
-        "sense": "parties that have an interest or concern in an organization or decision",
-        "key": "v8|stakeholder|noun|interested parties"
-      },
-      {
-        "word": "Accordingly",
-        "lemma": "accordingly",
-        "pos": "adverb",
-        "sense": "in a way that is appropriate to the particular circumstances",
-        "key": "v8|accordingly|adverb|logical transition"
-      },
-      {
-        "word": "come into effect",
-        "lemma": "come into effect",
-        "pos": "phrase",
-        "sense": "to become legally valid or operational",
-        "key": "v8|come into effect|phrase|legal commencement"
-      },
-      {
-        "word": "Branch Authorisation",
-        "lemma": "branch authorisation",
-        "pos": "phrase",
-        "sense": "the official permission granted to open or operate a bank branch",
-        "key": "v8|branch authorisation|phrase|regulatory permission"
-      },
-      {
-        "word": "Commercial Banks",
-        "lemma": "commercial bank",
-        "pos": "phrase",
-        "sense": "financial institutions that provide services to the general public and businesses",
-        "key": "v8|commercial bank|phrase|banking sector"
-      },
-      {
-        "word": "Small Finance Banks",
-        "lemma": "small finance bank",
-        "pos": "phrase",
-        "sense": "niche banks providing financial services to underserved sections",
-        "key": "v8|small finance bank|phrase|banking sector"
-      },
-      {
-        "word": "Payments Banks",
-        "lemma": "payments bank",
-        "pos": "phrase",
-        "sense": "banks that can accept deposits but cannot issue loans or credit cards",
-        "key": "v8|payments bank|phrase|banking sector"
-      },
-      {
-        "word": "Local Area Banks",
-        "lemma": "local area bank",
-        "pos": "phrase",
-        "sense": "banks operating within a specific limited geographical area",
-        "key": "v8|local area bank|phrase|banking sector"
-      },
-      {
-        "word": "Regional Rural Banks",
-        "lemma": "regional rural bank",
-        "pos": "phrase",
-        "sense": "specialized banks providing credit to rural areas and agriculture",
-        "key": "v8|regional rural bank|phrase|banking sector"
-      },
-      {
-        "word": "Urban Co-operative Banks",
-        "lemma": "urban co-operative bank",
-        "pos": "phrase",
-        "sense": "banks owned and operated by members in urban areas",
-        "key": "v8|urban co-operative bank|phrase|banking sector"
-      },
-      {
-        "word": "Rural Co-operative Banks",
-        "lemma": "rural co-operative bank",
-        "pos": "phrase",
-        "sense": "cooperative banking institutions serving rural populations",
-        "key": "v8|rural co-operative bank|phrase|banking sector"
-      }
-    ]
-  },
-  "cccb78056b113843c329": {
-    "article_key": "d3a8480ae992264296cf5c84b4a67e83f6a7f42b23028920ce70b4e52d541fc7",
-    "requests": [
-      {
-        "word": "Recognising",
-        "lemma": "recognise",
-        "pos": "verb",
-        "sense": "identifying or acknowledging a specific need or fact",
-        "key": "v8|recognise|verb|cognitive process"
-      },
-      {
-        "word": "expand",
-        "lemma": "expand",
-        "pos": "verb",
-        "sense": "to increase the scope or reach of something",
-        "key": "v8|expand|verb|growth and scale"
-      },
-      {
-        "word": "implemented",
-        "lemma": "implement",
-        "pos": "verb",
-        "sense": "put a decision, plan, or agreement into effect",
-        "key": "v8|implement|verb|execution of policy"
-      },
-      {
-        "word": "preserving",
-        "lemma": "preserve",
-        "pos": "verb",
-        "sense": "maintaining something in its original or existing state",
-        "key": "v8|preserve|verb|cultural conservation"
-      },
-      {
-        "word": "tribal-dominated",
-        "lemma": "tribal-dominated",
+        "word": "defining",
+        "lemma": "defining",
         "pos": "adjective",
-        "sense": "areas where a specific tribal population is the majority",
-        "key": "v8|tribal-dominated|adjective|demographic description"
+        "sense": "serving as a characteristic or essential feature",
+        "key": "v8|defining|adjective|descriptive quality"
       },
       {
-        "word": "sanctioned",
-        "lemma": "sanction",
-        "pos": "verb",
-        "sense": "officially approved or authorized",
-        "key": "v8|sanction|verb|administrative approval"
-      },
-      {
-        "word": "functional",
-        "lemma": "functional",
-        "pos": "adjective",
-        "sense": "actually in use or operating",
-        "key": "v8|functional|adjective|operational status"
-      },
-      {
-        "word": "enrolment",
-        "lemma": "enrolment",
-        "pos": "noun",
-        "sense": "the action of enrolling or being enrolled in a school",
-        "key": "v8|enrolment|noun|educational statistics"
-      },
-      {
-        "word": "complemented",
-        "lemma": "complement",
-        "pos": "verb",
-        "sense": "added to something in a way that enhances or improves it",
-        "key": "v8|complement|verb|synergistic addition"
-      },
-      {
-        "word": "meritorious",
-        "lemma": "meritorious",
-        "pos": "adjective",
-        "sense": "deserving reward or praise",
-        "key": "v8|meritorious|adjective|achievement quality"
-      },
-      {
-        "word": "alumni",
-        "lemma": "alumnus",
-        "pos": "noun",
-        "sense": "former students of a particular school or college",
-        "key": "v8|alumnus|noun|educational status"
-      },
-      {
-        "word": "holistic",
-        "lemma": "holistic",
-        "pos": "adjective",
-        "sense": "dealing with the whole of something rather than just parts",
-        "key": "v8|holistic|adjective|comprehensive approach"
-      },
-      {
-        "word": "capacity-building",
-        "lemma": "capacity-building",
-        "pos": "adjective",
-        "sense": "the process of developing and strengthening skills and abilities",
-        "key": "v8|capacity-building|adjective|professional development"
-      },
-      {
-        "word": "equip",
-        "lemma": "equip",
-        "pos": "verb",
-        "sense": "provide with the necessary tools or skills",
-        "key": "v8|equip|verb|resource provision"
-      },
-      {
-        "word": "governance",
-        "lemma": "governance",
-        "pos": "noun",
-        "sense": "the action or manner of governing an organization or state",
-        "key": "v8|governance|noun|administrative management"
-      },
-      {
-        "word": "institutional reforms",
-        "lemma": "institutional reform",
+        "word": "scientific legacies",
+        "lemma": "scientific legacy",
         "pos": "phrase",
-        "sense": "changes made to improve the structure of an organization",
-        "key": "v8|institutional reform|phrase|structural change"
+        "sense": "enduring contributions to the field of science",
+        "key": "v8|scientific legacy|phrase|scientific contribution"
       },
       {
-        "word": "autonomous",
-        "lemma": "autonomous",
-        "pos": "adjective",
-        "sense": "acting independently or having the freedom to do so",
-        "key": "v8|autonomous|adjective|organizational independence"
-      },
-      {
-        "word": "standardization",
-        "lemma": "standardization",
-        "pos": "noun",
-        "sense": "the process of making something conform to a standard",
-        "key": "v8|standardization|noun|process uniformity"
-      },
-      {
-        "word": "jurisdictions",
-        "lemma": "jurisdiction",
-        "pos": "noun",
-        "sense": "the official power to make legal decisions and judgments",
-        "key": "v8|jurisdiction|noun|legal authority"
-      },
-      {
-        "word": "oversight",
-        "lemma": "oversight",
-        "pos": "noun",
-        "sense": "the action of overseeing something; supervision",
-        "key": "v8|oversight|noun|supervisory control"
-      },
-      {
-        "word": "grievance redressal",
-        "lemma": "grievance redressal",
+        "word": "expansion rate",
+        "lemma": "expansion rate",
         "pos": "phrase",
-        "sense": "the process of resolving complaints or grievances",
-        "key": "v8|grievance redressal|phrase|legal/administrative remedy"
+        "sense": "the speed at which the universe is growing",
+        "key": "v8|expansion rate|phrase|cosmological metric"
       },
       {
-        "word": "procurement",
-        "lemma": "procurement",
+        "word": "Hubble Constant",
+        "lemma": "hubble constant",
         "pos": "noun",
-        "sense": "the action of obtaining goods or services",
-        "key": "v8|procurement|noun|supply chain management"
+        "sense": "the unit of measurement used to describe the expansion of the universe",
+        "key": "v8|hubble constant|noun|astronomical constant"
       },
       {
-        "word": "mechanism",
-        "lemma": "mechanism",
+        "word": "observation",
+        "lemma": "observation",
         "pos": "noun",
-        "sense": "a system of parts working together in a process",
-        "key": "v8|mechanism|noun|procedural system"
+        "sense": "the action or process of observing something scientifically",
+        "key": "v8|observation|noun|scientific process"
       },
       {
-        "word": "competent",
-        "lemma": "competent",
+        "word": "takes advantage of",
+        "lemma": "take advantage of",
+        "pos": "phrase",
+        "sense": "to make good use of a resource or situation",
+        "key": "v8|take advantage of|phrase|utilization"
+      },
+      {
+        "word": "multiwavelength coverage",
+        "lemma": "multiwavelength coverage",
+        "pos": "phrase",
+        "sense": "the ability to observe across different parts of the electromagnetic spectrum",
+        "key": "v8|multiwavelength coverage|phrase|technical capability"
+      },
+      {
+        "word": "supernovae",
+        "lemma": "supernova",
+        "pos": "noun",
+        "sense": "powerful and luminous stellar explosions",
+        "key": "v8|supernova|noun|astronomical event"
+      },
+      {
+        "word": "reliable distance markers",
+        "lemma": "reliable distance marker",
+        "pos": "phrase",
+        "sense": "objects used to accurately determine how far away something is",
+        "key": "v8|reliable distance marker|phrase|measurement tool"
+      },
+      {
+        "word": "standard candles",
+        "lemma": "standard candle",
+        "pos": "phrase",
+        "sense": "astronomical objects with known luminosity used to measure distance",
+        "key": "v8|standard candle|phrase|astronomical term"
+      },
+      {
+        "word": "actual brightness",
+        "lemma": "actual brightness",
+        "pos": "phrase",
+        "sense": "the intrinsic luminosity of an object",
+        "key": "v8|actual brightness|phrase|physical property"
+      },
+      {
+        "word": "apparent brightness",
+        "lemma": "apparent brightness",
+        "pos": "phrase",
+        "sense": "how bright an object appears from Earth",
+        "key": "v8|apparent brightness|phrase|observational property"
+      },
+      {
+        "word": "ultraviolet",
+        "lemma": "ultraviolet",
         "pos": "adjective",
-        "sense": "having the necessary ability, knowledge, or skill to do something successfully",
-        "key": "v8|competent|adjective|skill proficiency"
+        "sense": "radiation with a wavelength shorter than that of visible light",
+        "key": "v8|ultraviolet|adjective|electromagnetic spectrum"
       },
       {
-        "word": "induction",
-        "lemma": "induction",
-        "pos": "noun",
-        "sense": "the process of introducing someone to a new job or organization",
-        "key": "v8|induction|noun|onboarding process"
-      },
-      {
-        "word": "in-service",
-        "lemma": "in-service",
+        "word": "infrared",
+        "lemma": "infrared",
         "pos": "adjective",
-        "sense": "training provided to employees while they are employed",
-        "key": "v8|in-service|adjective|professional training"
+        "sense": "radiation with a wavelength longer than that of visible light",
+        "key": "v8|infrared|adjective|electromagnetic spectrum"
       },
       {
-        "word": "competencies",
-        "lemma": "competency",
-        "pos": "noun",
-        "sense": "the ability to do something successfully or efficiently",
-        "key": "v8|competency|noun|skill sets"
+        "word": "separate the effects",
+        "lemma": "separate the effects",
+        "pos": "phrase",
+        "sense": "to distinguish between different influencing factors",
+        "key": "v8|separate the effects|phrase|analytical process"
       },
       {
-        "word": "effectiveness",
-        "lemma": "effectiveness",
+        "word": "edge-on view",
+        "lemma": "edge-on view",
+        "pos": "phrase",
+        "sense": "an observation angle where a disk-like object is seen from its side",
+        "key": "v8|edge-on view|phrase|observational perspective"
+      },
+      {
+        "word": "spiral galaxy",
+        "lemma": "spiral galaxy",
         "pos": "noun",
-        "sense": "the degree to which something is successful in producing a desired result",
-        "key": "v8|effectiveness|noun|performance metric"
+        "sense": "a galaxy with a structure of spiral arms",
+        "key": "v8|spiral galaxy|noun|astronomical object"
+      },
+      {
+        "word": "faded",
+        "lemma": "fade",
+        "pos": "verb",
+        "sense": "to lose brightness or intensity over time",
+        "key": "v8|fade|verb|change in intensity"
+      },
+      {
+        "word": "reference image",
+        "lemma": "reference image",
+        "pos": "phrase",
+        "sense": "an image used as a baseline for comparison",
+        "key": "v8|reference image|phrase|scientific methodology"
+      },
+      {
+        "word": "subtract",
+        "lemma": "subtract",
+        "pos": "verb",
+        "sense": "to remove one value or component from another to isolate a variable",
+        "key": "v8|subtract|verb|mathematical operation"
       }
     ]
   }

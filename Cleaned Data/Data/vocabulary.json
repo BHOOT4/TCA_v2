@@ -1,349 +1,5 @@
 [
   {
-    "id": "1d4cbd2f322434060dfe",
-    "article_key": "d1468139572db34e2c65d0d5753e3e4e5ed94b97963bea1c27ce378db95ba147",
-    "vocabulary": [
-      {
-        "word": "reviewed",
-        "lemma": "review",
-        "pos": "verb",
-        "sense": "to examine something formally with the possibility of making changes",
-        "key": "v8|review|verb|formal examination",
-        "hindi_meaning": "समीक्षा की",
-        "english_meaning": "examined formally to assess or change",
-        "synonyms": [
-          "examined",
-          "analyzed",
-          "appraised"
-        ],
-        "antonyms": [
-          "ignored",
-          "neglected"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Business Correspondent",
-        "lemma": "business correspondent",
-        "pos": "phrase",
-        "sense": "an individual or entity providing banking services on behalf of a bank",
-        "key": "v8|business correspondent|phrase|banking model",
-        "hindi_meaning": "बिजनेस कॉरेस्पोंडेंट",
-        "english_meaning": "an individual or entity providing banking services on behalf of a bank",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "framework",
-        "lemma": "framework",
-        "pos": "noun",
-        "sense": "a supporting structure or a set of rules/principles",
-        "key": "v8|framework|noun|regulatory structure",
-        "hindi_meaning": "ढांचा या रूपरेखा",
-        "english_meaning": "a supporting structure or a set of rules/principles",
-        "synonyms": [
-          "structure",
-          "skeleton"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "issued",
-        "lemma": "issue",
-        "pos": "verb",
-        "sense": "to officially make something available or public",
-        "key": "v8|issue|verb|official publication",
-        "hindi_meaning": "जारी किया",
-        "english_meaning": "officially made available or public",
-        "synonyms": [
-          "published",
-          "released",
-          "circulated"
-        ],
-        "antonyms": [
-          "withheld",
-          "recalled",
-          "suppressed"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "draft",
-        "lemma": "draft",
-        "pos": "noun",
-        "sense": "a preliminary version of a document",
-        "key": "v8|draft|noun|preliminary document",
-        "hindi_meaning": "प्रारूप",
-        "english_meaning": "a preliminary version of a document",
-        "synonyms": [
-          "outline",
-          "prototype",
-          "sketch"
-        ],
-        "antonyms": [
-          "final version",
-          "finished product"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Amendment Directions",
-        "lemma": "amendment directions",
-        "pos": "phrase",
-        "sense": "official instructions that modify existing rules or laws",
-        "key": "v8|amendment directions|phrase|legal instruction",
-        "hindi_meaning": "संशोधन निर्देश",
-        "english_meaning": "official instructions that modify existing rules or laws",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "seeking feedback",
-        "lemma": "seek feedback",
-        "pos": "phrase",
-        "sense": "the process of asking for opinions or information from others",
-        "key": "v8|seek feedback|phrase|consultation process",
-        "hindi_meaning": "प्रतिक्रिया मांगना",
-        "english_meaning": "the process of asking for opinions or information from others",
-        "synonyms": [
-          "soliciting input",
-          "requesting comments",
-          "consulting"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "stakeholders",
-        "lemma": "stakeholder",
-        "pos": "noun",
-        "sense": "parties that have an interest or concern in an organization or decision",
-        "key": "v8|stakeholder|noun|interested parties",
-        "hindi_meaning": "हितधारक",
-        "english_meaning": "parties that have an interest or concern in an organization or project",
-        "synonyms": [
-          "interested parties",
-          "investors",
-          "participants"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Accordingly",
-        "lemma": "accordingly",
-        "pos": "adverb",
-        "sense": "in a way that is appropriate to the particular circumstances",
-        "key": "v8|accordingly|adverb|logical transition",
-        "hindi_meaning": "तदनुसार",
-        "english_meaning": "in a way that is appropriate to the particular circumstances",
-        "synonyms": [
-          "consequently",
-          "therefore",
-          "appropriately"
-        ],
-        "antonyms": [
-          "inappropriately",
-          "unsuitably"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "come into effect",
-        "lemma": "come into effect",
-        "pos": "phrase",
-        "sense": "to become legally valid or operational",
-        "key": "v8|come into effect|phrase|legal commencement",
-        "hindi_meaning": "लागू होना",
-        "english_meaning": "to become legally valid or operational",
-        "synonyms": [
-          "take effect",
-          "become operative",
-          "be implemented"
-        ],
-        "antonyms": [
-          "expire",
-          "cease",
-          "lapse"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "Branch Authorisation",
-        "lemma": "branch authorisation",
-        "pos": "phrase",
-        "sense": "the official permission granted to open or operate a bank branch",
-        "key": "v8|branch authorisation|phrase|regulatory permission",
-        "hindi_meaning": "शाखा प्राधिकरण",
-        "english_meaning": "the official permission granted to open or operate a bank branch",
-        "synonyms": [
-          "branch permit",
-          "branch license",
-          "branch approval"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "Commercial Banks",
-        "lemma": "commercial bank",
-        "pos": "phrase",
-        "sense": "financial institutions that provide services to the general public and businesses",
-        "key": "v8|commercial bank|phrase|banking sector",
-        "hindi_meaning": "वाणिज्यिक बैंक",
-        "english_meaning": "financial institutions that provide services to the general public and businesses",
-        "synonyms": [
-          "retail banks",
-          "commercial banking institutions",
-          "business banks"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "Small Finance Banks",
-        "lemma": "small finance bank",
-        "pos": "phrase",
-        "sense": "niche banks providing financial services to underserved sections",
-        "key": "v8|small finance bank|phrase|banking sector",
-        "hindi_meaning": "लघु वित्त बैंक",
-        "english_meaning": "niche banks providing financial services to underserved sections",
-        "synonyms": [
-          "microfinance banks",
-          "niche banks",
-          "specialized finance banks"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "Payments Banks",
-        "lemma": "payments bank",
-        "pos": "phrase",
-        "sense": "banks that can accept deposits but cannot issue loans or credit cards",
-        "key": "v8|payments bank|phrase|banking sector",
-        "hindi_meaning": "भुगतान बैंक",
-        "english_meaning": "banks that can accept deposits but cannot issue loans or credit cards",
-        "synonyms": [
-          "deposit-only banks",
-          "payment service providers",
-          "non-lending banks"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "Local Area Banks",
-        "lemma": "local area bank",
-        "pos": "phrase",
-        "sense": "banks operating within a specific limited geographical area",
-        "key": "v8|local area bank|phrase|banking sector",
-        "hindi_meaning": "स्थानीय क्षेत्र के बैंक",
-        "english_meaning": "banks operating within a specific limited geographical area",
-        "synonyms": [
-          "community banks",
-          "local banks",
-          "area-specific banks"
-        ],
-        "antonyms": [
-          "multinational banks",
-          "global banks",
-          "national banks"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "Regional Rural Banks",
-        "lemma": "regional rural bank",
-        "pos": "phrase",
-        "sense": "specialized banks providing credit to rural areas and agriculture",
-        "key": "v8|regional rural bank|phrase|banking sector",
-        "hindi_meaning": "क्षेत्रीय ग्रामीण बैंक",
-        "english_meaning": "specialized banks providing credit to rural areas and agriculture",
-        "synonyms": [
-          "rural banks",
-          "agricultural banks",
-          "regional development banks"
-        ],
-        "antonyms": [
-          "urban banks",
-          "metropolitan banks",
-          "city banks"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "Urban Co-operative Banks",
-        "lemma": "urban co-operative bank",
-        "pos": "phrase",
-        "sense": "banks owned and operated by members in urban areas",
-        "key": "v8|urban co-operative bank|phrase|banking sector",
-        "hindi_meaning": "शहरी सहकारी बैंक",
-        "english_meaning": "banks owned and operated by members in urban areas",
-        "synonyms": [
-          "urban cooperative institutions",
-          "city cooperative banks",
-          "member-owned urban banks"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "Rural Co-operative Banks",
-        "lemma": "rural co-operative bank",
-        "pos": "phrase",
-        "sense": "cooperative banking institutions serving rural populations",
-        "key": "v8|rural co-operative bank|phrase|banking sector",
-        "hindi_meaning": "ग्रामीण सहकारी बैंक",
-        "english_meaning": "cooperative banking institutions serving rural populations",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      }
-    ],
-    "vocabulary_pending": [],
-    "status": "complete"
-  },
-  {
     "id": "d720a0df737082810288",
     "article_key": "aa62ba13e83bc7f210e9846a9578af93e453821e0d4e712176be7bf47428b824",
     "vocabulary": [],
@@ -351,330 +7,370 @@
     "status": "pending"
   },
   {
-    "id": "cccb78056b113843c329",
-    "article_key": "d3a8480ae992264296cf5c84b4a67e83f6a7f42b23028920ce70b4e52d541fc7",
+    "id": "5c54b31f9f315e5a1f4d",
+    "article_key": "6e037e7773fe3cbde047101bc054c045a459ebf1182157957cef84050024710f",
     "vocabulary": [
       {
-        "word": "Recognising",
-        "lemma": "recognise",
-        "pos": "verb",
-        "sense": "identifying or acknowledging a specific need or fact",
-        "key": "v8|recognise|verb|cognitive process",
-        "hindi_meaning": "पहचानना या स्वीकार करना",
-        "english_meaning": "identifying or acknowledging a specific need or fact",
-        "synonyms": [
-          "acknowledge",
-          "identify",
-          "perceive"
-        ],
-        "antonyms": [
-          "ignore",
-          "overlook",
-          "disregard"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "expand",
-        "lemma": "expand",
-        "pos": "verb",
-        "sense": "to increase the scope or reach of something",
-        "key": "v8|expand|verb|growth and scale",
-        "hindi_meaning": "विस्तार करना",
-        "english_meaning": "to increase the scope or reach of something",
-        "synonyms": [
-          "enlarge",
-          "extend",
-          "broaden"
-        ],
-        "antonyms": [
-          "shrink",
-          "contract",
-          "condense"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "implemented",
-        "lemma": "implement",
-        "pos": "verb",
-        "sense": "put a decision, plan, or agreement into effect",
-        "key": "v8|implement|verb|execution of policy",
-        "hindi_meaning": "लागू किया गया",
-        "english_meaning": "put a decision, plan, or agreement into effect",
-        "synonyms": [
-          "executed",
-          "applied",
-          "enforced"
-        ],
-        "antonyms": [
-          "neglected",
-          "halted",
-          "suspended"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "preserving",
-        "lemma": "preserve",
-        "pos": "verb",
-        "sense": "maintaining something in its original or existing state",
-        "key": "v8|preserve|verb|cultural conservation",
-        "hindi_meaning": "संरक्षित करना",
-        "english_meaning": "maintaining something in its original or existing state",
-        "synonyms": [
-          "maintain",
-          "conserve",
-          "protect"
-        ],
-        "antonyms": [
-          "destroy",
-          "damage",
-          "neglect"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "tribal-dominated",
-        "lemma": "tribal-dominated",
+        "word": "defining",
+        "lemma": "defining",
         "pos": "adjective",
-        "sense": "areas where a specific tribal population is the majority",
-        "key": "v8|tribal-dominated|adjective|demographic description",
-        "hindi_meaning": "जनजाति बहुल",
-        "english_meaning": "areas where a specific tribal population is the majority",
+        "sense": "serving as a characteristic or essential feature",
+        "key": "v8|defining|adjective|descriptive quality",
+        "hindi_meaning": "निर्धारक",
+        "english_meaning": "serving as a characteristic or essential feature",
+        "synonyms": [
+          "characteristic",
+          "essential",
+          "determinative"
+        ],
+        "antonyms": [
+          "incidental",
+          "unimportant",
+          "peripheral"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "scientific legacies",
+        "lemma": "scientific legacy",
+        "pos": "phrase",
+        "sense": "enduring contributions to the field of science",
+        "key": "v8|scientific legacy|phrase|scientific contribution",
+        "hindi_meaning": "वैज्ञानिक विरासत",
+        "english_meaning": "enduring contributions to the field of science",
+        "synonyms": [
+          "scientific contributions",
+          "scientific heritage",
+          "scientific endowments"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "expansion rate",
+        "lemma": "expansion rate",
+        "pos": "phrase",
+        "sense": "the speed at which the universe is growing",
+        "key": "v8|expansion rate|phrase|cosmological metric",
+        "hindi_meaning": "विस्तार दर",
+        "english_meaning": "the speed at which the universe is growing",
+        "synonyms": [
+          "growth rate",
+          "expansion velocity",
+          "expansion speed"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Hubble Constant",
+        "lemma": "hubble constant",
+        "pos": "noun",
+        "sense": "the unit of measurement used to describe the expansion of the universe",
+        "key": "v8|hubble constant|noun|astronomical constant",
+        "hindi_meaning": "हबल स्थिरांक",
+        "english_meaning": "the unit of measurement used to describe the expansion of the universe",
+        "synonyms": [
+          "hubble parameter",
+          "cosmological constant",
+          "expansion constant"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "observation",
+        "lemma": "observation",
+        "pos": "noun",
+        "sense": "the action or process of observing something scientifically",
+        "key": "v8|observation|noun|scientific process",
+        "hindi_meaning": "अवलोकन",
+        "english_meaning": "the action or process of observing something scientifically",
+        "synonyms": [
+          "monitoring",
+          "inspection"
+        ],
+        "antonyms": [
+          "neglect",
+          "ignorance",
+          "oversight"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "takes advantage of",
+        "lemma": "take advantage of",
+        "pos": "phrase",
+        "sense": "to make good use of a resource or situation",
+        "key": "v8|take advantage of|phrase|utilization",
+        "hindi_meaning": "लाभ उठाना",
+        "english_meaning": "to make good use of a resource or situation",
+        "synonyms": [
+          "utilize",
+          "exploit",
+          "capitalize on"
+        ],
+        "antonyms": [
+          "waste",
+          "squander",
+          "ignore"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "multiwavelength coverage",
+        "lemma": "multiwavelength coverage",
+        "pos": "phrase",
+        "sense": "the ability to observe across different parts of the electromagnetic spectrum",
+        "key": "v8|multiwavelength coverage|phrase|technical capability",
+        "hindi_meaning": "बहु-तरंगदैर्ध्य कवरेज",
+        "english_meaning": "the ability to observe across different parts of the electromagnetic spectrum",
+        "synonyms": [
+          "broadband coverage",
+          "spectral coverage",
+          "multi-spectral observation"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "supernovae",
+        "lemma": "supernova",
+        "pos": "noun",
+        "sense": "powerful and luminous stellar explosions",
+        "key": "v8|supernova|noun|astronomical event",
+        "hindi_meaning": "सुपरनोवा (तारकीय विस्फोट)",
+        "english_meaning": "powerful and luminous stellar explosions",
+        "synonyms": [
+          "stellar explosion",
+          "star explosion",
+          "supernova event"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "reliable distance markers",
+        "lemma": "reliable distance marker",
+        "pos": "phrase",
+        "sense": "objects used to accurately determine how far away something is",
+        "key": "v8|reliable distance marker|phrase|measurement tool",
+        "hindi_meaning": "विश्वसनीय दूरी संकेतक",
+        "english_meaning": "objects used to accurately determine how far away something is",
+        "synonyms": [
+          "accurate distance indicators",
+          "dependable distance markers",
+          "precise distance gauges"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "standard candles",
+        "lemma": "standard candle",
+        "pos": "phrase",
+        "sense": "astronomical objects with known luminosity used to measure distance",
+        "key": "v8|standard candle|phrase|astronomical term",
+        "hindi_meaning": "मानक मोमबत्तियाँ (खगोलीय संदर्भ में)",
+        "english_meaning": "astronomical objects with known luminosity used to measure distance",
+        "synonyms": [
+          "distance indicators",
+          "luminosity markers",
+          "astronomical yardsticks"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "actual brightness",
+        "lemma": "actual brightness",
+        "pos": "phrase",
+        "sense": "the intrinsic luminosity of an object",
+        "key": "v8|actual brightness|phrase|physical property",
+        "hindi_meaning": "वास्तविक चमक",
+        "english_meaning": "the intrinsic luminosity of an object",
+        "synonyms": [
+          "intrinsic luminosity",
+          "absolute brightness",
+          "true magnitude"
+        ],
+        "antonyms": [
+          "apparent brightness"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "apparent brightness",
+        "lemma": "apparent brightness",
+        "pos": "phrase",
+        "sense": "how bright an object appears from Earth",
+        "key": "v8|apparent brightness|phrase|observational property",
+        "hindi_meaning": "आभासी चमक",
+        "english_meaning": "how bright an object appears from Earth",
+        "synonyms": [
+          "apparent magnitude",
+          "observed brightness",
+          "perceived luminosity"
+        ],
+        "antonyms": [
+          "actual brightness",
+          "intrinsic luminosity"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "ultraviolet",
+        "lemma": "ultraviolet",
+        "pos": "adjective",
+        "sense": "radiation with a wavelength shorter than that of visible light",
+        "key": "v8|ultraviolet|adjective|electromagnetic spectrum",
+        "hindi_meaning": "पराबैंगनी",
+        "english_meaning": "radiation with a wavelength shorter than that of visible light",
+        "synonyms": [
+          "uv radiation",
+          "short-wavelength radiation"
+        ],
+        "antonyms": [
+          "infrared"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "infrared",
+        "lemma": "infrared",
+        "pos": "adjective",
+        "sense": "radiation with a wavelength longer than that of visible light",
+        "key": "v8|infrared|adjective|electromagnetic spectrum",
+        "hindi_meaning": "अवरक्त",
+        "english_meaning": "radiation with a wavelength longer than that of visible light",
+        "synonyms": [
+          "ir radiation",
+          "long-wavelength radiation"
+        ],
+        "antonyms": [
+          "ultraviolet"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "separate the effects",
+        "lemma": "separate the effects",
+        "pos": "phrase",
+        "sense": "to distinguish between different influencing factors",
+        "key": "v8|separate the effects|phrase|analytical process",
+        "hindi_meaning": "प्रभावों को अलग करना",
+        "english_meaning": "to distinguish between different influencing factors",
+        "synonyms": [
+          "isolate the effects",
+          "distinguish the influences",
+          "disentangle the factors"
+        ],
+        "antonyms": [
+          "conflate the effects",
+          "combine the influences",
+          "merge the factors"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "edge-on view",
+        "lemma": "edge-on view",
+        "pos": "phrase",
+        "sense": "an observation angle where a disk-like object is seen from its side",
+        "key": "v8|edge-on view|phrase|observational perspective",
+        "hindi_meaning": "किनारे से दिखने वाला दृश्य",
+        "english_meaning": "an observation angle where a disk-like object is seen from its side",
+        "synonyms": [
+          "side-on view",
+          "profile view",
+          "lateral perspective"
+        ],
+        "antonyms": [
+          "face-on view",
+          "frontal view"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "spiral galaxy",
+        "lemma": "spiral galaxy",
+        "pos": "noun",
+        "sense": "a galaxy with a structure of spiral arms",
+        "key": "v8|spiral galaxy|noun|astronomical object",
+        "hindi_meaning": "सर्पिल आकाशगंगा",
+        "english_meaning": "a galaxy with a structure of spiral arms",
         "synonyms": [],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
         "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
+        "kind": "technical_term"
       },
       {
-        "word": "sanctioned",
-        "lemma": "sanction",
+        "word": "faded",
+        "lemma": "fade",
         "pos": "verb",
-        "sense": "officially approved or authorized",
-        "key": "v8|sanction|verb|administrative approval",
-        "hindi_meaning": "अनुमोदित",
-        "english_meaning": "officially approved or authorized",
+        "sense": "to lose brightness or intensity over time",
+        "key": "v8|fade|verb|change in intensity",
+        "hindi_meaning": "फीका पड़ना",
+        "english_meaning": "to lose brightness or intensity over time",
         "synonyms": [
-          "approved",
-          "authorized",
-          "permitted"
+          "dim",
+          "pale",
+          "wane"
         ],
         "antonyms": [
-          "forbidden",
-          "prohibited",
-          "denied"
+          "brighten",
+          "intensify",
+          "flourish"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "functional",
-        "lemma": "functional",
-        "pos": "adjective",
-        "sense": "actually in use or operating",
-        "key": "v8|functional|adjective|operational status",
-        "hindi_meaning": "कार्यात्मक",
-        "english_meaning": "actually in use or operating",
-        "synonyms": [
-          "operational",
-          "working",
-          "active"
-        ],
-        "antonyms": [
-          "nonfunctional",
-          "broken",
-          "defective"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "enrolment",
-        "lemma": "enrolment",
-        "pos": "noun",
-        "sense": "the action of enrolling or being enrolled in a school",
-        "key": "v8|enrolment|noun|educational statistics",
-        "hindi_meaning": "नामांकन",
-        "english_meaning": "the action of enrolling or being enrolled in a school",
-        "synonyms": [
-          "registration",
-          "inscription",
-          "admission"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "complemented",
-        "lemma": "complement",
-        "pos": "verb",
-        "sense": "added to something in a way that enhances or improves it",
-        "key": "v8|complement|verb|synergistic addition",
-        "hindi_meaning": "पूरक बनाना",
-        "english_meaning": "added to something in a way that enhances or improves it",
-        "synonyms": [
-          "supplement",
-          "enhance",
-          "complete"
-        ],
-        "antonyms": [
-          "diminish",
-          "undermine",
-          "deplete"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "meritorious",
-        "lemma": "meritorious",
-        "pos": "adjective",
-        "sense": "deserving reward or praise",
-        "key": "v8|meritorious|adjective|achievement quality",
-        "hindi_meaning": "योग्यतापूर्ण",
-        "english_meaning": "deserving reward or praise",
-        "synonyms": [
-          "praiseworthy",
-          "commendable",
-          "admirable"
-        ],
-        "antonyms": [
-          "deserving",
-          "reprehensible",
-          "blameworthy"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "alumni",
-        "lemma": "alumnus",
-        "pos": "noun",
-        "sense": "former students of a particular school or college",
-        "key": "v8|alumnus|noun|educational status",
-        "hindi_meaning": "पूर्व छात्र",
-        "english_meaning": "former students of a particular school or college",
-        "synonyms": [
-          "graduates",
-          "old boys"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "holistic",
-        "lemma": "holistic",
-        "pos": "adjective",
-        "sense": "dealing with the whole of something rather than just parts",
-        "key": "v8|holistic|adjective|comprehensive approach",
-        "hindi_meaning": "समग्र",
-        "english_meaning": "dealing with the whole of something rather than just parts",
-        "synonyms": [
-          "comprehensive",
-          "integrated",
-          "all-inclusive"
-        ],
-        "antonyms": [
-          "fragmentary",
-          "partial",
-          "sectional"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "capacity-building",
-        "lemma": "capacity-building",
-        "pos": "adjective",
-        "sense": "the process of developing and strengthening skills and abilities",
-        "key": "v8|capacity-building|adjective|professional development",
-        "hindi_meaning": "क्षमता निर्माण",
-        "english_meaning": "the process of developing and strengthening skills and abilities",
-        "synonyms": [
-          "empowerment",
-          "developmental",
-          "strengthening"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "equip",
-        "lemma": "equip",
-        "pos": "verb",
-        "sense": "provide with the necessary tools or skills",
-        "key": "v8|equip|verb|resource provision",
-        "hindi_meaning": "सुसज्जित करना",
-        "english_meaning": "provide with the necessary tools or skills",
-        "synonyms": [
-          "furnish",
-          "supply",
-          "arm"
-        ],
-        "antonyms": [
-          "deprive",
-          "strip",
-          "divest"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "governance",
-        "lemma": "governance",
-        "pos": "noun",
-        "sense": "the action or manner of governing an organization or state",
-        "key": "v8|governance|noun|administrative management",
-        "hindi_meaning": "शासन",
-        "english_meaning": "the action or manner of governing an organization or state",
-        "synonyms": [
-          "administration",
-          "management",
-          "rule"
-        ],
-        "antonyms": [
-          "anarchy",
-          "lawlessness",
-          "disorder"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "institutional reforms",
-        "lemma": "institutional reform",
+        "word": "reference image",
+        "lemma": "reference image",
         "pos": "phrase",
-        "sense": "changes made to improve the structure of an organization",
-        "key": "v8|institutional reform|phrase|structural change",
-        "hindi_meaning": "संस्थागत सुधार",
-        "english_meaning": "changes made to improve the structure of an organization",
+        "sense": "an image used as a baseline for comparison",
+        "key": "v8|reference image|phrase|scientific methodology",
+        "hindi_meaning": "संदर्भ छवि",
+        "english_meaning": "an image used as a baseline for comparison",
         "synonyms": [
-          "structural reorganization",
-          "organizational restructuring",
-          "systemic reform"
+          "template image",
+          "baseline image",
+          "standard image"
         ],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
@@ -682,244 +378,22 @@
         "kind": "technical_term"
       },
       {
-        "word": "autonomous",
-        "lemma": "autonomous",
-        "pos": "adjective",
-        "sense": "acting independently or having the freedom to do so",
-        "key": "v8|autonomous|adjective|organizational independence",
-        "hindi_meaning": "स्वायत्त",
-        "english_meaning": "acting independently or having the freedom to do so",
+        "word": "subtract",
+        "lemma": "subtract",
+        "pos": "verb",
+        "sense": "to remove one value or component from another to isolate a variable",
+        "key": "v8|subtract|verb|mathematical operation",
+        "hindi_meaning": "घटाना",
+        "english_meaning": "to remove one value or component from another to isolate a variable",
         "synonyms": [
-          "independent",
-          "self-governing",
-          "free"
+          "deduct",
+          "remove",
+          "withdraw"
         ],
         "antonyms": [
-          "dependent",
-          "subordinate",
-          "controlled"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "standardization",
-        "lemma": "standardization",
-        "pos": "noun",
-        "sense": "the process of making something conform to a standard",
-        "key": "v8|standardization|noun|process uniformity",
-        "hindi_meaning": "मानकीकरण",
-        "english_meaning": "the process of making something conform to a standard",
-        "synonyms": [
-          "uniformity",
-          "regularization",
-          "normalization"
-        ],
-        "antonyms": [
-          "variation",
-          "diversification",
-          "deviation"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "jurisdictions",
-        "lemma": "jurisdiction",
-        "pos": "noun",
-        "sense": "the official power to make legal decisions and judgments",
-        "key": "v8|jurisdiction|noun|legal authority",
-        "hindi_meaning": "क्षेत्राधिकार",
-        "english_meaning": "the official power to make legal decisions and judgments",
-        "synonyms": [
-          "authority",
-          "control",
-          "command"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "oversight",
-        "lemma": "oversight",
-        "pos": "noun",
-        "sense": "the action of overseeing something; supervision",
-        "key": "v8|oversight|noun|supervisory control",
-        "hindi_meaning": "निगरानी",
-        "english_meaning": "the action of overseeing something; supervision",
-        "synonyms": [
-          "supervision",
-          "surveillance",
-          "monitoring"
-        ],
-        "antonyms": [
-          "neglect",
-          "disregard",
-          "ignorance"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "grievance redressal",
-        "lemma": "grievance redressal",
-        "pos": "phrase",
-        "sense": "the process of resolving complaints or grievances",
-        "key": "v8|grievance redressal|phrase|legal/administrative remedy",
-        "hindi_meaning": "शिकायत निवारण",
-        "english_meaning": "the process of resolving complaints or grievances",
-        "synonyms": [
-          "complaint resolution",
-          "remedy",
-          "redress"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "procurement",
-        "lemma": "procurement",
-        "pos": "noun",
-        "sense": "the action of obtaining goods or services",
-        "key": "v8|procurement|noun|supply chain management",
-        "hindi_meaning": "खरीद/प्राप्ति",
-        "english_meaning": "the action of obtaining goods or services",
-        "synonyms": [
-          "acquisition",
-          "procuring",
-          "obtaining"
-        ],
-        "antonyms": [
-          "sale",
-          "disposal",
-          "distribution"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "mechanism",
-        "lemma": "mechanism",
-        "pos": "noun",
-        "sense": "a system of parts working together in a process",
-        "key": "v8|mechanism|noun|procedural system",
-        "hindi_meaning": "तंत्र/प्रक्रिया",
-        "english_meaning": "a system of parts working together in a process",
-        "synonyms": [
-          "system",
-          "procedure",
-          "apparatus"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "competent",
-        "lemma": "competent",
-        "pos": "adjective",
-        "sense": "having the necessary ability, knowledge, or skill to do something successfully",
-        "key": "v8|competent|adjective|skill proficiency",
-        "hindi_meaning": "सक्षम",
-        "english_meaning": "having the necessary ability, knowledge, or skill to do something successfully",
-        "synonyms": [
-          "capable",
-          "proficient",
-          "adept"
-        ],
-        "antonyms": [
-          "incompetent",
-          "inept",
-          "unskilled"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "induction",
-        "lemma": "induction",
-        "pos": "noun",
-        "sense": "the process of introducing someone to a new job or organization",
-        "key": "v8|induction|noun|onboarding process",
-        "hindi_meaning": "परिचय या नियुक्ति प्रक्रिया",
-        "english_meaning": "the process of introducing someone to a new job or organization",
-        "synonyms": [
-          "orientation",
-          "initiation",
-          "onboarding"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "in-service",
-        "lemma": "in-service",
-        "pos": "adjective",
-        "sense": "training provided to employees while they are employed",
-        "key": "v8|in-service|adjective|professional training",
-        "hindi_meaning": "सेवा के दौरान प्रशिक्षण",
-        "english_meaning": "training provided to employees while they are employed",
-        "synonyms": [
-          "on-the-job",
-          "professional development",
-          "continuing education"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "competencies",
-        "lemma": "competency",
-        "pos": "noun",
-        "sense": "the ability to do something successfully or efficiently",
-        "key": "v8|competency|noun|skill sets",
-        "hindi_meaning": "क्षमताएँ",
-        "english_meaning": "the ability to do something successfully or efficiently",
-        "synonyms": [
-          "abilities",
-          "capabilities",
-          "proficiencies"
-        ],
-        "antonyms": [
-          "inabilities",
-          "incapacities",
-          "weaknesses"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "effectiveness",
-        "lemma": "effectiveness",
-        "pos": "noun",
-        "sense": "the degree to which something is successful in producing a desired result",
-        "key": "v8|effectiveness|noun|performance metric",
-        "hindi_meaning": "प्रभावशीलता",
-        "english_meaning": "the degree to which something is successful in producing a desired result",
-        "synonyms": [
-          "efficacy",
-          "efficiency",
-          "potency"
-        ],
-        "antonyms": [
-          "ineffectiveness",
-          "inefficiency",
-          "failure"
+          "add",
+          "increase",
+          "accumulate"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",

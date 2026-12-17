@@ -1,12 +1,6 @@
 {
-  "group_hash": "10efbee514f8c55590b7ff9fcd6db2cf1462d2bb7b8f4970c3b57e76df2d175d",
+  "group_hash": "a6e4f7ea52c47e0b589efc7e1519e063df3329ed276188b1d5cda5b5aefb157d",
   "groups": [
-    {
-      "id": "1d4cbd2f322434060dfe",
-      "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201"
-      ]
-    },
     {
       "id": "d720a0df737082810288",
       "urls": [
@@ -14,9 +8,9 @@
       ]
     },
     {
-      "id": "cccb78056b113843c329",
+      "id": "5c54b31f9f315e5a1f4d",
       "urls": [
-        "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151297"
+        "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
       ]
     }
   ]

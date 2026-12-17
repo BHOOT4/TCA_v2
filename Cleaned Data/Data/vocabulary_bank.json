@@ -6113,5 +6113,274 @@
     "antonyms": [],
     "antonym_status": "fewer_genuine_equivalents",
     "synonym_status": "complete"
+  },
+  "v8|spiral galaxy|noun|astronomical object": {
+    "hindi_meaning": "सर्पिल आकाशगंगा",
+    "english_meaning": "a galaxy with a structure of spiral arms",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|fade|verb|change in intensity": {
+    "hindi_meaning": "फीका पड़ना",
+    "english_meaning": "to lose brightness or intensity over time",
+    "synonyms": [
+      "dim",
+      "pale",
+      "wane"
+    ],
+    "antonyms": [
+      "brighten",
+      "intensify",
+      "flourish"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|reference image|phrase|scientific methodology": {
+    "hindi_meaning": "संदर्भ छवि",
+    "english_meaning": "an image used as a baseline for comparison",
+    "synonyms": [
+      "template image",
+      "baseline image",
+      "standard image"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|subtract|verb|mathematical operation": {
+    "hindi_meaning": "घटाना",
+    "english_meaning": "to remove one value or component from another to isolate a variable",
+    "synonyms": [
+      "deduct",
+      "remove",
+      "withdraw"
+    ],
+    "antonyms": [
+      "add",
+      "increase",
+      "accumulate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|defining|adjective|descriptive quality": {
+    "hindi_meaning": "निर्धारक",
+    "english_meaning": "serving as a characteristic or essential feature",
+    "synonyms": [
+      "characteristic",
+      "essential",
+      "determinative"
+    ],
+    "antonyms": [
+      "incidental",
+      "unimportant",
+      "peripheral"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|scientific legacy|phrase|scientific contribution": {
+    "hindi_meaning": "वैज्ञानिक विरासत",
+    "english_meaning": "enduring contributions to the field of science",
+    "synonyms": [
+      "scientific contributions",
+      "scientific heritage",
+      "scientific endowments"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|expansion rate|phrase|cosmological metric": {
+    "hindi_meaning": "विस्तार दर",
+    "english_meaning": "the speed at which the universe is growing",
+    "synonyms": [
+      "growth rate",
+      "expansion velocity",
+      "expansion speed"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|hubble constant|noun|astronomical constant": {
+    "hindi_meaning": "हबल स्थिरांक",
+    "english_meaning": "the unit of measurement used to describe the expansion of the universe",
+    "synonyms": [
+      "hubble parameter",
+      "cosmological constant",
+      "expansion constant"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|observation|noun|scientific process": {
+    "hindi_meaning": "अवलोकन",
+    "english_meaning": "the action or process of observing something scientifically",
+    "synonyms": [
+      "monitoring",
+      "inspection"
+    ],
+    "antonyms": [
+      "neglect",
+      "ignorance",
+      "oversight"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|take advantage of|phrase|utilization": {
+    "hindi_meaning": "लाभ उठाना",
+    "english_meaning": "to make good use of a resource or situation",
+    "synonyms": [
+      "utilize",
+      "exploit",
+      "capitalize on"
+    ],
+    "antonyms": [
+      "waste",
+      "squander",
+      "ignore"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|multiwavelength coverage|phrase|technical capability": {
+    "hindi_meaning": "बहु-तरंगदैर्ध्य कवरेज",
+    "english_meaning": "the ability to observe across different parts of the electromagnetic spectrum",
+    "synonyms": [
+      "broadband coverage",
+      "spectral coverage",
+      "multi-spectral observation"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|supernova|noun|astronomical event": {
+    "hindi_meaning": "सुपरनोवा (तारकीय विस्फोट)",
+    "english_meaning": "powerful and luminous stellar explosions",
+    "synonyms": [
+      "stellar explosion",
+      "star explosion",
+      "supernova event"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|reliable distance marker|phrase|measurement tool": {
+    "hindi_meaning": "विश्वसनीय दूरी संकेतक",
+    "english_meaning": "objects used to accurately determine how far away something is",
+    "synonyms": [
+      "accurate distance indicators",
+      "dependable distance markers",
+      "precise distance gauges"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|standard candle|phrase|astronomical term": {
+    "hindi_meaning": "मानक मोमबत्तियाँ (खगोलीय संदर्भ में)",
+    "english_meaning": "astronomical objects with known luminosity used to measure distance",
+    "synonyms": [
+      "distance indicators",
+      "luminosity markers",
+      "astronomical yardsticks"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|actual brightness|phrase|physical property": {
+    "hindi_meaning": "वास्तविक चमक",
+    "english_meaning": "the intrinsic luminosity of an object",
+    "synonyms": [
+      "intrinsic luminosity",
+      "absolute brightness",
+      "true magnitude"
+    ],
+    "antonyms": [
+      "apparent brightness"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|apparent brightness|phrase|observational property": {
+    "hindi_meaning": "आभासी चमक",
+    "english_meaning": "how bright an object appears from Earth",
+    "synonyms": [
+      "apparent magnitude",
+      "observed brightness",
+      "perceived luminosity"
+    ],
+    "antonyms": [
+      "actual brightness",
+      "intrinsic luminosity"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|ultraviolet|adjective|electromagnetic spectrum": {
+    "hindi_meaning": "पराबैंगनी",
+    "english_meaning": "radiation with a wavelength shorter than that of visible light",
+    "synonyms": [
+      "uv radiation",
+      "short-wavelength radiation"
+    ],
+    "antonyms": [
+      "infrared"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|infrared|adjective|electromagnetic spectrum": {
+    "hindi_meaning": "अवरक्त",
+    "english_meaning": "radiation with a wavelength longer than that of visible light",
+    "synonyms": [
+      "ir radiation",
+      "long-wavelength radiation"
+    ],
+    "antonyms": [
+      "ultraviolet"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|separate the effects|phrase|analytical process": {
+    "hindi_meaning": "प्रभावों को अलग करना",
+    "english_meaning": "to distinguish between different influencing factors",
+    "synonyms": [
+      "isolate the effects",
+      "distinguish the influences",
+      "disentangle the factors"
+    ],
+    "antonyms": [
+      "conflate the effects",
+      "combine the influences",
+      "merge the factors"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|edge-on view|phrase|observational perspective": {
+    "hindi_meaning": "किनारे से दिखने वाला दृश्य",
+    "english_meaning": "an observation angle where a disk-like object is seen from its side",
+    "synonyms": [
+      "side-on view",
+      "profile view",
+      "lateral perspective"
+    ],
+    "antonyms": [
+      "face-on view",
+      "frontal view"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
   }
 }

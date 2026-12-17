@@ -1,64 +1,18 @@
 [
   {
-    "id": "1d4cbd2f322434060dfe",
-    "article_key": "d1468139572db34e2c65d0d5753e3e4e5ed94b97963bea1c27ce378db95ba147",
-    "quick_facts": [
-      "The Reserve Bank issued draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, to seek stakeholder feedback.",
-      "The Reserve Bank has issued Amendment Directions for various bank types including Commercial Banks, Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, and Rural Co-operative Banks.",
-      "The Amendment Directions are titled Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026, and several others for different bank categories.",
-      "The issued Amendment Directions shall come into effect from April 1, 2027.",
-      "The Reserve Bank had reviewed the Business Correspondent framework for banks."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank issued draft Reserve Bank of India (Branch Authorisation) Amendment Directions on April 06, 2026, to seek stakeholder feedback.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The Reserve Bank has issued Amendment Directions for various bank types including Commercial Banks, Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, and Rural Co-operative Banks.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "The Amendment Directions are titled Reserve Bank of India (Commercial Banks - Branch Authorisation) Amendment Directions, 2026, and several others for different bank categories.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "The issued Amendment Directions shall come into effect from April 1, 2027.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "The Reserve Bank had reviewed the Business Correspondent framework for banks.",
-        "evidence_ids": [
-          0
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
     "id": "d720a0df737082810288",
     "article_key": "aa62ba13e83bc7f210e9846a9578af93e453821e0d4e712176be7bf47428b824",
     "quick_facts": [
-      "Since December 2022, CDSCO and State Drugs Controllers have inspected more than 1,400 premises through risk-based inspections.",
+      "Risk-based inspections have covered more than 1,400 premises since December 2022.",
       "Draft rules issued on 28 October 2026 propose immediate suspension of a manufacturing licence when a Government Analyst declares a drug Not of Standard Quality on five specified parameters.",
-      "As on 27 March 2026, ₹756 crore had been released to States and Union Territories as part of the Central Share for the SSDRS scheme.",
-      "The tenth edition, IP 2026, added 121 new monographs, taking the total to 3,340."
+      "As on 27 March 2026, ₹756 crore had been released to States and Union Territories as part of the Central Share for the Strengthening of States’ Drug Regulatory System (SSDRS) scheme.",
+      "As on 24 July 2026, more than 1,100 cough syrup manufacturers and 420 blood centres have been subjected to intensive audits."
     ],
     "fact_evidence": [
       {
-        "text": "Since December 2022, CDSCO and State Drugs Controllers have inspected more than 1,400 premises through risk-based inspections.",
+        "text": "Risk-based inspections have covered more than 1,400 premises since December 2022.",
         "evidence_ids": [
           5,
-          31,
           32
         ]
       },
@@ -67,21 +21,20 @@
         "evidence_ids": [
           6,
           7,
-          59,
-          61
+          59
         ]
       },
       {
-        "text": "As on 27 March 2026, ₹756 crore had been released to States and Union Territories as part of the Central Share for the SSDRS scheme.",
+        "text": "As on 27 March 2026, ₹756 crore had been released to States and Union Territories as part of the Central Share for the Strengthening of States’ Drug Regulatory System (SSDRS) scheme.",
         "evidence_ids": [
           35,
           36
         ]
       },
       {
-        "text": "The tenth edition, IP 2026, added 121 new monographs, taking the total to 3,340.",
+        "text": "As on 24 July 2026, more than 1,100 cough syrup manufacturers and 420 blood centres have been subjected to intensive audits.",
         "evidence_ids": [
-          21
+          34
         ]
       }
     ],
@@ -89,45 +42,47 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "cccb78056b113843c329",
-    "article_key": "d3a8480ae992264296cf5c84b4a67e83f6a7f42b23028920ce70b4e52d541fc7",
+    "id": "5c54b31f9f315e5a1f4d",
+    "article_key": "6e037e7773fe3cbde047101bc054c045a459ebf1182157957cef84050024710f",
     "quick_facts": [
-      "Eklavya Model Residential Schools (EMRSs) were introduced in 1997-98 to provide quality education to Scheduled Tribe (ST) students in remote areas.",
-      "Implemented by the Ministry of Tribal Affairs, the EMRS scheme seeks to provide tribal students with quality education in their own environment, while preserving local art and culture.",
-      "In 2025-26, 346 EMRS students qualified JEE (Main), 41 qualified JEE (Advanced) and 436 qualified NEET.",
-      "As on 11 December 2026, 728 EMRSs have been sanctioned across the country, with 539 being functional and student enrolment crossing 1.73 lakh.",
-      "On 12 November 2026, the President of India, Smt. Droupadi Murmu, interacted with 146 meritorious students and alumni of EMRSs at Rashtrapati Bhavan."
+      "NASA’s Hubble Space Telescope captured an image of supernova 2023ONO with host galaxy ESO 480-G11.",
+      "The exploding star, a Type Ia supernova, appears as a small blue dot below the galaxy’s bright center.",
+      "General Observer Program 17410 uses Hubble’s multiwavelength coverage to observe exploding stars in different types of light.",
+      "Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light.",
+      "Astronomers use Type Ia supernovae as reliable distance markers to measure the Hubble Constant."
     ],
     "fact_evidence": [
       {
-        "text": "Eklavya Model Residential Schools (EMRSs) were introduced in 1997-98 to provide quality education to Scheduled Tribe (ST) students in remote areas.",
+        "text": "NASA’s Hubble Space Telescope captured an image of supernova 2023ONO with host galaxy ESO 480-G11.",
         "evidence_ids": [
-          1
+          1,
+          9
         ]
       },
       {
-        "text": "Implemented by the Ministry of Tribal Affairs, the EMRS scheme seeks to provide tribal students with quality education in their own environment, while preserving local art and culture.",
+        "text": "The exploding star, a Type Ia supernova, appears as a small blue dot below the galaxy’s bright center.",
         "evidence_ids": [
-          2
+          2,
+          9
         ]
       },
       {
-        "text": "In 2025-26, 346 EMRS students qualified JEE (Main), 41 qualified JEE (Advanced) and 436 qualified NEET.",
+        "text": "General Observer Program 17410 uses Hubble’s multiwavelength coverage to observe exploding stars in different types of light.",
         "evidence_ids": [
-          7,
-          12
+          4
         ]
       },
       {
-        "text": "As on 11 December 2026, 728 EMRSs have been sanctioned across the country, with 539 being functional and student enrolment crossing 1.73 lakh.",
+        "text": "Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light.",
         "evidence_ids": [
-          10
+          7
         ]
       },
       {
-        "text": "On 12 November 2026, the President of India, Smt. Droupadi Murmu, interacted with 146 meritorious students and alumni of EMRSs at Rashtrapati Bhavan.",
+        "text": "Astronomers use Type Ia supernovae as reliable distance markers to measure the Hubble Constant.",
         "evidence_ids": [
-          13
+          3,
+          5
         ]
       }
     ],
