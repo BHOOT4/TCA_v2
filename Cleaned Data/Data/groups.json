@@ -1,16 +1,28 @@
 {
-  "group_hash": "a6e4f7ea52c47e0b589efc7e1519e063df3329ed276188b1d5cda5b5aefb157d",
+  "group_hash": "83ab438b5a9503aa96bb987ee4ec83803862b91181af31c6b69297fd6f2004f6",
   "groups": [
     {
-      "id": "d720a0df737082810288",
+      "id": "8815a4d0bb401a5fd3ea",
       "urls": [
-        "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151300"
+        "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
       ]
     },
     {
-      "id": "5c54b31f9f315e5a1f4d",
+      "id": "0ddeeddd910a9ef9ef58",
       "urls": [
-        "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
+        "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+      ]
+    },
+    {
+      "id": "acb018644aa72fb41934",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216"
+      ]
+    },
+    {
+      "id": "bf987f93274d77a727e2",
+      "urls": [
+        "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
       ]
     }
   ]

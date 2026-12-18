@@ -1,146 +1,476 @@
 {
-  "5c54b31f9f315e5a1f4d": {
-    "article_key": "6e037e7773fe3cbde047101bc054c045a459ebf1182157957cef84050024710f",
+  "acb018644aa72fb41934": {
+    "article_key": "0d239464343e63e60491b7d00bc23edd96750f236fd9c338a0be856a69a39d8d",
     "requests": [
       {
-        "word": "defining",
-        "lemma": "defining",
+        "word": "Underwriting Auction",
+        "lemma": "underwriting auction",
+        "pos": "phrase",
+        "sense": "A process where financial institutions bid to guarantee the purchase of securities",
+        "key": "v8|underwriting auction|phrase|financial auction process"
+      },
+      {
+        "word": "underwriting",
+        "lemma": "underwrite",
+        "pos": "verb",
+        "sense": "To guarantee the purchase of a certain amount of securities",
+        "key": "v8|underwrite|verb|financial guarantee"
+      },
+      {
+        "word": "Additional Competitive Underwriting",
+        "lemma": "additional competitive underwriting",
+        "pos": "phrase",
+        "sense": "A specific mechanism for bidding on extra amounts of government securities",
+        "key": "v8|additional competitive underwriting|phrase|securities trading mechanism"
+      },
+      {
+        "word": "Government securities",
+        "lemma": "government security",
+        "pos": "noun",
+        "sense": "Debt instruments issued by a government to finance its operations",
+        "key": "v8|government security|noun|sovereign debt instrument"
+      },
+      {
+        "word": "cut-off rate",
+        "lemma": "cut-off rate",
+        "pos": "noun",
+        "sense": "The minimum rate or price required to be accepted in an auction",
+        "key": "v8|cut-off rate|noun|threshold price"
+      },
+      {
+        "word": "underwriting commission",
+        "lemma": "underwriting commission",
+        "pos": "noun",
+        "sense": "The fee paid to dealers for guaranteeing the sale of securities",
+        "key": "v8|underwriting commission|noun|service fee"
+      },
+      {
+        "word": "Primary Dealers",
+        "lemma": "primary dealer",
+        "pos": "noun",
+        "sense": "Financial institutions authorized to participate in government security auctions",
+        "key": "v8|primary dealer|noun|financial market participant"
+      },
+      {
+        "word": "Nomenclature",
+        "lemma": "nomenclature",
+        "pos": "noun",
+        "sense": "The system of names or terms used in a particular field",
+        "key": "v8|nomenclature|noun|naming system"
+      },
+      {
+        "word": "Notified Amount",
+        "lemma": "notified amount",
+        "pos": "phrase",
+        "sense": "The specific quantity of securities officially announced for sale",
+        "key": "v8|notified amount|phrase|announced quantity"
+      },
+      {
+        "word": "Minimum Underwriting Commitment",
+        "lemma": "minimum underwriting commitment",
+        "pos": "phrase",
+        "sense": "The lowest amount a dealer must agree to underwrite",
+        "key": "v8|minimum underwriting commitment|phrase|minimum obligation"
+      },
+      {
+        "word": "underwritten",
+        "lemma": "underwrite",
+        "pos": "verb",
+        "sense": "The total amount of securities for which a guarantee has been provided",
+        "key": "v8|underwrite|verb|guaranteed amount"
+      }
+    ]
+  },
+  "0ddeeddd910a9ef9ef58": {
+    "article_key": "3b6eb7f8d1ed5422c512191a7ba0ce18211dc9a0350342db15be90efd940a12f",
+    "requests": [
+      {
+        "word": "gamma-ray burst",
+        "lemma": "gamma-ray burst",
+        "pos": "noun",
+        "sense": "a massive explosion of energy in space",
+        "key": "v8|gamma-ray burst|noun|astrophysics term"
+      },
+      {
+        "word": "satellites",
+        "lemma": "satellite",
+        "pos": "noun",
+        "sense": "objects orbiting a planet to collect data",
+        "key": "v8|satellite|noun|space technology"
+      },
+      {
+        "word": "orbit",
+        "lemma": "orbit",
+        "pos": "noun",
+        "sense": "the curved path of a celestial object",
+        "key": "v8|orbit|noun|astronomy term"
+      },
+      {
+        "word": "detected",
+        "lemma": "detect",
+        "pos": "verb",
+        "sense": "discovered or identified the presence of something",
+        "key": "v8|detect|verb|scientific observation"
+      },
+      {
+        "word": "unusual",
+        "lemma": "unusual",
         "pos": "adjective",
-        "sense": "serving as a characteristic or essential feature",
-        "key": "v8|defining|adjective|descriptive quality"
+        "sense": "not common or ordinary",
+        "key": "v8|unusual|adjective|descriptive adjective"
       },
       {
-        "word": "scientific legacies",
-        "lemma": "scientific legacy",
-        "pos": "phrase",
-        "sense": "enduring contributions to the field of science",
-        "key": "v8|scientific legacy|phrase|scientific contribution"
-      },
-      {
-        "word": "expansion rate",
-        "lemma": "expansion rate",
-        "pos": "phrase",
-        "sense": "the speed at which the universe is growing",
-        "key": "v8|expansion rate|phrase|cosmological metric"
-      },
-      {
-        "word": "Hubble Constant",
-        "lemma": "hubble constant",
+        "word": "missions",
+        "lemma": "mission",
         "pos": "noun",
-        "sense": "the unit of measurement used to describe the expansion of the universe",
-        "key": "v8|hubble constant|noun|astronomical constant"
+        "sense": "specific tasks or expeditions in space exploration",
+        "key": "v8|mission|noun|space exploration"
       },
       {
-        "word": "observation",
-        "lemma": "observation",
+        "word": "location",
+        "lemma": "location",
         "pos": "noun",
-        "sense": "the action or process of observing something scientifically",
-        "key": "v8|observation|noun|scientific process"
+        "sense": "a particular place or position",
+        "key": "v8|location|noun|spatial term"
       },
       {
-        "word": "takes advantage of",
-        "lemma": "take advantage of",
-        "pos": "phrase",
-        "sense": "to make good use of a resource or situation",
-        "key": "v8|take advantage of|phrase|utilization"
-      },
-      {
-        "word": "multiwavelength coverage",
-        "lemma": "multiwavelength coverage",
-        "pos": "phrase",
-        "sense": "the ability to observe across different parts of the electromagnetic spectrum",
-        "key": "v8|multiwavelength coverage|phrase|technical capability"
-      },
-      {
-        "word": "supernovae",
-        "lemma": "supernova",
+        "word": "pattern",
+        "lemma": "pattern",
         "pos": "noun",
-        "sense": "powerful and luminous stellar explosions",
-        "key": "v8|supernova|noun|astronomical event"
+        "sense": "a regular or repeated way in which something happens",
+        "key": "v8|pattern|noun|descriptive noun"
       },
       {
-        "word": "reliable distance markers",
-        "lemma": "reliable distance marker",
+        "word": "brightness fluctuations",
+        "lemma": "brightness fluctuation",
         "pos": "phrase",
-        "sense": "objects used to accurately determine how far away something is",
-        "key": "v8|reliable distance marker|phrase|measurement tool"
+        "sense": "changes in the intensity of light over time",
+        "key": "v8|brightness fluctuation|phrase|astrophysics term"
       },
       {
-        "word": "standard candles",
-        "lemma": "standard candle",
+        "word": "claim",
+        "lemma": "claim",
+        "pos": "noun",
+        "sense": "an assertion that something is true",
+        "key": "v8|claim|noun|scientific assertion"
+      },
+      {
+        "word": "citizen scientist",
+        "lemma": "citizen scientist",
+        "pos": "noun",
+        "sense": "a member of the public who participates in scientific research",
+        "key": "v8|citizen scientist|noun|scientific role"
+      },
+      {
+        "word": "gravitationally lensed",
+        "lemma": "gravitationally lensed",
         "pos": "phrase",
-        "sense": "astronomical objects with known luminosity used to measure distance",
-        "key": "v8|standard candle|phrase|astronomical term"
+        "sense": "the bending of light by gravity to create multiple images",
+        "key": "v8|gravitationally lensed|phrase|astrophysics term"
       },
       {
-        "word": "actual brightness",
-        "lemma": "actual brightness",
+        "word": "gravitational lensing",
+        "lemma": "gravitational lensing",
+        "pos": "noun",
+        "sense": "the phenomenon where light is bent by gravity",
+        "key": "v8|gravitational lensing|noun|astrophysics term"
+      },
+      {
+        "word": "independent checking",
+        "lemma": "independent checking",
         "pos": "phrase",
-        "sense": "the intrinsic luminosity of an object",
-        "key": "v8|actual brightness|phrase|physical property"
+        "sense": "verification of results by a separate party",
+        "key": "v8|independent checking|phrase|scientific process"
       },
       {
-        "word": "apparent brightness",
-        "lemma": "apparent brightness",
-        "pos": "phrase",
-        "sense": "how bright an object appears from Earth",
-        "key": "v8|apparent brightness|phrase|observational property"
-      },
-      {
-        "word": "ultraviolet",
-        "lemma": "ultraviolet",
+        "word": "ongoing",
+        "lemma": "ongoing",
         "pos": "adjective",
-        "sense": "radiation with a wavelength shorter than that of visible light",
-        "key": "v8|ultraviolet|adjective|electromagnetic spectrum"
+        "sense": "currently in progress",
+        "key": "v8|ongoing|adjective|temporal adjective"
+      }
+    ]
+  },
+  "bf987f93274d77a727e2": {
+    "article_key": "2f71e64ebe206bbe5507cdeb761c261ff744662974dff2ffd1b89a9dad08d33c",
+    "requests": [
+      {
+        "word": "settle into orbit",
+        "lemma": "settle into orbit",
+        "pos": "phrase",
+        "sense": "to enter and establish a stable path around a celestial body",
+        "key": "v8|settle into orbit|phrase|astrodynamics movement"
+      },
+      {
+        "word": "space weather",
+        "lemma": "space weather",
+        "pos": "noun",
+        "sense": "environmental conditions in space caused by solar activity",
+        "key": "v8|space weather|noun|astrophysics phenomenon"
+      },
+      {
+        "word": "hybrid magnetosphere",
+        "lemma": "hybrid magnetosphere",
+        "pos": "noun",
+        "sense": "a magnetic field structure with mixed characteristics",
+        "key": "v8|hybrid magnetosphere|noun|planetary science"
+      },
+      {
+        "word": "plasma acceleration",
+        "lemma": "plasma acceleration",
+        "pos": "noun",
+        "sense": "the process of increasing the velocity of ionized gas",
+        "key": "v8|plasma acceleration|noun|physics process"
+      },
+      {
+        "word": "solar wind",
+        "lemma": "solar wind",
+        "pos": "noun",
+        "sense": "a stream of charged particles released from the sun",
+        "key": "v8|solar wind|noun|astrophysics phenomenon"
+      },
+      {
+        "word": "looping around",
+        "lemma": "loop around",
+        "pos": "verb",
+        "sense": "moving in a circular or curved path around an object",
+        "key": "v8|loop around|verb|motion description"
+      },
+      {
+        "word": "Lagrange point",
+        "lemma": "lagrange point",
+        "pos": "noun",
+        "sense": "a position in space where the gravitational forces of two large bodies balance",
+        "key": "v8|lagrange point|noun|astrodynamics concept"
+      },
+      {
+        "word": "trans-Mars injection burn",
+        "lemma": "trans-mars injection burn",
+        "pos": "noun",
+        "sense": "a propulsion maneuver used to send a spacecraft from Earth orbit to Mars",
+        "key": "v8|trans-mars injection burn|noun|spaceflight maneuver"
+      },
+      {
+        "word": "slingshot",
+        "lemma": "slingshot",
+        "pos": "verb",
+        "sense": "to use a planet's gravity to accelerate a spacecraft",
+        "key": "v8|slingshot|verb|orbital mechanics"
+      },
+      {
+        "word": "closest approach",
+        "lemma": "closest approach",
+        "pos": "noun",
+        "sense": "the point in an orbit where a spacecraft is nearest to a celestial body",
+        "key": "v8|closest approach|noun|astrodynamics term"
       },
       {
         "word": "infrared",
         "lemma": "infrared",
         "pos": "adjective",
-        "sense": "radiation with a wavelength longer than that of visible light",
-        "key": "v8|infrared|adjective|electromagnetic spectrum"
+        "sense": "electromagnetic radiation with wavelengths longer than visible light",
+        "key": "v8|infrared|adjective|physics spectrum"
       },
       {
-        "word": "separate the effects",
-        "lemma": "separate the effects",
-        "pos": "phrase",
-        "sense": "to distinguish between different influencing factors",
-        "key": "v8|separate the effects|phrase|analytical process"
-      },
-      {
-        "word": "edge-on view",
-        "lemma": "edge-on view",
-        "pos": "phrase",
-        "sense": "an observation angle where a disk-like object is seen from its side",
-        "key": "v8|edge-on view|phrase|observational perspective"
-      },
-      {
-        "word": "spiral galaxy",
-        "lemma": "spiral galaxy",
+        "word": "wavelengths",
+        "lemma": "wavelength",
         "pos": "noun",
-        "sense": "a galaxy with a structure of spiral arms",
-        "key": "v8|spiral galaxy|noun|astronomical object"
+        "sense": "the distance between successive crests of a wave",
+        "key": "v8|wavelength|noun|physics measurement"
       },
       {
-        "word": "faded",
-        "lemma": "fade",
+        "word": "micrometers",
+        "lemma": "micrometer",
+        "pos": "noun",
+        "sense": "a unit of length equal to one millionth of a meter",
+        "key": "v8|micrometer|noun|scientific unit"
+      },
+      {
+        "word": "brightness temperatures",
+        "lemma": "brightness temperature",
+        "pos": "noun",
+        "sense": "the temperature of a blackbody that would emit the same intensity of radiation",
+        "key": "v8|brightness temperature|noun|astrophysics measurement"
+      },
+      {
+        "word": "absorb",
+        "lemma": "absorb",
         "pos": "verb",
-        "sense": "to lose brightness or intensity over time",
-        "key": "v8|fade|verb|change in intensity"
+        "sense": "to take in energy or matter",
+        "key": "v8|absorb|verb|physical process"
       },
       {
-        "word": "reference image",
-        "lemma": "reference image",
+        "word": "release",
+        "lemma": "release",
+        "pos": "verb",
+        "sense": "to emit or give off energy",
+        "key": "v8|release|verb|physical process"
+      }
+    ]
+  },
+  "8815a4d0bb401a5fd3ea": {
+    "article_key": "a03fc87d1591dcdc2822a6c4896a248df66ec0354b09932199b12ac638963209",
+    "requests": [
+      {
+        "word": "align",
+        "lemma": "align",
+        "pos": "verb",
+        "sense": "to bring into agreement or into a straight line",
+        "key": "v8|align|verb|strategic alignment"
+      },
+      {
+        "word": "architecture",
+        "lemma": "architecture",
+        "pos": "noun",
+        "sense": "the complex structure or design of a system",
+        "key": "v8|architecture|noun|technical design"
+      },
+      {
+        "word": "priorities",
+        "lemma": "priority",
+        "pos": "noun",
+        "sense": "things that are regarded as more important than others",
+        "key": "v8|priority|noun|strategic importance"
+      },
+      {
+        "word": "signal",
+        "lemma": "signal",
+        "pos": "verb",
+        "sense": "to indicate or convey information",
+        "key": "v8|signal|verb|communication indicator"
+      },
+      {
+        "word": "academia",
+        "lemma": "academia",
+        "pos": "noun",
+        "sense": "the environment or community of research and higher education",
+        "key": "v8|academia|noun|educational sector"
+      },
+      {
+        "word": "capability",
+        "lemma": "capability",
+        "pos": "noun",
+        "sense": "the power or ability to do something",
+        "key": "v8|capability|noun|technical ability"
+      },
+      {
+        "word": "investments",
+        "lemma": "investment",
+        "pos": "noun",
+        "sense": "the action or process of investing money or resources",
+        "key": "v8|investment|noun|economic allocation"
+      },
+      {
+        "word": "enduring",
+        "lemma": "enduring",
+        "pos": "adjective",
+        "sense": "long-lasting or permanent",
+        "key": "v8|enduring|adjective|temporal duration"
+      },
+      {
+        "word": "crewed",
+        "lemma": "crewed",
+        "pos": "adjective",
+        "sense": "manned or having a crew on board",
+        "key": "v8|crewed|adjective|human presence"
+      },
+      {
+        "word": "geared toward",
+        "lemma": "gear toward",
         "pos": "phrase",
-        "sense": "an image used as a baseline for comparison",
-        "key": "v8|reference image|phrase|scientific methodology"
+        "sense": "designed or adapted for a particular purpose or audience",
+        "key": "v8|gear toward|phrase|target orientation"
       },
       {
-        "word": "subtract",
-        "lemma": "subtract",
-        "pos": "verb",
-        "sense": "to remove one value or component from another to isolate a variable",
-        "key": "v8|subtract|verb|mathematical operation"
+        "word": "initiatives",
+        "lemma": "initiative",
+        "pos": "noun",
+        "sense": "new plans or strategies to achieve a goal",
+        "key": "v8|initiative|noun|strategic programs"
+      },
+      {
+        "word": "evolutionary",
+        "lemma": "evolutionary",
+        "pos": "adjective",
+        "sense": "relating to gradual development or change",
+        "key": "v8|evolutionary|adjective|developmental process"
+      },
+      {
+        "word": "systems engineering",
+        "lemma": "systems engineering",
+        "pos": "phrase",
+        "sense": "an interdisciplinary field of engineering to enable system realization",
+        "key": "v8|systems engineering|phrase|technical discipline"
+      },
+      {
+        "word": "infrastructure",
+        "lemma": "infrastructure",
+        "pos": "noun",
+        "sense": "the basic physical and organizational structures needed for operation",
+        "key": "v8|infrastructure|noun|foundational systems"
+      },
+      {
+        "word": "distributed",
+        "lemma": "distributed",
+        "pos": "adjective",
+        "sense": "spread out over a wide area or among several parts",
+        "key": "v8|distributed|adjective|spatial arrangement"
+      },
+      {
+        "word": "logistics",
+        "lemma": "logistics",
+        "pos": "noun",
+        "sense": "the detailed coordination of a complex operation involving many people or supplies",
+        "key": "v8|logistics|noun|operational management"
+      },
+      {
+        "word": "power grid",
+        "lemma": "power grid",
+        "pos": "phrase",
+        "sense": "a network for delivering electricity from producers to consumers",
+        "key": "v8|power grid|phrase|energy infrastructure"
+      },
+      {
+        "word": "in-situ",
+        "lemma": "in-situ",
+        "pos": "adjective",
+        "sense": "in the original or natural place",
+        "key": "v8|in-situ|adjective|scientific method"
+      },
+      {
+        "word": "habitation module",
+        "lemma": "habitation module",
+        "pos": "phrase",
+        "sense": "a specialized compartment designed for human living in space",
+        "key": "v8|habitation module|phrase|space hardware"
+      },
+      {
+        "word": "data gaps",
+        "lemma": "data gap",
+        "pos": "phrase",
+        "sense": "missing information required for a complete understanding",
+        "key": "v8|data gap|phrase|information deficiency"
+      },
+      {
+        "word": "payloads",
+        "lemma": "payload",
+        "pos": "noun",
+        "sense": "the part of a vehicle's load that is carried to perform a specific task",
+        "key": "v8|payload|noun|technical cargo"
+      },
+      {
+        "word": "formally documented",
+        "lemma": "formally document",
+        "pos": "phrase",
+        "sense": "recorded in an official or structured manner",
+        "key": "v8|formally document|phrase|official record"
+      },
+      {
+        "word": "telecommunications",
+        "lemma": "telecommunications",
+        "pos": "noun",
+        "sense": "the transmission of signals by wire or radio",
+        "key": "v8|telecommunications|noun|communication technology"
       }
     ]
   }

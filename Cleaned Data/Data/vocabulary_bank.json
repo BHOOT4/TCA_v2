@@ -6382,5 +6382,810 @@
     ],
     "antonym_status": "fewer_genuine_equivalents",
     "synonym_status": "complete"
+  },
+  "v8|crewed|adjective|human presence": {
+    "hindi_meaning": "चालक दल युक्त",
+    "english_meaning": "manned or having a crew on board",
+    "synonyms": [
+      "manned",
+      "staffed",
+      "occupied"
+    ],
+    "antonyms": [
+      "unmanned",
+      "automated",
+      "unstaffed"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|gear toward|phrase|target orientation": {
+    "hindi_meaning": "के लिए अनुकूलित",
+    "english_meaning": "designed or adapted for a particular purpose or audience",
+    "synonyms": [
+      "tailored",
+      "oriented",
+      "customized"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|initiative|noun|strategic programs": {
+    "hindi_meaning": "पहल या योजनाएं",
+    "english_meaning": "new plans or strategies to achieve a goal",
+    "synonyms": [
+      "strategies",
+      "programs",
+      "measures"
+    ],
+    "antonyms": [
+      "inaction",
+      "stagnation",
+      "idleness"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|evolutionary|adjective|developmental process": {
+    "hindi_meaning": "क्रमिक विकास संबंधी",
+    "english_meaning": "relating to gradual development or change",
+    "synonyms": [
+      "developmental",
+      "progressive",
+      "gradual"
+    ],
+    "antonyms": [
+      "static",
+      "sudden",
+      "unchanging"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|systems engineering|phrase|technical discipline": {
+    "hindi_meaning": "प्रणाली इंजीनियरिंग",
+    "english_meaning": "an interdisciplinary field of engineering to enable system realization",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|distributed|adjective|spatial arrangement": {
+    "hindi_meaning": "वितरित या फैला हुआ",
+    "english_meaning": "spread out over a wide area or among several parts",
+    "synonyms": [
+      "scattered",
+      "dispersed",
+      "spread"
+    ],
+    "antonyms": [
+      "concentrated",
+      "centralized",
+      "gathered"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|logistics|noun|operational management": {
+    "hindi_meaning": "रसद या परिचालन प्रबंधन",
+    "english_meaning": "the detailed coordination of a complex operation involving many people or supplies",
+    "synonyms": [
+      "coordination",
+      "organization",
+      "management"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|power grid|phrase|energy infrastructure": {
+    "hindi_meaning": "विद्युत ग्रिड",
+    "english_meaning": "a network for delivering electricity from producers to consumers",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|orbit|noun|astronomy term": {
+    "hindi_meaning": "कक्षा",
+    "english_meaning": "the curved path of a celestial object",
+    "synonyms": [
+      "path",
+      "trajectory",
+      "circuit"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|detect|verb|scientific observation": {
+    "hindi_meaning": "पता लगाया",
+    "english_meaning": "discovered or identified the presence of something",
+    "synonyms": [
+      "discovered",
+      "identified",
+      "noticed"
+    ],
+    "antonyms": [
+      "ignored",
+      "overlooked",
+      "missed"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|unusual|adjective|descriptive adjective": {
+    "hindi_meaning": "असामान्य",
+    "english_meaning": "not common or ordinary",
+    "synonyms": [
+      "uncommon",
+      "rare",
+      "peculiar"
+    ],
+    "antonyms": [
+      "common",
+      "ordinary",
+      "usual"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|mission|noun|space exploration": {
+    "hindi_meaning": "अभियान",
+    "english_meaning": "specific tasks or expeditions in space exploration",
+    "synonyms": [
+      "expeditions",
+      "operations",
+      "undertakings"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|location|noun|spatial term": {
+    "hindi_meaning": "स्थान",
+    "english_meaning": "a particular place or position",
+    "synonyms": [
+      "position",
+      "site",
+      "spot"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|pattern|noun|descriptive noun": {
+    "hindi_meaning": "प्रतिरूप",
+    "english_meaning": "a regular or repeated way in which something happens",
+    "synonyms": [
+      "sequence",
+      "design",
+      "arrangement"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|brightness fluctuation|phrase|astrophysics term": {
+    "hindi_meaning": "चमक में उतार-चढ़ाव",
+    "english_meaning": "changes in the intensity of light over time",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|claim|noun|scientific assertion": {
+    "hindi_meaning": "दावा",
+    "english_meaning": "an assertion that something is true",
+    "synonyms": [
+      "assertion",
+      "allegation",
+      "contention"
+    ],
+    "antonyms": [
+      "denial",
+      "refutation",
+      "disavowal"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|align|verb|strategic alignment": {
+    "hindi_meaning": "संरेखित करना या तालमेल बिठाना",
+    "english_meaning": "to bring into agreement or into a straight line",
+    "synonyms": [
+      "coordinate",
+      "synchronize"
+    ],
+    "antonyms": [
+      "disarrange",
+      "misalign",
+      "disorder"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|architecture|noun|technical design": {
+    "hindi_meaning": "संरचना या रूपरेखा",
+    "english_meaning": "the complex structure or design of a system",
+    "synonyms": [
+      "structure",
+      "design",
+      "framework"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|priority|noun|strategic importance": {
+    "hindi_meaning": "प्राथमिकताएं",
+    "english_meaning": "things that are regarded as more important than others",
+    "synonyms": [
+      "preferences",
+      "precedence",
+      "urgencies"
+    ],
+    "antonyms": [
+      "trivialities",
+      "insignificancies",
+      "afterthoughts"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|signal|verb|communication indicator": {
+    "hindi_meaning": "संकेत देना",
+    "english_meaning": "to indicate or convey information",
+    "synonyms": [
+      "indicate",
+      "signify",
+      "denote"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|academia|noun|educational sector": {
+    "hindi_meaning": "अकादमिक जगत",
+    "english_meaning": "the environment or community of research and higher education",
+    "synonyms": [
+      "scholarship",
+      "intellectualism",
+      "education"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|capability|noun|technical ability": {
+    "hindi_meaning": "क्षमता",
+    "english_meaning": "the power or ability to do something",
+    "synonyms": [
+      "ability",
+      "capacity",
+      "competence"
+    ],
+    "antonyms": [
+      "inability",
+      "incapacity",
+      "weakness"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|investment|noun|economic allocation": {
+    "hindi_meaning": "निवेश",
+    "english_meaning": "the action or process of investing money or resources",
+    "synonyms": [
+      "funding",
+      "capital",
+      "allocation"
+    ],
+    "antonyms": [
+      "divestment",
+      "expenditure",
+      "withdrawal"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|enduring|adjective|temporal duration": {
+    "hindi_meaning": "स्थायी या चिरस्थायी",
+    "english_meaning": "long-lasting or permanent",
+    "synonyms": [
+      "lasting",
+      "perpetual",
+      "abiding"
+    ],
+    "antonyms": [
+      "transient",
+      "ephemeral",
+      "temporary"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|government security|noun|sovereign debt instrument": {
+    "hindi_meaning": "सरकारी प्रतिभूतियाँ",
+    "english_meaning": "Debt instruments issued by a government to finance its operations",
+    "synonyms": [
+      "sovereign debt",
+      "government bonds",
+      "treasury securities"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|cut-off rate|noun|threshold price": {
+    "hindi_meaning": "कट-ऑफ दर",
+    "english_meaning": "The minimum rate or price required to be accepted in an auction",
+    "synonyms": [
+      "threshold rate",
+      "cutoff price",
+      "base rate"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|underwriting commission|noun|service fee": {
+    "hindi_meaning": "अंडरराइटिंग कमीशन",
+    "english_meaning": "The fee paid to dealers for guaranteeing the sale of securities",
+    "synonyms": [
+      "underwriting fee",
+      "brokerage fee",
+      "guarantee fee"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|primary dealer|noun|financial market participant": {
+    "hindi_meaning": "प्राथमिक डीलर",
+    "english_meaning": "Financial institutions authorized to participate in government security auctions",
+    "synonyms": [
+      "authorized dealer",
+      "market maker",
+      "institutional investor"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|nomenclature|noun|naming system": {
+    "hindi_meaning": "नामकरण पद्धति",
+    "english_meaning": "The system of names or terms used in a particular field",
+    "synonyms": [
+      "terminology",
+      "classification",
+      "taxonomic system"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|notified amount|phrase|announced quantity": {
+    "hindi_meaning": "अधिसूचित राशि",
+    "english_meaning": "The specific quantity of securities officially announced for sale",
+    "synonyms": [
+      "announced amount",
+      "declared quantity",
+      "stipulated amount"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|minimum underwriting commitment|phrase|minimum obligation": {
+    "hindi_meaning": "न्यूनतम अंडरराइटिंग प्रतिबद्धता",
+    "english_meaning": "The lowest amount a dealer must agree to underwrite",
+    "synonyms": [
+      "minimum obligation",
+      "minimum commitment",
+      "baseline guarantee"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|underwrite|verb|guaranteed amount": {
+    "hindi_meaning": "बीमाकृत या गारंटीकृत",
+    "english_meaning": "The total amount of securities for which a guarantee has been provided",
+    "synonyms": [
+      "guaranteed",
+      "insured",
+      "backed"
+    ],
+    "antonyms": [
+      "unsecured",
+      "uninsured",
+      "guarantyless"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|in-situ|adjective|scientific method": {
+    "hindi_meaning": "उसी स्थान पर",
+    "english_meaning": "in the original or natural place",
+    "synonyms": [
+      "native",
+      "indigenous",
+      "local"
+    ],
+    "antonyms": [
+      "displaced",
+      "removed"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|habitation module|phrase|space hardware": {
+    "hindi_meaning": "आवास मॉड्यूल",
+    "english_meaning": "a specialized compartment designed for human living in space",
+    "synonyms": [
+      "living quarters",
+      "habitat",
+      "dwelling unit"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|data gap|phrase|information deficiency": {
+    "hindi_meaning": "डेटा अंतराल",
+    "english_meaning": "missing information required for a complete understanding",
+    "synonyms": [
+      "information voids",
+      "deficiencies",
+      "omissions"
+    ],
+    "antonyms": [
+      "completeness",
+      "surplus"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|payload|noun|technical cargo": {
+    "hindi_meaning": "पेलोड / भार",
+    "english_meaning": "the part of a vehicle's load that is carried to perform a specific task",
+    "synonyms": [
+      "cargo",
+      "freight",
+      "load"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|formally document|phrase|official record": {
+    "hindi_meaning": "औपचारिक रूप से प्रलेखित",
+    "english_meaning": "recorded in an official or structured manner",
+    "synonyms": [
+      "officially recorded",
+      "formally registered",
+      "systematically documented"
+    ],
+    "antonyms": [
+      "informally noted",
+      "unrecorded"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|telecommunications|noun|communication technology": {
+    "hindi_meaning": "दूरसंचार",
+    "english_meaning": "the transmission of signals by wire or radio",
+    "synonyms": [
+      "telecommunication",
+      "broadcasting",
+      "transmission"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|gamma-ray burst|noun|astrophysics term": {
+    "hindi_meaning": "गामा-किरण विस्फोट",
+    "english_meaning": "a massive explosion of energy in space",
+    "synonyms": [
+      "astrophysical explosion",
+      "high-energy burst"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|satellite|noun|space technology": {
+    "hindi_meaning": "उपग्रह",
+    "english_meaning": "objects orbiting a planet to collect data",
+    "synonyms": [
+      "orbiters",
+      "moons"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|citizen scientist|noun|scientific role": {
+    "hindi_meaning": "नागरिक वैज्ञानिक",
+    "english_meaning": "a member of the public who participates in scientific research",
+    "synonyms": [
+      "amateur scientist",
+      "lay researcher",
+      "community scientist"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|gravitationally lensed|phrase|astrophysics term": {
+    "hindi_meaning": "गुरुत्वाकर्षण द्वारा लेंस जैसा प्रभाव उत्पन्न",
+    "english_meaning": "the bending of light by gravity to create multiple images",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|gravitational lensing|noun|astrophysics term": {
+    "hindi_meaning": "गुरुत्वाकर्षण लेंसिंग",
+    "english_meaning": "the phenomenon where light is bent by gravity",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|independent checking|phrase|scientific process": {
+    "hindi_meaning": "स्वतंत्र जाँच",
+    "english_meaning": "verification of results by a separate party",
+    "synonyms": [
+      "independent verification",
+      "external validation",
+      "third-party audit"
+    ],
+    "antonyms": [
+      "internal review",
+      "self-assessment",
+      "unverified analysis"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|ongoing|adjective|temporal adjective": {
+    "hindi_meaning": "जारी",
+    "english_meaning": "currently in progress",
+    "synonyms": [
+      "continuous",
+      "proceeding",
+      "uninterrupted"
+    ],
+    "antonyms": [
+      "finished",
+      "concluded",
+      "terminated"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|underwriting auction|phrase|financial auction process": {
+    "hindi_meaning": "अंडरराइटिंग नीलामी",
+    "english_meaning": "A process where financial institutions bid to guarantee the purchase of securities",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|underwrite|verb|financial guarantee": {
+    "hindi_meaning": "बीमा या गारंटी देना",
+    "english_meaning": "To guarantee the purchase of a certain amount of securities",
+    "synonyms": [
+      "guarantee",
+      "back",
+      "insure"
+    ],
+    "antonyms": [
+      "reject",
+      "refuse",
+      "abandon"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|additional competitive underwriting|phrase|securities trading mechanism": {
+    "hindi_meaning": "अतिरिक्त प्रतिस्पर्धी अंडरराइटिंग",
+    "english_meaning": "A specific mechanism for bidding on extra amounts of government securities",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|slingshot|verb|orbital mechanics": {
+    "hindi_meaning": "गुरुत्वाकर्षण सहायता का उपयोग करना",
+    "english_meaning": "to use a planet's gravity to accelerate a spacecraft",
+    "synonyms": [
+      "assist",
+      "propel",
+      "accelerate"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|closest approach|noun|astrodynamics term": {
+    "hindi_meaning": "निकटतम संपर्क",
+    "english_meaning": "the point in an orbit where a spacecraft is nearest to a celestial body",
+    "synonyms": [
+      "perigee",
+      "periapsis",
+      "proximity"
+    ],
+    "antonyms": [
+      "apogee",
+      "apoapsis",
+      "farthest point"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|infrared|adjective|physics spectrum": {
+    "hindi_meaning": "अवरक्त",
+    "english_meaning": "electromagnetic radiation with wavelengths longer than visible light",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|wavelength|noun|physics measurement": {
+    "hindi_meaning": "तरंगदैर्ध्य",
+    "english_meaning": "the distance between successive crests of a wave",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|micrometer|noun|scientific unit": {
+    "hindi_meaning": "माइक्रोमीटर",
+    "english_meaning": "a unit of length equal to one millionth of a meter",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|brightness temperature|noun|astrophysics measurement": {
+    "hindi_meaning": "दीप्तिमान तापमान",
+    "english_meaning": "the temperature of a blackbody that would emit the same intensity of radiation",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|absorb|verb|physical process": {
+    "hindi_meaning": "अवशोषित करना",
+    "english_meaning": "to take in energy or matter",
+    "synonyms": [
+      "soak up",
+      "consume",
+      "assimilate"
+    ],
+    "antonyms": [
+      "emit",
+      "eject",
+      "discharge"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|release|verb|physical process": {
+    "hindi_meaning": "मुक्त करना या उत्सर्जित करना",
+    "english_meaning": "to emit or give off energy",
+    "synonyms": [
+      "emit",
+      "discharge",
+      "radiate"
+    ],
+    "antonyms": [
+      "absorb",
+      "retain",
+      "hold"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|settle into orbit|phrase|astrodynamics movement": {
+    "hindi_meaning": "कक्षा में स्थापित होना",
+    "english_meaning": "to enter and establish a stable path around a celestial body",
+    "synonyms": [
+      "stabilize orbit",
+      "enter orbit",
+      "achieve orbit"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|space weather|noun|astrophysics phenomenon": {
+    "hindi_meaning": "अंतरिक्ष मौसम",
+    "english_meaning": "environmental conditions in space caused by solar activity",
+    "synonyms": [
+      "solar activity",
+      "heliospheric weather",
+      "space environment"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|hybrid magnetosphere|noun|planetary science": {
+    "hindi_meaning": "मिश्रित चुंबकमंडल",
+    "english_meaning": "a magnetic field structure with mixed characteristics",
+    "synonyms": [
+      "mixed magnetosphere",
+      "composite magnetosphere"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|plasma acceleration|noun|physics process": {
+    "hindi_meaning": "प्लाज्मा त्वरण",
+    "english_meaning": "the process of increasing the velocity of ionized gas",
+    "synonyms": [
+      "ion acceleration"
+    ],
+    "antonyms": [
+      "plasma deceleration"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|solar wind|noun|astrophysics phenomenon": {
+    "hindi_meaning": "सौर पवन",
+    "english_meaning": "a stream of charged particles released from the sun",
+    "synonyms": [
+      "solar stream",
+      "solar particle flux"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|loop around|verb|motion description": {
+    "hindi_meaning": "घेरा बनाकर घूमना",
+    "english_meaning": "moving in a circular or curved path around an object",
+    "synonyms": [
+      "circling",
+      "orbiting",
+      "revolving"
+    ],
+    "antonyms": [
+      "straightening",
+      "receding"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|lagrange point|noun|astrodynamics concept": {
+    "hindi_meaning": "लैग्रेंज बिंदु",
+    "english_meaning": "a position in space where the gravitational forces of two large bodies balance",
+    "synonyms": [
+      "gravitational equilibrium point",
+      "lagrangian point"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|trans-mars injection burn|noun|spaceflight maneuver": {
+    "hindi_meaning": "ट्रांस-मार्स इंजेक्शन बर्न",
+    "english_meaning": "a propulsion maneuver used to send a spacecraft from Earth orbit to Mars",
+    "synonyms": [
+      "mars injection maneuver",
+      "trans-mars injection"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
   }
 }
