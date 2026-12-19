@@ -1,125 +1,95 @@
 {
-  "sha256": "8405c2172db581472605dc5583843dc1f0de7d8f4be82b8026ef0c73d74fa14e",
+  "sha256": "4470469596429c6ef679895188cf2b53775a9c774c8b4ea8939dd004f2fc44a8",
   "scores": {
-    "eda05bd59225acbd0cf8": {
-      "id": "eda05bd59225acbd0cf8",
-      "upsc": 0,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Events",
-      "eligible": false,
-      "event": "NASA Moon Base fireside chat, Dec 21, 2026",
-      "entity": "NASA"
-    },
-    "8815a4d0bb401a5fd3ea": {
-      "id": "8815a4d0bb401a5fd3ea",
-      "upsc": 85,
-      "banking": 0,
-      "ssc": 65,
-      "category": "Science & Technology",
+    "ea9750b29cb0b781a069": {
+      "id": "ea9750b29cb0b781a069",
+      "upsc": 40,
+      "banking": 75,
+      "ssc": 50,
+      "category": "Economic Data",
       "eligible": true,
-      "event": "NASA updates human exploration architecture for Moon and Mars, Dec 2026",
-      "entity": "NASA"
-    },
-    "afaf573dda012c73db56": {
-      "id": "afaf573dda012c73db56",
-      "upsc": 0,
-      "banking": 40,
-      "ssc": 40,
-      "category": "Banking Regulation",
-      "eligible": false,
-      "event": "RBI extends directive period for Gauhati Co-operative Urban Bank Ltd",
+      "event": "RBI Weekly Statistical Supplement (Dec 2026)",
       "entity": "Reserve Bank of India"
     },
-    "ec3ba88ea2f0ebe3d142": {
-      "id": "ec3ba88ea2f0ebe3d142",
-      "upsc": 0,
-      "banking": 40,
-      "ssc": 40,
-      "category": "Banking Regulation",
-      "eligible": false,
-      "event": "RBI extends directive period for Valsad Mahila Nagrik Sahakari Bank Ltd",
+    "add5e0c7c9a0829fbc00": {
+      "id": "add5e0c7c9a0829fbc00",
+      "upsc": 75,
+      "banking": 80,
+      "ssc": 60,
+      "category": "Policy & Governance",
+      "eligible": true,
+      "event": "626th RBI Central Board Meeting and ITRC themes approval",
       "entity": "Reserve Bank of India"
     },
-    "0ddeeddd910a9ef9ef58": {
-      "id": "0ddeeddd910a9ef9ef58",
+    "acb018644aa72fb41934": {
+      "id": "acb018644aa72fb41934",
+      "upsc": 10,
+      "banking": 20,
+      "ssc": 10,
+      "category": "Market Operations",
+      "eligible": false,
+      "event": "Underwriting Auction for Government Securities",
+      "entity": "Reserve Bank of India"
+    },
+    "657c5aabdd0e1f0646a4": {
+      "id": "657c5aabdd0e1f0646a4",
       "upsc": 75,
       "banking": 0,
       "ssc": 60,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "Potential first observation of gravitational lensing of Gamma-Ray Bursts, Dec 2026",
-      "entity": "NASA Fermi Mission"
+      "event": "NASA NIAC Phase II awards for 11 aerospace research concepts (Dec 2026)",
+      "entity": "NASA"
     },
-    "bf987f93274d77a727e2": {
-      "id": "bf987f93274d77a727e2",
-      "upsc": 70,
+    "7130fc2768d7a5fb6ee6": {
+      "id": "7130fc2768d7a5fb6ee6",
+      "upsc": 72,
       "banking": 0,
       "ssc": 55,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "NASA ESCAPADE spacecraft performs Earth flyby for Mars mission, Nov 2026",
+      "event": "Venus atmosphere and cloud particle sample return mission concept",
       "entity": "NASA"
     },
-    "1f88abb01cf2a4914d01": {
-      "id": "1f88abb01cf2a4914d01",
-      "upsc": 40,
+    "4412bb3a4c6d6a16555c": {
+      "id": "4412bb3a4c6d6a16555c",
+      "upsc": 70,
       "banking": 0,
-      "ssc": 30,
+      "ssc": 50,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "Mars Curiosity rover geological investigation of sedimentary layers, Dec 2026",
+      "event": "Development of diffractive ribbon sail for solar polar observation",
       "entity": "NASA"
     },
-    "1d165b4f2e85d946bc25": {
-      "id": "1d165b4f2e85d946bc25",
+    "36ddd6f8783dfbb68c0b": {
+      "id": "36ddd6f8783dfbb68c0b",
       "upsc": 20,
-      "banking": 0,
-      "ssc": 10,
-      "category": "Science & Technology",
-      "eligible": false,
-      "event": "Hubble Space Telescope image of Coalsack Nebula",
-      "entity": "NASA"
-    },
-    "ac6c5b06fb20a371d7f4": {
-      "id": "ac6c5b06fb20a371d7f4",
-      "upsc": 15,
-      "banking": 0,
-      "ssc": 10,
-      "category": "Science & Technology",
-      "eligible": false,
-      "event": "Geminids meteor shower peak observation",
-      "entity": "Asteroid 3200 Phaethon"
-    },
-    "ca8660b6b6671a12c3c1": {
-      "id": "ca8660b6b6671a12c3c1",
-      "upsc": 65,
-      "banking": 0,
-      "ssc": 40,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "End of NASA Terra satellite mission after 27 years, Nov 2026",
-      "entity": "NASA Terra Satellite"
-    },
-    "cd43f6d8e2cbdc0bd3e2": {
-      "id": "cd43f6d8e2cbdc0bd3e2",
-      "upsc": 50,
-      "banking": 0,
-      "ssc": 30,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Geologic mapping of Jezero Crater Rim for Mars Sample Return, Dec 2026",
-      "entity": "Mars 2020 Perseverance Rover"
-    },
-    "acb018644aa72fb41934": {
-      "id": "acb018644aa72fb41934",
-      "upsc": 0,
       "banking": 75,
-      "ssc": 70,
-      "category": "Banking/Economy",
+      "ssc": 40,
+      "category": "Monetary Policy",
       "eligible": true,
-      "event": "RBI Underwriting Auction for Government Securities, Dec 18 2026",
+      "event": "RBI 28-day Variable Rate Repo (VRR) auction under LAF, Dec 21, 2026",
       "entity": "Reserve Bank of India"
+    },
+    "a935031cf8c50873ad42": {
+      "id": "a935031cf8c50873ad42",
+      "upsc": 30,
+      "banking": 30,
+      "ssc": 20,
+      "category": "Government Securities",
+      "eligible": false,
+      "event": "Routine auction of State Government Securities",
+      "entity": "State Governments"
+    },
+    "4a377c3961261a731275": {
+      "id": "4a377c3961261a731275",
+      "upsc": 30,
+      "banking": 30,
+      "ssc": 20,
+      "category": "Government Securities",
+      "eligible": false,
+      "event": "Routine auction of Treasury Bills (91, 182, 364-day)",
+      "entity": "Government of India"
     }
   }
 }

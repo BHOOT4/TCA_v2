@@ -1,28 +1,40 @@
 {
-  "group_hash": "83ab438b5a9503aa96bb987ee4ec83803862b91181af31c6b69297fd6f2004f6",
+  "group_hash": "7129775cf2ba2e3d62850ea96aa12389b2d6f8251a1510c13430f8cf9145593c",
   "groups": [
     {
-      "id": "8815a4d0bb401a5fd3ea",
+      "id": "add5e0c7c9a0829fbc00",
       "urls": [
-        "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217"
       ]
     },
     {
-      "id": "0ddeeddd910a9ef9ef58",
+      "id": "657c5aabdd0e1f0646a4",
       "urls": [
-        "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+        "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
       ]
     },
     {
-      "id": "acb018644aa72fb41934",
+      "id": "36ddd6f8783dfbb68c0b",
       "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216"
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224"
       ]
     },
     {
-      "id": "bf987f93274d77a727e2",
+      "id": "ea9750b29cb0b781a069",
       "urls": [
-        "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221"
+      ]
+    },
+    {
+      "id": "7130fc2768d7a5fb6ee6",
+      "urls": [
+        "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+      ]
+    },
+    {
+      "id": "4412bb3a4c6d6a16555c",
+      "urls": [
+        "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
       ]
     }
   ]

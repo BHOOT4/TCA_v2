@@ -1,229 +1,365 @@
 [
   {
-    "id": "8815a4d0bb401a5fd3ea",
-    "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-    "source_url": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+    "id": "add5e0c7c9a0829fbc00",
+    "title": "626th Meeting of Central Board of the Reserve Bank of India",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
     "source_urls": [
-      "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/"
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217"
     ],
-    "published": "2026-12-17T16:52:46+00:00",
+    "published": "2026-12-18T12:40:00+05:30",
     "date_status": "feed_date",
     "classification": {
-      "id": "8815a4d0bb401a5fd3ea",
-      "upsc": 85,
-      "banking": 0,
-      "ssc": 65,
-      "category": "Science & Technology",
+      "id": "add5e0c7c9a0829fbc00",
+      "upsc": 75,
+      "banking": 80,
+      "ssc": 60,
+      "category": "Policy & Governance",
       "eligible": true,
-      "event": "NASA updates human exploration architecture for Moon and Mars, Dec 2026",
-      "entity": "NASA"
+      "event": "626th RBI Central Board Meeting and ITRC themes approval",
+      "entity": "Reserve Bank of India"
     },
     "exam_labels": [
-      "upsc"
+      "upsc",
+      "banking"
     ],
-    "primary_exam": "upsc",
-    "article": "Credits: NASA NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities.\n\nThe documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars.\n\nNujoud Merancy Moon Base Chief Architect Geared toward a technical audience, the documents capture progress toward crewed deep space exploration initiatives announced by NASA Administrator Jared Isaacman, including the evolutionary architecture of the Moon Base and Artemis.\n\nVolumes on systems engineering foundations, Artemis, the Moon Base, and Mars detail NASA’s architecture strategy and exploration objectives, including the systems and infrastructure needed for long-term human exploration at the Moon, and look forward to the steps NASA is taking to enable future crewed missions to Mars.\n\nThe new Moon Base volume provides details on NASA’s approach to address the challenges of the lunar environment, establish distributed infrastructure, deliver logistics to the lunar surface, develop a lunar power grid, and more.\n\nThese include efforts announced at Ignition, Max Power, and other Moon Base events throughout the year: CAPSTONE (Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment) 02 MoonFall drones Mini-Communications and Solar Tower New Lunar Terrain Vehicles Orbital Transfer Vehicles PROMISE (Polar Rover for Observation, Mapping, and In-Situ Exploration) VIPER (Volatiles Investigating Polar Exploration Rover) The volume also reflects NASA’s recent announcement the Italian Space Agency will provide Moon Base with its Multi-Purpose Habitation module (called the “Initial Surface Habitat” in previous documentation).\n\nThe agency identified 13 priority data gaps for Moon Base activities and is currently seeking missions, payloads, or existing data sets that could close them.\n\nThe Mars volume includes the first formally documented elements for crewed exploration of the Red Planet.\n\nThese elements include the Mars Telecommunications Network, Space Reactor-1 Freedom, and Skyfall, which are contributing to critical technology, capability and knowledge gaps.",
+    "primary_exam": "banking",
+    "article": "Press Releases\n| () | \n| Date : Dec 18, 2026 | \n| 626th Meeting of Central Board of the Reserve Bank of India | \n| The 626th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor.\n\nThe Board reviewed the activities of select Central Office Departments as well as the draft Report on Trend and Progress of Banking in India, 2025-26.\n\nThe Board also discussed and approved KYC / AML Framework, DEA Fund Scheme and Customer Service as select themes for reference to the Independent Thematic Review Committee (ITRC1), constituted earlier to undertake an independent external review of regulations.\n\nDeputy Governors, Shri Swaminathan J, Dr. Poonam Gupta, Shri Shirish Chandra Murmu, Shri Rohit Jain, and other Directors of the Central Board, viz., Shri Janmejaya Kumar Sinha, Shri Syed Akbaruddin and Ms. Annie George Mathew attended the meeting. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1739 1 ITRC consists of (i) Shri Debasish Panda, former Chairman, IRDAI and former Secretary, DFS (ii) Prof T T Ram Mohan, IIM, Ahmedabad (iii) Shri Saurav Sinha, former ED, RBI (iv) Ms Shanti Ekambaram, former DMD, Kotak Mahindra Bank and (v) Shri Satish Marathe, former Central Board Director, RBI. |",
     "article_method": "extractive_modular",
-    "source_hash": "e12570f85cb001495585af5a321a91f9b0f34143e68ddcfa12210855f426f25c",
+    "source_hash": "c38675e55b149295e7316560b0ec79766b145efe5ceb0b14ea596ee44c3c464a",
     "selected_sentences": [
       {
+        "id": 0,
+        "text": "Press Releases\n| () | \n| Date : Dec 18, 2026 | \n| 626th Meeting of Central Board of the Reserve Bank of India | \n| The 626th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor."
+      },
+      {
         "id": 2,
-        "text": "Credits: NASA NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities."
+        "text": "The Board reviewed the activities of select Central Office Departments as well as the draft Report on Trend and Progress of Banking in India, 2025-26."
       },
       {
         "id": 3,
-        "text": "The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars."
+        "text": "The Board also discussed and approved KYC / AML Framework, DEA Fund Scheme and Customer Service as select themes for reference to the Independent Thematic Review Committee (ITRC1), constituted earlier to undertake an independent external review of regulations."
       },
       {
-        "id": 5,
-        "text": "Nujoud Merancy Moon Base Chief Architect Geared toward a technical audience, the documents capture progress toward crewed deep space exploration initiatives announced by NASA Administrator Jared Isaacman, including the evolutionary architecture of the Moon Base and Artemis."
-      },
-      {
-        "id": 7,
-        "text": "Volumes on systems engineering foundations, Artemis, the Moon Base, and Mars detail NASA’s architecture strategy and exploration objectives, including the systems and infrastructure needed for long-term human exploration at the Moon, and look forward to the steps NASA is taking to enable future crewed missions to Mars."
-      },
-      {
-        "id": 8,
-        "text": "The new Moon Base volume provides details on NASA’s approach to address the challenges of the lunar environment, establish distributed infrastructure, deliver logistics to the lunar surface, develop a lunar power grid, and more."
-      },
-      {
-        "id": 11,
-        "text": "These include efforts announced at Ignition, Max Power, and other Moon Base events throughout the year: CAPSTONE (Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment) 02 MoonFall drones Mini-Communications and Solar Tower New Lunar Terrain Vehicles Orbital Transfer Vehicles PROMISE (Polar Rover for Observation, Mapping, and In-Situ Exploration) VIPER (Volatiles Investigating Polar Exploration Rover) The volume also reflects NASA’s recent announcement the Italian Space Agency will provide Moon Base with its Multi-Purpose Habitation module (called the “Initial Surface Habitat” in previous documentation)."
-      },
-      {
-        "id": 13,
-        "text": "The agency identified 13 priority data gaps for Moon Base activities and is currently seeking missions, payloads, or existing data sets that could close them."
-      },
-      {
-        "id": 14,
-        "text": "The Mars volume includes the first formally documented elements for crewed exploration of the Red Planet."
-      },
-      {
-        "id": 15,
-        "text": "These elements include the Mars Telecommunications Network, Space Reactor-1 Freedom, and Skyfall, which are contributing to critical technology, capability and knowledge gaps."
+        "id": 4,
+        "text": "Deputy Governors, Shri Swaminathan J, Dr. Poonam Gupta, Shri Shirish Chandra Murmu, Shri Rohit Jain, and other Directors of the Central Board, viz., Shri Janmejaya Kumar Sinha, Shri Syed Akbaruddin and Ms. Annie George Mathew attended the meeting. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1739 1 ITRC consists of (i) Shri Debasish Panda, former Chairman, IRDAI and former Secretary, DFS (ii) Prof T T Ram Mohan, IIM, Ahmedabad (iii) Shri Saurav Sinha, former ED, RBI (iv) Ms Shanti Ekambaram, former DMD, Kotak Mahindra Bank and (v) Shri Satish Marathe, former Central Board Director, RBI. |"
       }
     ],
-    "topic": "NASA",
-    "event": "NASA updates human exploration architecture for Moon and Mars, Dec 2026",
+    "topic": "Reserve Bank of India",
+    "event": "626th RBI Central Board Meeting and ITRC themes approval",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
   },
   {
-    "id": "0ddeeddd910a9ef9ef58",
-    "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-    "source_url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+    "id": "36ddd6f8783dfbb68c0b",
+    "title": "RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224",
     "source_urls": [
-      "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64224"
     ],
-    "published": "2026-12-18T05:05:00+00:00",
+    "published": "2026-12-18T19:05:00+05:30",
     "date_status": "feed_date",
     "classification": {
-      "id": "0ddeeddd910a9ef9ef58",
+      "id": "36ddd6f8783dfbb68c0b",
+      "upsc": 20,
+      "banking": 75,
+      "ssc": 40,
+      "category": "Monetary Policy",
+      "eligible": true,
+      "event": "RBI 28-day Variable Rate Repo (VRR) auction under LAF, Dec 21, 2026",
+      "entity": "Reserve Bank of India"
+    },
+    "exam_labels": [
+      "banking"
+    ],
+    "primary_exam": "banking",
+    "article": "Press Releases\n| () | \n| Date : Dec 18, 2026 | \n| RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026 | \n| On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 21, 2026, as under: 2.\n\nThe operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022.\n\nNo. | Notified Amount (₹ crore) | Tenor (day) | Window Timing | Date of Reversal | \n| 1 | 1,00,000 | 28 | 09:30 AM to 10:00 AM | January 18, 2027 (Monday) |",
+    "article_method": "extractive_modular",
+    "source_hash": "489fe32142483c649657dfb19685ee36699ef07feb613a83ddd0a0f8428b7a46",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "Press Releases\n| () | \n| Date : Dec 18, 2026 | \n| RBI to conduct 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026 | \n| On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Monday, December 21, 2026, as under: 2."
+      },
+      {
+        "id": 1,
+        "text": "The operational guidelines for the auction will be same as given in Reserve Bank’s Press Release 2021-2022/1572 dated January 20, 2022."
+      },
+      {
+        "id": 3,
+        "text": "No. | Notified Amount (₹ crore) | Tenor (day) | Window Timing | Date of Reversal | \n| 1 | 1,00,000 | 28 | 09:30 AM to 10:00 AM | January 18, 2027 (Monday) |"
+      }
+    ],
+    "topic": "Reserve Bank of India",
+    "event": "RBI 28-day Variable Rate Repo (VRR) auction under LAF, Dec 21, 2026",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "657c5aabdd0e1f0646a4",
+    "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+    "source_url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+    "source_urls": [
+      "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+    ],
+    "published": "2026-12-18T15:42:24+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "657c5aabdd0e1f0646a4",
       "upsc": 75,
       "banking": 0,
       "ssc": 60,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "Potential first observation of gravitational lensing of Gamma-Ray Bursts, Dec 2026",
-      "entity": "NASA Fermi Mission"
-    },
-    "exam_labels": [
-      "upsc"
-    ],
-    "primary_exam": "upsc",
-    "article": "Candidate GRB Lens Pair Explanation: Is this one gamma-ray burst or two?\n\nOn November 15, 2025, satellites in Earth orbit including NASA‘s Fermi detected a gamma-ray burst (GRB) — which is not unusual because thousands of GRBs have been detected.\n\nThe next month, on December 14, satellites including NASA’s Fermi and Swift missions detected four GRBs — again not unusual.\n\nWhat is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations.\n\nAn exciting claim first made by citizen scientist Cameron Buccellato — who found the pair using AI — is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed.\n\nIf so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing.",
-    "article_method": "extractive_modular",
-    "source_hash": "1f2879a5b87ced0bece8068d9be99f61cae8daa113289fd81bcc78f775e6db2c",
-    "selected_sentences": [
-      {
-        "id": 2,
-        "text": "Candidate GRB Lens Pair Explanation: Is this one gamma-ray burst or two?"
-      },
-      {
-        "id": 3,
-        "text": "On November 15, 2025, satellites in Earth orbit including NASA‘s Fermi detected a gamma-ray burst (GRB) — which is not unusual because thousands of GRBs have been detected."
-      },
-      {
-        "id": 4,
-        "text": "The next month, on December 14, satellites including NASA’s Fermi and Swift missions detected four GRBs — again not unusual."
-      },
-      {
-        "id": 5,
-        "text": "What is quite unusual is that two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations."
-      },
-      {
-        "id": 6,
-        "text": "An exciting claim first made by citizen scientist Cameron Buccellato — who found the pair using AI — is that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed."
-      },
-      {
-        "id": 7,
-        "text": "If so, this would be the first clear case for the gravitational lensing of GRBs, although independent checking is ongoing."
-      }
-    ],
-    "topic": "NASA Fermi Mission",
-    "event": "Potential first observation of gravitational lensing of Gamma-Ray Bursts, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "acb018644aa72fb41934",
-    "title": "Result of Underwriting Auction conducted on December 18, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216"
-    ],
-    "published": "2026-12-18T10:30:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "acb018644aa72fb41934",
-      "upsc": 0,
-      "banking": 75,
-      "ssc": 70,
-      "category": "Banking/Economy",
-      "eligible": true,
-      "event": "RBI Underwriting Auction for Government Securities, Dec 18 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "Press Releases\n| () | \n| Date : Dec 18, 2026 | \n| Result of Underwriting Auction conducted on December 18, 2026 | \n| In the underwriting auction conducted on December 18, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Primary Dealers as given below: Ajit Prasad           Deputy General Manager (Communications) Press Release: 2026-2027/1738 | \n| Nomenclature of the Security | Notified Amount (₹ crore) | Minimum Underwriting Commitment (MUC) Amount (₹ crore) | Additional Competitive Underwriting Amount Accepted (₹ crore) | Total Amount underwritten (₹ crore) | ACU Commission Cut-off rate (paise per ₹100) | \n| 6.53% GS 2031 | 19,000 | 9,513 | 9,487 | 19,000 | 0.41 | \n| 7.71% GS 2066 | 14,000 | 7,014 | 6,986 | 14,000 | 0.69 | \n| Auction for the sale of securities will be held on December 18, 2026. |  |  |  |  |  |",
-    "article_method": "extractive_modular",
-    "source_hash": "1b03f5307e55c7c7205de9046c999323eb50a901b9cc136e1521ba52c0ecb99d",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Press Releases\n| () | \n| Date : Dec 18, 2026 | \n| Result of Underwriting Auction conducted on December 18, 2026 | \n| In the underwriting auction conducted on December 18, 2026, for Additional Competitive Underwriting (ACU) of the undernoted Government securities, the Reserve Bank of India has set the cut-off rate for underwriting commission payable to Primary Dealers as given below: Ajit Prasad           Deputy General Manager (Communications) Press Release: 2026-2027/1738 | \n| Nomenclature of the Security | Notified Amount (₹ crore) | Minimum Underwriting Commitment (MUC) Amount (₹ crore) | Additional Competitive Underwriting Amount Accepted (₹ crore) | Total Amount underwritten (₹ crore) | ACU Commission Cut-off rate (paise per ₹100) | \n| 6.53% GS 2031 | 19,000 | 9,513 | 9,487 | 19,000 | 0.41 | \n| 7.71% GS 2066 | 14,000 | 7,014 | 6,986 | 14,000 | 0.69 | \n| Auction for the sale of securities will be held on December 18, 2026. |  |  |  |  |  |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "RBI Underwriting Auction for Government Securities, Dec 18 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "bf987f93274d77a727e2",
-    "title": "A Gold View of the Blue Planet",
-    "source_url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-    "source_urls": [
-      "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/"
-    ],
-    "published": "2026-12-18T05:01:00+00:00",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "bf987f93274d77a727e2",
-      "upsc": 70,
-      "banking": 0,
-      "ssc": 55,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "NASA ESCAPADE spacecraft performs Earth flyby for Mars mission, Nov 2026",
+      "event": "NASA NIAC Phase II awards for 11 aerospace research concepts (Dec 2026)",
       "entity": "NASA"
     },
     "exam_labels": [
       "upsc"
     ],
     "primary_exam": "upsc",
-    "article": "NASA/UC Berkeley/Northern Arizona University/Lucint In September 2027, two identical fridge-sized spacecraft, Blue and Gold, will settle into orbit around the Red Planet, where they will study how space weather affects Mars’ unique hybrid magnetosphere.\n\nNASA’s ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) mission will improve understanding of how Mars responds to the solar wind and how the planet lost its once-thick atmosphere, which supported liquid water and possibly life.\n\nAfter launching in November 2025, the ESCAPADE spacecraft spent about a year in a “loiter” orbit looping around Lagrange point 2.\n\nThen in November 2026, they swung back past Earth and performed a trans-Mars injection burn that increased their speeds by 1,000 miles (1,600 kilometers) per hour, or 6.3 miles per second, helping Earth’s gravity to slingshot the twin spacecraft away from Earth and toward Mars.\n\nOn November 9, 2026, about three hours after making its closest approach to Earth, a VISIONS (Visible and Infrared Observation System) camera on Gold snapped the visible and infrared images of Earth shown above and below.\n\nVISIONS is a small, dual-camera system developed by Northern Arizona University.\n\nIts infrared camera detects radiation at wavelengths between 8 and 14 micrometers and will allow scientists to map the brightness temperatures of various surface materials and track how planets absorb and release energy.",
+    "article": "NASA, from left: Gyula Greschik, Dakota Labine, Ge-Cheng Zha, Kenneth Carpenter, Robert Hinshaw, John Mather, Christopher Carr NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.\n\nEach of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas.\n\nFollowing their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA.\n\nThe 11 concepts chosen for 2026 NIAC Phase II awards are: A Lunar Long-Baseline Optical Imaging Interferometer would use multiple coordinated telescopes on the Moon to capture extraordinarily detailed images of stars and black holes, advancing our understanding of the universe and paving the way for future imaging of nearby exoplanets.\n\nHybrid Observatory for Earthlike Exoplanets would use a giant, space-based starshade to block starlight so powerful ground-based telescopes could analyze Earth-like planets for potential signs of life, including water and oxygen.\n\nMitoMars is a potential therapy that would deliver healthy mitochondria to radiation-damaged cells to restore their function, potentially protecting astronauts on deep-space missions and benefiting treatments for diseases on Earth.\n\nMars Aerial and Ground Global Intelligent Explorer is a proposed solar-powered, vertical-takeoff-and-landing aircraft that would travel more than 24,855 miles (40,000 kilometers) across Mars in a Martian year, studying its atmosphere, magnetic history, methane and subsurface water ice to advance planetary science and future human exploration.\n\nExploring Venus with Electrolysis is a developing technology that could enable future Venusian research balloons to replenish their lifting gas from elements of the atmosphere while also generating electricity at night – potentially enabling long-duration atmospheric exploration of Venus.\n\nVenus Atmosphere and Cloud Particle Sample Return for Astrobiology is a proposed mission that would collect particles from Venus’ sulfuric acid clouds and return them to Earth for detailed analysis, helping scientists investigate complex chemistry, potential habitability and the possibility of life in Venus’ atmosphere.\n\nStructure Free Sail for Solar Polar Observation is an innovative solar sail that would use an ultra-thin, light-diffracting ribbon to propel spacecraft into challenging trajectories, potentially enabling lower-cost missions to study the Sun’s poles and explore the inner solar system.\n\nThe Agnostic Life Finder would process and concentrate large samples of melted Martian ice to detect potential genetic polymers beyond DNA and RNA, improving the search for unfamiliar forms of life on Mars.\n\nStudying Torpor in Animals for Space-health in Humans would examine animal hibernation in microgravity using advanced physiological monitoring technology to help determine whether torpor – a state of decreased physical and metabolic activity – could protect astronauts from muscle and bone loss, blood clots and other hazards of long-duration spaceflight.\n\nLegged Exploration Across the Plume would deploy teams of small jumping robots to explore the icy surface of Saturn’s moon Enceladus and sample material from its ocean-derived plumes.\n\nThinkPlatform is a concept for an autonomous orbital shipyard using robotic construction and welding to build, repair, and reuse massive spacecraft in orbit, potentially reducing transportation costs and enabling future missions to Mars and beyond.",
     "article_method": "extractive_modular",
-    "source_hash": "7891faafc29dd6256e17730bf7ed4b4e3b41473f3bf0f802dfb5bf581784753f",
+    "source_hash": "c26b52c727d62d64a8a18943c7f9f3d123941568fe6ffca6fec12a9e7e2fe9a9",
     "selected_sentences": [
       {
         "id": 1,
-        "text": "NASA/UC Berkeley/Northern Arizona University/Lucint In September 2027, two identical fridge-sized spacecraft, Blue and Gold, will settle into orbit around the Red Planet, where they will study how space weather affects Mars’ unique hybrid magnetosphere."
-      },
-      {
-        "id": 2,
-        "text": "NASA’s ESCAPADE (Escape and Plasma Acceleration and Dynamics Explorers) mission will improve understanding of how Mars responds to the solar wind and how the planet lost its once-thick atmosphere, which supported liquid water and possibly life."
-      },
-      {
-        "id": 3,
-        "text": "After launching in November 2025, the ESCAPADE spacecraft spent about a year in a “loiter” orbit looping around Lagrange point 2."
+        "text": "NASA, from left: Gyula Greschik, Dakota Labine, Ge-Cheng Zha, Kenneth Carpenter, Robert Hinshaw, John Mather, Christopher Carr NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons."
       },
       {
         "id": 4,
-        "text": "Then in November 2026, they swung back past Earth and performed a trans-Mars injection burn that increased their speeds by 1,000 miles (1,600 kilometers) per hour, or 6.3 miles per second, helping Earth’s gravity to slingshot the twin spacecraft away from Earth and toward Mars."
+        "text": "Each of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas."
       },
       {
         "id": 5,
-        "text": "On November 9, 2026, about three hours after making its closest approach to Earth, a VISIONS (Visible and Infrared Observation System) camera on Gold snapped the visible and infrared images of Earth shown above and below."
+        "text": "Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA."
       },
       {
-        "id": 6,
-        "text": "VISIONS is a small, dual-camera system developed by Northern Arizona University."
+        "id": 7,
+        "text": "The 11 concepts chosen for 2026 NIAC Phase II awards are: A Lunar Long-Baseline Optical Imaging Interferometer would use multiple coordinated telescopes on the Moon to capture extraordinarily detailed images of stars and black holes, advancing our understanding of the universe and paving the way for future imaging of nearby exoplanets."
       },
       {
         "id": 8,
-        "text": "Its infrared camera detects radiation at wavelengths between 8 and 14 micrometers and will allow scientists to map the brightness temperatures of various surface materials and track how planets absorb and release energy."
+        "text": "Hybrid Observatory for Earthlike Exoplanets would use a giant, space-based starshade to block starlight so powerful ground-based telescopes could analyze Earth-like planets for potential signs of life, including water and oxygen."
+      },
+      {
+        "id": 9,
+        "text": "MitoMars is a potential therapy that would deliver healthy mitochondria to radiation-damaged cells to restore their function, potentially protecting astronauts on deep-space missions and benefiting treatments for diseases on Earth."
+      },
+      {
+        "id": 10,
+        "text": "Mars Aerial and Ground Global Intelligent Explorer is a proposed solar-powered, vertical-takeoff-and-landing aircraft that would travel more than 24,855 miles (40,000 kilometers) across Mars in a Martian year, studying its atmosphere, magnetic history, methane and subsurface water ice to advance planetary science and future human exploration."
+      },
+      {
+        "id": 11,
+        "text": "Exploring Venus with Electrolysis is a developing technology that could enable future Venusian research balloons to replenish their lifting gas from elements of the atmosphere while also generating electricity at night – potentially enabling long-duration atmospheric exploration of Venus."
+      },
+      {
+        "id": 12,
+        "text": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology is a proposed mission that would collect particles from Venus’ sulfuric acid clouds and return them to Earth for detailed analysis, helping scientists investigate complex chemistry, potential habitability and the possibility of life in Venus’ atmosphere."
+      },
+      {
+        "id": 13,
+        "text": "Structure Free Sail for Solar Polar Observation is an innovative solar sail that would use an ultra-thin, light-diffracting ribbon to propel spacecraft into challenging trajectories, potentially enabling lower-cost missions to study the Sun’s poles and explore the inner solar system."
+      },
+      {
+        "id": 14,
+        "text": "The Agnostic Life Finder would process and concentrate large samples of melted Martian ice to detect potential genetic polymers beyond DNA and RNA, improving the search for unfamiliar forms of life on Mars."
+      },
+      {
+        "id": 15,
+        "text": "Studying Torpor in Animals for Space-health in Humans would examine animal hibernation in microgravity using advanced physiological monitoring technology to help determine whether torpor – a state of decreased physical and metabolic activity – could protect astronauts from muscle and bone loss, blood clots and other hazards of long-duration spaceflight."
+      },
+      {
+        "id": 16,
+        "text": "Legged Exploration Across the Plume would deploy teams of small jumping robots to explore the icy surface of Saturn’s moon Enceladus and sample material from its ocean-derived plumes."
+      },
+      {
+        "id": 18,
+        "text": "ThinkPlatform is a concept for an autonomous orbital shipyard using robotic construction and welding to build, repair, and reuse massive spacecraft in orbit, potentially reducing transportation costs and enabling future missions to Mars and beyond."
       }
     ],
     "topic": "NASA",
-    "event": "NASA ESCAPADE spacecraft performs Earth flyby for Mars mission, Nov 2026",
+    "event": "NASA NIAC Phase II awards for 11 aerospace research concepts (Dec 2026)",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "ea9750b29cb0b781a069",
+    "title": "Reserve Bank of India – Bulletin Weekly Statistical Supplement – Extract",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
+    "source_urls": [
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221"
+    ],
+    "published": "2026-12-18T17:00:00+05:30",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "ea9750b29cb0b781a069",
+      "upsc": 40,
+      "banking": 75,
+      "ssc": 50,
+      "category": "Economic Data",
+      "eligible": true,
+      "event": "RBI Weekly Statistical Supplement (Dec 2026)",
+      "entity": "Reserve Bank of India"
+    },
+    "exam_labels": [
+      "banking"
+    ],
+    "primary_exam": "banking",
+    "article": "Reserve Bank of India - Liabilities and Assets* |         | (₹ Crore) |         | Item | 2025 | 2026 | Variation |         | Dec. 12 | Dec. 4 | Dec. 11 | Week | Year |         | 1 | 2 | 3 | 4 | 5 |         | 4 Loans and Advances |  |  |  |  |  |         | 4.1 Central Government | 0 | 0 | 0 | 0 | 0 |         | 4.2 State Governments | 26355 | 34444 | 24075 | -10368 | -2279 |         | * Data are provisional; difference, if any, is due to rounding off. |                   | 2.\n\nForeign Exchange Reserves* |           | Item | As on December 11, 2026 | Variation over |           | Week | End-March 2026 | Year |           | ₹ Cr. | US$ Mn. | ₹ Cr. | US$ Mn. | ₹ Cr. | US$ Mn. | ₹ Cr. | US$ Mn. |           | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |           | 1 Total Reserves | 6490232 | 702042 | -5416 | 3454 | -63630 | 10934 | 260848 | 13092 |           | 1.1 Foreign Currency Assets # | 5396173 | 583709 | 7017 | 4119 | 158806 | 31426 | 352733 | 25922 |           | 1.2 Gold | 881741 | 95379 | -10276 | -555 | -212569 | -20017 | -92443 | -12363 |           | 1.3 SDRs | 169706 | 18357 | -893 | 10 | -6883 | -264 | 305 | -378 |           | 1.4 Reserve Position in the IMF | 42612 | 4597 | -1264 | -119 | -2984 | -211 | 253 | -90 |           | * Difference, if any, is due to rounding off. # Excludes (a) SDR holdings of the Reserve Bank, as they are included under the SDR holdings; (b) investment in bonds issued by IIFC (UK); (c) amounts lent under SAARC and ACU currency swap arrangements; and (d) RBI’s contribution to funding of Nexus Global Payments. |                   | 4.\n\nScheduled Commercial Banks - Business in India |           | (₹ Crore) |           | Item | Outstanding as on Nov. 30, 2026 | Variation over |           | Fortnight | Financial year so far | Year-on-Year |           | 2025-26 | 2026-27 | 2025 | 2026 |           | 1 | 2 | 3 | 4 | 5 | 6 |           | 2 Liabilities to Others |  |  |  |  |  |  |           | 2.1 Aggregate Deposits | 28335254 | 288328 | 1678898 | 2106467 | 2242033 | 4075755 |           | 2.1a Growth (Per cent) |  | 1.0 | 7.4 | 8.0 | 10.2 | 16.8 |           | 2.1.1 Demand | 3491913 | 138585 | 314812 | -197360 | 436072 | 479053 |           | 2.1.2 Time | 24843341 | 149743 | 1364086 | 2303827 | 1805961 | 3596703 |           | 2.2 Borrowings | 1040934 | -53005 | -36049 | 233017 | -71824 | 161735 |           | 2.3 Other Demand and Time Liabilities | 1325887 | 26565 | -6496 | 202365 | 33354 | 270751 |           | 7 Bank Credit | 23488536 | 376995 | 1285471 | 2128639 | 2020488 | 3959093 |           | 7.1a Growth (Per cent) |  | 1.6 | 7.0 | 10.0 | 11.5 | 20.3 |           | 7a.1 Food Credit | 137906 | 1116 | 43270 | 67635 | 28547 | 58105 |           | 7a.2 Non-food credit | 23350630 | 375879 | 1242201 | 2061004 | 1991941 | 3900988 |           | Note: Data include the impact of merger of a non-bank with a bank w.e.f. July 1, 2023.\n\nAs per the Banking Laws (Amendment) Act, 2025, the definition of fortnight has been revised from alternate Fridays to 15th and last calendar day of a month, w.e.f. December 15, 2025. |                   | 6.\n\nMoney Stock: Components and Sources |           | (₹ Crore) |           | Item | Outstanding as on | Variation over |           | 2026 | Fortnight^ | Financial Year so far | Year-on-Year |           | 2025-26 | 2026-27 | 2025 | 2026 |           | Mar. 31 | Nov. 30 | Amount | % | Amount | % | Amount | % | Amount | % | Amount | % |           | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |           | M3 | 31453126 | 33924024 | 279574 | 0.8 | 1849568 | 6.8 | 2470899 | 7.9 | 2618766 | 9.9 | 4787867 | 16.4 |           | 1 Components (1.1.+1.2+1.3+1.4) |  |  |  |  |  |  |  |  |  |  |  |  |           | 1.1 Currency with the Public | 4065488 | 4335780 | -10952 | -0.3 | 141282 | 3.9 | 270292 | 6.6 | 327816 | 9.5 | 563747 | 14.9 |           | 1.2 Demand Deposits with Banks | 3844879 | 3649719 | 138605 | 3.9 | 317654 | 11.2 | -195161 | -5.1 | 439040 | 16.1 | 492042 | 15.6 |           | 1.3 Time Deposits with Banks | 23410625 | 25808936 | 151887 | 0.6 | 1386045 | 6.7 | 2398311 | 10.2 | 1837009 | 9.1 | 3720382 | 16.8 |           | 1.4 ‘Other’ Deposits with Reserve Bank | 132134 | 129590 | 34 | 0.03 | 4587 | 4.0 | -2544 | -1.9 | 14901 | 14.5 | 11696 | 9.9 |           | 2 Sources (2.1+2.2+2.3+2.4-2.5) |  |  |  |  |  |  |  |  |  |  |  |  |           | 2.1 Net Bank Credit to Government | 9369275 | 9582775 | -59717 | -0.6 | 338809 | 4.0 | 213500 | 2.3 | 762998 | 9.4 | 733140 | 8.3 |           | 2.1.1 Reserve Bank | 2079086 | 1610861 | -91771 |  | 136052 |  | -468225 |  | 401812 |  | -33296 |  |           | 2.1.2 Other Banks | 7290189 | 7971914 | 32054 | 0.4 | 202757 | 2.9 | 681725 | 9.4 | 361186 | 5.3 | 766437 | 10.6 |           | 2.2 Bank Credit to Commercial Sector | 22226641 | 24429398 | 385430 | 1.6 | 1270290 | 6.7 | 2202757 | 9.9 | 2047138 | 11.2 | 4090979 | 20.1 |           | 2.2.1 Reserve Bank | 28247 | 16003 | 3579 |  | -26544 |  | -12244 |  | 1238 |  | 4301 |  |           | 2.2.2 Other Banks | 22198394 | 24413395 | 381851 | 1.6 | 1296834 | 6.8 | 2215002 | 10.0 | 2045899 | 11.2 | 4086678 | 20.1 |           | Note: Data include the impact of merger of a non-bank with a bank w.e.f. July 14, 2023. ^: With respect to November 15, 2026. |                   | 8.\n\nLiquidity Operations by RBI |           | (₹ Crore) |           | Date | Liquidity Adjustment Facility | Standing Liquidity Facilities | OMO (Outright) | Net Injection (+)/ Absorption (-) (1+3+5+7+9-2-4-6-8) |           | Repo | Reverse Repo | Variable Rate Repo | Variable Rate Reverse Repo | MSF | SDF | Sale | Purchase |           | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |           | 07-Dec-26 | - | - | 70169 | - | 1564 | 134181 | - | - | - | -62448 |           | 08-Dec-26 | - | - | 100016 | - | 702 | 130445 | -430 | - | - | -30157 |           | 09-Dec-26 | - | - | - | - | 2714 | 117333 | -703 | - | - | -115322 |           | 10-Dec-26 | - | - | - | - | 233 | 135560 | 27 | - | - | -135300 |           | 11-Dec-26 | - | - | - | - | 1723 | 157446 | -500 | - | - | -156223 |           | 12-Dec-26 | - | - | - | - | 42 | 150436 | - | - | - | -150394 |           | 13-Dec-26 | - | - | - | - | 38 | 151147 | - | - | - | -151109 |           | SDF: Standing Deposit Facility; MSF: Marginal Standing Facility. | Ajit Prasad           Deputy General Manager (Communications) Press Release: 2026-2027/1742 |  |",
+    "article_method": "extractive_modular",
+    "source_hash": "400418f70ab0c75fefc9b04450b633625caa12fb6a5fdc5e2e970e5739c506d5",
+    "selected_sentences": [
+      {
+        "id": 1,
+        "text": "Reserve Bank of India - Liabilities and Assets* |         | (₹ Crore) |         | Item | 2025 | 2026 | Variation |         | Dec. 12 | Dec. 4 | Dec. 11 | Week | Year |         | 1 | 2 | 3 | 4 | 5 |         | 4 Loans and Advances |  |  |  |  |  |         | 4.1 Central Government | 0 | 0 | 0 | 0 | 0 |         | 4.2 State Governments | 26355 | 34444 | 24075 | -10368 | -2279 |         | * Data are provisional; difference, if any, is due to rounding off. |                   | 2."
+      },
+      {
+        "id": 2,
+        "text": "Foreign Exchange Reserves* |           | Item | As on December 11, 2026 | Variation over |           | Week | End-March 2026 | Year |           | ₹ Cr. | US$ Mn. | ₹ Cr. | US$ Mn. | ₹ Cr. | US$ Mn. | ₹ Cr. | US$ Mn. |           | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |           | 1 Total Reserves | 6490232 | 702042 | -5416 | 3454 | -63630 | 10934 | 260848 | 13092 |           | 1.1 Foreign Currency Assets # | 5396173 | 583709 | 7017 | 4119 | 158806 | 31426 | 352733 | 25922 |           | 1.2 Gold | 881741 | 95379 | -10276 | -555 | -212569 | -20017 | -92443 | -12363 |           | 1.3 SDRs | 169706 | 18357 | -893 | 10 | -6883 | -264 | 305 | -378 |           | 1.4 Reserve Position in the IMF | 42612 | 4597 | -1264 | -119 | -2984 | -211 | 253 | -90 |           | * Difference, if any, is due to rounding off. # Excludes (a) SDR holdings of the Reserve Bank, as they are included under the SDR holdings; (b) investment in bonds issued by IIFC (UK); (c) amounts lent under SAARC and ACU currency swap arrangements; and (d) RBI’s contribution to funding of Nexus Global Payments. |                   | 4."
+      },
+      {
+        "id": 3,
+        "text": "Scheduled Commercial Banks - Business in India |           | (₹ Crore) |           | Item | Outstanding as on Nov. 30, 2026 | Variation over |           | Fortnight | Financial year so far | Year-on-Year |           | 2025-26 | 2026-27 | 2025 | 2026 |           | 1 | 2 | 3 | 4 | 5 | 6 |           | 2 Liabilities to Others |  |  |  |  |  |  |           | 2.1 Aggregate Deposits | 28335254 | 288328 | 1678898 | 2106467 | 2242033 | 4075755 |           | 2.1a Growth (Per cent) |  | 1.0 | 7.4 | 8.0 | 10.2 | 16.8 |           | 2.1.1 Demand | 3491913 | 138585 | 314812 | -197360 | 436072 | 479053 |           | 2.1.2 Time | 24843341 | 149743 | 1364086 | 2303827 | 1805961 | 3596703 |           | 2.2 Borrowings | 1040934 | -53005 | -36049 | 233017 | -71824 | 161735 |           | 2.3 Other Demand and Time Liabilities | 1325887 | 26565 | -6496 | 202365 | 33354 | 270751 |           | 7 Bank Credit | 23488536 | 376995 | 1285471 | 2128639 | 2020488 | 3959093 |           | 7.1a Growth (Per cent) |  | 1.6 | 7.0 | 10.0 | 11.5 | 20.3 |           | 7a.1 Food Credit | 137906 | 1116 | 43270 | 67635 | 28547 | 58105 |           | 7a.2 Non-food credit | 23350630 | 375879 | 1242201 | 2061004 | 1991941 | 3900988 |           | Note: Data include the impact of merger of a non-bank with a bank w.e.f. July 1, 2023."
+      },
+      {
+        "id": 4,
+        "text": "As per the Banking Laws (Amendment) Act, 2025, the definition of fortnight has been revised from alternate Fridays to 15th and last calendar day of a month, w.e.f. December 15, 2025. |                   | 6."
+      },
+      {
+        "id": 5,
+        "text": "Money Stock: Components and Sources |           | (₹ Crore) |           | Item | Outstanding as on | Variation over |           | 2026 | Fortnight^ | Financial Year so far | Year-on-Year |           | 2025-26 | 2026-27 | 2025 | 2026 |           | Mar. 31 | Nov. 30 | Amount | % | Amount | % | Amount | % | Amount | % | Amount | % |           | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |           | M3 | 31453126 | 33924024 | 279574 | 0.8 | 1849568 | 6.8 | 2470899 | 7.9 | 2618766 | 9.9 | 4787867 | 16.4 |           | 1 Components (1.1.+1.2+1.3+1.4) |  |  |  |  |  |  |  |  |  |  |  |  |           | 1.1 Currency with the Public | 4065488 | 4335780 | -10952 | -0.3 | 141282 | 3.9 | 270292 | 6.6 | 327816 | 9.5 | 563747 | 14.9 |           | 1.2 Demand Deposits with Banks | 3844879 | 3649719 | 138605 | 3.9 | 317654 | 11.2 | -195161 | -5.1 | 439040 | 16.1 | 492042 | 15.6 |           | 1.3 Time Deposits with Banks | 23410625 | 25808936 | 151887 | 0.6 | 1386045 | 6.7 | 2398311 | 10.2 | 1837009 | 9.1 | 3720382 | 16.8 |           | 1.4 ‘Other’ Deposits with Reserve Bank | 132134 | 129590 | 34 | 0.03 | 4587 | 4.0 | -2544 | -1.9 | 14901 | 14.5 | 11696 | 9.9 |           | 2 Sources (2.1+2.2+2.3+2.4-2.5) |  |  |  |  |  |  |  |  |  |  |  |  |           | 2.1 Net Bank Credit to Government | 9369275 | 9582775 | -59717 | -0.6 | 338809 | 4.0 | 213500 | 2.3 | 762998 | 9.4 | 733140 | 8.3 |           | 2.1.1 Reserve Bank | 2079086 | 1610861 | -91771 |  | 136052 |  | -468225 |  | 401812 |  | -33296 |  |           | 2.1.2 Other Banks | 7290189 | 7971914 | 32054 | 0.4 | 202757 | 2.9 | 681725 | 9.4 | 361186 | 5.3 | 766437 | 10.6 |           | 2.2 Bank Credit to Commercial Sector | 22226641 | 24429398 | 385430 | 1.6 | 1270290 | 6.7 | 2202757 | 9.9 | 2047138 | 11.2 | 4090979 | 20.1 |           | 2.2.1 Reserve Bank | 28247 | 16003 | 3579 |  | -26544 |  | -12244 |  | 1238 |  | 4301 |  |           | 2.2.2 Other Banks | 22198394 | 24413395 | 381851 | 1.6 | 1296834 | 6.8 | 2215002 | 10.0 | 2045899 | 11.2 | 4086678 | 20.1 |           | Note: Data include the impact of merger of a non-bank with a bank w.e.f. July 14, 2023. ^: With respect to November 15, 2026. |                   | 8."
+      },
+      {
+        "id": 6,
+        "text": "Liquidity Operations by RBI |           | (₹ Crore) |           | Date | Liquidity Adjustment Facility | Standing Liquidity Facilities | OMO (Outright) | Net Injection (+)/ Absorption (-) (1+3+5+7+9-2-4-6-8) |           | Repo | Reverse Repo | Variable Rate Repo | Variable Rate Reverse Repo | MSF | SDF | Sale | Purchase |           | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |           | 07-Dec-26 | - | - | 70169 | - | 1564 | 134181 | - | - | - | -62448 |           | 08-Dec-26 | - | - | 100016 | - | 702 | 130445 | -430 | - | - | -30157 |           | 09-Dec-26 | - | - | - | - | 2714 | 117333 | -703 | - | - | -115322 |           | 10-Dec-26 | - | - | - | - | 233 | 135560 | 27 | - | - | -135300 |           | 11-Dec-26 | - | - | - | - | 1723 | 157446 | -500 | - | - | -156223 |           | 12-Dec-26 | - | - | - | - | 42 | 150436 | - | - | - | -150394 |           | 13-Dec-26 | - | - | - | - | 38 | 151147 | - | - | - | -151109 |           | SDF: Standing Deposit Facility; MSF: Marginal Standing Facility. | Ajit Prasad           Deputy General Manager (Communications) Press Release: 2026-2027/1742 |  |"
+      }
+    ],
+    "topic": "Reserve Bank of India",
+    "event": "RBI Weekly Statistical Supplement (Dec 2026)",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "7130fc2768d7a5fb6ee6",
+    "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+    "source_url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+    "source_urls": [
+      "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+    ],
+    "published": "2026-12-18T15:27:54+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "7130fc2768d7a5fb6ee6",
+      "upsc": 72,
+      "banking": 0,
+      "ssc": 55,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Venus atmosphere and cloud particle sample return mission concept",
+      "entity": "NASA"
+    },
+    "exam_labels": [
+      "upsc"
+    ],
+    "primary_exam": "upsc",
+    "article": "Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known to host concentrated sulfuric acid in nature.\n\nLongstanding puzzles remain (an unidentified ultraviolet absorber that takes up roughly half the incident solar energy, a lower haze recently attributed to infalling cosmic dust, and laboratory evidence that organic molecules can persist in concentrated sulfuric acid), raising open questions about whether a carbon cycle operates in Venus’ clouds and what limit of chemical complexity is achievable in concentrated sulfuric acid.\n\nA NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth, where state-of-the-art instruments can analyze them far beyond what is possible in situ.\n\nSince Phase I, the team has demonstrated an aerosol collector in the laboratory and field, built and tested a concentrated-sulfuric-acid sample-handling system, and fabricated and flight-tested balloon and parachute prototypes for a precursor habitability mission.\n\nGoals and Objectives This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start.\n\nTasks address: (1) holistic mission design; (2) balloon inflation modeling and test; (3) the Venus Ascent Vehicle; (4) Venus orbit rendezvous and relay communications; (5) the sample-return capsule and Earth reentry; and (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned.\n\nA returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability.",
+    "article_method": "extractive_modular",
+    "source_hash": "7d20ecb01414316e1686830be66f475d855e6eac0fb1d2973b595029a6a14d0b",
+    "selected_sentences": [
+      {
+        "id": 1,
+        "text": "Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known to host concentrated sulfuric acid in nature."
+      },
+      {
+        "id": 2,
+        "text": "Longstanding puzzles remain (an unidentified ultraviolet absorber that takes up roughly half the incident solar energy, a lower haze recently attributed to infalling cosmic dust, and laboratory evidence that organic molecules can persist in concentrated sulfuric acid), raising open questions about whether a carbon cycle operates in Venus’ clouds and what limit of chemical complexity is achievable in concentrated sulfuric acid."
+      },
+      {
+        "id": 4,
+        "text": "A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth, where state-of-the-art instruments can analyze them far beyond what is possible in situ."
+      },
+      {
+        "id": 5,
+        "text": "Since Phase I, the team has demonstrated an aerosol collector in the laboratory and field, built and tested a concentrated-sulfuric-acid sample-handling system, and fabricated and flight-tested balloon and parachute prototypes for a precursor habitability mission."
+      },
+      {
+        "id": 6,
+        "text": "Goals and Objectives This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start."
+      },
+      {
+        "id": 9,
+        "text": "Tasks address: (1) holistic mission design; (2) balloon inflation modeling and test; (3) the Venus Ascent Vehicle; (4) Venus orbit rendezvous and relay communications; (5) the sample-return capsule and Earth reentry; and (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned."
+      },
+      {
+        "id": 13,
+        "text": "A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability."
+      }
+    ],
+    "topic": "NASA",
+    "event": "Venus atmosphere and cloud particle sample return mission concept",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "4412bb3a4c6d6a16555c",
+    "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+    "source_url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+    "source_urls": [
+      "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
+    ],
+    "published": "2026-12-18T15:26:35+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "4412bb3a4c6d6a16555c",
+      "upsc": 70,
+      "banking": 0,
+      "ssc": 50,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Development of diffractive ribbon sail for solar polar observation",
+      "entity": "NASA"
+    },
+    "exam_labels": [
+      "upsc"
+    ],
+    "primary_exam": "upsc",
+    "article": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Artist illustration depicting a futuristic concept of the Ribbon: Structure Free Sail for Solar Polar Observation Gyula Greschik Gyula Greschik TentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made.\n\nOn the first front of concept advancement, the key questions remaining after Phase I (in which a practical construction has been defined, operational stability bas been verified, performance and mission characteristics have been summarily probed, simulation tool development has begun, and new capabilities potentially enabled by advanced optics have been discovered) are addressed, with the underlying assumptions and associated risks thoroughly evaluated.\n\nThe development of rigorous modeling capabilities for the newly proposed design is completed and applied to assess optical responses, to test the nature of system dynamics and viability of navigation, and, finally, to a Solar Polar Observation mission design.\n\nOn the second front, the applicability to the ribbon of some very recent optical advances (to boost thrust performance with an additional factor of two and to greatly enhance navigability) is examined.\n\nThe research aims to firmly establish the technology basis for the revolutionary ribbon sail which will make an array of highly anticipated NASA missions easily engineered with utmost elegance, simplicity, low cost, and improved thrust.\n\nPrimarily targeted are missions that need a significant thrust component lateral to the sun line, such as solar polar observation and interplanetary transfer within the inner solar system.",
+    "article_method": "extractive_modular",
+    "source_hash": "fb64c9d389321a0830a219c17b9152e05abf1a2ed3331906cd1bb393008533e9",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) Artist illustration depicting a futuristic concept of the Ribbon: Structure Free Sail for Solar Polar Observation Gyula Greschik Gyula Greschik TentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made."
+      },
+      {
+        "id": 1,
+        "text": "On the first front of concept advancement, the key questions remaining after Phase I (in which a practical construction has been defined, operational stability bas been verified, performance and mission characteristics have been summarily probed, simulation tool development has begun, and new capabilities potentially enabled by advanced optics have been discovered) are addressed, with the underlying assumptions and associated risks thoroughly evaluated."
+      },
+      {
+        "id": 2,
+        "text": "The development of rigorous modeling capabilities for the newly proposed design is completed and applied to assess optical responses, to test the nature of system dynamics and viability of navigation, and, finally, to a Solar Polar Observation mission design."
+      },
+      {
+        "id": 4,
+        "text": "On the second front, the applicability to the ribbon of some very recent optical advances (to boost thrust performance with an additional factor of two and to greatly enhance navigability) is examined."
+      },
+      {
+        "id": 11,
+        "text": "The research aims to firmly establish the technology basis for the revolutionary ribbon sail which will make an array of highly anticipated NASA missions easily engineered with utmost elegance, simplicity, low cost, and improved thrust."
+      },
+      {
+        "id": 12,
+        "text": "Primarily targeted are missions that need a significant thrust component lateral to the sun line, such as solar polar observation and interplanetary transfer within the inner solar system."
+      }
+    ],
+    "topic": "NASA",
+    "event": "Development of diffractive ribbon sail for solar polar observation",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false

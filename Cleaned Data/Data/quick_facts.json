@@ -1,81 +1,88 @@
 [
   {
-    "id": "8815a4d0bb401a5fd3ea",
-    "article_key": "a03fc87d1591dcdc2822a6c4896a248df66ec0354b09932199b12ac638963209",
+    "id": "add5e0c7c9a0829fbc00",
+    "article_key": "e7f5d3b58ffa086bae85e68f2e4036e8a6f504b9dd15ea2a58bf4920ba38b07f",
     "quick_facts": [
-      "NASA released key documents Thursday that align NASA’s human exploration architecture with National Space Policy priorities.",
-      "The documents signal a need to industry, international partners, and academia for research, technology, and capability investments.",
-      "The agency identified 13 priority data gaps for Moon Base activities and is currently seeking missions, payloads, or existing data sets that could close them.",
-      "The Mars volume includes the first formally documented elements for crewed exploration of the Red Planet."
+      "The 626th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor.",
+      "The Board reviewed the activities of select Central Office Departments as well as the draft Report on Trend and Progress of Banking in India, 2025-26.",
+      "The Board also discussed and approved KYC / AML Framework, DEA Fund Scheme and Customer Service as select themes for reference to the Independent Thematic Review Committee (ITRC1).",
+      "The ITRC was constituted earlier to undertake an independent external review of regulations.",
+      "Deputy Governors, Shri Swaminathan J, Dr. Poonam Gupta, Shri Shirish Chandra Murmu, Shri Rohit Jain, and other Directors of the Central Board attended the meeting."
     ],
     "fact_evidence": [
       {
-        "text": "NASA released key documents Thursday that align NASA’s human exploration architecture with National Space Policy priorities.",
+        "text": "The 626th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The Board reviewed the activities of select Central Office Departments as well as the draft Report on Trend and Progress of Banking in India, 2025-26.",
         "evidence_ids": [
           2
         ]
       },
       {
-        "text": "The documents signal a need to industry, international partners, and academia for research, technology, and capability investments.",
+        "text": "The Board also discussed and approved KYC / AML Framework, DEA Fund Scheme and Customer Service as select themes for reference to the Independent Thematic Review Committee (ITRC1).",
         "evidence_ids": [
           3
         ]
       },
       {
-        "text": "The agency identified 13 priority data gaps for Moon Base activities and is currently seeking missions, payloads, or existing data sets that could close them.",
-        "evidence_ids": [
-          13
-        ]
-      },
-      {
-        "text": "The Mars volume includes the first formally documented elements for crewed exploration of the Red Planet.",
-        "evidence_ids": [
-          14
-        ]
-      }
-    ],
-    "status": "insufficient_supported_facts",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "0ddeeddd910a9ef9ef58",
-    "article_key": "3b6eb7f8d1ed5422c512191a7ba0ce18211dc9a0350342db15be90efd940a12f",
-    "quick_facts": [
-      "On November 15, 2025, satellites in Earth orbit including NASA‘s Fermi detected a gamma-ray burst (GRB).",
-      "On December 14, satellites including NASA’s Fermi and Swift missions detected four GRBs.",
-      "Two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations.",
-      "Citizen scientist Cameron Buccellato claims that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed.",
-      "If so, this would be the first clear case for the gravitational lensing of GRBs."
-    ],
-    "fact_evidence": [
-      {
-        "text": "On November 15, 2025, satellites in Earth orbit including NASA‘s Fermi detected a gamma-ray burst (GRB).",
+        "text": "The ITRC was constituted earlier to undertake an independent external review of regulations.",
         "evidence_ids": [
           3
         ]
       },
       {
-        "text": "On December 14, satellites including NASA’s Fermi and Swift missions detected four GRBs.",
+        "text": "Deputy Governors, Shri Swaminathan J, Dr. Poonam Gupta, Shri Shirish Chandra Murmu, Shri Rohit Jain, and other Directors of the Central Board attended the meeting.",
         "evidence_ids": [
           4
         ]
-      },
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "36ddd6f8783dfbb68c0b",
+    "article_key": "327012283d6761f0f6490992469a2a1e4a8163fbfb8412b0fadbc75d1d8377c5",
+    "quick_facts": [
+      "RBI will conduct a 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026.",
+      "The auction is being conducted following a review of current and evolving liquidity conditions.",
+      "The notified amount for the auction is ₹ 1,00,000 crore.",
+      "The auction window timing is 09:30 AM to 10:00 AM.",
+      "The date of reversal for the auction is January 18, 2027 (Monday)."
+    ],
+    "fact_evidence": [
       {
-        "text": "Two of these GRBs came from nearly the same location on the sky and had nearly the same pattern of brightness fluctuations.",
+        "text": "RBI will conduct a 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026.",
         "evidence_ids": [
-          5
+          0
         ]
       },
       {
-        "text": "Citizen scientist Cameron Buccellato claims that GRB 251115A and GRB 251214B are really images of the same GRB being gravitationally lensed.",
+        "text": "The auction is being conducted following a review of current and evolving liquidity conditions.",
         "evidence_ids": [
-          6
+          0
         ]
       },
       {
-        "text": "If so, this would be the first clear case for the gravitational lensing of GRBs.",
+        "text": "The notified amount for the auction is ₹ 1,00,000 crore.",
         "evidence_ids": [
-          7
+          3
+        ]
+      },
+      {
+        "text": "The auction window timing is 09:30 AM to 10:00 AM.",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "The date of reversal for the auction is January 18, 2027 (Monday).",
+        "evidence_ids": [
+          3
         ]
       }
     ],
@@ -83,72 +90,177 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "acb018644aa72fb41934",
-    "article_key": "0d239464343e63e60491b7d00bc23edd96750f236fd9c338a0be856a69a39d8d",
+    "id": "657c5aabdd0e1f0646a4",
+    "article_key": "001f276a612b7c103f054c1b3f29ed5f15f315ddf2c31d233cb8a60d5e5f80c4",
     "quick_facts": [
-      "The Reserve Bank of India conducted an underwriting auction for Additional Competitive Underwriting (ACU) of Government securities on December 18, 2026.",
-      "The Reserve Bank of India set the cut-off rate for underwriting commission payable to Primary Dealers.",
-      "For 6.53% GS 2031, the total amount underwritten was ₹19,000 crore with an ACU Commission Cut-off rate of 0.41 paise per ₹100.",
-      "For 7.71% GS 2066, the total amount underwritten was ₹14,000 crore with an ACU Commission Cut-off rate of 0.69 paise per ₹100.",
-      "The auction for the sale of securities was scheduled to be held on December 18, 2026."
+      "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects.",
+      "Each of the 11 new awards support concepts that have already completed the first NIAC phase.",
+      "These NIAC Phase II projects have been awarded up to $750,000 each over two years.",
+      "The purpose of these projects is to continue developing advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA."
     ],
     "fact_evidence": [
       {
-        "text": "The Reserve Bank of India conducted an underwriting auction for Additional Competitive Underwriting (ACU) of Government securities on December 18, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The Reserve Bank of India set the cut-off rate for underwriting commission payable to Primary Dealers.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "For 6.53% GS 2031, the total amount underwritten was ₹19,000 crore with an ACU Commission Cut-off rate of 0.41 paise per ₹100.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "For 7.71% GS 2066, the total amount underwritten was ₹14,000 crore with an ACU Commission Cut-off rate of 0.69 paise per ₹100.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The auction for the sale of securities was scheduled to be held on December 18, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "bf987f93274d77a727e2",
-    "article_key": "2f71e64ebe206bbe5507cdeb761c261ff744662974dff2ffd1b89a9dad08d33c",
-    "quick_facts": [
-      "In September 2027, two identical fridge-sized spacecraft, Blue and Gold, will settle into orbit around the Red Planet to study how space weather affects Mars’ unique hybrid magnetosphere.",
-      "NASA’s ESCAPADE mission will improve understanding of how Mars responds to the solar wind and how the planet lost its once-thick atmosphere."
-    ],
-    "fact_evidence": [
-      {
-        "text": "In September 2027, two identical fridge-sized spacecraft, Blue and Gold, will settle into orbit around the Red Planet to study how space weather affects Mars’ unique hybrid magnetosphere.",
+        "text": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects.",
         "evidence_ids": [
           1
         ]
       },
       {
-        "text": "NASA’s ESCAPADE mission will improve understanding of how Mars responds to the solar wind and how the planet lost its once-thick atmosphere.",
+        "text": "Each of the 11 new awards support concepts that have already completed the first NIAC phase.",
         "evidence_ids": [
-          2
+          4
+        ]
+      },
+      {
+        "text": "These NIAC Phase II projects have been awarded up to $750,000 each over two years.",
+        "evidence_ids": [
+          5
+        ]
+      },
+      {
+        "text": "The purpose of these projects is to continue developing advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA.",
+        "evidence_ids": [
+          5
         ]
       }
     ],
     "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "ea9750b29cb0b781a069",
+    "article_key": "064ffa6153ea2b02732ba9727366d8fb750da04791cec83bad62c930d71bba0c",
+    "quick_facts": [
+      "State Government loans and advances for the Reserve Bank of India were 26355 ₹ Crore in 2025 and 34444 ₹ Crore in 2026.",
+      "As of December 11, 2026, total Foreign Exchange Reserves were 6490232 ₹ Cr. and 702042 US$ Mn.",
+      "Scheduled Commercial Banks' aggregate deposits were 28335254 ₹ Crore as of Nov. 30, 2026.",
+      "Per the Banking Laws (Amendment) Act, 2025, the definition of fortnight was revised to the 15th and last calendar day of a month, effective December 15, 2025.",
+      "M3 money stock was 31453126 ₹ Crore on Mar. 31, 2026, and 33924024 ₹ Crore on Nov. 30, 2026."
+    ],
+    "fact_evidence": [
+      {
+        "text": "State Government loans and advances for the Reserve Bank of India were 26355 ₹ Crore in 2025 and 34444 ₹ Crore in 2026.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "As of December 11, 2026, total Foreign Exchange Reserves were 6490232 ₹ Cr. and 702042 US$ Mn.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "Scheduled Commercial Banks' aggregate deposits were 28335254 ₹ Crore as of Nov. 30, 2026.",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "Per the Banking Laws (Amendment) Act, 2025, the definition of fortnight was revised to the 15th and last calendar day of a month, effective December 15, 2025.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "M3 money stock was 31453126 ₹ Crore on Mar. 31, 2026, and 33924024 ₹ Crore on Nov. 30, 2026.",
+        "evidence_ids": [
+          5
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "7130fc2768d7a5fb6ee6",
+    "article_key": "efcacb7a6e8409dbced973344b0ce042a40aa79fbfb4667c82a22ec8602e3816",
+    "quick_facts": [
+      "Venus clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars.",
+      "A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth for analysis.",
+      "The team has demonstrated an aerosol collector, a concentrated-sulfuric-acid sample-handling system, and balloon and parachute prototypes.",
+      "This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission.",
+      "A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability."
+    ],
+    "fact_evidence": [
+      {
+        "text": "Venus clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth for analysis.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "The team has demonstrated an aerosol collector, a concentrated-sulfuric-acid sample-handling system, and balloon and parachute prototypes.",
+        "evidence_ids": [
+          5
+        ]
+      },
+      {
+        "text": "This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission.",
+        "evidence_ids": [
+          6
+        ]
+      },
+      {
+        "text": "A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability.",
+        "evidence_ids": [
+          13
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "4412bb3a4c6d6a16555c",
+    "article_key": "4e3c166ce46ed254dc3f7f2696b0c2a85f39ef458f0c2706ec55807a6d91671e",
+    "quick_facts": [
+      "Gyula Greschik of TentGuild Engineering Co reports that hardware engineering progress is being made towards the application of the diffractive ribbon sail concept.",
+      "Phase I of the concept advancement defined a practical construction, verified operational stability, and began simulation tool development.",
+      "Rigorous modeling capabilities were developed and applied to assess optical responses, system dynamics, navigation viability, and a Solar Polar Observation mission design.",
+      "Recent optical advances are being examined to boost thrust performance by an additional factor of two and enhance navigability.",
+      "The research aims to establish a technology basis for ribbon sails to enable NASA missions like solar polar observation and interplanetary transfer."
+    ],
+    "fact_evidence": [
+      {
+        "text": "Gyula Greschik of TentGuild Engineering Co reports that hardware engineering progress is being made towards the application of the diffractive ribbon sail concept.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "Phase I of the concept advancement defined a practical construction, verified operational stability, and began simulation tool development.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "Rigorous modeling capabilities were developed and applied to assess optical responses, system dynamics, navigation viability, and a Solar Polar Observation mission design.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "Recent optical advances are being examined to boost thrust performance by an additional factor of two and enhance navigability.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "The research aims to establish a technology basis for ribbon sails to enable NASA missions like solar polar observation and interplanetary transfer.",
+        "evidence_ids": [
+          11,
+          12
+        ]
+      }
+    ],
+    "status": "complete",
     "verification": "ai_source_check_not_independent"
   }
 ]

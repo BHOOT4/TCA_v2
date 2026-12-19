@@ -1,476 +1,934 @@
 {
-  "acb018644aa72fb41934": {
-    "article_key": "0d239464343e63e60491b7d00bc23edd96750f236fd9c338a0be856a69a39d8d",
+  "add5e0c7c9a0829fbc00": {
+    "article_key": "e7f5d3b58ffa086bae85e68f2e4036e8a6f504b9dd15ea2a58bf4920ba38b07f",
     "requests": [
       {
-        "word": "Underwriting Auction",
-        "lemma": "underwriting auction",
-        "pos": "phrase",
-        "sense": "A process where financial institutions bid to guarantee the purchase of securities",
-        "key": "v8|underwriting auction|phrase|financial auction process"
+        "word": "Central Board",
+        "lemma": "central board",
+        "pos": "noun",
+        "sense": "the governing body of a central bank or organization",
+        "key": "v8|central board|noun|corporate governance"
       },
       {
-        "word": "underwriting",
-        "lemma": "underwrite",
+        "word": "reviewed",
+        "lemma": "review",
         "pos": "verb",
-        "sense": "To guarantee the purchase of a certain amount of securities",
-        "key": "v8|underwrite|verb|financial guarantee"
+        "sense": "to examine or assess something formally",
+        "key": "v8|review|verb|formal assessment"
       },
       {
-        "word": "Additional Competitive Underwriting",
-        "lemma": "additional competitive underwriting",
+        "word": "draft",
+        "lemma": "draft",
+        "pos": "adjective",
+        "sense": "a preliminary version of a document",
+        "key": "v8|draft|adjective|document status"
+      },
+      {
+        "word": "Trend and Progress",
+        "lemma": "trend and progress",
         "pos": "phrase",
-        "sense": "A specific mechanism for bidding on extra amounts of government securities",
-        "key": "v8|additional competitive underwriting|phrase|securities trading mechanism"
+        "sense": "the direction and development of a specific sector",
+        "key": "v8|trend and progress|phrase|economic analysis"
       },
       {
-        "word": "Government securities",
-        "lemma": "government security",
-        "pos": "noun",
-        "sense": "Debt instruments issued by a government to finance its operations",
-        "key": "v8|government security|noun|sovereign debt instrument"
+        "word": "approved",
+        "lemma": "approve",
+        "pos": "verb",
+        "sense": "to officially agree to or accept something",
+        "key": "v8|approve|verb|formal authorization"
       },
       {
-        "word": "cut-off rate",
-        "lemma": "cut-off rate",
+        "word": "KYC",
+        "lemma": "kyc",
         "pos": "noun",
-        "sense": "The minimum rate or price required to be accepted in an auction",
-        "key": "v8|cut-off rate|noun|threshold price"
+        "sense": "Know Your Customer; process of verifying identity",
+        "key": "v8|kyc|noun|banking compliance"
       },
       {
-        "word": "underwriting commission",
-        "lemma": "underwriting commission",
+        "word": "AML",
+        "lemma": "aml",
         "pos": "noun",
-        "sense": "The fee paid to dealers for guaranteeing the sale of securities",
-        "key": "v8|underwriting commission|noun|service fee"
+        "sense": "Anti-Money Laundering; measures to prevent illegal funds",
+        "key": "v8|aml|noun|financial regulation"
       },
       {
-        "word": "Primary Dealers",
-        "lemma": "primary dealer",
+        "word": "Framework",
+        "lemma": "framework",
         "pos": "noun",
-        "sense": "Financial institutions authorized to participate in government security auctions",
-        "key": "v8|primary dealer|noun|financial market participant"
+        "sense": "a supporting structure or set of rules",
+        "key": "v8|framework|noun|regulatory structure"
       },
       {
-        "word": "Nomenclature",
-        "lemma": "nomenclature",
+        "word": "themes",
+        "lemma": "theme",
         "pos": "noun",
-        "sense": "The system of names or terms used in a particular field",
-        "key": "v8|nomenclature|noun|naming system"
+        "sense": "subjects or topics for discussion or study",
+        "key": "v8|theme|noun|subject matter"
+      },
+      {
+        "word": "Independent Thematic Review Committee",
+        "lemma": "independent thematic review committee",
+        "pos": "noun",
+        "sense": "a group formed to conduct specialized, unbiased evaluations",
+        "key": "v8|independent thematic review committee|noun|oversight body"
+      },
+      {
+        "word": "constituted",
+        "lemma": "constitute",
+        "pos": "verb",
+        "sense": "to be formally established or formed",
+        "key": "v8|constitute|verb|legal formation"
+      },
+      {
+        "word": "undertake",
+        "lemma": "undertake",
+        "pos": "verb",
+        "sense": "to commit oneself to and begin a task",
+        "key": "v8|undertake|verb|performing tasks"
+      },
+      {
+        "word": "independent external review",
+        "lemma": "independent external review",
+        "pos": "phrase",
+        "sense": "an assessment conducted by an outside party without bias",
+        "key": "v8|independent external review|phrase|audit process"
+      },
+      {
+        "word": "regulations",
+        "lemma": "regulation",
+        "pos": "noun",
+        "sense": "rules maintained by an authority",
+        "key": "v8|regulation|noun|legal rules"
+      },
+      {
+        "word": "Deputy Governors",
+        "lemma": "deputy governor",
+        "pos": "noun",
+        "sense": "high-ranking officials in a central bank",
+        "key": "v8|deputy governor|noun|executive roles"
+      },
+      {
+        "word": "Chief General Manager",
+        "lemma": "chief general manager",
+        "pos": "noun",
+        "sense": "a senior executive position in an organization",
+        "key": "v8|chief general manager|noun|corporate title"
+      }
+    ]
+  },
+  "36ddd6f8783dfbb68c0b": {
+    "article_key": "327012283d6761f0f6490992469a2a1e4a8163fbfb8412b0fadbc75d1d8377c5",
+    "requests": [
+      {
+        "word": "Variable Rate Repo",
+        "lemma": "variable rate repo",
+        "pos": "phrase",
+        "sense": "A type of repurchase agreement where the interest rate is not fixed",
+        "key": "v8|variable rate repo|phrase|monetary policy instrument"
+      },
+      {
+        "word": "auction",
+        "lemma": "auction",
+        "pos": "noun",
+        "sense": "A public sale in which goods or assets are sold to the highest bidder",
+        "key": "v8|auction|noun|financial transaction"
+      },
+      {
+        "word": "LAF",
+        "lemma": "laf",
+        "pos": "noun",
+        "sense": "Liquidity Adjustment Facility used by central banks to manage liquidity",
+        "key": "v8|laf|noun|banking mechanism"
+      },
+      {
+        "word": "evolving",
+        "lemma": "evolve",
+        "pos": "adjective",
+        "sense": "Developing gradually or changing over time",
+        "key": "v8|evolve|adjective|describing change"
+      },
+      {
+        "word": "liquidity conditions",
+        "lemma": "liquidity conditions",
+        "pos": "phrase",
+        "sense": "The state of availability of liquid assets or cash in the market",
+        "key": "v8|liquidity conditions|phrase|economic state"
+      },
+      {
+        "word": "operational guidelines",
+        "lemma": "operational guidelines",
+        "pos": "phrase",
+        "sense": "Rules and procedures for the execution of a specific process",
+        "key": "v8|operational guidelines|phrase|procedural instructions"
       },
       {
         "word": "Notified Amount",
         "lemma": "notified amount",
         "pos": "phrase",
-        "sense": "The specific quantity of securities officially announced for sale",
-        "key": "v8|notified amount|phrase|announced quantity"
+        "sense": "The specific sum of money officially announced for a transaction",
+        "key": "v8|notified amount|phrase|financial disclosure"
       },
       {
-        "word": "Minimum Underwriting Commitment",
-        "lemma": "minimum underwriting commitment",
+        "word": "Tenor",
+        "lemma": "tenor",
+        "pos": "noun",
+        "sense": "The period of time until a financial contract expires or is completed",
+        "key": "v8|tenor|noun|financial duration"
+      },
+      {
+        "word": "Window Timing",
+        "lemma": "window timing",
         "pos": "phrase",
-        "sense": "The lowest amount a dealer must agree to underwrite",
-        "key": "v8|minimum underwriting commitment|phrase|minimum obligation"
+        "sense": "The specific period during which a transaction or activity is permitted",
+        "key": "v8|window timing|phrase|time interval"
       },
       {
-        "word": "underwritten",
-        "lemma": "underwrite",
-        "pos": "verb",
-        "sense": "The total amount of securities for which a guarantee has been provided",
-        "key": "v8|underwrite|verb|guaranteed amount"
+        "word": "Date of Reversal",
+        "lemma": "date of reversal",
+        "pos": "phrase",
+        "sense": "The date on which a transaction is undone or the funds are returned",
+        "key": "v8|date of reversal|phrase|transaction lifecycle"
       }
     ]
   },
-  "0ddeeddd910a9ef9ef58": {
-    "article_key": "3b6eb7f8d1ed5422c512191a7ba0ce18211dc9a0350342db15be90efd940a12f",
+  "657c5aabdd0e1f0646a4": {
+    "article_key": "001f276a612b7c103f054c1b3f29ed5f15f315ddf2c31d233cb8a60d5e5f80c4",
     "requests": [
       {
-        "word": "gamma-ray burst",
-        "lemma": "gamma-ray burst",
+        "word": "breakthroughs",
+        "lemma": "breakthrough",
         "pos": "noun",
-        "sense": "a massive explosion of energy in space",
-        "key": "v8|gamma-ray burst|noun|astrophysics term"
+        "sense": "significant developments or discoveries",
+        "key": "v8|breakthrough|noun|scientific discovery"
       },
       {
-        "word": "satellites",
-        "lemma": "satellite",
+        "word": "feasibility",
+        "lemma": "feasibility",
         "pos": "noun",
-        "sense": "objects orbiting a planet to collect data",
-        "key": "v8|satellite|noun|space technology"
+        "sense": "the state or degree of being easily or conveniently done",
+        "key": "v8|feasibility|noun|practicality assessment"
       },
       {
-        "word": "orbit",
-        "lemma": "orbit",
+        "word": "infusion",
+        "lemma": "infusion",
         "pos": "noun",
-        "sense": "the curved path of a celestial object",
-        "key": "v8|orbit|noun|astronomy term"
+        "sense": "the introduction of new elements or ideas into an existing structure",
+        "key": "v8|infusion|noun|integration process"
       },
       {
-        "word": "detected",
-        "lemma": "detect",
-        "pos": "verb",
-        "sense": "discovered or identified the presence of something",
-        "key": "v8|detect|verb|scientific observation"
-      },
-      {
-        "word": "unusual",
-        "lemma": "unusual",
+        "word": "Long-Baseline",
+        "lemma": "long-baseline",
         "pos": "adjective",
-        "sense": "not common or ordinary",
-        "key": "v8|unusual|adjective|descriptive adjective"
+        "sense": "referring to the distance between two or more points used in interferometry",
+        "key": "v8|long-baseline|adjective|astronomical measurement"
       },
       {
-        "word": "missions",
-        "lemma": "mission",
+        "word": "Interferometer",
+        "lemma": "interferometer",
         "pos": "noun",
-        "sense": "specific tasks or expeditions in space exploration",
-        "key": "v8|mission|noun|space exploration"
+        "sense": "an instrument used to measure small displacements or for astronomical imaging",
+        "key": "v8|interferometer|noun|scientific instrument"
       },
       {
-        "word": "location",
-        "lemma": "location",
-        "pos": "noun",
-        "sense": "a particular place or position",
-        "key": "v8|location|noun|spatial term"
-      },
-      {
-        "word": "pattern",
-        "lemma": "pattern",
-        "pos": "noun",
-        "sense": "a regular or repeated way in which something happens",
-        "key": "v8|pattern|noun|descriptive noun"
-      },
-      {
-        "word": "brightness fluctuations",
-        "lemma": "brightness fluctuation",
+        "word": "paving the way",
+        "lemma": "pave the way",
         "pos": "phrase",
-        "sense": "changes in the intensity of light over time",
-        "key": "v8|brightness fluctuation|phrase|astrophysics term"
+        "sense": "to create a situation in which it is easier for something to happen",
+        "key": "v8|pave the way|phrase|facilitating progress"
       },
       {
-        "word": "claim",
-        "lemma": "claim",
+        "word": "exoplanets",
+        "lemma": "exoplanet",
         "pos": "noun",
-        "sense": "an assertion that something is true",
-        "key": "v8|claim|noun|scientific assertion"
+        "sense": "a planet that orbits a star outside the solar system",
+        "key": "v8|exoplanet|noun|astronomy term"
       },
       {
-        "word": "citizen scientist",
-        "lemma": "citizen scientist",
+        "word": "starshade",
+        "lemma": "starshade",
         "pos": "noun",
-        "sense": "a member of the public who participates in scientific research",
-        "key": "v8|citizen scientist|noun|scientific role"
+        "sense": "a device used to block starlight to observe planets",
+        "key": "v8|starshade|noun|space technology"
       },
       {
-        "word": "gravitationally lensed",
-        "lemma": "gravitationally lensed",
+        "word": "mitochondria",
+        "lemma": "mitochondrion",
+        "pos": "noun",
+        "sense": "organelles in cells that generate energy",
+        "key": "v8|mitochondrion|noun|biological component"
+      },
+      {
+        "word": "vertical-takeoff-and-landing",
+        "lemma": "vertical-takeoff-and-landing",
+        "pos": "adjective",
+        "sense": "capable of taking off and landing vertically",
+        "key": "v8|vertical-takeoff-and-landing|adjective|aviation capability"
+      },
+      {
+        "word": "subsurface",
+        "lemma": "subsurface",
+        "pos": "adjective",
+        "sense": "located or occurring under the surface of something",
+        "key": "v8|subsurface|adjective|geological position"
+      },
+      {
+        "word": "Electrolysis",
+        "lemma": "electrolysis",
+        "pos": "noun",
+        "sense": "chemical decomposition produced by passing an electric current through a liquid",
+        "key": "v8|electrolysis|noun|chemical process"
+      },
+      {
+        "word": "replenish",
+        "lemma": "replenish",
+        "pos": "verb",
+        "sense": "to fill something up again",
+        "key": "v8|replenish|verb|restoration action"
+      },
+      {
+        "word": "habitability",
+        "lemma": "habitability",
+        "pos": "noun",
+        "sense": "the capacity of an environment to support life",
+        "key": "v8|habitability|noun|biological potential"
+      },
+      {
+        "word": "light-diffracting",
+        "lemma": "light-diffracting",
+        "pos": "adjective",
+        "sense": "having the property of spreading light out",
+        "key": "v8|light-diffracting|adjective|optical property"
+      },
+      {
+        "word": "trajectories",
+        "lemma": "trajectory",
+        "pos": "noun",
+        "sense": "the path followed by a projectile or spacecraft",
+        "key": "v8|trajectory|noun|orbital path"
+      },
+      {
+        "word": "genetic polymers",
+        "lemma": "genetic polymer",
+        "pos": "noun",
+        "sense": "large molecules such as DNA that carry genetic information",
+        "key": "v8|genetic polymer|noun|biological molecule"
+      },
+      {
+        "word": "Torpor",
+        "lemma": "torpor",
+        "pos": "noun",
+        "sense": "a state of physical inactivity; lethargy",
+        "key": "v8|torpor|noun|physiological state"
+      },
+      {
+        "word": "microgravity",
+        "lemma": "microgravity",
+        "pos": "noun",
+        "sense": "a state of near weightlessness",
+        "key": "v8|microgravity|noun|physics environment"
+      },
+      {
+        "word": "physiological monitoring",
+        "lemma": "physiological monitoring",
         "pos": "phrase",
-        "sense": "the bending of light by gravity to create multiple images",
-        "key": "v8|gravitationally lensed|phrase|astrophysics term"
+        "sense": "the tracking of biological functions",
+        "key": "v8|physiological monitoring|phrase|medical technology"
       },
       {
-        "word": "gravitational lensing",
-        "lemma": "gravitational lensing",
-        "pos": "noun",
-        "sense": "the phenomenon where light is bent by gravity",
-        "key": "v8|gravitational lensing|noun|astrophysics term"
-      },
-      {
-        "word": "independent checking",
-        "lemma": "independent checking",
+        "word": "metabolic activity",
+        "lemma": "metabolic activity",
         "pos": "phrase",
-        "sense": "verification of results by a separate party",
-        "key": "v8|independent checking|phrase|scientific process"
+        "sense": "the chemical processes that occur within a living organism to maintain life",
+        "key": "v8|metabolic activity|phrase|biological process"
       },
       {
-        "word": "ongoing",
-        "lemma": "ongoing",
+        "word": "plume",
+        "lemma": "plume",
+        "pos": "noun",
+        "sense": "a column of fluid or gas moving outward",
+        "key": "v8|plume|noun|geological feature"
+      },
+      {
+        "word": "autonomous",
+        "lemma": "autonomous",
+        "pos": "adjective",
+        "sense": "acting independently or having the freedom to do so",
+        "key": "v8|autonomous|adjective|operational mode"
+      },
+      {
+        "word": "orbital shipyard",
+        "lemma": "orbital shipyard",
+        "pos": "phrase",
+        "sense": "a facility in space used for constructing or repairing spacecraft",
+        "key": "v8|orbital shipyard|phrase|space infrastructure"
+      }
+    ]
+  },
+  "4412bb3a4c6d6a16555c": {
+    "article_key": "4e3c166ce46ed254dc3f7f2696b0c2a85f39ef458f0c2706ec55807a6d91671e",
+    "requests": [
+      {
+        "word": "preparations",
+        "lemma": "preparation",
+        "pos": "noun",
+        "sense": "actions taken to get ready for something",
+        "key": "v8|preparation|noun|readiness process"
+      },
+      {
+        "word": "simulations",
+        "lemma": "simulation",
+        "pos": "noun",
+        "sense": "imitation of the operation of a real-world process or system",
+        "key": "v8|simulation|noun|computational modeling"
+      },
+      {
+        "word": "underway",
+        "lemma": "underway",
         "pos": "adjective",
         "sense": "currently in progress",
-        "key": "v8|ongoing|adjective|temporal adjective"
-      }
-    ]
-  },
-  "bf987f93274d77a727e2": {
-    "article_key": "2f71e64ebe206bbe5507cdeb761c261ff744662974dff2ffd1b89a9dad08d33c",
-    "requests": [
-      {
-        "word": "settle into orbit",
-        "lemma": "settle into orbit",
-        "pos": "phrase",
-        "sense": "to enter and establish a stable path around a celestial body",
-        "key": "v8|settle into orbit|phrase|astrodynamics movement"
+        "key": "v8|underway|adjective|ongoing status"
       },
       {
-        "word": "space weather",
-        "lemma": "space weather",
-        "pos": "noun",
-        "sense": "environmental conditions in space caused by solar activity",
-        "key": "v8|space weather|noun|astrophysics phenomenon"
-      },
-      {
-        "word": "hybrid magnetosphere",
-        "lemma": "hybrid magnetosphere",
-        "pos": "noun",
-        "sense": "a magnetic field structure with mixed characteristics",
-        "key": "v8|hybrid magnetosphere|noun|planetary science"
-      },
-      {
-        "word": "plasma acceleration",
-        "lemma": "plasma acceleration",
-        "pos": "noun",
-        "sense": "the process of increasing the velocity of ionized gas",
-        "key": "v8|plasma acceleration|noun|physics process"
-      },
-      {
-        "word": "solar wind",
-        "lemma": "solar wind",
-        "pos": "noun",
-        "sense": "a stream of charged particles released from the sun",
-        "key": "v8|solar wind|noun|astrophysics phenomenon"
-      },
-      {
-        "word": "looping around",
-        "lemma": "loop around",
+        "word": "depicting",
+        "lemma": "depict",
         "pos": "verb",
-        "sense": "moving in a circular or curved path around an object",
-        "key": "v8|loop around|verb|motion description"
+        "sense": "representing by a drawing, painting, or other art form",
+        "key": "v8|depict|verb|visual representation"
       },
       {
-        "word": "Lagrange point",
-        "lemma": "lagrange point",
-        "pos": "noun",
-        "sense": "a position in space where the gravitational forces of two large bodies balance",
-        "key": "v8|lagrange point|noun|astrodynamics concept"
-      },
-      {
-        "word": "trans-Mars injection burn",
-        "lemma": "trans-mars injection burn",
-        "pos": "noun",
-        "sense": "a propulsion maneuver used to send a spacecraft from Earth orbit to Mars",
-        "key": "v8|trans-mars injection burn|noun|spaceflight maneuver"
-      },
-      {
-        "word": "slingshot",
-        "lemma": "slingshot",
-        "pos": "verb",
-        "sense": "to use a planet's gravity to accelerate a spacecraft",
-        "key": "v8|slingshot|verb|orbital mechanics"
-      },
-      {
-        "word": "closest approach",
-        "lemma": "closest approach",
-        "pos": "noun",
-        "sense": "the point in an orbit where a spacecraft is nearest to a celestial body",
-        "key": "v8|closest approach|noun|astrodynamics term"
-      },
-      {
-        "word": "infrared",
-        "lemma": "infrared",
+        "word": "futuristic",
+        "lemma": "futuristic",
         "pos": "adjective",
-        "sense": "electromagnetic radiation with wavelengths longer than visible light",
-        "key": "v8|infrared|adjective|physics spectrum"
+        "sense": "having or involving very modern technology or design",
+        "key": "v8|futuristic|adjective|advanced technology"
       },
       {
-        "word": "wavelengths",
-        "lemma": "wavelength",
+        "word": "diffractive",
+        "lemma": "diffractive",
+        "pos": "adjective",
+        "sense": "relating to the process of light bending around obstacles",
+        "key": "v8|diffractive|adjective|physics property"
+      },
+      {
+        "word": "constraints",
+        "lemma": "constraint",
         "pos": "noun",
-        "sense": "the distance between successive crests of a wave",
-        "key": "v8|wavelength|noun|physics measurement"
+        "sense": "limitations or restrictions",
+        "key": "v8|constraint|noun|technical limitations"
       },
       {
-        "word": "micrometers",
-        "lemma": "micrometer",
+        "word": "paradigms",
+        "lemma": "paradigm",
         "pos": "noun",
-        "sense": "a unit of length equal to one millionth of a meter",
-        "key": "v8|micrometer|noun|scientific unit"
+        "sense": "typical examples or patterns of something",
+        "key": "v8|paradigm|noun|conceptual models"
       },
       {
-        "word": "brightness temperatures",
-        "lemma": "brightness temperature",
-        "pos": "noun",
-        "sense": "the temperature of a blackbody that would emit the same intensity of radiation",
-        "key": "v8|brightness temperature|noun|astrophysics measurement"
+        "word": "operational stability",
+        "lemma": "operational stability",
+        "pos": "phrase",
+        "sense": "the ability of a system to remain steady during use",
+        "key": "v8|operational stability|phrase|engineering reliability"
       },
       {
-        "word": "absorb",
-        "lemma": "absorb",
-        "pos": "verb",
-        "sense": "to take in energy or matter",
-        "key": "v8|absorb|verb|physical process"
+        "word": "summarily probed",
+        "lemma": "summarily probe",
+        "pos": "phrase",
+        "sense": "investigated or tested in a brief or concise manner",
+        "key": "v8|summarily probe|phrase|rapid investigation"
       },
       {
-        "word": "release",
-        "lemma": "release",
-        "pos": "verb",
-        "sense": "to emit or give off energy",
-        "key": "v8|release|verb|physical process"
-      }
-    ]
-  },
-  "8815a4d0bb401a5fd3ea": {
-    "article_key": "a03fc87d1591dcdc2822a6c4896a248df66ec0354b09932199b12ac638963209",
-    "requests": [
-      {
-        "word": "align",
-        "lemma": "align",
-        "pos": "verb",
-        "sense": "to bring into agreement or into a straight line",
-        "key": "v8|align|verb|strategic alignment"
-      },
-      {
-        "word": "architecture",
-        "lemma": "architecture",
-        "pos": "noun",
-        "sense": "the complex structure or design of a system",
-        "key": "v8|architecture|noun|technical design"
-      },
-      {
-        "word": "priorities",
-        "lemma": "priority",
-        "pos": "noun",
-        "sense": "things that are regarded as more important than others",
-        "key": "v8|priority|noun|strategic importance"
-      },
-      {
-        "word": "signal",
-        "lemma": "signal",
-        "pos": "verb",
-        "sense": "to indicate or convey information",
-        "key": "v8|signal|verb|communication indicator"
-      },
-      {
-        "word": "academia",
-        "lemma": "academia",
-        "pos": "noun",
-        "sense": "the environment or community of research and higher education",
-        "key": "v8|academia|noun|educational sector"
-      },
-      {
-        "word": "capability",
+        "word": "capabilities",
         "lemma": "capability",
         "pos": "noun",
         "sense": "the power or ability to do something",
-        "key": "v8|capability|noun|technical ability"
+        "key": "v8|capability|noun|functional potential"
       },
       {
-        "word": "investments",
-        "lemma": "investment",
-        "pos": "noun",
-        "sense": "the action or process of investing money or resources",
-        "key": "v8|investment|noun|economic allocation"
-      },
-      {
-        "word": "enduring",
-        "lemma": "enduring",
-        "pos": "adjective",
-        "sense": "long-lasting or permanent",
-        "key": "v8|enduring|adjective|temporal duration"
-      },
-      {
-        "word": "crewed",
-        "lemma": "crewed",
-        "pos": "adjective",
-        "sense": "manned or having a crew on board",
-        "key": "v8|crewed|adjective|human presence"
-      },
-      {
-        "word": "geared toward",
-        "lemma": "gear toward",
+        "word": "underlying assumptions",
+        "lemma": "underlying assumption",
         "pos": "phrase",
-        "sense": "designed or adapted for a particular purpose or audience",
-        "key": "v8|gear toward|phrase|target orientation"
+        "sense": "fundamental beliefs or premises that form the basis of a theory",
+        "key": "v8|underlying assumption|phrase|theoretical basis"
       },
       {
-        "word": "initiatives",
-        "lemma": "initiative",
-        "pos": "noun",
-        "sense": "new plans or strategies to achieve a goal",
-        "key": "v8|initiative|noun|strategic programs"
-      },
-      {
-        "word": "evolutionary",
-        "lemma": "evolutionary",
-        "pos": "adjective",
-        "sense": "relating to gradual development or change",
-        "key": "v8|evolutionary|adjective|developmental process"
-      },
-      {
-        "word": "systems engineering",
-        "lemma": "systems engineering",
+        "word": "thoroughly evaluated",
+        "lemma": "thoroughly evaluate",
         "pos": "phrase",
-        "sense": "an interdisciplinary field of engineering to enable system realization",
-        "key": "v8|systems engineering|phrase|technical discipline"
+        "sense": "examined or assessed in a complete and detailed way",
+        "key": "v8|thoroughly evaluate|phrase|comprehensive assessment"
       },
       {
-        "word": "infrastructure",
-        "lemma": "infrastructure",
-        "pos": "noun",
-        "sense": "the basic physical and organizational structures needed for operation",
-        "key": "v8|infrastructure|noun|foundational systems"
-      },
-      {
-        "word": "distributed",
-        "lemma": "distributed",
-        "pos": "adjective",
-        "sense": "spread out over a wide area or among several parts",
-        "key": "v8|distributed|adjective|spatial arrangement"
-      },
-      {
-        "word": "logistics",
-        "lemma": "logistics",
-        "pos": "noun",
-        "sense": "the detailed coordination of a complex operation involving many people or supplies",
-        "key": "v8|logistics|noun|operational management"
-      },
-      {
-        "word": "power grid",
-        "lemma": "power grid",
+        "word": "rigorous modeling",
+        "lemma": "rigorous modeling",
         "pos": "phrase",
-        "sense": "a network for delivering electricity from producers to consumers",
-        "key": "v8|power grid|phrase|energy infrastructure"
+        "sense": "extremely thorough and accurate mathematical or computational representation",
+        "key": "v8|rigorous modeling|phrase|scientific methodology"
       },
       {
-        "word": "in-situ",
-        "lemma": "in-situ",
+        "word": "optical responses",
+        "lemma": "optical response",
+        "pos": "phrase",
+        "sense": "the way a material or system reacts to light",
+        "key": "v8|optical response|phrase|physics phenomenon"
+      },
+      {
+        "word": "system dynamics",
+        "lemma": "system dynamics",
+        "pos": "phrase",
+        "sense": "the behavior of complex systems over time",
+        "key": "v8|system dynamics|phrase|engineering concept"
+      },
+      {
+        "word": "viability",
+        "lemma": "viability",
+        "pos": "noun",
+        "sense": "ability to work successfully; feasibility",
+        "key": "v8|viability|noun|practical feasibility"
+      },
+      {
+        "word": "applicability",
+        "lemma": "applicability",
+        "pos": "noun",
+        "sense": "the quality of being relevant or appropriate",
+        "key": "v8|applicability|noun|relevance quality"
+      },
+      {
+        "word": "boost thrust performance",
+        "lemma": "boost thrust performance",
+        "pos": "phrase",
+        "sense": "increase the force produced by an engine or sail",
+        "key": "v8|boost thrust performance|phrase|propulsion enhancement"
+      },
+      {
+        "word": "enhance navigability",
+        "lemma": "enhance navigability",
+        "pos": "phrase",
+        "sense": "improve the ability to steer or direct a craft",
+        "key": "v8|enhance navigability|phrase|control improvement"
+      },
+      {
+        "word": "technology basis",
+        "lemma": "technology basis",
+        "pos": "phrase",
+        "sense": "the fundamental technical principles upon which something is built",
+        "key": "v8|technology basis|phrase|technical foundation"
+      },
+      {
+        "word": "revolutionary",
+        "lemma": "revolutionary",
         "pos": "adjective",
+        "sense": "involving or causing a complete or dramatic change",
+        "key": "v8|revolutionary|adjective|radical change"
+      },
+      {
+        "word": "utmost elegance",
+        "lemma": "utmost elegance",
+        "pos": "phrase",
+        "sense": "extreme simplicity and grace in design",
+        "key": "v8|utmost elegance|phrase|design quality"
+      },
+      {
+        "word": "thrust component",
+        "lemma": "thrust component",
+        "pos": "phrase",
+        "sense": "a part of the total force produced by propulsion",
+        "key": "v8|thrust component|phrase|physics vector"
+      },
+      {
+        "word": "interplanetary transfer",
+        "lemma": "interplanetary transfer",
+        "pos": "phrase",
+        "sense": "the movement of a spacecraft from one planet to another",
+        "key": "v8|interplanetary transfer|phrase|spaceflight maneuver"
+      }
+    ]
+  },
+  "7130fc2768d7a5fb6ee6": {
+    "article_key": "efcacb7a6e8409dbced973344b0ce042a40aa79fbfb4667c82a22ec8602e3816",
+    "requests": [
+      {
+        "word": "dominated",
+        "lemma": "dominate",
+        "pos": "verb",
+        "sense": "to be the most important or conspicuous feature of something",
+        "key": "v8|dominate|verb|predominant feature"
+      },
+      {
+        "word": "solvent",
+        "lemma": "solvent",
+        "pos": "noun",
+        "sense": "a substance that dissolves a solute, resulting in a solution",
+        "key": "v8|solvent|noun|chemical substance"
+      },
+      {
+        "word": "longstanding",
+        "lemma": "longstanding",
+        "pos": "adjective",
+        "sense": "having existed or continued for a long time",
+        "key": "v8|longstanding|adjective|duration description"
+      },
+      {
+        "word": "unidentified",
+        "lemma": "unidentified",
+        "pos": "adjective",
+        "sense": "not recognized or established",
+        "key": "v8|unidentified|adjective|unknown status"
+      },
+      {
+        "word": "absorber",
+        "lemma": "absorber",
+        "pos": "noun",
+        "sense": "a substance or object that absorbs something",
+        "key": "v8|absorber|noun|physical mechanism"
+      },
+      {
+        "word": "incident",
+        "lemma": "incident",
+        "pos": "adjective",
+        "sense": "falling on or striking a surface",
+        "key": "v8|incident|adjective|physics radiation"
+      },
+      {
+        "word": "attributed to",
+        "lemma": "attribute to",
+        "pos": "phrase",
+        "sense": "regarded as being caused by something",
+        "key": "v8|attribute to|phrase|causal relationship"
+      },
+      {
+        "word": "infalling",
+        "lemma": "infalling",
+        "pos": "adjective",
+        "sense": "falling inward or downward",
+        "key": "v8|infalling|adjective|directional movement"
+      },
+      {
+        "word": "persist",
+        "lemma": "persist",
+        "pos": "verb",
+        "sense": "to continue to exist or endure",
+        "key": "v8|persist|verb|continued existence"
+      },
+      {
+        "word": "feasibility",
+        "lemma": "feasibility",
+        "pos": "noun",
+        "sense": "the state or degree of being easily or conveniently done",
+        "key": "v8|feasibility|noun|practical possibility"
+      },
+      {
+        "word": "state-of-the-art",
+        "lemma": "state-of-the-art",
+        "pos": "adjective",
+        "sense": "incorporating the newest and most advanced features",
+        "key": "v8|state-of-the-art|adjective|technological level"
+      },
+      {
+        "word": "in situ",
+        "lemma": "in situ",
+        "pos": "adverb",
         "sense": "in the original or natural place",
-        "key": "v8|in-situ|adjective|scientific method"
+        "key": "v8|in situ|adverb|scientific context"
       },
       {
-        "word": "habitation module",
-        "lemma": "habitation module",
-        "pos": "phrase",
-        "sense": "a specialized compartment designed for human living in space",
-        "key": "v8|habitation module|phrase|space hardware"
-      },
-      {
-        "word": "data gaps",
-        "lemma": "data gap",
-        "pos": "phrase",
-        "sense": "missing information required for a complete understanding",
-        "key": "v8|data gap|phrase|information deficiency"
-      },
-      {
-        "word": "payloads",
-        "lemma": "payload",
+        "word": "aerosol",
+        "lemma": "aerosol",
         "pos": "noun",
-        "sense": "the part of a vehicle's load that is carried to perform a specific task",
-        "key": "v8|payload|noun|technical cargo"
+        "sense": "a suspension of fine solid particles or liquid droplets in a gas",
+        "key": "v8|aerosol|noun|atmospheric science"
       },
       {
-        "word": "formally documented",
-        "lemma": "formally document",
-        "pos": "phrase",
-        "sense": "recorded in an official or structured manner",
-        "key": "v8|formally document|phrase|official record"
+        "word": "fabricated",
+        "lemma": "fabricate",
+        "pos": "verb",
+        "sense": "to construct or manufacture something",
+        "key": "v8|fabricate|verb|manufacturing process"
       },
       {
-        "word": "telecommunications",
-        "lemma": "telecommunications",
+        "word": "precursor",
+        "lemma": "precursor",
+        "pos": "adjective",
+        "sense": "preceding something in time or development",
+        "key": "v8|precursor|adjective|sequential stage"
+      },
+      {
+        "word": "habitability",
+        "lemma": "habitability",
         "pos": "noun",
-        "sense": "the transmission of signals by wire or radio",
-        "key": "v8|telecommunications|noun|communication technology"
+        "sense": "the capacity of an environment to support life",
+        "key": "v8|habitability|noun|astrobiology term"
+      },
+      {
+        "word": "matures",
+        "lemma": "mature",
+        "pos": "verb",
+        "sense": "to develop or evolve into a more advanced state",
+        "key": "v8|mature|verb|developmental process"
+      },
+      {
+        "word": "end-to-end",
+        "lemma": "end-to-end",
+        "pos": "adjective",
+        "sense": "covering the entire process from start to finish",
+        "key": "v8|end-to-end|adjective|comprehensive scope"
+      },
+      {
+        "word": "rendezvous",
+        "lemma": "rendezvous",
+        "pos": "noun",
+        "sense": "a meeting at an agreed time and place, often in spaceflight",
+        "key": "v8|rendezvous|noun|orbital mechanics"
+      },
+      {
+        "word": "insertion",
+        "lemma": "insertion",
+        "pos": "noun",
+        "sense": "the act of placing a spacecraft into a specific orbit",
+        "key": "v8|insertion|noun|orbital mechanics"
+      },
+      {
+        "word": "reentry",
+        "lemma": "reentry",
+        "pos": "noun",
+        "sense": "the process of a spacecraft returning through an atmosphere",
+        "key": "v8|reentry|noun|aerospace engineering"
+      },
+      {
+        "word": "planetary protection",
+        "lemma": "planetary protection",
+        "pos": "phrase",
+        "sense": "policies to prevent biological contamination of other planets",
+        "key": "v8|planetary protection|phrase|space policy"
+      },
+      {
+        "word": "contamination control",
+        "lemma": "contamination control",
+        "pos": "phrase",
+        "sense": "measures taken to prevent the introduction of foreign substances",
+        "key": "v8|contamination control|phrase|scientific protocol"
+      },
+      {
+        "word": "holistic",
+        "lemma": "holistic",
+        "pos": "adjective",
+        "sense": "characterized by comprehension of the whole rather than parts",
+        "key": "v8|holistic|adjective|systemic approach"
+      },
+      {
+        "word": "curation",
+        "lemma": "curation",
+        "pos": "noun",
+        "sense": "the act of collecting, organizing, and maintaining items",
+        "key": "v8|curation|noun|sample management"
+      },
+      {
+        "word": "characterization",
+        "lemma": "characterization",
+        "pos": "noun",
+        "sense": "the description of the distinctive nature or features of something",
+        "key": "v8|characterization|noun|scientific analysis"
+      }
+    ]
+  },
+  "ea9750b29cb0b781a069": {
+    "article_key": "064ffa6153ea2b02732ba9727366d8fb750da04791cec83bad62c930d71bba0c",
+    "requests": [
+      {
+        "word": "Liabilities",
+        "lemma": "liability",
+        "pos": "noun",
+        "sense": "financial obligations or debts owed by an entity",
+        "key": "v8|liability|noun|accounting term"
+      },
+      {
+        "word": "Assets",
+        "lemma": "asset",
+        "pos": "noun",
+        "sense": "resources with economic value owned by an entity",
+        "key": "v8|asset|noun|accounting term"
+      },
+      {
+        "word": "Loans and Advances",
+        "lemma": "loans and advances",
+        "pos": "phrase",
+        "sense": "money lent by a financial institution to a borrower",
+        "key": "v8|loans and advances|phrase|banking term"
+      },
+      {
+        "word": "provisional",
+        "lemma": "provisional",
+        "pos": "adjective",
+        "sense": "subject to change; not final",
+        "key": "v8|provisional|adjective|data status"
+      },
+      {
+        "word": "rounding off",
+        "lemma": "round off",
+        "pos": "verb",
+        "sense": "to express a number to a less exact value",
+        "key": "v8|round off|verb|mathematical process"
+      },
+      {
+        "word": "Foreign Exchange Reserves",
+        "lemma": "foreign exchange reserves",
+        "pos": "phrase",
+        "sense": "assets held on reserve by a central bank in foreign currencies",
+        "key": "v8|foreign exchange reserves|phrase|macroeconomics"
+      },
+      {
+        "word": "Foreign Currency Assets",
+        "lemma": "foreign currency assets",
+        "pos": "phrase",
+        "sense": "assets denominated in a currency other than the domestic one",
+        "key": "v8|foreign currency assets|phrase|finance"
+      },
+      {
+        "word": "SDRs",
+        "lemma": "sdr",
+        "pos": "noun",
+        "sense": "Special Drawing Rights; an international reserve asset created by the IMF",
+        "key": "v8|sdr|noun|international finance"
+      },
+      {
+        "word": "Reserve Position",
+        "lemma": "reserve position",
+        "pos": "phrase",
+        "sense": "the amount of SDRs a country holds in its reserves",
+        "key": "v8|reserve position|phrase|monetary policy"
+      },
+      {
+        "word": "currency swap arrangements",
+        "lemma": "currency swap arrangement",
+        "pos": "phrase",
+        "sense": "agreements to exchange one currency for another",
+        "key": "v8|currency swap arrangement|phrase|financial agreement"
+      },
+      {
+        "word": "Scheduled Commercial Banks",
+        "lemma": "scheduled commercial bank",
+        "pos": "phrase",
+        "sense": "banks included in the second schedule of a central bank act",
+        "key": "v8|scheduled commercial bank|phrase|banking regulation"
+      },
+      {
+        "word": "Aggregate Deposits",
+        "lemma": "aggregate deposit",
+        "pos": "phrase",
+        "sense": "the total sum of all deposits held by a bank",
+        "key": "v8|aggregate deposit|phrase|banking term"
+      },
+      {
+        "word": "Time Liabilities",
+        "lemma": "time liability",
+        "pos": "phrase",
+        "sense": "deposits that are held for a fixed period",
+        "key": "v8|time liability|phrase|banking term"
+      },
+      {
+        "word": "Borrowings",
+        "lemma": "borrowing",
+        "pos": "noun",
+        "sense": "funds obtained from external sources",
+        "key": "v8|borrowing|noun|finance"
+      },
+      {
+        "word": "Bank Credit",
+        "lemma": "bank credit",
+        "pos": "phrase",
+        "sense": "the total amount of loans provided by banks",
+        "key": "v8|bank credit|phrase|banking term"
+      },
+      {
+        "word": "merger",
+        "lemma": "merger",
+        "pos": "noun",
+        "sense": "the combining of two entities into one",
+        "key": "v8|merger|noun|corporate action"
+      },
+      {
+        "word": "Money Stock",
+        "lemma": "money stock",
+        "pos": "phrase",
+        "sense": "the total amount of money in circulation within an economy",
+        "key": "v8|money stock|phrase|macroeconomics"
+      },
+      {
+        "word": "Net Bank Credit",
+        "lemma": "net bank credit",
+        "pos": "phrase",
+        "sense": "total credit extended by banks minus their holdings of government securities",
+        "key": "v8|net bank credit|phrase|monetary economics"
+      },
+      {
+        "word": "Liquidity Operations",
+        "lemma": "liquidity operation",
+        "pos": "phrase",
+        "sense": "actions taken by a central bank to manage the money supply",
+        "key": "v8|liquidity operation|phrase|monetary policy"
+      },
+      {
+        "word": "Liquidity Adjustment Facility",
+        "lemma": "liquidity adjustment facility",
+        "pos": "phrase",
+        "sense": "a mechanism used by central banks to manage short-term liquidity",
+        "key": "v8|liquidity adjustment facility|phrase|monetary policy"
+      },
+      {
+        "word": "Standing Liquidity Facilities",
+        "lemma": "standing liquidity facility",
+        "pos": "phrase",
+        "sense": "facilities that allow banks to borrow or lend overnight",
+        "key": "v8|standing liquidity facility|phrase|banking policy"
+      },
+      {
+        "word": "OMO",
+        "lemma": "omo",
+        "pos": "noun",
+        "sense": "Open Market Operations; buying or selling securities to influence money supply",
+        "key": "v8|omo|noun|monetary policy"
+      },
+      {
+        "word": "Net Injection",
+        "lemma": "net injection",
+        "pos": "phrase",
+        "sense": "the net addition of liquidity into the banking system",
+        "key": "v8|net injection|phrase|monetary policy"
+      },
+      {
+        "word": "Absorption",
+        "lemma": "absorption",
+        "pos": "noun",
+        "sense": "the removal of liquidity from the banking system",
+        "key": "v8|absorption|noun|monetary policy"
+      },
+      {
+        "word": "Repo",
+        "lemma": "repo",
+        "pos": "noun",
+        "sense": "repurchase agreement; a short-term borrowing mechanism",
+        "key": "v8|repo|noun|banking term"
+      },
+      {
+        "word": "Reverse Repo",
+        "lemma": "reverse repo",
+        "pos": "phrase",
+        "sense": "a mechanism where the central bank borrows from commercial banks",
+        "key": "v8|reverse repo|phrase|monetary policy"
+      },
+      {
+        "word": "MSF",
+        "lemma": "msf",
+        "pos": "noun",
+        "sense": "Marginal Standing Facility; a window for banks to borrow overnight funds",
+        "key": "v8|msf|noun|banking policy"
+      },
+      {
+        "word": "SDF",
+        "lemma": "sdf",
+        "pos": "noun",
+        "sense": "Standing Deposit Facility; a tool for absorbing liquidity without collateral",
+        "key": "v8|sdf|noun|monetary policy"
       }
     ]
   }
