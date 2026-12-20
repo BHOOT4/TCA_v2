@@ -1,95 +1,115 @@
 {
-  "sha256": "4470469596429c6ef679895188cf2b53775a9c774c8b4ea8939dd004f2fc44a8",
+  "sha256": "e1e1075c638e0c824a08008c3f976aee911616e94cc07d4d5be232caebdeef8e",
   "scores": {
-    "ea9750b29cb0b781a069": {
-      "id": "ea9750b29cb0b781a069",
-      "upsc": 40,
-      "banking": 75,
-      "ssc": 50,
-      "category": "Economic Data",
+    "c8bb2ad967ee711086a8": {
+      "id": "c8bb2ad967ee711086a8",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Policy/Environment",
       "eligible": true,
-      "event": "RBI Weekly Statistical Supplement (Dec 2026)",
+      "event": "Notification of revised CAFE norms for 2027–2032",
+      "entity": "Ministry of Power"
+    },
+    "6f4687eb996688edbc24": {
+      "id": "6f4687eb996688edbc24",
+      "upsc": 60,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Science/Technology",
+      "eligible": true,
+      "event": "LOXSAT mission to test cryogenic propellant technologies",
+      "entity": "NASA"
+    },
+    "ed09da3c4081a02c8fe9": {
+      "id": "ed09da3c4081a02c8fe9",
+      "upsc": 95,
+      "banking": 95,
+      "ssc": 85,
+      "category": "Economy/Monetary Policy",
+      "eligible": true,
+      "event": "RBI MPC increases repo rate by 50 bps to 6.00%",
       "entity": "Reserve Bank of India"
     },
-    "add5e0c7c9a0829fbc00": {
-      "id": "add5e0c7c9a0829fbc00",
-      "upsc": 75,
-      "banking": 80,
-      "ssc": 60,
-      "category": "Policy & Governance",
-      "eligible": true,
-      "event": "626th RBI Central Board Meeting and ITRC themes approval",
-      "entity": "Reserve Bank of India"
-    },
-    "acb018644aa72fb41934": {
-      "id": "acb018644aa72fb41934",
-      "upsc": 10,
-      "banking": 20,
-      "ssc": 10,
-      "category": "Market Operations",
+    "721dbb573d6945857aaa": {
+      "id": "721dbb573d6945857aaa",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "General Interest",
       "eligible": false,
-      "event": "Underwriting Auction for Government Securities",
-      "entity": "Reserve Bank of India"
+      "event": "Astronomy Picture of the Day",
+      "entity": "NASA"
+    },
+    "578d573fc5aad4328dcf": {
+      "id": "578d573fc5aad4328dcf",
+      "upsc": 55,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Science/Technology",
+      "eligible": true,
+      "event": "Release of Tilt-Wing Test Rig performance data",
+      "entity": "NASA Langley Research Center"
+    },
+    "f244e535399f8e030121": {
+      "id": "f244e535399f8e030121",
+      "upsc": 50,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Science/Technology",
+      "eligible": true,
+      "event": "Solicitation for SmallSat Technology Partnerships (ESI26-STP)",
+      "entity": "NASA"
+    },
+    "52ebae2a3a561380b96a": {
+      "id": "52ebae2a3a561380b96a",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 70,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Successful test of airborne quantum communication links using laser-based photon transmission, October 2026",
+      "entity": "NASA"
+    },
+    "f0fc7e3dd2a16d8298b3": {
+      "id": "f0fc7e3dd2a16d8298b3",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Integration of DraGNS (Gamma-ray and Neutron Spectrometer) for the Dragonfly mission to Titan, November 2026",
+      "entity": "NASA Dragonfly Mission"
     },
     "657c5aabdd0e1f0646a4": {
       "id": "657c5aabdd0e1f0646a4",
       "upsc": 75,
       "banking": 0,
-      "ssc": 60,
+      "ssc": 70,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "NASA NIAC Phase II awards for 11 aerospace research concepts (Dec 2026)",
+      "event": "NASA NIAC Phase II awards for 11 aerospace research concepts, Dec 2026",
       "entity": "NASA"
     },
     "7130fc2768d7a5fb6ee6": {
       "id": "7130fc2768d7a5fb6ee6",
       "upsc": 72,
       "banking": 0,
-      "ssc": 55,
+      "ssc": 65,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "Venus atmosphere and cloud particle sample return mission concept",
+      "event": "NASA research project for Venus atmosphere and cloud particle sample return",
       "entity": "NASA"
     },
-    "4412bb3a4c6d6a16555c": {
-      "id": "4412bb3a4c6d6a16555c",
-      "upsc": 70,
-      "banking": 0,
-      "ssc": 50,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Development of diffractive ribbon sail for solar polar observation",
-      "entity": "NASA"
-    },
-    "36ddd6f8783dfbb68c0b": {
-      "id": "36ddd6f8783dfbb68c0b",
-      "upsc": 20,
+    "0a0160d8b6c7f28e97c6": {
+      "id": "0a0160d8b6c7f28e97c6",
+      "upsc": 40,
       "banking": 75,
-      "ssc": 40,
-      "category": "Monetary Policy",
+      "ssc": 50,
+      "category": "Banking & Economy",
       "eligible": true,
-      "event": "RBI 28-day Variable Rate Repo (VRR) auction under LAF, Dec 21, 2026",
+      "event": "171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, Dec 2026",
       "entity": "Reserve Bank of India"
-    },
-    "a935031cf8c50873ad42": {
-      "id": "a935031cf8c50873ad42",
-      "upsc": 30,
-      "banking": 30,
-      "ssc": 20,
-      "category": "Government Securities",
-      "eligible": false,
-      "event": "Routine auction of State Government Securities",
-      "entity": "State Governments"
-    },
-    "4a377c3961261a731275": {
-      "id": "4a377c3961261a731275",
-      "upsc": 30,
-      "banking": 30,
-      "ssc": 20,
-      "category": "Government Securities",
-      "eligible": false,
-      "event": "Routine auction of Treasury Bills (91, 182, 364-day)",
-      "entity": "Government of India"
     }
   }
 }

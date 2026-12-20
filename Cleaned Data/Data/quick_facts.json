@@ -1,43 +1,48 @@
 [
   {
-    "id": "add5e0c7c9a0829fbc00",
-    "article_key": "e7f5d3b58ffa086bae85e68f2e4036e8a6f504b9dd15ea2a58bf4920ba38b07f",
+    "id": "ed09da3c4081a02c8fe9",
+    "article_key": "1c86697ab88ebf983b9b238729584042e3e0ee0749f1763b43cac5f0ecbbeb86",
     "quick_facts": [
-      "The 626th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor.",
-      "The Board reviewed the activities of select Central Office Departments as well as the draft Report on Trend and Progress of Banking in India, 2025-26.",
-      "The Board also discussed and approved KYC / AML Framework, DEA Fund Scheme and Customer Service as select themes for reference to the Independent Thematic Review Committee (ITRC1).",
-      "The ITRC was constituted earlier to undertake an independent external review of regulations.",
-      "Deputy Governors, Shri Swaminathan J, Dr. Poonam Gupta, Shri Shirish Chandra Murmu, Shri Rohit Jain, and other Directors of the Central Board attended the meeting."
+      "The sixty fourth meeting of the Monetary Policy Committee (MPC) was held from December 2 to 4, 2026.",
+      "The meeting was chaired by Shri Sanjay Malhotra, Governor, and attended by Dr. Nagesh Kumar, Shri Saugata Bhattacharya, Professor Ram Singh, Dr. Poonam Gupta and Shri Indranil Bhattacharyya.",
+      "The MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent.",
+      "The standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent.",
+      "The MPC also decided to retain the stance of calibrated tightening."
     ],
     "fact_evidence": [
       {
-        "text": "The 626th meeting of the Central Board of Directors of Reserve Bank of India was held today in Shillong under the Chairmanship of Shri Sanjay Malhotra, Governor.",
+        "text": "The sixty fourth meeting of the Monetary Policy Committee (MPC) was held from December 2 to 4, 2026.",
         "evidence_ids": [
-          0
+          0,
+          9
         ]
       },
       {
-        "text": "The Board reviewed the activities of select Central Office Departments as well as the draft Report on Trend and Progress of Banking in India, 2025-26.",
+        "text": "The meeting was chaired by Shri Sanjay Malhotra, Governor, and attended by Dr. Nagesh Kumar, Shri Saugata Bhattacharya, Professor Ram Singh, Dr. Poonam Gupta and Shri Indranil Bhattacharyya.",
         "evidence_ids": [
-          2
+          2,
+          9,
+          10
         ]
       },
       {
-        "text": "The Board also discussed and approved KYC / AML Framework, DEA Fund Scheme and Customer Service as select themes for reference to the Independent Thematic Review Committee (ITRC1).",
+        "text": "The MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent.",
         "evidence_ids": [
-          3
+          12,
+          68
         ]
       },
       {
-        "text": "The ITRC was constituted earlier to undertake an independent external review of regulations.",
+        "text": "The standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent.",
         "evidence_ids": [
-          3
+          13
         ]
       },
       {
-        "text": "Deputy Governors, Shri Swaminathan J, Dr. Poonam Gupta, Shri Shirish Chandra Murmu, Shri Rohit Jain, and other Directors of the Central Board attended the meeting.",
+        "text": "The MPC also decided to retain the stance of calibrated tightening.",
         "evidence_ids": [
-          4
+          14,
+          70
         ]
       }
     ],
@@ -45,44 +50,175 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "36ddd6f8783dfbb68c0b",
-    "article_key": "327012283d6761f0f6490992469a2a1e4a8163fbfb8412b0fadbc75d1d8377c5",
+    "id": "c8bb2ad967ee711086a8",
+    "article_key": "74a64bfba667c53cc8161c845534e5918cd067e3fdd8f92e375a15fbe162e1d6",
     "quick_facts": [
-      "RBI will conduct a 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026.",
-      "The auction is being conducted following a review of current and evolving liquidity conditions.",
-      "The notified amount for the auction is ₹ 1,00,000 crore.",
-      "The auction window timing is 09:30 AM to 10:00 AM.",
-      "The date of reversal for the auction is January 18, 2027 (Monday)."
+      "Corporate Average Fuel Economy (CAFE) norms were introduced under the Energy Conservation Act, 2001, to set fuel consumption limits for the overall fleet of each carmaker.",
+      "The new CAFE norms will cover the period from April 1, 2027, to March 31, 2032, for new M1 passenger vehicles manufactured or imported for sale in India.",
+      "At a reference weight of 1,229 kg, the benchmark starts at 3.996 litres per 100 km in 2027–28 and reaches 3.3273 litres per 100 km in 2031–32.",
+      "The reference weight has risen from 1,082 kg to 1,229 kg, about 13.6 per cent higher.",
+      "From April 1, 2027, manufacturers must report CO₂ emissions in g/km under both the Modified Indian Driving Cycle (MIDC) and the Worldwide Harmonised Light Vehicles Test Procedure (WLTP)."
     ],
     "fact_evidence": [
       {
-        "text": "RBI will conduct a 28-day Variable Rate Repo (VRR) auction under LAF on December 21, 2026.",
+        "text": "Corporate Average Fuel Economy (CAFE) norms were introduced under the Energy Conservation Act, 2001, to set fuel consumption limits for the overall fleet of each carmaker.",
+        "evidence_ids": [
+          4,
+          5
+        ]
+      },
+      {
+        "text": "The new CAFE norms will cover the period from April 1, 2027, to March 31, 2032, for new M1 passenger vehicles manufactured or imported for sale in India.",
+        "evidence_ids": [
+          18,
+          19
+        ]
+      },
+      {
+        "text": "At a reference weight of 1,229 kg, the benchmark starts at 3.996 litres per 100 km in 2027–28 and reaches 3.3273 litres per 100 km in 2031–32.",
+        "evidence_ids": [
+          21,
+          22
+        ]
+      },
+      {
+        "text": "The reference weight has risen from 1,082 kg to 1,229 kg, about 13.6 per cent higher.",
+        "evidence_ids": [
+          24
+        ]
+      },
+      {
+        "text": "From April 1, 2027, manufacturers must report CO₂ emissions in g/km under both the Modified Indian Driving Cycle (MIDC) and the Worldwide Harmonised Light Vehicles Test Procedure (WLTP).",
+        "evidence_ids": [
+          29
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "f0fc7e3dd2a16d8298b3",
+    "article_key": "375d44d9eefef6f5165c2b9dd46ad69cd711940cdcd289f62e97d96c75b42bcd",
+    "quick_facts": [
+      "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL) for assembly.",
+      "The Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS) was integrated with the spacecraft in late November.",
+      "Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034.",
+      "DraGNS uses gamma rays and neutrons to assess the surface’s elemental composition and evaluate sites for chemical analyses.",
+      "The team plans to install the FIRE subsystem on Dragonfly in spring 2027."
+    ],
+    "fact_evidence": [
+      {
+        "text": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL) for assembly.",
         "evidence_ids": [
           0
         ]
       },
       {
-        "text": "The auction is being conducted following a review of current and evolving liquidity conditions.",
+        "text": "The Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS) was integrated with the spacecraft in late November.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034.",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "DraGNS uses gamma rays and neutrons to assess the surface’s elemental composition and evaluate sites for chemical analyses.",
+        "evidence_ids": [
+          6
+        ]
+      },
+      {
+        "text": "The team plans to install the FIRE subsystem on Dragonfly in spring 2027.",
+        "evidence_ids": [
+          25
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "0a0160d8b6c7f28e97c6",
+    "article_key": "29eabe3b00bf9dfcfe688a1c172139edd9ab35518361453f4ee5da6640462a0d",
+    "quick_facts": [
+      "The meeting was held at Jaipur on December 19, 2026.",
+      "Attendees included Shri V. Srinivas, Chief Secretary, Government of Rajasthan; Director General of Police; Principal Secretary, Finance; and various bank MDs, CEOs, and senior functionaries.",
+      "Shri Sanjay Malhotra called for financial inclusion efforts to reach people without bank accounts or coverage under insurance, pension, KCC or MSME schemes.",
+      "The meeting reviewed achievements under the Annual Credit Plan, the ongoing financial inclusion saturation campaign, and coverage of unbanked rural centres."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The meeting was held at Jaipur on December 19, 2026.",
         "evidence_ids": [
           0
         ]
       },
       {
-        "text": "The notified amount for the auction is ₹ 1,00,000 crore.",
+        "text": "Attendees included Shri V. Srinivas, Chief Secretary, Government of Rajasthan; Director General of Police; Principal Secretary, Finance; and various bank MDs, CEOs, and senior functionaries.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "Shri Sanjay Malhotra called for financial inclusion efforts to reach people without bank accounts or coverage under insurance, pension, KCC or MSME schemes.",
         "evidence_ids": [
           3
         ]
       },
       {
-        "text": "The auction window timing is 09:30 AM to 10:00 AM.",
+        "text": "The meeting reviewed achievements under the Annual Credit Plan, the ongoing financial inclusion saturation campaign, and coverage of unbanked rural centres.",
         "evidence_ids": [
-          3
+          5
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "52ebae2a3a561380b96a",
+    "article_key": "0844d55ff3e4e6c55c1d5025df9bf96134102a46fc5e6b9d325e5fe5df9a97b8",
+    "quick_facts": [
+      "NASA experts sent individual particles of light between an aircraft and a ground station to advance research for secure, quantum communications.",
+      "The research was recently conducted at NASA’s Glenn Research Center in Cleveland.",
+      "NASA’s Quantum Aerospace Communications (QUARC) team designed tests to potentially address information loss in networks separated by long distances.",
+      "The first test, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.",
+      "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels."
+    ],
+    "fact_evidence": [
+      {
+        "text": "NASA experts sent individual particles of light between an aircraft and a ground station to advance research for secure, quantum communications.",
+        "evidence_ids": [
+          1
         ]
       },
       {
-        "text": "The date of reversal for the auction is January 18, 2027 (Monday).",
+        "text": "The research was recently conducted at NASA’s Glenn Research Center in Cleveland.",
         "evidence_ids": [
-          3
+          2
+        ]
+      },
+      {
+        "text": "NASA’s Quantum Aerospace Communications (QUARC) team designed tests to potentially address information loss in networks separated by long distances.",
+        "evidence_ids": [
+          8
+        ]
+      },
+      {
+        "text": "The first test, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.",
+        "evidence_ids": [
+          30
+        ]
+      },
+      {
+        "text": "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels.",
+        "evidence_ids": [
+          27
         ]
       }
     ],
@@ -128,51 +264,6 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "ea9750b29cb0b781a069",
-    "article_key": "064ffa6153ea2b02732ba9727366d8fb750da04791cec83bad62c930d71bba0c",
-    "quick_facts": [
-      "State Government loans and advances for the Reserve Bank of India were 26355 ₹ Crore in 2025 and 34444 ₹ Crore in 2026.",
-      "As of December 11, 2026, total Foreign Exchange Reserves were 6490232 ₹ Cr. and 702042 US$ Mn.",
-      "Scheduled Commercial Banks' aggregate deposits were 28335254 ₹ Crore as of Nov. 30, 2026.",
-      "Per the Banking Laws (Amendment) Act, 2025, the definition of fortnight was revised to the 15th and last calendar day of a month, effective December 15, 2025.",
-      "M3 money stock was 31453126 ₹ Crore on Mar. 31, 2026, and 33924024 ₹ Crore on Nov. 30, 2026."
-    ],
-    "fact_evidence": [
-      {
-        "text": "State Government loans and advances for the Reserve Bank of India were 26355 ₹ Crore in 2025 and 34444 ₹ Crore in 2026.",
-        "evidence_ids": [
-          1
-        ]
-      },
-      {
-        "text": "As of December 11, 2026, total Foreign Exchange Reserves were 6490232 ₹ Cr. and 702042 US$ Mn.",
-        "evidence_ids": [
-          2
-        ]
-      },
-      {
-        "text": "Scheduled Commercial Banks' aggregate deposits were 28335254 ₹ Crore as of Nov. 30, 2026.",
-        "evidence_ids": [
-          3
-        ]
-      },
-      {
-        "text": "Per the Banking Laws (Amendment) Act, 2025, the definition of fortnight was revised to the 15th and last calendar day of a month, effective December 15, 2025.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "M3 money stock was 31453126 ₹ Crore on Mar. 31, 2026, and 33924024 ₹ Crore on Nov. 30, 2026.",
-        "evidence_ids": [
-          5
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
     "id": "7130fc2768d7a5fb6ee6",
     "article_key": "efcacb7a6e8409dbced973344b0ce042a40aa79fbfb4667c82a22ec8602e3816",
     "quick_facts": [
@@ -211,52 +302,6 @@
         "text": "A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability.",
         "evidence_ids": [
           13
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "4412bb3a4c6d6a16555c",
-    "article_key": "4e3c166ce46ed254dc3f7f2696b0c2a85f39ef458f0c2706ec55807a6d91671e",
-    "quick_facts": [
-      "Gyula Greschik of TentGuild Engineering Co reports that hardware engineering progress is being made towards the application of the diffractive ribbon sail concept.",
-      "Phase I of the concept advancement defined a practical construction, verified operational stability, and began simulation tool development.",
-      "Rigorous modeling capabilities were developed and applied to assess optical responses, system dynamics, navigation viability, and a Solar Polar Observation mission design.",
-      "Recent optical advances are being examined to boost thrust performance by an additional factor of two and enhance navigability.",
-      "The research aims to establish a technology basis for ribbon sails to enable NASA missions like solar polar observation and interplanetary transfer."
-    ],
-    "fact_evidence": [
-      {
-        "text": "Gyula Greschik of TentGuild Engineering Co reports that hardware engineering progress is being made towards the application of the diffractive ribbon sail concept.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "Phase I of the concept advancement defined a practical construction, verified operational stability, and began simulation tool development.",
-        "evidence_ids": [
-          1
-        ]
-      },
-      {
-        "text": "Rigorous modeling capabilities were developed and applied to assess optical responses, system dynamics, navigation viability, and a Solar Polar Observation mission design.",
-        "evidence_ids": [
-          2
-        ]
-      },
-      {
-        "text": "Recent optical advances are being examined to boost thrust performance by an additional factor of two and enhance navigability.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "The research aims to establish a technology basis for ribbon sails to enable NASA missions like solar polar observation and interplanetary transfer.",
-        "evidence_ids": [
-          11,
-          12
         ]
       }
     ],
