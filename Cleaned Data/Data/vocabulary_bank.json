@@ -10371,5 +10371,312 @@
     "antonyms": [],
     "antonym_status": "fewer_genuine_equivalents",
     "synonym_status": "complete"
+  },
+  "v8|tenured|adjective|employment status": {
+    "hindi_meaning": "स्थायी पद वाला",
+    "english_meaning": "having a permanent post, especially as a teacher or professor at a university",
+    "synonyms": [
+      "permanent",
+      "established",
+      "secured"
+    ],
+    "antonyms": [
+      "temporary",
+      "probationary",
+      "contractual"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|untenured|adjective|employment status": {
+    "hindi_meaning": "अस्थायी पद वाला",
+    "english_meaning": "not having a permanent position at a university",
+    "synonyms": [
+      "non-permanent",
+      "provisional",
+      "temporary"
+    ],
+    "antonyms": [
+      "tenured",
+      "permanent",
+      "established"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|tenure track|phrase|career path": {
+    "hindi_meaning": "स्थायी पद प्राप्ति का मार्ग",
+    "english_meaning": "a professional path for faculty members aiming to achieve permanent employment",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|meritorious|adjective|quality assessment": {
+    "hindi_meaning": "योग्यतापूर्ण या सराहनीय",
+    "english_meaning": "deserving reward or praise; of high quality",
+    "synonyms": [
+      "praiseworthy",
+      "commendable",
+      "admirable"
+    ],
+    "antonyms": [
+      "deserving",
+      "reprehensible",
+      "blameworthy"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|availability of funds|phrase|financial condition": {
+    "hindi_meaning": "निधियों की उपलब्धता",
+    "english_meaning": "the state of having money accessible for use",
+    "synonyms": [
+      "liquidity",
+      "accessibility of capital",
+      "financial solvency"
+    ],
+    "antonyms": [
+      "insolvency",
+      "fund shortage",
+      "lack of capital"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|transmit|verb|data transmission": {
+    "hindi_meaning": "प्रसारित करना",
+    "english_meaning": "to send out signals or information",
+    "synonyms": [
+      "broadcast",
+      "convey"
+    ],
+    "antonyms": [
+      "receive",
+      "retain",
+      "absorb"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|facilitate|verb|enabling": {
+    "hindi_meaning": "सुगम बनाना",
+    "english_meaning": "to make an action or process easier",
+    "synonyms": [
+      "ease",
+      "assist",
+      "expedite"
+    ],
+    "antonyms": [
+      "hinder",
+      "obstruct",
+      "impede"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|scalable|adjective|system scalability": {
+    "hindi_meaning": "मापनीय",
+    "english_meaning": "able to be changed in size or scale to meet growing demand",
+    "synonyms": [
+      "expandable",
+      "adjustable",
+      "adaptable"
+    ],
+    "antonyms": [
+      "fixed",
+      "inflexible",
+      "static"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|mandatory|adjective|requirement status": {
+    "hindi_meaning": "अनिवार्य",
+    "english_meaning": "required by law or rules; compulsory",
+    "synonyms": [
+      "compulsory",
+      "obligatory",
+      "required"
+    ],
+    "antonyms": [
+      "optional",
+      "voluntary",
+      "discretionary"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|preliminary|adjective|preparatory stage": {
+    "hindi_meaning": "प्रारंभिक",
+    "english_meaning": "denoting an action or event preceding or done in preparation for something fuller or more important",
+    "synonyms": [
+      "preparatory",
+      "introductory",
+      "initial"
+    ],
+    "antonyms": [
+      "final",
+      "concluding",
+      "ultimate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|solicitation|noun|formal request": {
+    "hindi_meaning": "याचना / अनुरोध",
+    "english_meaning": "the act of asking for or trying to obtain something from someone",
+    "synonyms": [
+      "request",
+      "appeal",
+      "entreaty"
+    ],
+    "antonyms": [
+      "refusal",
+      "rejection",
+      "denial"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|appendix|noun|document structure": {
+    "hindi_meaning": "परिशिष्ट",
+    "english_meaning": "a section of supplementary material at the end of a document",
+    "synonyms": [
+      "addendum",
+      "supplement",
+      "attachment"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|umbrella|adjective|broad categorization": {
+    "hindi_meaning": "व्यापक / छत्रछाया वाला",
+    "english_meaning": "covering a large number of different things or activities",
+    "synonyms": [
+      "comprehensive",
+      "all-encompassing",
+      "broad"
+    ],
+    "antonyms": [
+      "limited",
+      "narrow",
+      "specific"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|solicit|verb|requesting action": {
+    "hindi_meaning": "अनुरोध करना या मांगना",
+    "english_meaning": "to ask for or try to obtain something from someone",
+    "synonyms": [
+      "request",
+      "petition",
+      "entreat"
+    ],
+    "antonyms": [
+      "refuse",
+      "reject",
+      "withhold"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|innovative|adjective|novelty level": {
+    "hindi_meaning": "नया और मौलिक",
+    "english_meaning": "featuring new methods; advanced and original",
+    "synonyms": [
+      "novel",
+      "groundbreaking",
+      "inventive"
+    ],
+    "antonyms": [
+      "unoriginal",
+      "traditional",
+      "derivative"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|early-stage|adjective|development phase": {
+    "hindi_meaning": "प्रारंभिक चरण का",
+    "english_meaning": "relating to the beginning phase of a process or development",
+    "synonyms": [
+      "initial",
+      "nascent",
+      "incipient"
+    ],
+    "antonyms": [
+      "late-stage",
+      "final",
+      "concluding"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|responsive|adjective|compliance level": {
+    "hindi_meaning": "उत्तरदायी या संवेदनशील",
+    "english_meaning": "reacting quickly and positively; in this context, addressing specific requirements",
+    "synonyms": [
+      "reactive",
+      "attentive",
+      "amenable"
+    ],
+    "antonyms": [
+      "unresponsive",
+      "indifferent",
+      "obdurate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|swarm|noun|group dynamics": {
+    "hindi_meaning": "झुंड या समूह",
+    "english_meaning": "a large group of small objects or entities working together",
+    "synonyms": [
+      "multitude",
+      "horde",
+      "throng"
+    ],
+    "antonyms": [
+      "individual",
+      "singleton",
+      "unit"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|cislunar|adjective|astronomical region": {
+    "hindi_meaning": "पृथ्वी और चंद्रमा के बीच का क्षेत्र",
+    "english_meaning": "relating to the region of space between the Earth and the Moon",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|eligible|adjective|qualification status": {
+    "hindi_meaning": "पात्र या योग्य",
+    "english_meaning": "having the right to do or obtain something; satisfying the appropriate conditions",
+    "synonyms": [
+      "qualified",
+      "entitled",
+      "fit"
+    ],
+    "antonyms": [
+      "ineligible",
+      "unqualified",
+      "disqualified"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|principal investigator|phrase|research leadership": {
+    "hindi_meaning": "मुख्य अन्वेषक",
+    "english_meaning": "the primary researcher responsible for the design, conduct, and management of a research project",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
   }
 }

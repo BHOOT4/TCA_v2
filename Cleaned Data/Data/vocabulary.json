@@ -531,6 +531,538 @@
     "status": "complete"
   },
   {
+    "id": "52ebae2a3a561380b96a",
+    "article_key": "95a70e6686e7451a8b751efc19254dd21e96a4e5dc332b96e283afe8de6959e3",
+    "vocabulary": [
+      {
+        "word": "preparations",
+        "lemma": "preparation",
+        "pos": "noun",
+        "sense": "actions taken to get ready for something",
+        "key": "v8|preparation|noun|general readiness",
+        "hindi_meaning": "तैयारियाँ",
+        "english_meaning": "actions taken to get ready for something",
+        "synonyms": [
+          "arrangements",
+          "readiness"
+        ],
+        "antonyms": [
+          "neglect",
+          "disorganization",
+          "unpreparedness"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "underway",
+        "lemma": "underway",
+        "pos": "adjective",
+        "sense": "currently in progress or being done",
+        "key": "v8|underway|adjective|ongoing process",
+        "hindi_meaning": "प्रगति पर / जारी",
+        "english_meaning": "currently in progress or happening",
+        "synonyms": [
+          "ongoing",
+          "in progress",
+          "proceeding"
+        ],
+        "antonyms": [
+          "stalled",
+          "finished",
+          "halted"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "quantum communications",
+        "lemma": "quantum communications",
+        "pos": "phrase",
+        "sense": "the use of quantum mechanics to transmit information",
+        "key": "v8|quantum communications|phrase|technical physics",
+        "hindi_meaning": "क्वांटम संचार",
+        "english_meaning": "the use of quantum mechanics to transmit information",
+        "synonyms": [
+          "quantum information transfer",
+          "quantum signaling",
+          "quantum data transmission"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "advancing",
+        "lemma": "advance",
+        "pos": "verb",
+        "sense": "moving forward or making progress in a field",
+        "key": "v8|advance|verb|progressing",
+        "hindi_meaning": "आगे बढ़ाना / प्रगति करना",
+        "english_meaning": "moving forward or making progress in a field",
+        "synonyms": [
+          "progressing",
+          "developing",
+          "evolving"
+        ],
+        "antonyms": [
+          "regressing",
+          "retreating",
+          "stagnating"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "secure",
+        "lemma": "secure",
+        "pos": "adjective",
+        "sense": "protected against unauthorized access or theft",
+        "key": "v8|secure|adjective|security status",
+        "hindi_meaning": "सुरक्षित",
+        "english_meaning": "protected against unauthorized access or theft",
+        "synonyms": [
+          "protected",
+          "safeguarded",
+          "impenetrable"
+        ],
+        "antonyms": [
+          "vulnerable",
+          "exposed",
+          "insecure"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "incorporating",
+        "lemma": "incorporate",
+        "pos": "verb",
+        "sense": "including something as part of a larger whole",
+        "key": "v8|incorporate|verb|integration",
+        "hindi_meaning": "शामिल करना",
+        "english_meaning": "including something as part of a whole",
+        "synonyms": [
+          "integrating",
+          "including",
+          "absorbing"
+        ],
+        "antonyms": [
+          "excluding",
+          "separating",
+          "removing"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "airborne",
+        "lemma": "airborne",
+        "pos": "adjective",
+        "sense": "carried or operating by air",
+        "key": "v8|airborne|adjective|aviation status",
+        "hindi_meaning": "हवा में",
+        "english_meaning": "carried or operating in the air",
+        "synonyms": [
+          "flying",
+          "aerial",
+          "winged"
+        ],
+        "antonyms": [
+          "grounded",
+          "terrestrial"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "transmit",
+        "lemma": "transmit",
+        "pos": "verb",
+        "sense": "to send out signals or information",
+        "key": "v8|transmit|verb|data transmission",
+        "hindi_meaning": "प्रसारित करना",
+        "english_meaning": "to send out signals or information",
+        "synonyms": [
+          "broadcast",
+          "convey"
+        ],
+        "antonyms": [
+          "receive",
+          "retain",
+          "absorb"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "efficiently",
+        "lemma": "efficiently",
+        "pos": "adverb",
+        "sense": "performing in a way that achieves maximum productivity with minimum wasted effort",
+        "key": "v8|efficiently|adverb|operational efficiency",
+        "hindi_meaning": "कुशलतापूर्वक",
+        "english_meaning": "performing in a way that avoids waste of time or resources",
+        "synonyms": [
+          "effectively",
+          "productively",
+          "competently"
+        ],
+        "antonyms": [
+          "inefficiently",
+          "wastefully",
+          "clumsily"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "real time",
+        "lemma": "real time",
+        "pos": "phrase",
+        "sense": "the actual time during which a process occurs",
+        "key": "v8|real time|phrase|temporal immediacy",
+        "hindi_meaning": "वास्तविक समय में",
+        "english_meaning": "the actual time during which a process occurs",
+        "synonyms": [
+          "instantaneous",
+          "immediate",
+          "simultaneous"
+        ],
+        "antonyms": [
+          "delayed",
+          "deferred",
+          "asynchronous"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "line of sight",
+        "lemma": "line of sight",
+        "pos": "phrase",
+        "sense": "an unobstructed path between an observer and an object",
+        "key": "v8|line of sight|phrase|optical physics",
+        "hindi_meaning": "दृष्टि रेखा",
+        "english_meaning": "an unobstructed path between an observer and an object",
+        "synonyms": [
+          "visual path",
+          "viewing line",
+          "sightline"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "address a challenge",
+        "lemma": "address a challenge",
+        "pos": "phrase",
+        "sense": "to deal with or attempt to solve a problem",
+        "key": "v8|address a challenge|phrase|problem solving",
+        "hindi_meaning": "चुनौती का सामना करना",
+        "english_meaning": "to deal with or attempt to solve a problem",
+        "synonyms": [
+          "confront",
+          "tackle",
+          "handle"
+        ],
+        "antonyms": [
+          "avoid",
+          "ignore",
+          "evade"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "information loss",
+        "lemma": "information loss",
+        "pos": "phrase",
+        "sense": "the degradation or disappearance of data in a system",
+        "key": "v8|information loss|phrase|data science",
+        "hindi_meaning": "सूचना की हानि",
+        "english_meaning": "the degradation or disappearance of data in a system",
+        "synonyms": [
+          "data attrition",
+          "data corruption",
+          "data depletion"
+        ],
+        "antonyms": [
+          "data retention",
+          "data preservation",
+          "data recovery"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "photons",
+        "lemma": "photon",
+        "pos": "noun",
+        "sense": "particles representing a quantum of light",
+        "key": "v8|photon|noun|physics particle",
+        "hindi_meaning": "प्रकाश के कण",
+        "english_meaning": "particles representing a quantum of light",
+        "synonyms": [
+          "light quanta"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "entanglement",
+        "lemma": "entanglement",
+        "pos": "noun",
+        "sense": "a phenomenon where particles remain connected such that the state of one affects the other",
+        "key": "v8|entanglement|noun|quantum mechanics",
+        "hindi_meaning": "उलझाव (क्वांटम भौतिकी में)",
+        "english_meaning": "a phenomenon where particles remain connected regardless of distance",
+        "synonyms": [
+          "interconnection",
+          "intertwining",
+          "correlation"
+        ],
+        "antonyms": [
+          "separation",
+          "disconnection",
+          "detachment"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "complement",
+        "lemma": "complement",
+        "pos": "verb",
+        "sense": "to add to something in a way that enhances or improves it",
+        "key": "v8|complement|verb|enhancement",
+        "hindi_meaning": "पूरक होना",
+        "english_meaning": "to add to something in a way that enhances or improves it",
+        "synonyms": [
+          "enhance",
+          "supplement",
+          "complete"
+        ],
+        "antonyms": [
+          "diminish",
+          "undermine",
+          "clash"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "fiber-optic cables",
+        "lemma": "fiber-optic cable",
+        "pos": "noun",
+        "sense": "cables used to transmit data as light pulses",
+        "key": "v8|fiber-optic cable|noun|telecommunications",
+        "hindi_meaning": "फाइबर-ऑप्टिक केबल",
+        "english_meaning": "cables used to transmit data as light pulses",
+        "synonyms": [
+          "optical fiber",
+          "fiber cables"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "facilitate",
+        "lemma": "facilitate",
+        "pos": "verb",
+        "sense": "to make an action or process easier",
+        "key": "v8|facilitate|verb|enabling",
+        "hindi_meaning": "सुगम बनाना",
+        "english_meaning": "to make an action or process easier",
+        "synonyms": [
+          "ease",
+          "assist",
+          "expedite"
+        ],
+        "antonyms": [
+          "hinder",
+          "obstruct",
+          "impede"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "moving platforms",
+        "lemma": "moving platform",
+        "pos": "phrase",
+        "sense": "vehicles or structures that are in motion",
+        "key": "v8|moving platform|phrase|engineering",
+        "hindi_meaning": "गतिशील मंच",
+        "english_meaning": "vehicles or structures that are in motion",
+        "synonyms": [
+          "mobile platforms",
+          "moving structures"
+        ],
+        "antonyms": [
+          "stationary platforms",
+          "fixed structures"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "scalable",
+        "lemma": "scalable",
+        "pos": "adjective",
+        "sense": "able to be changed in size or scale to meet growing demand",
+        "key": "v8|scalable|adjective|system scalability",
+        "hindi_meaning": "मापनीय",
+        "english_meaning": "able to be changed in size or scale to meet growing demand",
+        "synonyms": [
+          "expandable",
+          "adjustable",
+          "adaptable"
+        ],
+        "antonyms": [
+          "fixed",
+          "inflexible",
+          "static"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "testbed",
+        "lemma": "testbed",
+        "pos": "noun",
+        "sense": "a platform for testing new technologies or theories",
+        "key": "v8|testbed|noun|research environment",
+        "hindi_meaning": "परीक्षण मंच",
+        "english_meaning": "a platform for testing new technologies or theories",
+        "synonyms": [
+          "experimental platform",
+          "prototype environment",
+          "testing ground"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "distribute",
+        "lemma": "distribute",
+        "pos": "verb",
+        "sense": "to spread or share something over an area",
+        "key": "v8|distribute|verb|distribution",
+        "hindi_meaning": "वितरित करना / बाँटना",
+        "english_meaning": "to spread or share something over an area",
+        "synonyms": [
+          "allocate",
+          "disperse",
+          "circulate"
+        ],
+        "antonyms": [
+          "collect",
+          "gather",
+          "withhold"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "entanglement swapping",
+        "lemma": "entanglement swapping",
+        "pos": "phrase",
+        "sense": "a technique to entangle two particles that have never interacted",
+        "key": "v8|entanglement swapping|phrase|quantum physics",
+        "hindi_meaning": "एंटैंगलमेंट स्वैपिंग (दो कणों को उलझाने की प्रक्रिया)",
+        "english_meaning": "a process to entangle two particles that have never interacted",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "hardware development",
+        "lemma": "hardware development",
+        "pos": "phrase",
+        "sense": "the process of designing and building physical components",
+        "key": "v8|hardware development|phrase|engineering",
+        "hindi_meaning": "हार्डवेयर विकास",
+        "english_meaning": "the process of designing and building physical components",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "flight-ready",
+        "lemma": "flight-ready",
+        "pos": "adjective",
+        "sense": "prepared and capable of being used in flight",
+        "key": "v8|flight-ready|adjective|aviation readiness",
+        "hindi_meaning": "उड़ान के लिए तैयार",
+        "english_meaning": "prepared and capable of being used in flight",
+        "synonyms": [
+          "airworthy",
+          "flightworthy",
+          "operational"
+        ],
+        "antonyms": [
+          "unserviceable",
+          "grounded",
+          "unfit"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "data analysis",
+        "lemma": "data analysis",
+        "pos": "phrase",
+        "sense": "the process of inspecting and modeling data to discover useful information",
+        "key": "v8|data analysis|phrase|data science",
+        "hindi_meaning": "डेटा विश्लेषण",
+        "english_meaning": "the process of inspecting and modeling data",
+        "synonyms": [
+          "data examination",
+          "data scrutiny",
+          "data interpretation"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      }
+    ],
+    "vocabulary_pending": [],
+    "status": "complete"
+  },
+  {
     "id": "c8bb2ad967ee711086a8",
     "article_key": "74a64bfba667c53cc8161c845534e5918cd067e3fdd8f92e375a15fbe162e1d6",
     "vocabulary": [
@@ -1486,973 +2018,110 @@
     "status": "complete"
   },
   {
-    "id": "0a0160d8b6c7f28e97c6",
-    "article_key": "29eabe3b00bf9dfcfe688a1c172139edd9ab35518361453f4ee5da6640462a0d",
+    "id": "f244e535399f8e030121",
+    "article_key": "ab073471332e213614b760ecca1a96235b320494cd8d5a90b9efd105b186a711",
     "vocabulary": [
       {
-        "word": "presided over",
-        "lemma": "preside over",
-        "pos": "phrase",
-        "sense": "to be in charge of a meeting or formal assembly",
-        "key": "v8|preside over|phrase|formal leadership",
-        "hindi_meaning": "अध्यक्षता की",
-        "english_meaning": "to be in charge of a meeting or formal assembly",
-        "synonyms": [
-          "chaired",
-          "moderated",
-          "governed"
-        ],
-        "antonyms": [
-          "followed",
-          "obeyed",
-          "subordinated"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "Chief Secretary",
-        "lemma": "chief secretary",
-        "pos": "noun",
-        "sense": "the highest-ranking civil servant in a state government",
-        "key": "v8|chief secretary|noun|government administration",
-        "hindi_meaning": "मुख्य सचिव",
-        "english_meaning": "the highest-ranking civil servant in a state government",
-        "synonyms": [
-          "chief administrator",
-          "head secretary",
-          "top official"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Director General of Police",
-        "lemma": "director general of police",
-        "pos": "noun",
-        "sense": "the highest-ranking police officer in a state or organization",
-        "key": "v8|director general of police|noun|law enforcement rank",
-        "hindi_meaning": "पुलिस महानिदेशक",
-        "english_meaning": "the highest-ranking police officer in a state or organization",
-        "synonyms": [
-          "police chief",
-          "police commissioner",
-          "head of police"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Principal Secretary",
-        "lemma": "principal secretary",
-        "pos": "noun",
-        "sense": "a high-ranking government official in charge of a specific department",
-        "key": "v8|principal secretary|noun|government administration",
-        "hindi_meaning": "प्रधान सचिव",
-        "english_meaning": "a high-ranking government official in charge of a specific department",
-        "synonyms": [
-          "senior secretary",
-          "department head",
-          "chief official"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Additional Secretary",
-        "lemma": "additional secretary",
-        "pos": "noun",
-        "sense": "a senior administrative official ranking below a secretary",
-        "key": "v8|additional secretary|noun|government administration",
-        "hindi_meaning": "अतिरिक्त सचिव",
-        "english_meaning": "a senior administrative official ranking below a secretary",
-        "synonyms": [
-          "associate secretary",
-          "assistant secretary",
-          "deputy secretary"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Department of Financial Services",
-        "lemma": "department of financial services",
-        "pos": "noun",
-        "sense": "a government division responsible for managing financial systems and services",
-        "key": "v8|department of financial services|noun|government department",
-        "hindi_meaning": "वित्तीय सेवा विभाग",
-        "english_meaning": "a government division responsible for managing financial systems and services",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "senior functionaries",
-        "lemma": "senior functionary",
-        "pos": "noun",
-        "sense": "high-ranking officials who perform specific duties in an organization",
-        "key": "v8|senior functionary|noun|organizational roles",
-        "hindi_meaning": "वरिष्ठ पदाधिकारी",
-        "english_meaning": "high-ranking officials who perform specific duties in an organization",
-        "synonyms": [
-          "executives",
-          "officials",
-          "dignitaries"
-        ],
-        "antonyms": [
-          "subordinates",
-          "juniors",
-          "underlings"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "called for",
-        "lemma": "call for",
-        "pos": "phrase",
-        "sense": "to publicly demand or request something",
-        "key": "v8|call for|phrase|formal request",
-        "hindi_meaning": "मांग करना",
-        "english_meaning": "to publicly demand or request something",
-        "synonyms": [
-          "demand",
-          "require",
-          "request"
-        ],
-        "antonyms": [
-          "withdraw",
-          "refuse",
-          "reject"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "financial inclusion",
-        "lemma": "financial inclusion",
-        "pos": "noun",
-        "sense": "the availability and equality of opportunities to access financial services",
-        "key": "v8|financial inclusion|noun|economic policy",
-        "hindi_meaning": "वित्तीय समावेशन",
-        "english_meaning": "the availability and equality of opportunities to access financial services",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "insurance",
-        "lemma": "insurance",
-        "pos": "noun",
-        "sense": "protection against financial loss through a contract with a company",
-        "key": "v8|insurance|noun|financial service",
-        "hindi_meaning": "बीमा",
-        "english_meaning": "protection against financial loss through a contract with a company",
-        "synonyms": [
-          "coverage",
-          "indemnity",
-          "protection"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "pension",
-        "lemma": "pension",
-        "pos": "noun",
-        "sense": "regular payment made during a person's retirement",
-        "key": "v8|pension|noun|social security",
-        "hindi_meaning": "पेंशन",
-        "english_meaning": "regular payment made during a person's retirement",
-        "synonyms": [
-          "annuity",
-          "allowance",
-          "stipend"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "MSME schemes",
-        "lemma": "msme scheme",
-        "pos": "noun",
-        "sense": "government programs designed for Micro, Small and Medium Enterprises",
-        "key": "v8|msme scheme|noun|economic policy",
-        "hindi_meaning": "एमएसएमई योजनाएं",
-        "english_meaning": "government programs designed for Micro, Small and Medium Enterprises",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "reviewed",
-        "lemma": "review",
-        "pos": "verb",
-        "sense": "to formally examine or assess something",
-        "key": "v8|review|verb|formal assessment",
-        "hindi_meaning": "समीक्षा की",
-        "english_meaning": "to examine or assess something formally",
-        "synonyms": [
-          "examined",
-          "assessed",
-          "evaluated"
-        ],
-        "antonyms": [
-          "ignored",
-          "neglected",
-          "overlooked"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "achievement",
-        "lemma": "achievement",
-        "pos": "noun",
-        "sense": "the successful completion of something difficult or desired",
-        "key": "v8|achievement|noun|performance metric",
-        "hindi_meaning": "उपलब्धि",
-        "english_meaning": "the successful completion of something difficult or desired",
-        "synonyms": [
-          "accomplishment",
-          "attainment",
-          "success"
-        ],
-        "antonyms": [
-          "failure",
-          "defeat",
-          "loss"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Annual Credit Plan",
-        "lemma": "annual credit plan",
-        "pos": "noun",
-        "sense": "a yearly strategy for managing and distributing credit/loans",
-        "key": "v8|annual credit plan|noun|banking policy",
-        "hindi_meaning": "वार्षिक ऋण योजना",
-        "english_meaning": "a yearly strategy for managing and distributing credit/loans",
-        "synonyms": [
-          "yearly credit scheme",
-          "annual lending plan",
-          "annual credit program"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "saturation campaign",
-        "lemma": "saturation campaign",
-        "pos": "noun",
-        "sense": "an intensive effort to ensure a service reaches every possible target",
-        "key": "v8|saturation campaign|noun|policy implementation",
-        "hindi_meaning": "संतृप्ति अभियान",
-        "english_meaning": "an intensive effort to ensure a service reaches every possible target",
-        "synonyms": [
-          "intensive outreach",
-          "comprehensive campaign",
-          "all-inclusive drive"
-        ],
-        "antonyms": [
-          "limited campaign",
-          "selective outreach",
-          "partial implementation"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "unbanked",
-        "lemma": "unbanked",
+        "word": "Mandatory",
+        "lemma": "mandatory",
         "pos": "adjective",
-        "sense": "individuals or entities without access to traditional banking services",
-        "key": "v8|unbanked|adjective|economic status",
-        "hindi_meaning": "बैंक सेवाओं से वंचित",
-        "english_meaning": "individuals or entities without access to traditional banking services",
+        "sense": "required by law or rules; compulsory",
+        "key": "v8|mandatory|adjective|requirement status",
+        "hindi_meaning": "अनिवार्य",
+        "english_meaning": "required by law or rules; compulsory",
         "synonyms": [
-          "financially excluded",
-          "unserved"
+          "compulsory",
+          "obligatory",
+          "required"
         ],
         "antonyms": [
-          "banked",
-          "financially included",
-          "account-holding"
+          "optional",
+          "voluntary",
+          "discretionary"
         ],
         "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      }
-    ],
-    "vocabulary_pending": [],
-    "status": "complete"
-  },
-  {
-    "id": "52ebae2a3a561380b96a",
-    "article_key": "0844d55ff3e4e6c55c1d5025df9bf96134102a46fc5e6b9d325e5fe5df9a97b8",
-    "vocabulary": [
-      {
-        "word": "preparations",
-        "lemma": "preparation",
-        "pos": "noun",
-        "sense": "actions taken to get ready for something",
-        "key": "v8|preparation|noun|general readiness",
-        "hindi_meaning": "तैयारियाँ",
-        "english_meaning": "actions taken to get ready for something",
-        "synonyms": [
-          "arrangements",
-          "readiness"
-        ],
-        "antonyms": [
-          "neglect",
-          "disorganization",
-          "unpreparedness"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "underway",
-        "lemma": "underway",
+        "word": "Preliminary",
+        "lemma": "preliminary",
         "pos": "adjective",
-        "sense": "currently in progress or happening",
-        "key": "v8|underway|adjective|ongoing process",
-        "hindi_meaning": "प्रगति पर / जारी",
-        "english_meaning": "currently in progress or happening",
+        "sense": "denoting an action or event preceding or done in preparation for something fuller or more important",
+        "key": "v8|preliminary|adjective|preparatory stage",
+        "hindi_meaning": "प्रारंभिक",
+        "english_meaning": "denoting an action or event preceding or done in preparation for something fuller or more important",
         "synonyms": [
-          "ongoing",
-          "in progress",
-          "proceeding"
+          "preparatory",
+          "introductory",
+          "initial"
         ],
         "antonyms": [
-          "stalled",
-          "finished",
-          "halted"
+          "final",
+          "concluding",
+          "ultimate"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "quantum communications",
-        "lemma": "quantum communications",
-        "pos": "phrase",
-        "sense": "the use of quantum mechanics to transmit information",
-        "key": "v8|quantum communications|phrase|technical physics",
-        "hindi_meaning": "क्वांटम संचार",
-        "english_meaning": "the use of quantum mechanics to transmit information",
-        "synonyms": [
-          "quantum information transfer",
-          "quantum signaling",
-          "quantum data transmission"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "advancing",
-        "lemma": "advance",
-        "pos": "verb",
-        "sense": "moving forward or making progress in a field",
-        "key": "v8|advance|verb|progressing",
-        "hindi_meaning": "आगे बढ़ाना / प्रगति करना",
-        "english_meaning": "moving forward or making progress in a field",
-        "synonyms": [
-          "progressing",
-          "developing",
-          "evolving"
-        ],
-        "antonyms": [
-          "regressing",
-          "retreating",
-          "stagnating"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "secure",
-        "lemma": "secure",
-        "pos": "adjective",
-        "sense": "protected against unauthorized access or theft",
-        "key": "v8|secure|adjective|security status",
-        "hindi_meaning": "सुरक्षित",
-        "english_meaning": "protected against unauthorized access or theft",
-        "synonyms": [
-          "protected",
-          "safeguarded",
-          "impenetrable"
-        ],
-        "antonyms": [
-          "vulnerable",
-          "exposed",
-          "insecure"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "incorporating",
-        "lemma": "incorporate",
-        "pos": "verb",
-        "sense": "including something as part of a whole",
-        "key": "v8|incorporate|verb|integration",
-        "hindi_meaning": "शामिल करना",
-        "english_meaning": "including something as part of a whole",
-        "synonyms": [
-          "integrating",
-          "including",
-          "absorbing"
-        ],
-        "antonyms": [
-          "excluding",
-          "separating",
-          "removing"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "airborne",
-        "lemma": "airborne",
-        "pos": "adjective",
-        "sense": "carried or operating in the air",
-        "key": "v8|airborne|adjective|aviation status",
-        "hindi_meaning": "हवा में",
-        "english_meaning": "carried or operating in the air",
-        "synonyms": [
-          "flying",
-          "aerial",
-          "winged"
-        ],
-        "antonyms": [
-          "grounded",
-          "terrestrial"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "transmit",
-        "lemma": "transmit",
-        "pos": "verb",
-        "sense": "to send out signals or information",
-        "key": "v8|transmit|verb|data transfer",
-        "hindi_meaning": "प्रसारित करना",
-        "english_meaning": "to send out signals or information",
-        "synonyms": [
-          "broadcast",
-          "convey"
-        ],
-        "antonyms": [
-          "receive",
-          "retain",
-          "absorb"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "efficiently",
-        "lemma": "efficiently",
-        "pos": "adverb",
-        "sense": "performing in a way that avoids waste of time or resources",
-        "key": "v8|efficiently|adverb|operational efficiency",
-        "hindi_meaning": "कुशलतापूर्वक",
-        "english_meaning": "performing in a way that avoids waste of time or resources",
-        "synonyms": [
-          "effectively",
-          "productively",
-          "competently"
-        ],
-        "antonyms": [
-          "inefficiently",
-          "wastefully",
-          "clumsily"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "space exploration",
-        "lemma": "space exploration",
-        "pos": "phrase",
-        "sense": "the discovery and investigation of outer space",
-        "key": "v8|space exploration|phrase|scientific field",
-        "hindi_meaning": "अंतरिक्ष अन्वेषण",
-        "english_meaning": "the discovery and investigation of celestial structures in outer space",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "real time",
-        "lemma": "real time",
-        "pos": "phrase",
-        "sense": "the actual time during which a process occurs",
-        "key": "v8|real time|phrase|temporal immediacy",
-        "hindi_meaning": "वास्तविक समय में",
-        "english_meaning": "the actual time during which a process occurs",
-        "synonyms": [
-          "instantaneous",
-          "immediate",
-          "simultaneous"
-        ],
-        "antonyms": [
-          "delayed",
-          "deferred",
-          "asynchronous"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "line of sight",
-        "lemma": "line of sight",
-        "pos": "phrase",
-        "sense": "an unobstructed path between an observer and an object",
-        "key": "v8|line of sight|phrase|optical physics",
-        "hindi_meaning": "दृष्टि रेखा",
-        "english_meaning": "an unobstructed path between an observer and an object",
-        "synonyms": [
-          "visual path",
-          "viewing line",
-          "sightline"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "address a challenge",
-        "lemma": "address a challenge",
-        "pos": "phrase",
-        "sense": "to deal with or attempt to solve a problem",
-        "key": "v8|address a challenge|phrase|problem solving",
-        "hindi_meaning": "चुनौती का सामना करना",
-        "english_meaning": "to deal with or attempt to solve a problem",
-        "synonyms": [
-          "confront",
-          "tackle",
-          "handle"
-        ],
-        "antonyms": [
-          "avoid",
-          "ignore",
-          "evade"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "information loss",
-        "lemma": "information loss",
-        "pos": "phrase",
-        "sense": "the degradation or disappearance of data in a system",
-        "key": "v8|information loss|phrase|data science",
-        "hindi_meaning": "सूचना की हानि",
-        "english_meaning": "the degradation or disappearance of data in a system",
-        "synonyms": [
-          "data attrition",
-          "data corruption",
-          "data depletion"
-        ],
-        "antonyms": [
-          "data retention",
-          "data preservation",
-          "data recovery"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "photons",
-        "lemma": "photon",
+        "word": "solicitation",
+        "lemma": "solicitation",
         "pos": "noun",
-        "sense": "particles representing a quantum of light",
-        "key": "v8|photon|noun|physics particle",
-        "hindi_meaning": "प्रकाश के कण",
-        "english_meaning": "particles representing a quantum of light",
+        "sense": "the act of asking for or trying to obtain something from someone",
+        "key": "v8|solicitation|noun|formal request",
+        "hindi_meaning": "याचना / अनुरोध",
+        "english_meaning": "the act of asking for or trying to obtain something from someone",
         "synonyms": [
-          "light quanta"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "entanglement",
-        "lemma": "entanglement",
-        "pos": "noun",
-        "sense": "a phenomenon where particles remain connected regardless of distance",
-        "key": "v8|entanglement|noun|quantum mechanics",
-        "hindi_meaning": "उलझाव (क्वांटम भौतिकी में)",
-        "english_meaning": "a phenomenon where particles remain connected regardless of distance",
-        "synonyms": [
-          "interconnection",
-          "intertwining",
-          "correlation"
+          "request",
+          "appeal",
+          "entreaty"
         ],
         "antonyms": [
-          "separation",
-          "disconnection",
-          "detachment"
+          "refusal",
+          "rejection",
+          "denial"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "complement",
-        "lemma": "complement",
-        "pos": "verb",
-        "sense": "to add to something in a way that enhances or improves it",
-        "key": "v8|complement|verb|enhancement",
-        "hindi_meaning": "पूरक होना",
-        "english_meaning": "to add to something in a way that enhances or improves it",
+        "word": "appendix",
+        "lemma": "appendix",
+        "pos": "noun",
+        "sense": "a section of supplementary material at the end of a document or a supplementary part of a larger legal/formal text",
+        "key": "v8|appendix|noun|document structure",
+        "hindi_meaning": "परिशिष्ट",
+        "english_meaning": "a section of supplementary material at the end of a document",
         "synonyms": [
-          "enhance",
+          "addendum",
           "supplement",
-          "complete"
-        ],
-        "antonyms": [
-          "diminish",
-          "undermine",
-          "clash"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "fiber-optic cables",
-        "lemma": "fiber-optic cable",
-        "pos": "noun",
-        "sense": "cables used to transmit data as light pulses",
-        "key": "v8|fiber-optic cable|noun|telecommunications",
-        "hindi_meaning": "फाइबर-ऑप्टिक केबल",
-        "english_meaning": "cables used to transmit data as light pulses",
-        "synonyms": [
-          "optical fiber",
-          "fiber cables"
+          "attachment"
         ],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "facilitate",
-        "lemma": "facilitate",
-        "pos": "verb",
-        "sense": "to make an action or process easier",
-        "key": "v8|facilitate|verb|enablement",
-        "hindi_meaning": "सुगम बनाना",
-        "english_meaning": "to make an action or process easier",
-        "synonyms": [
-          "ease",
-          "assist",
-          "expedite"
-        ],
-        "antonyms": [
-          "hinder",
-          "obstruct",
-          "impede"
-        ],
-        "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "moving platforms",
-        "lemma": "moving platform",
-        "pos": "phrase",
-        "sense": "vehicles or structures that are in motion",
-        "key": "v8|moving platform|phrase|engineering",
-        "hindi_meaning": "गतिशील मंच",
-        "english_meaning": "vehicles or structures that are in motion",
-        "synonyms": [
-          "mobile platforms",
-          "moving structures"
-        ],
-        "antonyms": [
-          "stationary platforms",
-          "fixed structures"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "scalable",
-        "lemma": "scalable",
+        "word": "umbrella",
+        "lemma": "umbrella",
         "pos": "adjective",
-        "sense": "able to be changed in size or scale",
-        "key": "v8|scalable|adjective|system capability",
-        "hindi_meaning": "मापनीय",
-        "english_meaning": "able to be changed in size or scale",
+        "sense": "covering a large number of different things or activities",
+        "key": "v8|umbrella|adjective|broad categorization",
+        "hindi_meaning": "व्यापक / छत्रछाया वाला",
+        "english_meaning": "covering a large number of different things or activities",
         "synonyms": [
-          "expandable",
-          "adjustable",
-          "adaptable"
+          "comprehensive",
+          "all-encompassing",
+          "broad"
         ],
         "antonyms": [
-          "inflexible",
-          "fixed",
-          "limited"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "testbed",
-        "lemma": "testbed",
-        "pos": "noun",
-        "sense": "a platform for testing new technologies or theories",
-        "key": "v8|testbed|noun|research environment",
-        "hindi_meaning": "परीक्षण मंच",
-        "english_meaning": "a platform for testing new technologies or theories",
-        "synonyms": [
-          "experimental platform",
-          "prototype environment",
-          "testing ground"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "quantum channels",
-        "lemma": "quantum channel",
-        "pos": "phrase",
-        "sense": "medium used to transmit quantum information",
-        "key": "v8|quantum channel|phrase|quantum technology",
-        "hindi_meaning": "क्वांटम चैनल (क्वांटम सूचना प्रसारित करने का माध्यम)",
-        "english_meaning": "medium used to transmit quantum information",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "distribute",
-        "lemma": "distribute",
-        "pos": "verb",
-        "sense": "to spread or share something over an area",
-        "key": "v8|distribute|verb|distribution",
-        "hindi_meaning": "वितरित करना / बाँटना",
-        "english_meaning": "to spread or share something over an area",
-        "synonyms": [
-          "allocate",
-          "disperse",
-          "circulate"
-        ],
-        "antonyms": [
-          "collect",
-          "gather",
-          "withhold"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "entanglement swapping",
-        "lemma": "entanglement swapping",
-        "pos": "phrase",
-        "sense": "a process to entangle two particles that have never interacted",
-        "key": "v8|entanglement swapping|phrase|quantum physics",
-        "hindi_meaning": "एंटैंगलमेंट स्वैपिंग (दो कणों को उलझाने की प्रक्रिया)",
-        "english_meaning": "a process to entangle two particles that have never interacted",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "hardware development",
-        "lemma": "hardware development",
-        "pos": "phrase",
-        "sense": "the process of designing and building physical components",
-        "key": "v8|hardware development|phrase|engineering",
-        "hindi_meaning": "हार्डवेयर विकास",
-        "english_meaning": "the process of designing and building physical components",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "flight-ready",
-        "lemma": "flight-ready",
-        "pos": "adjective",
-        "sense": "prepared and capable of being used in flight",
-        "key": "v8|flight-ready|adjective|aviation readiness",
-        "hindi_meaning": "उड़ान के लिए तैयार",
-        "english_meaning": "prepared and capable of being used in flight",
-        "synonyms": [
-          "airworthy",
-          "flightworthy",
-          "operational"
-        ],
-        "antonyms": [
-          "unserviceable",
-          "grounded",
-          "unfit"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "quantum computing",
-        "lemma": "quantum computing",
-        "pos": "phrase",
-        "sense": "computing based on the principles of quantum mechanics",
-        "key": "v8|quantum computing|phrase|computer science",
-        "hindi_meaning": "क्वांटम कंप्यूटिंग",
-        "english_meaning": "computing based on the principles of quantum mechanics",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "data analysis",
-        "lemma": "data analysis",
-        "pos": "phrase",
-        "sense": "the process of inspecting and modeling data",
-        "key": "v8|data analysis|phrase|data science",
-        "hindi_meaning": "डेटा विश्लेषण",
-        "english_meaning": "the process of inspecting and modeling data",
-        "synonyms": [
-          "data examination",
-          "data scrutiny",
-          "data interpretation"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "real-world",
-        "lemma": "real-world",
-        "pos": "adjective",
-        "sense": "relating to actual life or practical situations",
-        "key": "v8|real-world|adjective|practical application",
-        "hindi_meaning": "वास्तविक दुनिया का / व्यावहारिक",
-        "english_meaning": "relating to actual life or practical situations",
-        "synonyms": [
-          "practical",
-          "actual",
-          "tangible"
-        ],
-        "antonyms": [
-          "theoretical",
-          "hypothetical",
-          "abstract"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      }
-    ],
-    "vocabulary_pending": [],
-    "status": "complete"
-  },
-  {
-    "id": "657c5aabdd0e1f0646a4",
-    "article_key": "001f276a612b7c103f054c1b3f29ed5f15f315ddf2c31d233cb8a60d5e5f80c4",
-    "vocabulary": [
-      {
-        "word": "breakthroughs",
-        "lemma": "breakthrough",
-        "pos": "noun",
-        "sense": "significant developments or discoveries",
-        "key": "v8|breakthrough|noun|scientific discovery",
-        "hindi_meaning": "महत्वपूर्ण खोज या प्रगति",
-        "english_meaning": "significant developments or discoveries",
-        "synonyms": [
-          "advancement",
-          "innovation",
-          "discovery"
-        ],
-        "antonyms": [
-          "setback",
-          "regression",
-          "failure"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "feasibility",
-        "lemma": "feasibility",
-        "pos": "noun",
-        "sense": "the state or degree of being easily or conveniently done",
-        "key": "v8|feasibility|noun|practicality assessment",
-        "hindi_meaning": "व्यवहार्यता",
-        "english_meaning": "the state or degree of being easily or conveniently done",
-        "synonyms": [
-          "viability",
-          "practicability",
-          "workability"
-        ],
-        "antonyms": [
-          "impossibility",
-          "unfeasibility",
-          "impracticability"
+          "limited",
+          "narrow",
+          "specific"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
@@ -2462,7 +2131,7 @@
         "word": "infusion",
         "lemma": "infusion",
         "pos": "noun",
-        "sense": "the introduction of new elements or ideas into an existing structure",
+        "sense": "the introduction of a new element or quality into something",
         "key": "v8|infusion|noun|integration process",
         "hindi_meaning": "नया तत्व डालना या समावेश",
         "english_meaning": "the introduction of new elements or ideas into an existing structure",
@@ -2481,826 +2150,217 @@
         "kind": "vocabulary"
       },
       {
-        "word": "Long-Baseline",
-        "lemma": "long-baseline",
-        "pos": "adjective",
-        "sense": "referring to the distance between two or more points used in interferometry",
-        "key": "v8|long-baseline|adjective|astronomical measurement",
-        "hindi_meaning": "लंबी आधार रेखा वाला",
-        "english_meaning": "referring to the distance between two or more points used in interferometry",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Interferometer",
-        "lemma": "interferometer",
-        "pos": "noun",
-        "sense": "an instrument used to measure small displacements or for astronomical imaging",
-        "key": "v8|interferometer|noun|scientific instrument",
-        "hindi_meaning": "व्यतिकरणमापी",
-        "english_meaning": "an instrument used to measure small displacements or for astronomical imaging",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "paving the way",
-        "lemma": "pave the way",
-        "pos": "phrase",
-        "sense": "to create a situation in which it is easier for something to happen",
-        "key": "v8|pave the way|phrase|facilitating progress",
-        "hindi_meaning": "मार्ग प्रशस्त करना",
-        "english_meaning": "to create a situation in which it is easier for something to happen",
-        "synonyms": [
-          "facilitate",
-          "enable",
-          "prepare"
-        ],
-        "antonyms": [
-          "hinder",
-          "obstruct",
-          "block"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "exoplanets",
-        "lemma": "exoplanet",
-        "pos": "noun",
-        "sense": "a planet that orbits a star outside the solar system",
-        "key": "v8|exoplanet|noun|astronomy term",
-        "hindi_meaning": "सौरमंडल के बाहर के ग्रह",
-        "english_meaning": "a planet that orbits a star outside the solar system",
-        "synonyms": [
-          "extrasolar planets"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "starshade",
-        "lemma": "starshade",
-        "pos": "noun",
-        "sense": "a device used to block starlight to observe planets",
-        "key": "v8|starshade|noun|space technology",
-        "hindi_meaning": "तारा-छाया (तारों की रोशनी रोकने वाला उपकरण)",
-        "english_meaning": "a device used to block starlight to observe planets",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "mitochondria",
-        "lemma": "mitochondrion",
-        "pos": "noun",
-        "sense": "organelles in cells that generate energy",
-        "key": "v8|mitochondrion|noun|biological component",
-        "hindi_meaning": "माइटोकॉन्ड्रिया (कोशिका का ऊर्जा केंद्र)",
-        "english_meaning": "organelles in cells that generate energy",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "vertical-takeoff-and-landing",
-        "lemma": "vertical-takeoff-and-landing",
-        "pos": "adjective",
-        "sense": "capable of taking off and landing vertically",
-        "key": "v8|vertical-takeoff-and-landing|adjective|aviation capability",
-        "hindi_meaning": "लंबवत उड़ान भरने और उतरने में सक्षम",
-        "english_meaning": "capable of taking off and landing vertically",
-        "synonyms": [
-          "vtol-capable"
-        ],
-        "antonyms": [
-          "runway-dependent"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "subsurface",
-        "lemma": "subsurface",
-        "pos": "adjective",
-        "sense": "located or occurring under the surface of something",
-        "key": "v8|subsurface|adjective|geological position",
-        "hindi_meaning": "सतह के नीचे का",
-        "english_meaning": "located or occurring under the surface of something",
-        "synonyms": [
-          "underground",
-          "subterranean",
-          "subaqueous"
-        ],
-        "antonyms": [
-          "surface",
-          "superficial",
-          "exposed"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Electrolysis",
-        "lemma": "electrolysis",
-        "pos": "noun",
-        "sense": "chemical decomposition produced by passing an electric current through a liquid",
-        "key": "v8|electrolysis|noun|chemical process",
-        "hindi_meaning": "वैद्युत अपघटन",
-        "english_meaning": "chemical decomposition produced by passing an electric current through a liquid",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "replenish",
-        "lemma": "replenish",
+        "word": "solicits",
+        "lemma": "solicit",
         "pos": "verb",
-        "sense": "to fill something up again",
-        "key": "v8|replenish|verb|restoration action",
-        "hindi_meaning": "पुनः भरना या फिर से भरना",
-        "english_meaning": "to fill something up again",
+        "sense": "to ask for or try to obtain something from someone",
+        "key": "v8|solicit|verb|requesting action",
+        "hindi_meaning": "अनुरोध करना या मांगना",
+        "english_meaning": "to ask for or try to obtain something from someone",
         "synonyms": [
-          "refill",
-          "restore"
+          "request",
+          "petition",
+          "entreat"
         ],
         "antonyms": [
-          "deplete",
-          "exhaust",
-          "empty"
+          "refuse",
+          "reject",
+          "withhold"
         ],
         "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "habitability",
-        "lemma": "habitability",
-        "pos": "noun",
-        "sense": "the capacity of an environment to support life",
-        "key": "v8|habitability|noun|biological potential",
-        "hindi_meaning": "रहने योग्य होने की क्षमता",
-        "english_meaning": "the capacity of an environment to support life",
-        "synonyms": [
-          "livability",
-          "suitability"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "light-diffracting",
-        "lemma": "light-diffracting",
+        "word": "innovative",
+        "lemma": "innovative",
         "pos": "adjective",
-        "sense": "having the property of spreading light out",
-        "key": "v8|light-diffracting|adjective|optical property",
-        "hindi_meaning": "प्रकाश-अपवर्तक",
-        "english_meaning": "having the property of spreading light out",
+        "sense": "featuring new methods; advanced and original",
+        "key": "v8|innovative|adjective|novelty level",
+        "hindi_meaning": "नया और मौलिक",
+        "english_meaning": "featuring new methods; advanced and original",
         "synonyms": [
-          "diffractive",
-          "dispersive",
-          "refractive"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "trajectories",
-        "lemma": "trajectory",
-        "pos": "noun",
-        "sense": "the path followed by a projectile or spacecraft",
-        "key": "v8|trajectory|noun|orbital path",
-        "hindi_meaning": "पथ / प्रक्षेपवक्र",
-        "english_meaning": "the path followed by a projectile or spacecraft",
-        "synonyms": [
-          "path",
-          "course",
-          "orbit"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "genetic polymers",
-        "lemma": "genetic polymer",
-        "pos": "noun",
-        "sense": "large molecules such as DNA that carry genetic information",
-        "key": "v8|genetic polymer|noun|biological molecule",
-        "hindi_meaning": "आनुवंशिक बहुलक",
-        "english_meaning": "large molecules such as DNA that carry genetic information",
-        "synonyms": [
-          "biopolymers",
-          "macromolecules",
-          "nucleic acids"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "Torpor",
-        "lemma": "torpor",
-        "pos": "noun",
-        "sense": "a state of physical inactivity; lethargy",
-        "key": "v8|torpor|noun|physiological state",
-        "hindi_meaning": "सुस्ती / जड़ता",
-        "english_meaning": "a state of physical inactivity; lethargy",
-        "synonyms": [
-          "lethargy",
-          "sluggishness",
-          "inactivity"
+          "novel",
+          "groundbreaking",
+          "inventive"
         ],
         "antonyms": [
-          "vigor",
-          "vitality",
-          "activity"
+          "unoriginal",
+          "traditional",
+          "derivative"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "microgravity",
-        "lemma": "microgravity",
-        "pos": "noun",
-        "sense": "a state of near weightlessness",
-        "key": "v8|microgravity|noun|physics environment",
-        "hindi_meaning": "सूक्ष्म गुरुत्वाकर्षण",
-        "english_meaning": "the condition in which people or objects appear to be weightless",
+        "word": "early-stage",
+        "lemma": "early-stage",
+        "pos": "adjective",
+        "sense": "relating to the beginning phase of a process or development",
+        "key": "v8|early-stage|adjective|development phase",
+        "hindi_meaning": "प्रारंभिक चरण का",
+        "english_meaning": "relating to the beginning phase of a process or development",
         "synonyms": [
-          "weightlessness",
-          "zero gravity"
+          "initial",
+          "nascent",
+          "incipient"
         ],
+        "antonyms": [
+          "late-stage",
+          "final",
+          "concluding"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "responsive",
+        "lemma": "responsive",
+        "pos": "adjective",
+        "sense": "reacting quickly and positively; in this context, addressing specific requirements",
+        "key": "v8|responsive|adjective|compliance level",
+        "hindi_meaning": "उत्तरदायी या संवेदनशील",
+        "english_meaning": "reacting quickly and positively; in this context, addressing specific requirements",
+        "synonyms": [
+          "reactive",
+          "attentive",
+          "amenable"
+        ],
+        "antonyms": [
+          "unresponsive",
+          "indifferent",
+          "obdurate"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Swarms",
+        "lemma": "swarm",
+        "pos": "noun",
+        "sense": "a large group of small objects or entities working together",
+        "key": "v8|swarm|noun|group dynamics",
+        "hindi_meaning": "झुंड या समूह",
+        "english_meaning": "a large group of small objects or entities working together",
+        "synonyms": [
+          "multitude",
+          "horde",
+          "throng"
+        ],
+        "antonyms": [
+          "individual",
+          "singleton",
+          "unit"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Cislunar",
+        "lemma": "cislunar",
+        "pos": "adjective",
+        "sense": "relating to the region of space between the Earth and the Moon",
+        "key": "v8|cislunar|adjective|astronomical region",
+        "hindi_meaning": "पृथ्वी और चंद्रमा के बीच का क्षेत्र",
+        "english_meaning": "relating to the region of space between the Earth and the Moon",
+        "synonyms": [],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
         "synonym_status": "fewer_genuine_equivalents",
         "kind": "vocabulary"
       },
       {
-        "word": "physiological monitoring",
-        "lemma": "physiological monitoring",
-        "pos": "phrase",
-        "sense": "the tracking of biological functions",
-        "key": "v8|physiological monitoring|phrase|medical technology",
-        "hindi_meaning": "शारीरिक निगरानी",
-        "english_meaning": "the tracking of biological functions",
-        "synonyms": [
-          "biological tracking",
-          "vital sign monitoring",
-          "physiological observation"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "metabolic activity",
-        "lemma": "metabolic activity",
-        "pos": "phrase",
-        "sense": "the chemical processes that occur within a living organism to maintain life",
-        "key": "v8|metabolic activity|phrase|biological process",
-        "hindi_meaning": "चयापचय गतिविधि",
-        "english_meaning": "the chemical processes that occur within a living organism to maintain life",
-        "synonyms": [
-          "metabolism",
-          "biochemical process",
-          "cellular respiration"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "plume",
-        "lemma": "plume",
-        "pos": "noun",
-        "sense": "a column of fluid or gas moving outward",
-        "key": "v8|plume|noun|geological feature",
-        "hindi_meaning": "धुआँ या गैस का स्तंभ",
-        "english_meaning": "a column of fluid or gas moving outward",
-        "synonyms": [
-          "column",
-          "stream",
-          "jet"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "autonomous",
-        "lemma": "autonomous",
+        "word": "eligible",
+        "lemma": "eligible",
         "pos": "adjective",
-        "sense": "acting independently or having the freedom to do so",
-        "key": "v8|autonomous|adjective|operational mode",
-        "hindi_meaning": "स्वायत्त",
-        "english_meaning": "acting independently or having the freedom to do so",
+        "sense": "having the right to do or obtain something; satisfying the appropriate conditions",
+        "key": "v8|eligible|adjective|qualification status",
+        "hindi_meaning": "पात्र या योग्य",
+        "english_meaning": "having the right to do or obtain something; satisfying the appropriate conditions",
         "synonyms": [
-          "independent",
-          "self-governing",
-          "self-reliant"
+          "qualified",
+          "entitled",
+          "fit"
         ],
         "antonyms": [
-          "dependent",
-          "subordinate",
-          "controlled"
+          "ineligible",
+          "unqualified",
+          "disqualified"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "orbital shipyard",
-        "lemma": "orbital shipyard",
+        "word": "Principal Investigator",
+        "lemma": "principal investigator",
         "pos": "phrase",
-        "sense": "a facility in space used for constructing or repairing spacecraft",
-        "key": "v8|orbital shipyard|phrase|space infrastructure",
-        "hindi_meaning": "कक्षा जहाज निर्माण केंद्र",
-        "english_meaning": "a facility in space used for constructing or repairing spacecraft",
-        "synonyms": [
-          "space shipyard",
-          "orbital manufacturing facility"
-        ],
+        "sense": "the primary researcher responsible for the design, conduct, and management of a research project",
+        "key": "v8|principal investigator|phrase|research leadership",
+        "hindi_meaning": "मुख्य अन्वेषक",
+        "english_meaning": "the primary researcher responsible for the design, conduct, and management of a research project",
+        "synonyms": [],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
         "synonym_status": "fewer_genuine_equivalents",
         "kind": "technical_term"
-      }
-    ],
-    "vocabulary_pending": [],
-    "status": "complete"
-  },
-  {
-    "id": "7130fc2768d7a5fb6ee6",
-    "article_key": "efcacb7a6e8409dbced973344b0ce042a40aa79fbfb4667c82a22ec8602e3816",
-    "vocabulary": [
-      {
-        "word": "dominated",
-        "lemma": "dominate",
-        "pos": "verb",
-        "sense": "to be the most important or conspicuous feature of something",
-        "key": "v8|dominate|verb|predominant feature",
-        "hindi_meaning": "प्रभुत्वशाली होना / हावी होना",
-        "english_meaning": "to be the most important or conspicuous feature of something",
-        "synonyms": [
-          "predominate",
-          "prevail",
-          "command"
-        ],
-        "antonyms": [
-          "subside",
-          "yield",
-          "follow"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
       },
       {
-        "word": "solvent",
-        "lemma": "solvent",
-        "pos": "noun",
-        "sense": "a substance that dissolves a solute, resulting in a solution",
-        "key": "v8|solvent|noun|chemical substance",
-        "hindi_meaning": "विलायक (घोलने वाला पदार्थ)",
-        "english_meaning": "a substance that dissolves a solute, resulting in a solution",
-        "synonyms": [
-          "dissolvent",
-          "liquefier"
-        ],
-        "antonyms": [
-          "solute"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "longstanding",
-        "lemma": "longstanding",
+        "word": "tenured",
+        "lemma": "tenured",
         "pos": "adjective",
-        "sense": "having existed or continued for a long time",
-        "key": "v8|longstanding|adjective|duration description",
-        "hindi_meaning": "दीर्घकालिक / पुराना",
-        "english_meaning": "having existed or continued for a long time",
+        "sense": "having a permanent post, especially as a teacher or professor at a university",
+        "key": "v8|tenured|adjective|employment status",
+        "hindi_meaning": "स्थायी पद वाला",
+        "english_meaning": "having a permanent post, especially as a teacher or professor at a university",
         "synonyms": [
-          "enduring",
+          "permanent",
           "established",
-          "persistent"
+          "secured"
         ],
         "antonyms": [
-          "brief",
           "temporary",
-          "short-lived"
+          "probationary",
+          "contractual"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "unidentified",
-        "lemma": "unidentified",
+        "word": "untenured",
+        "lemma": "untenured",
         "pos": "adjective",
-        "sense": "not recognized or established",
-        "key": "v8|unidentified|adjective|unknown status",
-        "hindi_meaning": "अज्ञात, अनिश्चित",
-        "english_meaning": "not recognized or established",
+        "sense": "not having a permanent position at a university",
+        "key": "v8|untenured|adjective|employment status",
+        "hindi_meaning": "अस्थायी पद वाला",
+        "english_meaning": "not having a permanent position at a university",
         "synonyms": [
-          "unknown",
-          "unrecognized",
-          "unnamed"
+          "non-permanent",
+          "provisional",
+          "temporary"
         ],
         "antonyms": [
-          "identified",
-          "known",
-          "recognized"
+          "tenured",
+          "permanent",
+          "established"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "absorber",
-        "lemma": "absorber",
-        "pos": "noun",
-        "sense": "a substance or object that absorbs something",
-        "key": "v8|absorber|noun|physical mechanism",
-        "hindi_meaning": "अवशोषक",
-        "english_meaning": "a substance or object that absorbs something",
-        "synonyms": [
-          "sponge",
-          "soak",
-          "absorbent"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "incident",
-        "lemma": "incident",
-        "pos": "adjective",
-        "sense": "falling on or striking a surface",
-        "key": "v8|incident|adjective|physics radiation",
-        "hindi_meaning": "आपतित (भौतिकी में)",
-        "english_meaning": "falling on or striking a surface",
-        "synonyms": [
-          "impinging",
-          "striking",
-          "hitting"
-        ],
-        "antonyms": [
-          "reflected",
-          "emergent",
-          "outgoing"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "attributed to",
-        "lemma": "attribute to",
+        "word": "tenure track",
+        "lemma": "tenure track",
         "pos": "phrase",
-        "sense": "regarded as being caused by something",
-        "key": "v8|attribute to|phrase|causal relationship",
-        "hindi_meaning": "के कारण माना जाना",
-        "english_meaning": "regarded as being caused by something",
-        "synonyms": [
-          "ascribed to",
-          "imputed to",
-          "credited to"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "technical_term"
-      },
-      {
-        "word": "infalling",
-        "lemma": "infalling",
-        "pos": "adjective",
-        "sense": "falling inward or downward",
-        "key": "v8|infalling|adjective|directional movement",
-        "hindi_meaning": "अंदर की ओर गिरता हुआ",
-        "english_meaning": "falling inward or downward",
-        "synonyms": [
-          "descending",
-          "plummeting",
-          "collapsing"
-        ],
-        "antonyms": [
-          "ascending",
-          "rising",
-          "soaring"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "persist",
-        "lemma": "persist",
-        "pos": "verb",
-        "sense": "to continue to exist or endure",
-        "key": "v8|persist|verb|continued existence",
-        "hindi_meaning": "बने रहना, जारी रहना",
-        "english_meaning": "to continue to exist or endure",
-        "synonyms": [
-          "continue",
-          "endure"
-        ],
-        "antonyms": [
-          "cease",
-          "stop",
-          "terminate"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "feasibility",
-        "lemma": "feasibility",
-        "pos": "noun",
-        "sense": "the state or degree of being easily or conveniently done",
-        "key": "v8|feasibility|noun|practical possibility",
-        "hindi_meaning": "व्यवहार्यता, साध्यता",
-        "english_meaning": "the state or degree of being easily or conveniently done",
-        "synonyms": [
-          "viability",
-          "practicability",
-          "workability"
-        ],
-        "antonyms": [
-          "impossibility",
-          "unfeasibility",
-          "impracticability"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "state-of-the-art",
-        "lemma": "state-of-the-art",
-        "pos": "adjective",
-        "sense": "incorporating the newest and most advanced features",
-        "key": "v8|state-of-the-art|adjective|technological level",
-        "hindi_meaning": "अत्याधुनिक",
-        "english_meaning": "incorporating the newest and most advanced features",
-        "synonyms": [
-          "cutting-edge",
-          "advanced",
-          "modern"
-        ],
-        "antonyms": [
-          "obsolete",
-          "outdated",
-          "antiquated"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "in situ",
-        "lemma": "in situ",
-        "pos": "adverb",
-        "sense": "in the original or natural place",
-        "key": "v8|in situ|adverb|scientific context",
-        "hindi_meaning": "उसी स्थान पर",
-        "english_meaning": "in the original or natural place",
-        "synonyms": [
-          "locally",
-          "indigenously",
-          "naturally"
-        ],
-        "antonyms": [
-          "ex situ",
-          "displaced"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "aerosol",
-        "lemma": "aerosol",
-        "pos": "noun",
-        "sense": "a suspension of fine solid particles or liquid droplets in a gas",
-        "key": "v8|aerosol|noun|atmospheric science",
-        "hindi_meaning": "एरोसोल (गैस में निलंबित सूक्ष्म कण)",
-        "english_meaning": "a suspension of fine solid particles or liquid droplets in a gas",
-        "synonyms": [
-          "suspension",
-          "mist",
-          "spray"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "fabricated",
-        "lemma": "fabricate",
-        "pos": "verb",
-        "sense": "to construct or manufacture something",
-        "key": "v8|fabricate|verb|manufacturing process",
-        "hindi_meaning": "निर्मित करना",
-        "english_meaning": "to construct or manufacture something",
-        "synonyms": [
-          "manufacture",
-          "construct",
-          "assemble"
-        ],
-        "antonyms": [
-          "demolish",
-          "destroy",
-          "dismantle"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "precursor",
-        "lemma": "precursor",
-        "pos": "adjective",
-        "sense": "preceding something in time or development",
-        "key": "v8|precursor|adjective|sequential stage",
-        "hindi_meaning": "पूर्ववर्ती",
-        "english_meaning": "preceding something in time or development",
-        "synonyms": [
-          "antecedent",
-          "prior",
-          "preliminary"
-        ],
-        "antonyms": [
-          "subsequent",
-          "following",
-          "succeeding"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "habitability",
-        "lemma": "habitability",
-        "pos": "noun",
-        "sense": "the capacity of an environment to support life",
-        "key": "v8|habitability|noun|astrobiology term",
-        "hindi_meaning": "रहने योग्य स्थिति",
-        "english_meaning": "the capacity of an environment to support life",
-        "synonyms": [
-          "livability",
-          "suitability",
-          "viability"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "matures",
-        "lemma": "mature",
-        "pos": "verb",
-        "sense": "to develop or evolve into a more advanced state",
-        "key": "v8|mature|verb|developmental process",
-        "hindi_meaning": "परिपक्व होना",
-        "english_meaning": "to develop or evolve into a more advanced state",
-        "synonyms": [
-          "ripen",
-          "evolve",
-          "develop"
-        ],
-        "antonyms": [
-          "regress",
-          "deteriorate",
-          "decline"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "end-to-end",
-        "lemma": "end-to-end",
-        "pos": "adjective",
-        "sense": "covering the entire process from start to finish",
-        "key": "v8|end-to-end|adjective|comprehensive scope",
-        "hindi_meaning": "शुरू से अंत तक",
-        "english_meaning": "covering the entire process from start to finish",
-        "synonyms": [
-          "comprehensive",
-          "complete",
-          "thorough"
-        ],
-        "antonyms": [
-          "partial",
-          "fragmentary",
-          "incomplete"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "rendezvous",
-        "lemma": "rendezvous",
-        "pos": "noun",
-        "sense": "a meeting at an agreed time and place, often in spaceflight",
-        "key": "v8|rendezvous|noun|orbital mechanics",
-        "hindi_meaning": "मिलन स्थल या मुलाकात",
-        "english_meaning": "a meeting at an agreed time and place, often in spaceflight",
-        "synonyms": [
-          "meeting",
-          "appointment",
-          "encounter"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "insertion",
-        "lemma": "insertion",
-        "pos": "noun",
-        "sense": "the act of placing a spacecraft into a specific orbit",
-        "key": "v8|insertion|noun|orbital mechanics",
-        "hindi_meaning": "कक्षा में प्रवेश (अंतरिक्ष यान का)",
-        "english_meaning": "the act of placing a spacecraft into a specific orbit",
-        "synonyms": [
-          "placement",
-          "introduction",
-          "implantation"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "reentry",
-        "lemma": "reentry",
-        "pos": "noun",
-        "sense": "the process of a spacecraft returning through an atmosphere",
-        "key": "v8|reentry|noun|aerospace engineering",
-        "hindi_meaning": "पुनः प्रवेश (वायुमंडल में)",
-        "english_meaning": "the process of a spacecraft returning through an atmosphere",
-        "synonyms": [
-          "return",
-          "reappearance",
-          "re-entry"
-        ],
-        "antonyms": [
-          "departure",
-          "exit",
-          "ascent"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "planetary protection",
-        "lemma": "planetary protection",
-        "pos": "phrase",
-        "sense": "policies to prevent biological contamination of other planets",
-        "key": "v8|planetary protection|phrase|space policy",
-        "hindi_meaning": "ग्रहीय संरक्षण",
-        "english_meaning": "policies to prevent biological contamination of other planets",
+        "sense": "a professional path for faculty members aiming to achieve permanent employment",
+        "key": "v8|tenure track|phrase|career path",
+        "hindi_meaning": "स्थायी पद प्राप्ति का मार्ग",
+        "english_meaning": "a professional path for faculty members aiming to achieve permanent employment",
         "synonyms": [],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
@@ -3308,88 +2368,48 @@
         "kind": "technical_term"
       },
       {
-        "word": "contamination control",
-        "lemma": "contamination control",
-        "pos": "phrase",
-        "sense": "measures taken to prevent the introduction of foreign substances",
-        "key": "v8|contamination control|phrase|scientific protocol",
-        "hindi_meaning": "संदूषण नियंत्रण",
-        "english_meaning": "measures taken to prevent the introduction of foreign substances",
+        "word": "meritorious",
+        "lemma": "meritorious",
+        "pos": "adjective",
+        "sense": "deserving reward or praise; of high quality",
+        "key": "v8|meritorious|adjective|quality assessment",
+        "hindi_meaning": "योग्यतापूर्ण या सराहनीय",
+        "english_meaning": "deserving reward or praise; of high quality",
         "synonyms": [
-          "purification",
-          "decontamination",
-          "sterilization"
+          "praiseworthy",
+          "commendable",
+          "admirable"
         ],
         "antonyms": [
-          "pollution",
-          "contamination",
-          "adulteration"
+          "deserving",
+          "reprehensible",
+          "blameworthy"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "availability of funds",
+        "lemma": "availability of funds",
+        "pos": "phrase",
+        "sense": "the state of having money accessible for use",
+        "key": "v8|availability of funds|phrase|financial condition",
+        "hindi_meaning": "निधियों की उपलब्धता",
+        "english_meaning": "the state of having money accessible for use",
+        "synonyms": [
+          "liquidity",
+          "accessibility of capital",
+          "financial solvency"
+        ],
+        "antonyms": [
+          "insolvency",
+          "fund shortage",
+          "lack of capital"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "technical_term"
-      },
-      {
-        "word": "holistic",
-        "lemma": "holistic",
-        "pos": "adjective",
-        "sense": "characterized by comprehension of the whole rather than parts",
-        "key": "v8|holistic|adjective|systemic approach",
-        "hindi_meaning": "समग्र",
-        "english_meaning": "characterized by comprehension of the whole rather than parts",
-        "synonyms": [
-          "comprehensive",
-          "integrated",
-          "systemic"
-        ],
-        "antonyms": [
-          "fragmentary",
-          "partial",
-          "atomistic"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "curation",
-        "lemma": "curation",
-        "pos": "noun",
-        "sense": "the act of collecting, organizing, and maintaining items",
-        "key": "v8|curation|noun|sample management",
-        "hindi_meaning": "संग्रहण एवं प्रबंधन",
-        "english_meaning": "the act of collecting, organizing, and maintaining items",
-        "synonyms": [
-          "organization",
-          "preservation",
-          "management"
-        ],
-        "antonyms": [
-          "disorganization",
-          "neglect",
-          "destruction"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "characterization",
-        "lemma": "characterization",
-        "pos": "noun",
-        "sense": "the description of the distinctive nature or features of something",
-        "key": "v8|characterization|noun|scientific analysis",
-        "hindi_meaning": "विशेषता निर्धारण",
-        "english_meaning": "the description of the distinctive nature or features of something",
-        "synonyms": [
-          "description",
-          "definition",
-          "classification"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
       }
     ],
     "vocabulary_pending": [],

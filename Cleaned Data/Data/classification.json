@@ -1,6 +1,66 @@
 {
-  "sha256": "e1e1075c638e0c824a08008c3f976aee911616e94cc07d4d5be232caebdeef8e",
+  "sha256": "637d10709ee4c8e2e439e20778c5737b28eaf9b7f652b7c3cb4146da5362d356",
   "scores": {
+    "578d573fc5aad4328dcf": {
+      "id": "578d573fc5aad4328dcf",
+      "upsc": 65,
+      "banking": 0,
+      "ssc": 60,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "NASA Tilt-Wing Test Rig (TWTR) performance data release for Advanced Air Mobility, Dec 2026",
+      "entity": "NASA"
+    },
+    "f244e535399f8e030121": {
+      "id": "f244e535399f8e030121",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 70,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "NASA solicitation for SmallSat Technology Partnerships focusing on Cislunar Space autonomy, Jan 2027",
+      "entity": "NASA"
+    },
+    "52ebae2a3a561380b96a": {
+      "id": "52ebae2a3a561380b96a",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 80,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Successful airborne quantum communication link test using laser technology, Oct 2026",
+      "entity": "NASA Glenn Research Center"
+    },
+    "f0fc7e3dd2a16d8298b3": {
+      "id": "f0fc7e3dd2a16d8298b3",
+      "upsc": 80,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Integration of DraGNS instrument for Dragonfly mission to Titan, Nov 2026",
+      "entity": "Johns Hopkins Applied Physics Laboratory"
+    },
+    "993609c496d889e4b00e": {
+      "id": "993609c496d889e4b00e",
+      "upsc": 0,
+      "banking": 40,
+      "ssc": 30,
+      "category": "Banking",
+      "eligible": false,
+      "event": "Routine 28-day Variable Rate Repo (VRR) auction, Dec 21 2026",
+      "entity": "Reserve Bank of India"
+    },
+    "0a0160d8b6c7f28e97c6": {
+      "id": "0a0160d8b6c7f28e97c6",
+      "upsc": 45,
+      "banking": 50,
+      "ssc": 40,
+      "category": "Banking",
+      "eligible": false,
+      "event": "171st Special SLBC Meeting for Rajasthan, Dec 19 2026",
+      "entity": "Reserve Bank of India"
+    },
     "c8bb2ad967ee711086a8": {
       "id": "c8bb2ad967ee711086a8",
       "upsc": 85,
@@ -15,10 +75,10 @@
       "id": "6f4687eb996688edbc24",
       "upsc": 60,
       "banking": 0,
-      "ssc": 0,
+      "ssc": 40,
       "category": "Science/Technology",
-      "eligible": true,
-      "event": "LOXSAT mission to test cryogenic propellant technologies",
+      "eligible": false,
+      "event": "NASA-supported LOXSAT mission for cryogenic propellant testing",
       "entity": "NASA"
     },
     "ed09da3c4081a02c8fe9": {
@@ -31,85 +91,35 @@
       "event": "RBI MPC increases repo rate by 50 bps to 6.00%",
       "entity": "Reserve Bank of India"
     },
+    "453c2ab3d2c9946ae8ae": {
+      "id": "453c2ab3d2c9946ae8ae",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Science/Astronomy",
+      "eligible": false,
+      "event": "Astronomy Picture of the Day feature on NGC 1365",
+      "entity": "NASA"
+    },
+    "991f0da8d55afe81dfbd": {
+      "id": "991f0da8d55afe81dfbd",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Science/Astronomy",
+      "eligible": false,
+      "event": "Astronomy Picture of the Day feature on California Sunsets",
+      "entity": "NASA"
+    },
     "721dbb573d6945857aaa": {
       "id": "721dbb573d6945857aaa",
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "General Interest",
+      "category": "Science/Astronomy",
       "eligible": false,
-      "event": "Astronomy Picture of the Day",
+      "event": "Astronomy Picture of the Day feature on Pinhole Solargraph",
       "entity": "NASA"
-    },
-    "578d573fc5aad4328dcf": {
-      "id": "578d573fc5aad4328dcf",
-      "upsc": 55,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Science/Technology",
-      "eligible": true,
-      "event": "Release of Tilt-Wing Test Rig performance data",
-      "entity": "NASA Langley Research Center"
-    },
-    "f244e535399f8e030121": {
-      "id": "f244e535399f8e030121",
-      "upsc": 50,
-      "banking": 0,
-      "ssc": 0,
-      "category": "Science/Technology",
-      "eligible": true,
-      "event": "Solicitation for SmallSat Technology Partnerships (ESI26-STP)",
-      "entity": "NASA"
-    },
-    "52ebae2a3a561380b96a": {
-      "id": "52ebae2a3a561380b96a",
-      "upsc": 75,
-      "banking": 0,
-      "ssc": 70,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Successful test of airborne quantum communication links using laser-based photon transmission, October 2026",
-      "entity": "NASA"
-    },
-    "f0fc7e3dd2a16d8298b3": {
-      "id": "f0fc7e3dd2a16d8298b3",
-      "upsc": 85,
-      "banking": 0,
-      "ssc": 75,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Integration of DraGNS (Gamma-ray and Neutron Spectrometer) for the Dragonfly mission to Titan, November 2026",
-      "entity": "NASA Dragonfly Mission"
-    },
-    "657c5aabdd0e1f0646a4": {
-      "id": "657c5aabdd0e1f0646a4",
-      "upsc": 75,
-      "banking": 0,
-      "ssc": 70,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "NASA NIAC Phase II awards for 11 aerospace research concepts, Dec 2026",
-      "entity": "NASA"
-    },
-    "7130fc2768d7a5fb6ee6": {
-      "id": "7130fc2768d7a5fb6ee6",
-      "upsc": 72,
-      "banking": 0,
-      "ssc": 65,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "NASA research project for Venus atmosphere and cloud particle sample return",
-      "entity": "NASA"
-    },
-    "0a0160d8b6c7f28e97c6": {
-      "id": "0a0160d8b6c7f28e97c6",
-      "upsc": 40,
-      "banking": 75,
-      "ssc": 50,
-      "category": "Banking & Economy",
-      "eligible": true,
-      "event": "171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, Dec 2026",
-      "entity": "Reserve Bank of India"
     }
   }
 }

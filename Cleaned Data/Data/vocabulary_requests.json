@@ -1,361 +1,195 @@
 {
-  "657c5aabdd0e1f0646a4": {
-    "article_key": "001f276a612b7c103f054c1b3f29ed5f15f315ddf2c31d233cb8a60d5e5f80c4",
+  "ed09da3c4081a02c8fe9": {
+    "article_key": "1c86697ab88ebf983b9b238729584042e3e0ee0749f1763b43cac5f0ecbbeb86",
     "requests": [
       {
-        "word": "breakthroughs",
-        "lemma": "breakthrough",
-        "pos": "noun",
-        "sense": "significant developments or discoveries",
-        "key": "v8|breakthrough|noun|scientific discovery"
-      },
-      {
-        "word": "feasibility",
-        "lemma": "feasibility",
-        "pos": "noun",
-        "sense": "the state or degree of being easily or conveniently done",
-        "key": "v8|feasibility|noun|practicality assessment"
-      },
-      {
-        "word": "infusion",
-        "lemma": "infusion",
-        "pos": "noun",
-        "sense": "the introduction of new elements or ideas into an existing structure",
-        "key": "v8|infusion|noun|integration process"
-      },
-      {
-        "word": "Long-Baseline",
-        "lemma": "long-baseline",
-        "pos": "adjective",
-        "sense": "referring to the distance between two or more points used in interferometry",
-        "key": "v8|long-baseline|adjective|astronomical measurement"
-      },
-      {
-        "word": "Interferometer",
-        "lemma": "interferometer",
-        "pos": "noun",
-        "sense": "an instrument used to measure small displacements or for astronomical imaging",
-        "key": "v8|interferometer|noun|scientific instrument"
-      },
-      {
-        "word": "paving the way",
-        "lemma": "pave the way",
-        "pos": "phrase",
-        "sense": "to create a situation in which it is easier for something to happen",
-        "key": "v8|pave the way|phrase|facilitating progress"
-      },
-      {
-        "word": "exoplanets",
-        "lemma": "exoplanet",
-        "pos": "noun",
-        "sense": "a planet that orbits a star outside the solar system",
-        "key": "v8|exoplanet|noun|astronomy term"
-      },
-      {
-        "word": "starshade",
-        "lemma": "starshade",
-        "pos": "noun",
-        "sense": "a device used to block starlight to observe planets",
-        "key": "v8|starshade|noun|space technology"
-      },
-      {
-        "word": "mitochondria",
-        "lemma": "mitochondrion",
-        "pos": "noun",
-        "sense": "organelles in cells that generate energy",
-        "key": "v8|mitochondrion|noun|biological component"
-      },
-      {
-        "word": "vertical-takeoff-and-landing",
-        "lemma": "vertical-takeoff-and-landing",
-        "pos": "adjective",
-        "sense": "capable of taking off and landing vertically",
-        "key": "v8|vertical-takeoff-and-landing|adjective|aviation capability"
-      },
-      {
-        "word": "subsurface",
-        "lemma": "subsurface",
-        "pos": "adjective",
-        "sense": "located or occurring under the surface of something",
-        "key": "v8|subsurface|adjective|geological position"
-      },
-      {
-        "word": "Electrolysis",
-        "lemma": "electrolysis",
-        "pos": "noun",
-        "sense": "chemical decomposition produced by passing an electric current through a liquid",
-        "key": "v8|electrolysis|noun|chemical process"
-      },
-      {
-        "word": "replenish",
-        "lemma": "replenish",
+        "word": "constituted",
+        "lemma": "constitute",
         "pos": "verb",
-        "sense": "to fill something up again",
-        "key": "v8|replenish|verb|restoration action"
+        "sense": "formed or established by law",
+        "key": "v8|constitute|verb|legal establishment"
       },
       {
-        "word": "habitability",
-        "lemma": "habitability",
-        "pos": "noun",
-        "sense": "the capacity of an environment to support life",
-        "key": "v8|habitability|noun|biological potential"
-      },
-      {
-        "word": "light-diffracting",
-        "lemma": "light-diffracting",
-        "pos": "adjective",
-        "sense": "having the property of spreading light out",
-        "key": "v8|light-diffracting|adjective|optical property"
-      },
-      {
-        "word": "trajectories",
-        "lemma": "trajectory",
-        "pos": "noun",
-        "sense": "the path followed by a projectile or spacecraft",
-        "key": "v8|trajectory|noun|orbital path"
-      },
-      {
-        "word": "genetic polymers",
-        "lemma": "genetic polymer",
-        "pos": "noun",
-        "sense": "large molecules such as DNA that carry genetic information",
-        "key": "v8|genetic polymer|noun|biological molecule"
-      },
-      {
-        "word": "Torpor",
-        "lemma": "torpor",
-        "pos": "noun",
-        "sense": "a state of physical inactivity; lethargy",
-        "key": "v8|torpor|noun|physiological state"
-      },
-      {
-        "word": "microgravity",
-        "lemma": "microgravity",
-        "pos": "noun",
-        "sense": "a state of near weightlessness",
-        "key": "v8|microgravity|noun|physics environment"
-      },
-      {
-        "word": "physiological monitoring",
-        "lemma": "physiological monitoring",
-        "pos": "phrase",
-        "sense": "the tracking of biological functions",
-        "key": "v8|physiological monitoring|phrase|medical technology"
-      },
-      {
-        "word": "metabolic activity",
-        "lemma": "metabolic activity",
-        "pos": "phrase",
-        "sense": "the chemical processes that occur within a living organism to maintain life",
-        "key": "v8|metabolic activity|phrase|biological process"
-      },
-      {
-        "word": "plume",
-        "lemma": "plume",
-        "pos": "noun",
-        "sense": "a column of fluid or gas moving outward",
-        "key": "v8|plume|noun|geological feature"
-      },
-      {
-        "word": "autonomous",
-        "lemma": "autonomous",
-        "pos": "adjective",
-        "sense": "acting independently or having the freedom to do so",
-        "key": "v8|autonomous|adjective|operational mode"
-      },
-      {
-        "word": "orbital shipyard",
-        "lemma": "orbital shipyard",
-        "pos": "phrase",
-        "sense": "a facility in space used for constructing or repairing spacecraft",
-        "key": "v8|orbital shipyard|phrase|space infrastructure"
-      }
-    ]
-  },
-  "7130fc2768d7a5fb6ee6": {
-    "article_key": "efcacb7a6e8409dbced973344b0ce042a40aa79fbfb4667c82a22ec8602e3816",
-    "requests": [
-      {
-        "word": "dominated",
-        "lemma": "dominate",
+        "word": "nominated",
+        "lemma": "nominate",
         "pos": "verb",
-        "sense": "to be the most important or conspicuous feature of something",
-        "key": "v8|dominate|verb|predominant feature"
+        "sense": "officially chosen for a position",
+        "key": "v8|nominate|verb|official appointment"
       },
       {
-        "word": "solvent",
-        "lemma": "solvent",
+        "word": "assessment",
+        "lemma": "assessment",
         "pos": "noun",
-        "sense": "a substance that dissolves a solute, resulting in a solution",
-        "key": "v8|solvent|noun|chemical substance"
+        "sense": "the evaluation or estimation of something",
+        "key": "v8|assessment|noun|analytical evaluation"
       },
       {
-        "word": "longstanding",
-        "lemma": "longstanding",
+        "word": "evolving",
+        "lemma": "evolve",
         "pos": "adjective",
-        "sense": "having existed or continued for a long time",
-        "key": "v8|longstanding|adjective|duration description"
+        "sense": "developing gradually over time",
+        "key": "v8|evolve|adjective|gradual development"
       },
       {
-        "word": "unidentified",
-        "lemma": "unidentified",
+        "word": "macroeconomic",
+        "lemma": "macroeconomic",
         "pos": "adjective",
-        "sense": "not recognized or established",
-        "key": "v8|unidentified|adjective|unknown status"
+        "sense": "relating to the large-scale economy",
+        "key": "v8|macroeconomic|adjective|economic scale"
       },
       {
-        "word": "absorber",
-        "lemma": "absorber",
-        "pos": "noun",
-        "sense": "a substance or object that absorbs something",
-        "key": "v8|absorber|noun|physical mechanism"
-      },
-      {
-        "word": "incident",
-        "lemma": "incident",
-        "pos": "adjective",
-        "sense": "falling on or striking a surface",
-        "key": "v8|incident|adjective|physics radiation"
-      },
-      {
-        "word": "attributed to",
-        "lemma": "attribute to",
+        "word": "policy repo rate",
+        "lemma": "policy repo rate",
         "pos": "phrase",
-        "sense": "regarded as being caused by something",
-        "key": "v8|attribute to|phrase|causal relationship"
+        "sense": "the rate at which the central bank lends to commercial banks",
+        "key": "v8|policy repo rate|phrase|monetary policy tool"
       },
       {
-        "word": "infalling",
-        "lemma": "infalling",
-        "pos": "adjective",
-        "sense": "falling inward or downward",
-        "key": "v8|infalling|adjective|directional movement"
+        "word": "liquidity adjustment facility",
+        "lemma": "liquidity adjustment facility",
+        "pos": "phrase",
+        "sense": "a mechanism used by central banks to manage liquidity",
+        "key": "v8|liquidity adjustment facility|phrase|banking mechanism"
       },
       {
-        "word": "persist",
-        "lemma": "persist",
-        "pos": "verb",
-        "sense": "to continue to exist or endure",
-        "key": "v8|persist|verb|continued existence"
+        "word": "standing deposit facility",
+        "lemma": "standing deposit facility",
+        "pos": "phrase",
+        "sense": "a tool for banks to park excess funds with the central bank",
+        "key": "v8|standing deposit facility|phrase|banking mechanism"
       },
       {
-        "word": "feasibility",
-        "lemma": "feasibility",
+        "word": "marginal standing facility",
+        "lemma": "marginal standing facility",
+        "pos": "phrase",
+        "sense": "a facility for banks to borrow overnight funds from the central bank",
+        "key": "v8|marginal standing facility|phrase|banking mechanism"
+      },
+      {
+        "word": "calibrated tightening",
+        "lemma": "calibrated tightening",
+        "pos": "phrase",
+        "sense": "a controlled increase in interest rates to curb inflation",
+        "key": "v8|calibrated tightening|phrase|monetary policy stance"
+      },
+      {
+        "word": "sustained momentum",
+        "lemma": "sustained momentum",
+        "pos": "phrase",
+        "sense": "continued strength or speed in economic activity",
+        "key": "v8|sustained momentum|phrase|economic trend"
+      },
+      {
+        "word": "rebound",
+        "lemma": "rebound",
         "pos": "noun",
-        "sense": "the state or degree of being easily or conveniently done",
-        "key": "v8|feasibility|noun|practical possibility"
+        "sense": "a recovery after a period of decline",
+        "key": "v8|rebound|noun|economic recovery"
       },
       {
-        "word": "state-of-the-art",
-        "lemma": "state-of-the-art",
-        "pos": "adjective",
-        "sense": "incorporating the newest and most advanced features",
-        "key": "v8|state-of-the-art|adjective|technological level"
+        "word": "merchandise exports",
+        "lemma": "merchandise exports",
+        "pos": "phrase",
+        "sense": "the export of physical goods",
+        "key": "v8|merchandise exports|phrase|trade term"
       },
       {
-        "word": "in situ",
-        "lemma": "in situ",
+        "word": "projected",
+        "lemma": "project",
+        "pos": "verb",
+        "sense": "estimated for the future based on current data",
+        "key": "v8|project|verb|statistical forecasting"
+      },
+      {
+        "word": "headline CPI inflation",
+        "lemma": "headline cpi inflation",
+        "pos": "phrase",
+        "sense": "the total inflation rate including all items in the basket",
+        "key": "v8|headline cpi inflation|phrase|inflation metric"
+      },
+      {
+        "word": "tolerance level",
+        "lemma": "tolerance level",
+        "pos": "phrase",
+        "sense": "the acceptable limit for a specific variable",
+        "key": "v8|tolerance level|phrase|policy threshold"
+      },
+      {
+        "word": "core inflation",
+        "lemma": "core inflation",
+        "pos": "phrase",
+        "sense": "inflation excluding volatile food and energy prices",
+        "key": "v8|core inflation|phrase|inflation metric"
+      },
+      {
+        "word": "firmed up",
+        "lemma": "firm up",
+        "pos": "verb",
+        "sense": "to become stronger or more stable",
+        "key": "v8|firm up|verb|trend movement"
+      },
+      {
+        "word": "evenly balanced",
+        "lemma": "evenly balanced",
+        "pos": "phrase",
+        "sense": "risks that are equally likely to go up or down",
+        "key": "v8|evenly balanced|phrase|risk assessment"
+      },
+      {
+        "word": "upward revisions",
+        "lemma": "upward revision",
+        "pos": "phrase",
+        "sense": "increases in previous estimates or forecasts",
+        "key": "v8|upward revision|phrase|statistical adjustment"
+      },
+      {
+        "word": "hike",
+        "lemma": "hike",
+        "pos": "verb",
+        "sense": "to increase something significantly",
+        "key": "v8|hike|verb|rate increase"
+      },
+      {
+        "word": "neutral stance",
+        "lemma": "neutral stance",
+        "pos": "phrase",
+        "sense": "a policy position that neither stimulates nor restricts growth",
+        "key": "v8|neutral stance|phrase|monetary policy stance"
+      },
+      {
+        "word": "price stability",
+        "lemma": "price stability",
+        "pos": "phrase",
+        "sense": "a condition where inflation is low and predictable",
+        "key": "v8|price stability|phrase|economic objective"
+      },
+      {
+        "word": "sustainable growth",
+        "lemma": "sustainable growth",
+        "pos": "phrase",
+        "sense": "economic growth that can be maintained long-term",
+        "key": "v8|sustainable growth|phrase|economic objective"
+      },
+      {
+        "word": "endeavour",
+        "lemma": "endeavour",
+        "pos": "verb",
+        "sense": "to try hard to do or achieve something",
+        "key": "v8|endeavour|verb|formal intent"
+      },
+      {
+        "word": "align",
+        "lemma": "align",
+        "pos": "verb",
+        "sense": "to bring into agreement or a specific position",
+        "key": "v8|align|verb|policy alignment"
+      },
+      {
+        "word": "durably",
+        "lemma": "durably",
         "pos": "adverb",
-        "sense": "in the original or natural place",
-        "key": "v8|in situ|adverb|scientific context"
-      },
-      {
-        "word": "aerosol",
-        "lemma": "aerosol",
-        "pos": "noun",
-        "sense": "a suspension of fine solid particles or liquid droplets in a gas",
-        "key": "v8|aerosol|noun|atmospheric science"
-      },
-      {
-        "word": "fabricated",
-        "lemma": "fabricate",
-        "pos": "verb",
-        "sense": "to construct or manufacture something",
-        "key": "v8|fabricate|verb|manufacturing process"
-      },
-      {
-        "word": "precursor",
-        "lemma": "precursor",
-        "pos": "adjective",
-        "sense": "preceding something in time or development",
-        "key": "v8|precursor|adjective|sequential stage"
-      },
-      {
-        "word": "habitability",
-        "lemma": "habitability",
-        "pos": "noun",
-        "sense": "the capacity of an environment to support life",
-        "key": "v8|habitability|noun|astrobiology term"
-      },
-      {
-        "word": "matures",
-        "lemma": "mature",
-        "pos": "verb",
-        "sense": "to develop or evolve into a more advanced state",
-        "key": "v8|mature|verb|developmental process"
-      },
-      {
-        "word": "end-to-end",
-        "lemma": "end-to-end",
-        "pos": "adjective",
-        "sense": "covering the entire process from start to finish",
-        "key": "v8|end-to-end|adjective|comprehensive scope"
-      },
-      {
-        "word": "rendezvous",
-        "lemma": "rendezvous",
-        "pos": "noun",
-        "sense": "a meeting at an agreed time and place, often in spaceflight",
-        "key": "v8|rendezvous|noun|orbital mechanics"
-      },
-      {
-        "word": "insertion",
-        "lemma": "insertion",
-        "pos": "noun",
-        "sense": "the act of placing a spacecraft into a specific orbit",
-        "key": "v8|insertion|noun|orbital mechanics"
-      },
-      {
-        "word": "reentry",
-        "lemma": "reentry",
-        "pos": "noun",
-        "sense": "the process of a spacecraft returning through an atmosphere",
-        "key": "v8|reentry|noun|aerospace engineering"
-      },
-      {
-        "word": "planetary protection",
-        "lemma": "planetary protection",
-        "pos": "phrase",
-        "sense": "policies to prevent biological contamination of other planets",
-        "key": "v8|planetary protection|phrase|space policy"
-      },
-      {
-        "word": "contamination control",
-        "lemma": "contamination control",
-        "pos": "phrase",
-        "sense": "measures taken to prevent the introduction of foreign substances",
-        "key": "v8|contamination control|phrase|scientific protocol"
-      },
-      {
-        "word": "holistic",
-        "lemma": "holistic",
-        "pos": "adjective",
-        "sense": "characterized by comprehension of the whole rather than parts",
-        "key": "v8|holistic|adjective|systemic approach"
-      },
-      {
-        "word": "curation",
-        "lemma": "curation",
-        "pos": "noun",
-        "sense": "the act of collecting, organizing, and maintaining items",
-        "key": "v8|curation|noun|sample management"
-      },
-      {
-        "word": "characterization",
-        "lemma": "characterization",
-        "pos": "noun",
-        "sense": "the description of the distinctive nature or features of something",
-        "key": "v8|characterization|noun|scientific analysis"
+        "sense": "in a way that lasts for a long time",
+        "key": "v8|durably|adverb|temporal quality"
       }
     ]
   },
@@ -487,130 +321,6 @@
         "pos": "noun",
         "sense": "the action of formally discussing something to reach a decision",
         "key": "v8|consultation|noun|policy process"
-      }
-    ]
-  },
-  "0a0160d8b6c7f28e97c6": {
-    "article_key": "29eabe3b00bf9dfcfe688a1c172139edd9ab35518361453f4ee5da6640462a0d",
-    "requests": [
-      {
-        "word": "presided over",
-        "lemma": "preside over",
-        "pos": "phrase",
-        "sense": "to be in charge of a meeting or formal assembly",
-        "key": "v8|preside over|phrase|formal leadership"
-      },
-      {
-        "word": "Chief Secretary",
-        "lemma": "chief secretary",
-        "pos": "noun",
-        "sense": "the highest-ranking civil servant in a state government",
-        "key": "v8|chief secretary|noun|government administration"
-      },
-      {
-        "word": "Director General of Police",
-        "lemma": "director general of police",
-        "pos": "noun",
-        "sense": "the highest-ranking police officer in a state or organization",
-        "key": "v8|director general of police|noun|law enforcement rank"
-      },
-      {
-        "word": "Principal Secretary",
-        "lemma": "principal secretary",
-        "pos": "noun",
-        "sense": "a high-ranking government official in charge of a specific department",
-        "key": "v8|principal secretary|noun|government administration"
-      },
-      {
-        "word": "Additional Secretary",
-        "lemma": "additional secretary",
-        "pos": "noun",
-        "sense": "a senior administrative official ranking below a secretary",
-        "key": "v8|additional secretary|noun|government administration"
-      },
-      {
-        "word": "Department of Financial Services",
-        "lemma": "department of financial services",
-        "pos": "noun",
-        "sense": "a government division responsible for managing financial systems and services",
-        "key": "v8|department of financial services|noun|government department"
-      },
-      {
-        "word": "senior functionaries",
-        "lemma": "senior functionary",
-        "pos": "noun",
-        "sense": "high-ranking officials who perform specific duties in an organization",
-        "key": "v8|senior functionary|noun|organizational roles"
-      },
-      {
-        "word": "called for",
-        "lemma": "call for",
-        "pos": "phrase",
-        "sense": "to publicly demand or request something",
-        "key": "v8|call for|phrase|formal request"
-      },
-      {
-        "word": "financial inclusion",
-        "lemma": "financial inclusion",
-        "pos": "noun",
-        "sense": "the availability and equality of opportunities to access financial services",
-        "key": "v8|financial inclusion|noun|economic policy"
-      },
-      {
-        "word": "insurance",
-        "lemma": "insurance",
-        "pos": "noun",
-        "sense": "protection against financial loss through a contract with a company",
-        "key": "v8|insurance|noun|financial service"
-      },
-      {
-        "word": "pension",
-        "lemma": "pension",
-        "pos": "noun",
-        "sense": "regular payment made during a person's retirement",
-        "key": "v8|pension|noun|social security"
-      },
-      {
-        "word": "MSME schemes",
-        "lemma": "msme scheme",
-        "pos": "noun",
-        "sense": "government programs designed for Micro, Small and Medium Enterprises",
-        "key": "v8|msme scheme|noun|economic policy"
-      },
-      {
-        "word": "reviewed",
-        "lemma": "review",
-        "pos": "verb",
-        "sense": "to formally examine or assess something",
-        "key": "v8|review|verb|formal assessment"
-      },
-      {
-        "word": "achievement",
-        "lemma": "achievement",
-        "pos": "noun",
-        "sense": "the successful completion of something difficult or desired",
-        "key": "v8|achievement|noun|performance metric"
-      },
-      {
-        "word": "Annual Credit Plan",
-        "lemma": "annual credit plan",
-        "pos": "noun",
-        "sense": "a yearly strategy for managing and distributing credit/loans",
-        "key": "v8|annual credit plan|noun|banking policy"
-      },
-      {
-        "word": "saturation campaign",
-        "lemma": "saturation campaign",
-        "pos": "noun",
-        "sense": "an intensive effort to ensure a service reaches every possible target",
-        "key": "v8|saturation campaign|noun|policy implementation"
-      },
-      {
-        "word": "unbanked",
-        "lemma": "unbanked",
-        "pos": "adjective",
-        "sense": "individuals or entities without access to traditional banking services",
-        "key": "v8|unbanked|adjective|economic status"
       }
     ]
   },
@@ -829,8 +539,146 @@
       }
     ]
   },
+  "f244e535399f8e030121": {
+    "article_key": "ab073471332e213614b760ecca1a96235b320494cd8d5a90b9efd105b186a711",
+    "requests": [
+      {
+        "word": "Mandatory",
+        "lemma": "mandatory",
+        "pos": "adjective",
+        "sense": "required by law or rules; compulsory",
+        "key": "v8|mandatory|adjective|requirement status"
+      },
+      {
+        "word": "Preliminary",
+        "lemma": "preliminary",
+        "pos": "adjective",
+        "sense": "denoting an action or event preceding or done in preparation for something fuller or more important",
+        "key": "v8|preliminary|adjective|preparatory stage"
+      },
+      {
+        "word": "solicitation",
+        "lemma": "solicitation",
+        "pos": "noun",
+        "sense": "the act of asking for or trying to obtain something from someone",
+        "key": "v8|solicitation|noun|formal request"
+      },
+      {
+        "word": "appendix",
+        "lemma": "appendix",
+        "pos": "noun",
+        "sense": "a section of supplementary material at the end of a document or a supplementary part of a larger legal/formal text",
+        "key": "v8|appendix|noun|document structure"
+      },
+      {
+        "word": "umbrella",
+        "lemma": "umbrella",
+        "pos": "adjective",
+        "sense": "covering a large number of different things or activities",
+        "key": "v8|umbrella|adjective|broad categorization"
+      },
+      {
+        "word": "infusion",
+        "lemma": "infusion",
+        "pos": "noun",
+        "sense": "the introduction of a new element or quality into something",
+        "key": "v8|infusion|noun|integration process"
+      },
+      {
+        "word": "solicits",
+        "lemma": "solicit",
+        "pos": "verb",
+        "sense": "to ask for or try to obtain something from someone",
+        "key": "v8|solicit|verb|requesting action"
+      },
+      {
+        "word": "innovative",
+        "lemma": "innovative",
+        "pos": "adjective",
+        "sense": "featuring new methods; advanced and original",
+        "key": "v8|innovative|adjective|novelty level"
+      },
+      {
+        "word": "early-stage",
+        "lemma": "early-stage",
+        "pos": "adjective",
+        "sense": "relating to the beginning phase of a process or development",
+        "key": "v8|early-stage|adjective|development phase"
+      },
+      {
+        "word": "responsive",
+        "lemma": "responsive",
+        "pos": "adjective",
+        "sense": "reacting quickly and positively; in this context, addressing specific requirements",
+        "key": "v8|responsive|adjective|compliance level"
+      },
+      {
+        "word": "Swarms",
+        "lemma": "swarm",
+        "pos": "noun",
+        "sense": "a large group of small objects or entities working together",
+        "key": "v8|swarm|noun|group dynamics"
+      },
+      {
+        "word": "Cislunar",
+        "lemma": "cislunar",
+        "pos": "adjective",
+        "sense": "relating to the region of space between the Earth and the Moon",
+        "key": "v8|cislunar|adjective|astronomical region"
+      },
+      {
+        "word": "eligible",
+        "lemma": "eligible",
+        "pos": "adjective",
+        "sense": "having the right to do or obtain something; satisfying the appropriate conditions",
+        "key": "v8|eligible|adjective|qualification status"
+      },
+      {
+        "word": "Principal Investigator",
+        "lemma": "principal investigator",
+        "pos": "phrase",
+        "sense": "the primary researcher responsible for the design, conduct, and management of a research project",
+        "key": "v8|principal investigator|phrase|research leadership"
+      },
+      {
+        "word": "tenured",
+        "lemma": "tenured",
+        "pos": "adjective",
+        "sense": "having a permanent post, especially as a teacher or professor at a university",
+        "key": "v8|tenured|adjective|employment status"
+      },
+      {
+        "word": "untenured",
+        "lemma": "untenured",
+        "pos": "adjective",
+        "sense": "not having a permanent position at a university",
+        "key": "v8|untenured|adjective|employment status"
+      },
+      {
+        "word": "tenure track",
+        "lemma": "tenure track",
+        "pos": "phrase",
+        "sense": "a professional path for faculty members aiming to achieve permanent employment",
+        "key": "v8|tenure track|phrase|career path"
+      },
+      {
+        "word": "meritorious",
+        "lemma": "meritorious",
+        "pos": "adjective",
+        "sense": "deserving reward or praise; of high quality",
+        "key": "v8|meritorious|adjective|quality assessment"
+      },
+      {
+        "word": "availability of funds",
+        "lemma": "availability of funds",
+        "pos": "phrase",
+        "sense": "the state of having money accessible for use",
+        "key": "v8|availability of funds|phrase|financial condition"
+      }
+    ]
+  },
   "52ebae2a3a561380b96a": {
-    "article_key": "0844d55ff3e4e6c55c1d5025df9bf96134102a46fc5e6b9d325e5fe5df9a97b8",
+    "article_key": "95a70e6686e7451a8b751efc19254dd21e96a4e5dc332b96e283afe8de6959e3",
     "requests": [
       {
         "word": "preparations",
@@ -843,7 +691,7 @@
         "word": "underway",
         "lemma": "underway",
         "pos": "adjective",
-        "sense": "currently in progress or happening",
+        "sense": "currently in progress or being done",
         "key": "v8|underway|adjective|ongoing process"
       },
       {
@@ -871,14 +719,14 @@
         "word": "incorporating",
         "lemma": "incorporate",
         "pos": "verb",
-        "sense": "including something as part of a whole",
+        "sense": "including something as part of a larger whole",
         "key": "v8|incorporate|verb|integration"
       },
       {
         "word": "airborne",
         "lemma": "airborne",
         "pos": "adjective",
-        "sense": "carried or operating in the air",
+        "sense": "carried or operating by air",
         "key": "v8|airborne|adjective|aviation status"
       },
       {
@@ -886,21 +734,14 @@
         "lemma": "transmit",
         "pos": "verb",
         "sense": "to send out signals or information",
-        "key": "v8|transmit|verb|data transfer"
+        "key": "v8|transmit|verb|data transmission"
       },
       {
         "word": "efficiently",
         "lemma": "efficiently",
         "pos": "adverb",
-        "sense": "performing in a way that avoids waste of time or resources",
+        "sense": "performing in a way that achieves maximum productivity with minimum wasted effort",
         "key": "v8|efficiently|adverb|operational efficiency"
-      },
-      {
-        "word": "space exploration",
-        "lemma": "space exploration",
-        "pos": "phrase",
-        "sense": "the discovery and investigation of outer space",
-        "key": "v8|space exploration|phrase|scientific field"
       },
       {
         "word": "real time",
@@ -941,7 +782,7 @@
         "word": "entanglement",
         "lemma": "entanglement",
         "pos": "noun",
-        "sense": "a phenomenon where particles remain connected regardless of distance",
+        "sense": "a phenomenon where particles remain connected such that the state of one affects the other",
         "key": "v8|entanglement|noun|quantum mechanics"
       },
       {
@@ -963,7 +804,7 @@
         "lemma": "facilitate",
         "pos": "verb",
         "sense": "to make an action or process easier",
-        "key": "v8|facilitate|verb|enablement"
+        "key": "v8|facilitate|verb|enabling"
       },
       {
         "word": "moving platforms",
@@ -976,8 +817,8 @@
         "word": "scalable",
         "lemma": "scalable",
         "pos": "adjective",
-        "sense": "able to be changed in size or scale",
-        "key": "v8|scalable|adjective|system capability"
+        "sense": "able to be changed in size or scale to meet growing demand",
+        "key": "v8|scalable|adjective|system scalability"
       },
       {
         "word": "testbed",
@@ -985,13 +826,6 @@
         "pos": "noun",
         "sense": "a platform for testing new technologies or theories",
         "key": "v8|testbed|noun|research environment"
-      },
-      {
-        "word": "quantum channels",
-        "lemma": "quantum channel",
-        "pos": "phrase",
-        "sense": "medium used to transmit quantum information",
-        "key": "v8|quantum channel|phrase|quantum technology"
       },
       {
         "word": "distribute",
@@ -1004,7 +838,7 @@
         "word": "entanglement swapping",
         "lemma": "entanglement swapping",
         "pos": "phrase",
-        "sense": "a process to entangle two particles that have never interacted",
+        "sense": "a technique to entangle two particles that have never interacted",
         "key": "v8|entanglement swapping|phrase|quantum physics"
       },
       {
@@ -1022,219 +856,11 @@
         "key": "v8|flight-ready|adjective|aviation readiness"
       },
       {
-        "word": "quantum computing",
-        "lemma": "quantum computing",
-        "pos": "phrase",
-        "sense": "computing based on the principles of quantum mechanics",
-        "key": "v8|quantum computing|phrase|computer science"
-      },
-      {
         "word": "data analysis",
         "lemma": "data analysis",
         "pos": "phrase",
-        "sense": "the process of inspecting and modeling data",
+        "sense": "the process of inspecting and modeling data to discover useful information",
         "key": "v8|data analysis|phrase|data science"
-      },
-      {
-        "word": "real-world",
-        "lemma": "real-world",
-        "pos": "adjective",
-        "sense": "relating to actual life or practical situations",
-        "key": "v8|real-world|adjective|practical application"
-      }
-    ]
-  },
-  "ed09da3c4081a02c8fe9": {
-    "article_key": "1c86697ab88ebf983b9b238729584042e3e0ee0749f1763b43cac5f0ecbbeb86",
-    "requests": [
-      {
-        "word": "constituted",
-        "lemma": "constitute",
-        "pos": "verb",
-        "sense": "formed or established by law",
-        "key": "v8|constitute|verb|legal establishment"
-      },
-      {
-        "word": "nominated",
-        "lemma": "nominate",
-        "pos": "verb",
-        "sense": "officially chosen for a position",
-        "key": "v8|nominate|verb|official appointment"
-      },
-      {
-        "word": "assessment",
-        "lemma": "assessment",
-        "pos": "noun",
-        "sense": "the evaluation or estimation of something",
-        "key": "v8|assessment|noun|analytical evaluation"
-      },
-      {
-        "word": "evolving",
-        "lemma": "evolve",
-        "pos": "adjective",
-        "sense": "developing gradually over time",
-        "key": "v8|evolve|adjective|gradual development"
-      },
-      {
-        "word": "macroeconomic",
-        "lemma": "macroeconomic",
-        "pos": "adjective",
-        "sense": "relating to the large-scale economy",
-        "key": "v8|macroeconomic|adjective|economic scale"
-      },
-      {
-        "word": "policy repo rate",
-        "lemma": "policy repo rate",
-        "pos": "phrase",
-        "sense": "the rate at which the central bank lends to commercial banks",
-        "key": "v8|policy repo rate|phrase|monetary policy tool"
-      },
-      {
-        "word": "liquidity adjustment facility",
-        "lemma": "liquidity adjustment facility",
-        "pos": "phrase",
-        "sense": "a mechanism used by central banks to manage liquidity",
-        "key": "v8|liquidity adjustment facility|phrase|banking mechanism"
-      },
-      {
-        "word": "standing deposit facility",
-        "lemma": "standing deposit facility",
-        "pos": "phrase",
-        "sense": "a tool for banks to park excess funds with the central bank",
-        "key": "v8|standing deposit facility|phrase|banking mechanism"
-      },
-      {
-        "word": "marginal standing facility",
-        "lemma": "marginal standing facility",
-        "pos": "phrase",
-        "sense": "a facility for banks to borrow overnight funds from the central bank",
-        "key": "v8|marginal standing facility|phrase|banking mechanism"
-      },
-      {
-        "word": "calibrated tightening",
-        "lemma": "calibrated tightening",
-        "pos": "phrase",
-        "sense": "a controlled increase in interest rates to curb inflation",
-        "key": "v8|calibrated tightening|phrase|monetary policy stance"
-      },
-      {
-        "word": "sustained momentum",
-        "lemma": "sustained momentum",
-        "pos": "phrase",
-        "sense": "continued strength or speed in economic activity",
-        "key": "v8|sustained momentum|phrase|economic trend"
-      },
-      {
-        "word": "rebound",
-        "lemma": "rebound",
-        "pos": "noun",
-        "sense": "a recovery after a period of decline",
-        "key": "v8|rebound|noun|economic recovery"
-      },
-      {
-        "word": "merchandise exports",
-        "lemma": "merchandise exports",
-        "pos": "phrase",
-        "sense": "the export of physical goods",
-        "key": "v8|merchandise exports|phrase|trade term"
-      },
-      {
-        "word": "projected",
-        "lemma": "project",
-        "pos": "verb",
-        "sense": "estimated for the future based on current data",
-        "key": "v8|project|verb|statistical forecasting"
-      },
-      {
-        "word": "headline CPI inflation",
-        "lemma": "headline cpi inflation",
-        "pos": "phrase",
-        "sense": "the total inflation rate including all items in the basket",
-        "key": "v8|headline cpi inflation|phrase|inflation metric"
-      },
-      {
-        "word": "tolerance level",
-        "lemma": "tolerance level",
-        "pos": "phrase",
-        "sense": "the acceptable limit for a specific variable",
-        "key": "v8|tolerance level|phrase|policy threshold"
-      },
-      {
-        "word": "core inflation",
-        "lemma": "core inflation",
-        "pos": "phrase",
-        "sense": "inflation excluding volatile food and energy prices",
-        "key": "v8|core inflation|phrase|inflation metric"
-      },
-      {
-        "word": "firmed up",
-        "lemma": "firm up",
-        "pos": "verb",
-        "sense": "to become stronger or more stable",
-        "key": "v8|firm up|verb|trend movement"
-      },
-      {
-        "word": "evenly balanced",
-        "lemma": "evenly balanced",
-        "pos": "phrase",
-        "sense": "risks that are equally likely to go up or down",
-        "key": "v8|evenly balanced|phrase|risk assessment"
-      },
-      {
-        "word": "upward revisions",
-        "lemma": "upward revision",
-        "pos": "phrase",
-        "sense": "increases in previous estimates or forecasts",
-        "key": "v8|upward revision|phrase|statistical adjustment"
-      },
-      {
-        "word": "hike",
-        "lemma": "hike",
-        "pos": "verb",
-        "sense": "to increase something significantly",
-        "key": "v8|hike|verb|rate increase"
-      },
-      {
-        "word": "neutral stance",
-        "lemma": "neutral stance",
-        "pos": "phrase",
-        "sense": "a policy position that neither stimulates nor restricts growth",
-        "key": "v8|neutral stance|phrase|monetary policy stance"
-      },
-      {
-        "word": "price stability",
-        "lemma": "price stability",
-        "pos": "phrase",
-        "sense": "a condition where inflation is low and predictable",
-        "key": "v8|price stability|phrase|economic objective"
-      },
-      {
-        "word": "sustainable growth",
-        "lemma": "sustainable growth",
-        "pos": "phrase",
-        "sense": "economic growth that can be maintained long-term",
-        "key": "v8|sustainable growth|phrase|economic objective"
-      },
-      {
-        "word": "endeavour",
-        "lemma": "endeavour",
-        "pos": "verb",
-        "sense": "to try hard to do or achieve something",
-        "key": "v8|endeavour|verb|formal intent"
-      },
-      {
-        "word": "align",
-        "lemma": "align",
-        "pos": "verb",
-        "sense": "to bring into agreement or a specific position",
-        "key": "v8|align|verb|policy alignment"
-      },
-      {
-        "word": "durably",
-        "lemma": "durably",
-        "pos": "adverb",
-        "sense": "in a way that lasts for a long time",
-        "key": "v8|durably|adverb|temporal quality"
       }
     ]
   }

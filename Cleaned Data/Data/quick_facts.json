@@ -50,6 +50,51 @@
     "verification": "ai_source_check_not_independent"
   },
   {
+    "id": "52ebae2a3a561380b96a",
+    "article_key": "95a70e6686e7451a8b751efc19254dd21e96a4e5dc332b96e283afe8de6959e3",
+    "quick_facts": [
+      "NASA experts sent individual particles of light between an aircraft and a ground station to advance research for secure, quantum communications.",
+      "The research was recently conducted at NASA’s Glenn Research Center in Cleveland.",
+      "NASA’s Quantum Aerospace Communications (QUARC) team designed tests to potentially address information loss in networks separated by long distances.",
+      "The first test, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.",
+      "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels."
+    ],
+    "fact_evidence": [
+      {
+        "text": "NASA experts sent individual particles of light between an aircraft and a ground station to advance research for secure, quantum communications.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "The research was recently conducted at NASA’s Glenn Research Center in Cleveland.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "NASA’s Quantum Aerospace Communications (QUARC) team designed tests to potentially address information loss in networks separated by long distances.",
+        "evidence_ids": [
+          8
+        ]
+      },
+      {
+        "text": "The first test, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.",
+        "evidence_ids": [
+          30
+        ]
+      },
+      {
+        "text": "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels.",
+        "evidence_ids": [
+          27
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
     "id": "c8bb2ad967ee711086a8",
     "article_key": "74a64bfba667c53cc8161c845534e5918cd067e3fdd8f92e375a15fbe162e1d6",
     "quick_facts": [
@@ -143,169 +188,45 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "0a0160d8b6c7f28e97c6",
-    "article_key": "29eabe3b00bf9dfcfe688a1c172139edd9ab35518361453f4ee5da6640462a0d",
+    "id": "f244e535399f8e030121",
+    "article_key": "ab073471332e213614b760ecca1a96235b320494cd8d5a90b9efd105b186a711",
     "quick_facts": [
-      "The meeting was held at Jaipur on December 19, 2026.",
-      "Attendees included Shri V. Srinivas, Chief Secretary, Government of Rajasthan; Director General of Police; Principal Secretary, Finance; and various bank MDs, CEOs, and senior functionaries.",
-      "Shri Sanjay Malhotra called for financial inclusion efforts to reach people without bank accounts or coverage under insurance, pension, KCC or MSME schemes.",
-      "The meeting reviewed achievements under the Annual Credit Plan, the ongoing financial inclusion saturation campaign, and coverage of unbanked rural centres."
+      "NASA Headquarters released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP).",
+      "The solicitation seeks proposals from U.S. institutions of higher education (IHEs) for Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond.",
+      "Mandatory preliminary proposals are due January 19, 2027 at 5:00pm ET, and invited full proposals are due April 29, 2027 at 5:00pm ET.",
+      "NASA plans to make approximately three awards starting in September 2027."
     ],
     "fact_evidence": [
       {
-        "text": "The meeting was held at Jaipur on December 19, 2026.",
+        "text": "NASA Headquarters released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP).",
         "evidence_ids": [
           0
         ]
       },
       {
-        "text": "Attendees included Shri V. Srinivas, Chief Secretary, Government of Rajasthan; Director General of Police; Principal Secretary, Finance; and various bank MDs, CEOs, and senior functionaries.",
+        "text": "The solicitation seeks proposals from U.S. institutions of higher education (IHEs) for Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond.",
         "evidence_ids": [
-          1
-        ]
-      },
-      {
-        "text": "Shri Sanjay Malhotra called for financial inclusion efforts to reach people without bank accounts or coverage under insurance, pension, KCC or MSME schemes.",
-        "evidence_ids": [
-          3
-        ]
-      },
-      {
-        "text": "The meeting reviewed achievements under the Annual Credit Plan, the ongoing financial inclusion saturation campaign, and coverage of unbanked rural centres.",
-        "evidence_ids": [
-          5
-        ]
-      }
-    ],
-    "status": "insufficient_supported_facts",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "52ebae2a3a561380b96a",
-    "article_key": "0844d55ff3e4e6c55c1d5025df9bf96134102a46fc5e6b9d325e5fe5df9a97b8",
-    "quick_facts": [
-      "NASA experts sent individual particles of light between an aircraft and a ground station to advance research for secure, quantum communications.",
-      "The research was recently conducted at NASA’s Glenn Research Center in Cleveland.",
-      "NASA’s Quantum Aerospace Communications (QUARC) team designed tests to potentially address information loss in networks separated by long distances.",
-      "The first test, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.",
-      "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels."
-    ],
-    "fact_evidence": [
-      {
-        "text": "NASA experts sent individual particles of light between an aircraft and a ground station to advance research for secure, quantum communications.",
-        "evidence_ids": [
-          1
-        ]
-      },
-      {
-        "text": "The research was recently conducted at NASA’s Glenn Research Center in Cleveland.",
-        "evidence_ids": [
-          2
-        ]
-      },
-      {
-        "text": "NASA’s Quantum Aerospace Communications (QUARC) team designed tests to potentially address information loss in networks separated by long distances.",
-        "evidence_ids": [
-          8
-        ]
-      },
-      {
-        "text": "The first test, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.",
-        "evidence_ids": [
-          30
-        ]
-      },
-      {
-        "text": "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels.",
-        "evidence_ids": [
-          27
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "657c5aabdd0e1f0646a4",
-    "article_key": "001f276a612b7c103f054c1b3f29ed5f15f315ddf2c31d233cb8a60d5e5f80c4",
-    "quick_facts": [
-      "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects.",
-      "Each of the 11 new awards support concepts that have already completed the first NIAC phase.",
-      "These NIAC Phase II projects have been awarded up to $750,000 each over two years.",
-      "The purpose of these projects is to continue developing advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA."
-    ],
-    "fact_evidence": [
-      {
-        "text": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects.",
-        "evidence_ids": [
-          1
-        ]
-      },
-      {
-        "text": "Each of the 11 new awards support concepts that have already completed the first NIAC phase.",
-        "evidence_ids": [
+          1,
+          3,
           4
         ]
       },
       {
-        "text": "These NIAC Phase II projects have been awarded up to $750,000 each over two years.",
+        "text": "Mandatory preliminary proposals are due January 19, 2027 at 5:00pm ET, and invited full proposals are due April 29, 2027 at 5:00pm ET.",
         "evidence_ids": [
-          5
+          0,
+          12
         ]
       },
       {
-        "text": "The purpose of these projects is to continue developing advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA.",
+        "text": "NASA plans to make approximately three awards starting in September 2027.",
         "evidence_ids": [
-          5
+          8,
+          9
         ]
       }
     ],
     "status": "insufficient_supported_facts",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "7130fc2768d7a5fb6ee6",
-    "article_key": "efcacb7a6e8409dbced973344b0ce042a40aa79fbfb4667c82a22ec8602e3816",
-    "quick_facts": [
-      "Venus clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars.",
-      "A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth for analysis.",
-      "The team has demonstrated an aerosol collector, a concentrated-sulfuric-acid sample-handling system, and balloon and parachute prototypes.",
-      "This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission.",
-      "A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability."
-    ],
-    "fact_evidence": [
-      {
-        "text": "Venus clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars.",
-        "evidence_ids": [
-          1
-        ]
-      },
-      {
-        "text": "A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth for analysis.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "The team has demonstrated an aerosol collector, a concentrated-sulfuric-acid sample-handling system, and balloon and parachute prototypes.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission.",
-        "evidence_ids": [
-          6
-        ]
-      },
-      {
-        "text": "A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability.",
-        "evidence_ids": [
-          13
-        ]
-      }
-    ],
-    "status": "complete",
     "verification": "ai_source_check_not_independent"
   }
 ]

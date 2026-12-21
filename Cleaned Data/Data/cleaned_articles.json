@@ -136,6 +136,105 @@
     "publication_ready": false
   },
   {
+    "id": "52ebae2a3a561380b96a",
+    "title": "NASA Takes Quantum Communications to Skies",
+    "source_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+    "source_urls": [
+      "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+    ],
+    "published": "2026-12-18T19:22:10+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "52ebae2a3a561380b96a",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 80,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Successful airborne quantum communication link test using laser technology, Oct 2026",
+      "entity": "NASA Glenn Research Center"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) In October 2026, researchers at NASA’s Glenn Research Center in Cleveland prepared to take off in the PC-12 aircraft to test quantum communications links.\n\nNASA/Jef Janis In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.\n\nThis research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum networks, which could transmit information more efficiently and securely, advancing aviation and space exploration.\n\nThe research involved a NASA Pilatus PC-12 aircraft flying with laser communication equipment aboard.\n\nEngineers tracked it in real time using a rooftop telescope system at NASA Glenn’s Aerospace Communications Facility, which kept a precise line of sight to maintain the laser quantum link.\n\nNASA/Jef Janis NASA’s Quantum Aerospace Communications (QUARC) team designed the tests to potentially address a challenge for quantum communications: information loss in networks separated by long distances.\n\nQuantum information can be stored in tiny particles of light called photons, allowing for highly secure connections.\n\nOne important property in quantum physics is entanglement, a close connection between particles even when they are far apart.\n\nAirborne technology could complement fiber-optic cables by connecting networks across difficult terrain or it could facilitate connections when aircraft, spacecraft, or other moving platforms need to exchange information.\n\nThe team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels.\n\nThe first, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.\n\nNext, the team plans to distribute entanglement between distant locations.\n\nFinally, the team will explore linking connections through entanglement swapping, which joins separate networks.\n\nNASA Glenn leads hardware development and flight-ready engineering for QUARC.\n\nNASA’s Ames Research Center in California’s Silicon Valley provides quantum computing and data analysis through its Quantum Applications and Information Laboratory.\n\nThe PC-12 aircraft from NASA’s Armstrong Flight Research Center in Edwards, California, carries the technology into the air for real-world flight tests.",
+    "article_method": "extractive_modular",
+    "source_hash": "e87a392ba24028e287e0fa7573752508c0409b8a2e206ec0a38b0ef3a34ce545",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) In October 2026, researchers at NASA’s Glenn Research Center in Cleveland prepared to take off in the PC-12 aircraft to test quantum communications links."
+      },
+      {
+        "id": 1,
+        "text": "NASA/Jef Janis In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications."
+      },
+      {
+        "id": 2,
+        "text": "This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum networks, which could transmit information more efficiently and securely, advancing aviation and space exploration."
+      },
+      {
+        "id": 3,
+        "text": "The research involved a NASA Pilatus PC-12 aircraft flying with laser communication equipment aboard."
+      },
+      {
+        "id": 4,
+        "text": "Engineers tracked it in real time using a rooftop telescope system at NASA Glenn’s Aerospace Communications Facility, which kept a precise line of sight to maintain the laser quantum link."
+      },
+      {
+        "id": 8,
+        "text": "NASA/Jef Janis NASA’s Quantum Aerospace Communications (QUARC) team designed the tests to potentially address a challenge for quantum communications: information loss in networks separated by long distances."
+      },
+      {
+        "id": 11,
+        "text": "Quantum information can be stored in tiny particles of light called photons, allowing for highly secure connections."
+      },
+      {
+        "id": 14,
+        "text": "One important property in quantum physics is entanglement, a close connection between particles even when they are far apart."
+      },
+      {
+        "id": 19,
+        "text": "Airborne technology could complement fiber-optic cables by connecting networks across difficult terrain or it could facilitate connections when aircraft, spacecraft, or other moving platforms need to exchange information."
+      },
+      {
+        "id": 27,
+        "text": "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels."
+      },
+      {
+        "id": 30,
+        "text": "The first, which concluded in December, proved a quantum signal could travel between an aircraft and the ground."
+      },
+      {
+        "id": 31,
+        "text": "Next, the team plans to distribute entanglement between distant locations."
+      },
+      {
+        "id": 32,
+        "text": "Finally, the team will explore linking connections through entanglement swapping, which joins separate networks."
+      },
+      {
+        "id": 39,
+        "text": "NASA Glenn leads hardware development and flight-ready engineering for QUARC."
+      },
+      {
+        "id": 41,
+        "text": "NASA’s Ames Research Center in California’s Silicon Valley provides quantum computing and data analysis through its Quantum Applications and Information Laboratory."
+      },
+      {
+        "id": 42,
+        "text": "The PC-12 aircraft from NASA’s Armstrong Flight Research Center in Edwards, California, carries the technology into the air for real-world flight tests."
+      }
+    ],
+    "topic": "NASA Glenn Research Center",
+    "event": "Successful airborne quantum communication link test using laser technology, Oct 2026",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
     "id": "c8bb2ad967ee711086a8",
     "title": "The New CAFE Norms (2027–2032)",
     "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151314",
@@ -253,13 +352,13 @@
     "date_status": "feed_date",
     "classification": {
       "id": "f0fc7e3dd2a16d8298b3",
-      "upsc": 85,
+      "upsc": 80,
       "banking": 0,
       "ssc": 75,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "Integration of DraGNS (Gamma-ray and Neutron Spectrometer) for the Dragonfly mission to Titan, November 2026",
-      "entity": "NASA Dragonfly Mission"
+      "event": "Integration of DraGNS instrument for Dragonfly mission to Titan, Nov 2026",
+      "entity": "Johns Hopkins Applied Physics Laboratory"
     },
     "exam_labels": [
       "upsc",
@@ -347,79 +446,29 @@
         "text": "Dragonfly is the fourth mission in NASA’s New Frontiers Program, managed by NASA’s Marshall Space Flight Center in Huntsville, Alabama, for the agency’s Science Mission Directorate in Washington."
       }
     ],
-    "topic": "NASA Dragonfly Mission",
-    "event": "Integration of DraGNS (Gamma-ray and Neutron Spectrometer) for the Dragonfly mission to Titan, November 2026",
+    "topic": "Johns Hopkins Applied Physics Laboratory",
+    "event": "Integration of DraGNS instrument for Dragonfly mission to Titan, Nov 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
   },
   {
-    "id": "0a0160d8b6c7f28e97c6",
-    "title": "171st Special SLBC Meeting for the State of Rajasthan",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225",
+    "id": "f244e535399f8e030121",
+    "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+    "source_url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
     "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64225"
+      "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
     ],
-    "published": "2026-12-19T17:25:00+05:30",
+    "published": "2026-12-18T23:22:21+00:00",
     "date_status": "feed_date",
     "classification": {
-      "id": "0a0160d8b6c7f28e97c6",
-      "upsc": 40,
-      "banking": 75,
-      "ssc": 50,
-      "category": "Banking & Economy",
-      "eligible": true,
-      "event": "171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "banking"
-    ],
-    "primary_exam": "banking",
-    "article": "Press Releases\n| () | \n| Date : Dec 19, 2026 | \n| 171st Special SLBC Meeting for the State of Rajasthan | \n| Shri Sanjay Malhotra, Governor, Reserve Bank of India, presided over the 171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, held at Jaipur on December 19, 2026.\n\nThe meeting was attended by Shri V. Srinivas, Chief Secretary, Government of Rajasthan; Director General of Police; Principal Secretary, Finance; Additional Secretary, Department of Financial Services, Government of India; MDs and CEOs of Bank of Baroda and AU Small Finance Bank; ED, Punjab National Bank; senior functionaries of the State Government, Reserve Bank and zonal/state heads of banks.\n\nHe called for financial inclusion efforts to reach people who do not yet have bank accounts or are not covered under insurance, pension, KCC or MSME schemes.\n\nThe meeting reviewed the achievement under the Annual Credit Plan, the ongoing financial inclusion saturation campaign, and the coverage of unbanked rural centres.",
-    "article_method": "extractive_modular",
-    "source_hash": "98143f7f12ff8e59d8a62197ba77a086f21161fcc54cad383da974a89ccc8f19",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Press Releases\n| () | \n| Date : Dec 19, 2026 | \n| 171st Special SLBC Meeting for the State of Rajasthan | \n| Shri Sanjay Malhotra, Governor, Reserve Bank of India, presided over the 171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, held at Jaipur on December 19, 2026."
-      },
-      {
-        "id": 1,
-        "text": "The meeting was attended by Shri V. Srinivas, Chief Secretary, Government of Rajasthan; Director General of Police; Principal Secretary, Finance; Additional Secretary, Department of Financial Services, Government of India; MDs and CEOs of Bank of Baroda and AU Small Finance Bank; ED, Punjab National Bank; senior functionaries of the State Government, Reserve Bank and zonal/state heads of banks."
-      },
-      {
-        "id": 3,
-        "text": "He called for financial inclusion efforts to reach people who do not yet have bank accounts or are not covered under insurance, pension, KCC or MSME schemes."
-      },
-      {
-        "id": 5,
-        "text": "The meeting reviewed the achievement under the Annual Credit Plan, the ongoing financial inclusion saturation campaign, and the coverage of unbanked rural centres."
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "171st Special State Level Bankers’ Committee (SLBC) meeting for Rajasthan, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "52ebae2a3a561380b96a",
-    "title": "NASA Takes Quantum Communications to Skies",
-    "source_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-    "source_urls": [
-      "https://www.nasa.gov/aeronautics/quantum-communications-first/"
-    ],
-    "published": "2026-12-18T19:22:10+00:00",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "52ebae2a3a561380b96a",
+      "id": "f244e535399f8e030121",
       "upsc": 75,
       "banking": 0,
       "ssc": 70,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "Successful test of airborne quantum communication links using laser-based photon transmission, October 2026",
+      "event": "NASA solicitation for SmallSat Technology Partnerships focusing on Cislunar Space autonomy, Jan 2027",
       "entity": "NASA"
     },
     "exam_labels": [
@@ -427,230 +476,53 @@
       "ssc"
     ],
     "primary_exam": "upsc",
-    "article": "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) In October 2026, researchers at NASA’s Glenn Research Center in Cleveland prepared to take off in the PC-12 aircraft to test quantum communications links.\n\nNASA/Jef Janis In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.\n\nThis research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum networks, which could transmit information more efficiently and securely, advancing aviation and space exploration.\n\nThe research involved a NASA Pilatus PC-12 aircraft flying with laser communication equipment aboard.\n\nEngineers tracked it in real time using a rooftop telescope system at NASA Glenn’s Aerospace Communications Facility, which kept a precise line of sight to maintain the laser quantum link.\n\nNASA/Jef Janis NASA’s Quantum Aerospace Communications (QUARC) team designed the tests to potentially address a challenge for quantum communications: information loss in networks separated by long distances.\n\nQuantum information can be stored in tiny particles of light called photons, allowing for highly secure connections.\n\nOne important property in quantum physics is entanglement, a close connection between particles even when they are far apart.\n\nAirborne technology could complement fiber-optic cables by connecting networks across difficult terrain or it could facilitate connections when aircraft, spacecraft, or other moving platforms need to exchange information.\n\nThe team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels.\n\nThe first, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.\n\nNext, the team plans to distribute entanglement between distant locations.\n\nFinally, the team will explore linking connections through entanglement swapping, which joins separate networks.\n\nNASA Glenn leads hardware development and flight-ready engineering for QUARC.\n\nNASA’s Ames Research Center in California’s Silicon Valley provides quantum computing and data analysis through its Quantum Applications and Information Laboratory.\n\nThe PC-12 aircraft from NASA’s Armstrong Flight Research Center in Edwards, California, carries the technology into the air for real-world flight tests.",
+    "article": "Credit: NASA/GSFC-SVS Mandatory Preliminary Proposal Due: January 19, 2027 at 5:00pm ET Invited Full Proposal Due: April 29, 2027 at 5:00pm ET Description: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled “Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).” The solicitation is available by opening the NSPIRES homepage at https://nspires.nasaprs.com/, selecting “Open” under “Solicitations,” and searching ” Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP)” under Keywords, or directly via https://solicitation.nasaprs.com/NNH26ZTR001N-26ESI_B8.\n\nThrough ESI, Space Technology Research Grants (STRG) Program within RTMD solicits proposals from U.S. institutions of higher education (IHEs) for innovative, early-stage space technology research of high priority to NASA.\n\nThe solicitation exclusively seeks proposals that are responsive to the following topic: Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond.\n\nOnly U.S. IHEs are eligible to submit proposals to this Appendix.\n\nThe Principal Investigator (PI) must be either a tenured faculty member or an untenured faculty member on the tenure track from the proposing IHE.\n\nThis solicitation requires partnering between the IHE and a NASA Center or Jet Propulsion Laboratory.\n\nAwards are planned to start in September 2027.\n\nNASA plans to make approximately three awards as a result of this solicitation, subject to the receipt of meritorious proposals and the availability of funds.\n\nProposals are being solicited via a two-step process where preliminary proposals are mandatory and only those invited may submit a full proposal.\n\nMandatory preliminary proposals are due on or before January 19, 2027, 5 pm Eastern, and the target deadline for invited full proposals is April 29, 2027, 5 pm Eastern.",
     "article_method": "extractive_modular",
-    "source_hash": "4ae3963ea6e9b7b26aeba68c7ee70ce8303e12d3b0db8943ae1da9a583581b14",
+    "source_hash": "898be14f80e62a2fe377a1f92d4cb1b43f681813888453d4834268a90c492901",
     "selected_sentences": [
       {
         "id": 0,
-        "text": "4 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) In October 2026, researchers at NASA’s Glenn Research Center in Cleveland prepared to take off in the PC-12 aircraft to test quantum communications links."
+        "text": "Credit: NASA/GSFC-SVS Mandatory Preliminary Proposal Due: January 19, 2027 at 5:00pm ET Invited Full Proposal Due: April 29, 2027 at 5:00pm ET Description: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled “Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).” The solicitation is available by opening the NSPIRES homepage at https://nspires.nasaprs.com/, selecting “Open” under “Solicitations,” and searching ” Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP)” under Keywords, or directly via https://solicitation.nasaprs.com/NNH26ZTR001N-26ESI_B8."
       },
       {
         "id": 1,
-        "text": "NASA/Jef Janis In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications."
-      },
-      {
-        "id": 2,
-        "text": "This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum networks, which could transmit information more efficiently and securely, advancing aviation and space exploration."
+        "text": "Through ESI, Space Technology Research Grants (STRG) Program within RTMD solicits proposals from U.S. institutions of higher education (IHEs) for innovative, early-stage space technology research of high priority to NASA."
       },
       {
         "id": 3,
-        "text": "The research involved a NASA Pilatus PC-12 aircraft flying with laser communication equipment aboard."
+        "text": "The solicitation exclusively seeks proposals that are responsive to the following topic: Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond."
       },
       {
         "id": 4,
-        "text": "Engineers tracked it in real time using a rooftop telescope system at NASA Glenn’s Aerospace Communications Facility, which kept a precise line of sight to maintain the laser quantum link."
-      },
-      {
-        "id": 8,
-        "text": "NASA/Jef Janis NASA’s Quantum Aerospace Communications (QUARC) team designed the tests to potentially address a challenge for quantum communications: information loss in networks separated by long distances."
-      },
-      {
-        "id": 11,
-        "text": "Quantum information can be stored in tiny particles of light called photons, allowing for highly secure connections."
-      },
-      {
-        "id": 14,
-        "text": "One important property in quantum physics is entanglement, a close connection between particles even when they are far apart."
-      },
-      {
-        "id": 19,
-        "text": "Airborne technology could complement fiber-optic cables by connecting networks across difficult terrain or it could facilitate connections when aircraft, spacecraft, or other moving platforms need to exchange information."
-      },
-      {
-        "id": 27,
-        "text": "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels."
-      },
-      {
-        "id": 30,
-        "text": "The first, which concluded in December, proved a quantum signal could travel between an aircraft and the ground."
-      },
-      {
-        "id": 31,
-        "text": "Next, the team plans to distribute entanglement between distant locations."
-      },
-      {
-        "id": 32,
-        "text": "Finally, the team will explore linking connections through entanglement swapping, which joins separate networks."
-      },
-      {
-        "id": 39,
-        "text": "NASA Glenn leads hardware development and flight-ready engineering for QUARC."
-      },
-      {
-        "id": 41,
-        "text": "NASA’s Ames Research Center in California’s Silicon Valley provides quantum computing and data analysis through its Quantum Applications and Information Laboratory."
-      },
-      {
-        "id": 42,
-        "text": "The PC-12 aircraft from NASA’s Armstrong Flight Research Center in Edwards, California, carries the technology into the air for real-world flight tests."
-      }
-    ],
-    "topic": "NASA",
-    "event": "Successful test of airborne quantum communication links using laser-based photon transmission, October 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "657c5aabdd0e1f0646a4",
-    "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-    "source_url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-    "source_urls": [
-      "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
-    ],
-    "published": "2026-12-18T15:42:24+00:00",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "657c5aabdd0e1f0646a4",
-      "upsc": 75,
-      "banking": 0,
-      "ssc": 70,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "NASA NIAC Phase II awards for 11 aerospace research concepts, Dec 2026",
-      "entity": "NASA"
-    },
-    "exam_labels": [
-      "upsc",
-      "ssc"
-    ],
-    "primary_exam": "upsc",
-    "article": "NASA, from left: Gyula Greschik, Dakota Labine, Ge-Cheng Zha, Kenneth Carpenter, Robert Hinshaw, John Mather, Christopher Carr NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.\n\nEach of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas.\n\nFollowing their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA.\n\nThe 11 concepts chosen for 2026 NIAC Phase II awards are: A Lunar Long-Baseline Optical Imaging Interferometer would use multiple coordinated telescopes on the Moon to capture extraordinarily detailed images of stars and black holes, advancing our understanding of the universe and paving the way for future imaging of nearby exoplanets.\n\nHybrid Observatory for Earthlike Exoplanets would use a giant, space-based starshade to block starlight so powerful ground-based telescopes could analyze Earth-like planets for potential signs of life, including water and oxygen.\n\nMitoMars is a potential therapy that would deliver healthy mitochondria to radiation-damaged cells to restore their function, potentially protecting astronauts on deep-space missions and benefiting treatments for diseases on Earth.\n\nMars Aerial and Ground Global Intelligent Explorer is a proposed solar-powered, vertical-takeoff-and-landing aircraft that would travel more than 24,855 miles (40,000 kilometers) across Mars in a Martian year, studying its atmosphere, magnetic history, methane and subsurface water ice to advance planetary science and future human exploration.\n\nExploring Venus with Electrolysis is a developing technology that could enable future Venusian research balloons to replenish their lifting gas from elements of the atmosphere while also generating electricity at night – potentially enabling long-duration atmospheric exploration of Venus.\n\nVenus Atmosphere and Cloud Particle Sample Return for Astrobiology is a proposed mission that would collect particles from Venus’ sulfuric acid clouds and return them to Earth for detailed analysis, helping scientists investigate complex chemistry, potential habitability and the possibility of life in Venus’ atmosphere.\n\nStructure Free Sail for Solar Polar Observation is an innovative solar sail that would use an ultra-thin, light-diffracting ribbon to propel spacecraft into challenging trajectories, potentially enabling lower-cost missions to study the Sun’s poles and explore the inner solar system.\n\nThe Agnostic Life Finder would process and concentrate large samples of melted Martian ice to detect potential genetic polymers beyond DNA and RNA, improving the search for unfamiliar forms of life on Mars.\n\nStudying Torpor in Animals for Space-health in Humans would examine animal hibernation in microgravity using advanced physiological monitoring technology to help determine whether torpor – a state of decreased physical and metabolic activity – could protect astronauts from muscle and bone loss, blood clots and other hazards of long-duration spaceflight.\n\nLegged Exploration Across the Plume would deploy teams of small jumping robots to explore the icy surface of Saturn’s moon Enceladus and sample material from its ocean-derived plumes.\n\nThinkPlatform is a concept for an autonomous orbital shipyard using robotic construction and welding to build, repair, and reuse massive spacecraft in orbit, potentially reducing transportation costs and enabling future missions to Mars and beyond.",
-    "article_method": "extractive_modular",
-    "source_hash": "c26b52c727d62d64a8a18943c7f9f3d123941568fe6ffca6fec12a9e7e2fe9a9",
-    "selected_sentences": [
-      {
-        "id": 1,
-        "text": "NASA, from left: Gyula Greschik, Dakota Labine, Ge-Cheng Zha, Kenneth Carpenter, Robert Hinshaw, John Mather, Christopher Carr NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons."
-      },
-      {
-        "id": 4,
-        "text": "Each of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas."
+        "text": "Only U.S. IHEs are eligible to submit proposals to this Appendix."
       },
       {
         "id": 5,
-        "text": "Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA."
-      },
-      {
-        "id": 7,
-        "text": "The 11 concepts chosen for 2026 NIAC Phase II awards are: A Lunar Long-Baseline Optical Imaging Interferometer would use multiple coordinated telescopes on the Moon to capture extraordinarily detailed images of stars and black holes, advancing our understanding of the universe and paving the way for future imaging of nearby exoplanets."
-      },
-      {
-        "id": 8,
-        "text": "Hybrid Observatory for Earthlike Exoplanets would use a giant, space-based starshade to block starlight so powerful ground-based telescopes could analyze Earth-like planets for potential signs of life, including water and oxygen."
-      },
-      {
-        "id": 9,
-        "text": "MitoMars is a potential therapy that would deliver healthy mitochondria to radiation-damaged cells to restore their function, potentially protecting astronauts on deep-space missions and benefiting treatments for diseases on Earth."
-      },
-      {
-        "id": 10,
-        "text": "Mars Aerial and Ground Global Intelligent Explorer is a proposed solar-powered, vertical-takeoff-and-landing aircraft that would travel more than 24,855 miles (40,000 kilometers) across Mars in a Martian year, studying its atmosphere, magnetic history, methane and subsurface water ice to advance planetary science and future human exploration."
-      },
-      {
-        "id": 11,
-        "text": "Exploring Venus with Electrolysis is a developing technology that could enable future Venusian research balloons to replenish their lifting gas from elements of the atmosphere while also generating electricity at night – potentially enabling long-duration atmospheric exploration of Venus."
-      },
-      {
-        "id": 12,
-        "text": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology is a proposed mission that would collect particles from Venus’ sulfuric acid clouds and return them to Earth for detailed analysis, helping scientists investigate complex chemistry, potential habitability and the possibility of life in Venus’ atmosphere."
-      },
-      {
-        "id": 13,
-        "text": "Structure Free Sail for Solar Polar Observation is an innovative solar sail that would use an ultra-thin, light-diffracting ribbon to propel spacecraft into challenging trajectories, potentially enabling lower-cost missions to study the Sun’s poles and explore the inner solar system."
-      },
-      {
-        "id": 14,
-        "text": "The Agnostic Life Finder would process and concentrate large samples of melted Martian ice to detect potential genetic polymers beyond DNA and RNA, improving the search for unfamiliar forms of life on Mars."
-      },
-      {
-        "id": 15,
-        "text": "Studying Torpor in Animals for Space-health in Humans would examine animal hibernation in microgravity using advanced physiological monitoring technology to help determine whether torpor – a state of decreased physical and metabolic activity – could protect astronauts from muscle and bone loss, blood clots and other hazards of long-duration spaceflight."
-      },
-      {
-        "id": 16,
-        "text": "Legged Exploration Across the Plume would deploy teams of small jumping robots to explore the icy surface of Saturn’s moon Enceladus and sample material from its ocean-derived plumes."
-      },
-      {
-        "id": 18,
-        "text": "ThinkPlatform is a concept for an autonomous orbital shipyard using robotic construction and welding to build, repair, and reuse massive spacecraft in orbit, potentially reducing transportation costs and enabling future missions to Mars and beyond."
-      }
-    ],
-    "topic": "NASA",
-    "event": "NASA NIAC Phase II awards for 11 aerospace research concepts, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "7130fc2768d7a5fb6ee6",
-    "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-    "source_url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-    "source_urls": [
-      "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
-    ],
-    "published": "2026-12-18T15:27:54+00:00",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "7130fc2768d7a5fb6ee6",
-      "upsc": 72,
-      "banking": 0,
-      "ssc": 65,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "NASA research project for Venus atmosphere and cloud particle sample return",
-      "entity": "NASA"
-    },
-    "exam_labels": [
-      "upsc"
-    ],
-    "primary_exam": "upsc",
-    "article": "Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known to host concentrated sulfuric acid in nature.\n\nLongstanding puzzles remain (an unidentified ultraviolet absorber that takes up roughly half the incident solar energy, a lower haze recently attributed to infalling cosmic dust, and laboratory evidence that organic molecules can persist in concentrated sulfuric acid), raising open questions about whether a carbon cycle operates in Venus’ clouds and what limit of chemical complexity is achievable in concentrated sulfuric acid.\n\nA NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth, where state-of-the-art instruments can analyze them far beyond what is possible in situ.\n\nSince Phase I, the team has demonstrated an aerosol collector in the laboratory and field, built and tested a concentrated-sulfuric-acid sample-handling system, and fabricated and flight-tested balloon and parachute prototypes for a precursor habitability mission.\n\nGoals and Objectives This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start.\n\nTasks address: (1) holistic mission design; (2) balloon inflation modeling and test; (3) the Venus Ascent Vehicle; (4) Venus orbit rendezvous and relay communications; (5) the sample-return capsule and Earth reentry; and (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned.\n\nA returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability.",
-    "article_method": "extractive_modular",
-    "source_hash": "7d20ecb01414316e1686830be66f475d855e6eac0fb1d2973b595029a6a14d0b",
-    "selected_sentences": [
-      {
-        "id": 1,
-        "text": "Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known to host concentrated sulfuric acid in nature."
-      },
-      {
-        "id": 2,
-        "text": "Longstanding puzzles remain (an unidentified ultraviolet absorber that takes up roughly half the incident solar energy, a lower haze recently attributed to infalling cosmic dust, and laboratory evidence that organic molecules can persist in concentrated sulfuric acid), raising open questions about whether a carbon cycle operates in Venus’ clouds and what limit of chemical complexity is achievable in concentrated sulfuric acid."
-      },
-      {
-        "id": 4,
-        "text": "A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth, where state-of-the-art instruments can analyze them far beyond what is possible in situ."
-      },
-      {
-        "id": 5,
-        "text": "Since Phase I, the team has demonstrated an aerosol collector in the laboratory and field, built and tested a concentrated-sulfuric-acid sample-handling system, and fabricated and flight-tested balloon and parachute prototypes for a precursor habitability mission."
+        "text": "The Principal Investigator (PI) must be either a tenured faculty member or an untenured faculty member on the tenure track from the proposing IHE."
       },
       {
         "id": 6,
-        "text": "Goals and Objectives This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start."
+        "text": "This solicitation requires partnering between the IHE and a NASA Center or Jet Propulsion Laboratory."
+      },
+      {
+        "id": 8,
+        "text": "Awards are planned to start in September 2027."
       },
       {
         "id": 9,
-        "text": "Tasks address: (1) holistic mission design; (2) balloon inflation modeling and test; (3) the Venus Ascent Vehicle; (4) Venus orbit rendezvous and relay communications; (5) the sample-return capsule and Earth reentry; and (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned."
+        "text": "NASA plans to make approximately three awards as a result of this solicitation, subject to the receipt of meritorious proposals and the availability of funds."
       },
       {
-        "id": 13,
-        "text": "A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability."
+        "id": 11,
+        "text": "Proposals are being solicited via a two-step process where preliminary proposals are mandatory and only those invited may submit a full proposal."
+      },
+      {
+        "id": 12,
+        "text": "Mandatory preliminary proposals are due on or before January 19, 2027, 5 pm Eastern, and the target deadline for invited full proposals is April 29, 2027, 5 pm Eastern."
       }
     ],
     "topic": "NASA",
-    "event": "NASA research project for Venus atmosphere and cloud particle sample return",
+    "event": "NASA solicitation for SmallSat Technology Partnerships focusing on Cislunar Space autonomy, Jan 2027",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
