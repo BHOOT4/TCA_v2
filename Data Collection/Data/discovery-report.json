@@ -1,9 +1,9 @@
 {
-  "topics": 1,
+  "topics": 0,
   "sources": [
     {
       "source": "https://www.pib.gov.in/AllFactsheet.aspx?lang=1&reg=3",
-      "topics": 1
+      "topics": 0
     },
     {
       "source": "https://www.pib.gov.in/ViewBackgrounder.aspx?MenuId=52&lang=1&reg=3",
