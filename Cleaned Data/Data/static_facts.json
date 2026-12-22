@@ -1,7 +1,7 @@
 [
   {
-    "id": "ed09da3c4081a02c8fe9",
-    "article_key": "1c86697ab88ebf983b9b238729584042e3e0ee0749f1763b43cac5f0ecbbeb86",
+    "id": "ac6ca32d71ab1186d2e6",
+    "article_key": "c963bf33eca8324cd7ada9dde59ee5f689a6d04349a3cc07e1bd6e36f1542367",
     "topic": "reserve bank of india",
     "static_facts": [],
     "status": "pending",
@@ -9,8 +9,24 @@
     "review_required": true
   },
   {
-    "id": "52ebae2a3a561380b96a",
-    "article_key": "95a70e6686e7451a8b751efc19254dd21e96a4e5dc332b96e283afe8de6959e3",
+    "id": "8bcbcc29150b9503880c",
+    "article_key": "0420a47f16fe101a6ca0635a053732ef67dd8e9d18bde702cd3edffef92ffc31",
+    "topic": "nancy grace roman space telescope",
+    "static_facts": [
+      {
+        "fact": "Nancy Grace Roman Space Telescope — Named after: Nancy Roman.",
+        "source": "https://www.wikidata.org/wiki/Q7998593",
+        "reference_url": "https://www.wiareport.com/2020/06/nasa-names-its-new-space-telescope-after-nancy-grace-roman/",
+        "verification": "reference_present_not_independently_checked"
+      }
+    ],
+    "status": "reference_review_required",
+    "count": 1,
+    "review_required": true
+  },
+  {
+    "id": "bad74d8359e6338c0190",
+    "article_key": "9143b1815aaf2a384f4fcfbf3f79a87ece826f731b378bfac65275c6cbcd7a70",
     "topic": "national aeronautics and space administration",
     "static_facts": [],
     "status": "pending",
@@ -18,27 +34,9 @@
     "review_required": true
   },
   {
-    "id": "c8bb2ad967ee711086a8",
-    "article_key": "74a64bfba667c53cc8161c845534e5918cd067e3fdd8f92e375a15fbe162e1d6",
-    "topic": "ministry of power",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "f0fc7e3dd2a16d8298b3",
-    "article_key": "375d44d9eefef6f5165c2b9dd46ad69cd711940cdcd289f62e97d96c75b42bcd",
-    "topic": "johns hopkins applied physics laboratory",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "f244e535399f8e030121",
-    "article_key": "ab073471332e213614b760ecca1a96235b320494cd8d5a90b9efd105b186a711",
-    "topic": "national aeronautics and space administration",
+    "id": "d9434e5452933b408477",
+    "article_key": "4502bbf2acf4f4c5178469216f7342feadf8cb3fb3ac207769c222ff97fd0555",
+    "topic": "financial stability and development council",
     "static_facts": [],
     "status": "pending",
     "count": 0,

@@ -37,5 +37,20 @@
   "johns hopkins applied physics laboratory": {
     "facts": [],
     "status": "pending"
+  },
+  "financial stability and development council": {
+    "facts": [],
+    "status": "pending"
+  },
+  "nancy grace roman space telescope": {
+    "facts": [
+      {
+        "fact": "Nancy Grace Roman Space Telescope — Named after: Nancy Roman.",
+        "source": "https://www.wikidata.org/wiki/Q7998593",
+        "reference_url": "https://www.wiareport.com/2020/06/nasa-names-its-new-space-telescope-after-nancy-grace-roman/",
+        "verification": "reference_present_not_independently_checked"
+      }
+    ],
+    "status": "reference_review_required"
   }
 }

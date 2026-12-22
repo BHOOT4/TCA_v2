@@ -1,93 +1,44 @@
 [
   {
-    "id": "ed09da3c4081a02c8fe9",
-    "article_key": "1c86697ab88ebf983b9b238729584042e3e0ee0749f1763b43cac5f0ecbbeb86",
+    "id": "ac6ca32d71ab1186d2e6",
+    "article_key": "c963bf33eca8324cd7ada9dde59ee5f689a6d04349a3cc07e1bd6e36f1542367",
     "quick_facts": [
-      "The sixty fourth meeting of the Monetary Policy Committee (MPC) was held from December 2 to 4, 2026.",
-      "The meeting was chaired by Shri Sanjay Malhotra, Governor, and attended by Dr. Nagesh Kumar, Shri Saugata Bhattacharya, Professor Ram Singh, Dr. Poonam Gupta and Shri Indranil Bhattacharyya.",
-      "The MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent.",
-      "The standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent.",
-      "The MPC also decided to retain the stance of calibrated tightening."
+      "The Reserve Bank of India issued the draft Master Direction - Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 on June 25, 2026.",
+      "The draft directions sought feedback from banks, market participants, investors and other interested stakeholders.",
+      "The final Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026, has been issued today, Dec 21, 2026.",
+      "Feedback received on the draft directions was examined and incorporated into the final Directions.",
+      "The Master Direction – Reserve Bank of India (Repurchase Transactions (Repo)) Directions, 2025, was updated to include market timings for repo transactions and a provision for the repo of a security sold in an outright transaction."
     ],
     "fact_evidence": [
       {
-        "text": "The sixty fourth meeting of the Monetary Policy Committee (MPC) was held from December 2 to 4, 2026.",
+        "text": "The Reserve Bank of India issued the draft Master Direction - Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026 on June 25, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The draft directions sought feedback from banks, market participants, investors and other interested stakeholders.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The final Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026, has been issued today, Dec 21, 2026.",
         "evidence_ids": [
           0,
-          9
+          5
         ]
       },
       {
-        "text": "The meeting was chaired by Shri Sanjay Malhotra, Governor, and attended by Dr. Nagesh Kumar, Shri Saugata Bhattacharya, Professor Ram Singh, Dr. Poonam Gupta and Shri Indranil Bhattacharyya.",
-        "evidence_ids": [
-          2,
-          9,
-          10
-        ]
-      },
-      {
-        "text": "The MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent.",
-        "evidence_ids": [
-          12,
-          68
-        ]
-      },
-      {
-        "text": "The standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent.",
-        "evidence_ids": [
-          13
-        ]
-      },
-      {
-        "text": "The MPC also decided to retain the stance of calibrated tightening.",
-        "evidence_ids": [
-          14,
-          70
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "52ebae2a3a561380b96a",
-    "article_key": "95a70e6686e7451a8b751efc19254dd21e96a4e5dc332b96e283afe8de6959e3",
-    "quick_facts": [
-      "NASA experts sent individual particles of light between an aircraft and a ground station to advance research for secure, quantum communications.",
-      "The research was recently conducted at NASA’s Glenn Research Center in Cleveland.",
-      "NASA’s Quantum Aerospace Communications (QUARC) team designed tests to potentially address information loss in networks separated by long distances.",
-      "The first test, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.",
-      "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels."
-    ],
-    "fact_evidence": [
-      {
-        "text": "NASA experts sent individual particles of light between an aircraft and a ground station to advance research for secure, quantum communications.",
-        "evidence_ids": [
-          1
-        ]
-      },
-      {
-        "text": "The research was recently conducted at NASA’s Glenn Research Center in Cleveland.",
+        "text": "Feedback received on the draft directions was examined and incorporated into the final Directions.",
         "evidence_ids": [
           2
         ]
       },
       {
-        "text": "NASA’s Quantum Aerospace Communications (QUARC) team designed tests to potentially address information loss in networks separated by long distances.",
+        "text": "The Master Direction – Reserve Bank of India (Repurchase Transactions (Repo)) Directions, 2025, was updated to include market timings for repo transactions and a provision for the repo of a security sold in an outright transaction.",
         "evidence_ids": [
-          8
-        ]
-      },
-      {
-        "text": "The first test, which concluded in December, proved a quantum signal could travel between an aircraft and the ground.",
-        "evidence_ids": [
-          30
-        ]
-      },
-      {
-        "text": "The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels.",
-        "evidence_ids": [
-          27
+          7
         ]
       }
     ],
@@ -95,92 +46,76 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "c8bb2ad967ee711086a8",
-    "article_key": "74a64bfba667c53cc8161c845534e5918cd067e3fdd8f92e375a15fbe162e1d6",
+    "id": "8bcbcc29150b9503880c",
+    "article_key": "0420a47f16fe101a6ca0635a053732ef67dd8e9d18bde702cd3edffef92ffc31",
     "quick_facts": [
-      "Corporate Average Fuel Economy (CAFE) norms were introduced under the Energy Conservation Act, 2001, to set fuel consumption limits for the overall fleet of each carmaker.",
-      "The new CAFE norms will cover the period from April 1, 2027, to March 31, 2032, for new M1 passenger vehicles manufactured or imported for sale in India.",
-      "At a reference weight of 1,229 kg, the benchmark starts at 3.996 litres per 100 km in 2027–28 and reaches 3.3273 litres per 100 km in 2031–32.",
-      "The reference weight has risen from 1,082 kg to 1,229 kg, about 13.6 per cent higher.",
-      "From April 1, 2027, manufacturers must report CO₂ emissions in g/km under both the Modified Indian Driving Cycle (MIDC) and the Worldwide Harmonised Light Vehicles Test Procedure (WLTP)."
+      "NASA’s two ESCAPADE spacecraft successfully completed powered Earth flybys to slingshot toward Mars and are on target to reach the Red Planet in September 2027.",
+      "On Oct. 11, NASA’s Perseverance Mars rover reached an odometer reading of 28.10 miles (45.22 kilometers), eclipsing the previous record set by the Opportunity rover.",
+      "NASA’s Lucy spacecraft entered the Jupiter Trojan asteroids region after traveling more than 2.2 billion miles since its launch on Oct. 16, 2021."
     ],
     "fact_evidence": [
       {
-        "text": "Corporate Average Fuel Economy (CAFE) norms were introduced under the Energy Conservation Act, 2001, to set fuel consumption limits for the overall fleet of each carmaker.",
+        "text": "NASA’s two ESCAPADE spacecraft successfully completed powered Earth flybys to slingshot toward Mars and are on target to reach the Red Planet in September 2027.",
         "evidence_ids": [
-          4,
-          5
+          51,
+          52
         ]
       },
       {
-        "text": "The new CAFE norms will cover the period from April 1, 2027, to March 31, 2032, for new M1 passenger vehicles manufactured or imported for sale in India.",
+        "text": "On Oct. 11, NASA’s Perseverance Mars rover reached an odometer reading of 28.10 miles (45.22 kilometers), eclipsing the previous record set by the Opportunity rover.",
         "evidence_ids": [
-          18,
-          19
+          56
         ]
       },
       {
-        "text": "At a reference weight of 1,229 kg, the benchmark starts at 3.996 litres per 100 km in 2027–28 and reaches 3.3273 litres per 100 km in 2031–32.",
+        "text": "NASA’s Lucy spacecraft entered the Jupiter Trojan asteroids region after traveling more than 2.2 billion miles since its launch on Oct. 16, 2021.",
         "evidence_ids": [
-          21,
-          22
-        ]
-      },
-      {
-        "text": "The reference weight has risen from 1,082 kg to 1,229 kg, about 13.6 per cent higher.",
-        "evidence_ids": [
-          24
-        ]
-      },
-      {
-        "text": "From April 1, 2027, manufacturers must report CO₂ emissions in g/km under both the Modified Indian Driving Cycle (MIDC) and the Worldwide Harmonised Light Vehicles Test Procedure (WLTP).",
-        "evidence_ids": [
-          29
+          59
         ]
       }
     ],
-    "status": "complete",
+    "status": "insufficient_supported_facts",
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "f0fc7e3dd2a16d8298b3",
-    "article_key": "375d44d9eefef6f5165c2b9dd46ad69cd711940cdcd289f62e97d96c75b42bcd",
+    "id": "bad74d8359e6338c0190",
+    "article_key": "9143b1815aaf2a384f4fcfbf3f79a87ece826f731b378bfac65275c6cbcd7a70",
     "quick_facts": [
-      "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL) for assembly.",
-      "The Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS) was integrated with the spacecraft in late November.",
-      "Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034.",
-      "DraGNS uses gamma rays and neutrons to assess the surface’s elemental composition and evaluate sites for chemical analyses.",
-      "The team plans to install the FIRE subsystem on Dragonfly in spring 2027."
+      "NASA awarded Voyager Technologies a contract to deliver Northrop Grumman’s LID-1 payload to the lunar South Pole region.",
+      "The contract is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029.",
+      "The Griffin-1 mission is targeted to launch in early 2027, transporting more than 1,100 pounds of cargo near the lunar South Pole.",
+      "The mission will carry Astrolab’s FLIP rover, the largest commercial payload ever delivered to the Moon.",
+      "NASA awarded approximately $13.5 million to Astrolab, Max Space, and Vast for concept development of surface mating systems technologies."
     ],
     "fact_evidence": [
       {
-        "text": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL) for assembly.",
+        "text": "NASA awarded Voyager Technologies a contract to deliver Northrop Grumman’s LID-1 payload to the lunar South Pole region.",
         "evidence_ids": [
           0
         ]
       },
       {
-        "text": "The Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS) was integrated with the spacecraft in late November.",
+        "text": "The contract is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029.",
         "evidence_ids": [
           1
         ]
       },
       {
-        "text": "Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034.",
-        "evidence_ids": [
-          3
-        ]
-      },
-      {
-        "text": "DraGNS uses gamma rays and neutrons to assess the surface’s elemental composition and evaluate sites for chemical analyses.",
+        "text": "The Griffin-1 mission is targeted to launch in early 2027, transporting more than 1,100 pounds of cargo near the lunar South Pole.",
         "evidence_ids": [
           6
         ]
       },
       {
-        "text": "The team plans to install the FIRE subsystem on Dragonfly in spring 2027.",
+        "text": "The mission will carry Astrolab’s FLIP rover, the largest commercial payload ever delivered to the Moon.",
         "evidence_ids": [
-          25
+          7
+        ]
+      },
+      {
+        "text": "NASA awarded approximately $13.5 million to Astrolab, Max Space, and Vast for concept development of surface mating systems technologies.",
+        "evidence_ids": [
+          9
         ]
       }
     ],
@@ -188,45 +123,49 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "f244e535399f8e030121",
-    "article_key": "ab073471332e213614b760ecca1a96235b320494cd8d5a90b9efd105b186a711",
+    "id": "d9434e5452933b408477",
+    "article_key": "4502bbf2acf4f4c5178469216f7342feadf8cb3fb3ac207769c222ff97fd0555",
     "quick_facts": [
-      "NASA Headquarters released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP).",
-      "The solicitation seeks proposals from U.S. institutions of higher education (IHEs) for Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond.",
-      "Mandatory preliminary proposals are due January 19, 2027 at 5:00pm ET, and invited full proposals are due April 29, 2027 at 5:00pm ET.",
-      "NASA plans to make approximately three awards starting in September 2027."
+      "The 34th Meeting of the FSDC Sub-Committee was held on Dec 21, 2026.",
+      "Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting at the Reserve Bank of India, Mumbai.",
+      "The Sub-Committee reviewed major global and domestic macroeconomic trends, financial sector developments, and emerging risks to financial stability.",
+      "It assessed progress on inter-regulatory matters including implementation of recommendations of the Committee for Study of Investment and its Financing in India and simplifying KYC processes.",
+      "Members emphasized close monitoring of emerging challenges, particularly weather-related uncertainty and geopolitical tensions."
     ],
     "fact_evidence": [
       {
-        "text": "NASA Headquarters released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP).",
+        "text": "The 34th Meeting of the FSDC Sub-Committee was held on Dec 21, 2026.",
         "evidence_ids": [
           0
         ]
       },
       {
-        "text": "The solicitation seeks proposals from U.S. institutions of higher education (IHEs) for Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond.",
-        "evidence_ids": [
-          1,
-          3,
-          4
-        ]
-      },
-      {
-        "text": "Mandatory preliminary proposals are due January 19, 2027 at 5:00pm ET, and invited full proposals are due April 29, 2027 at 5:00pm ET.",
+        "text": "Shri Sanjay Malhotra, Governor, Reserve Bank of India, chaired the meeting at the Reserve Bank of India, Mumbai.",
         "evidence_ids": [
           0,
-          12
+          1
         ]
       },
       {
-        "text": "NASA plans to make approximately three awards starting in September 2027.",
+        "text": "The Sub-Committee reviewed major global and domestic macroeconomic trends, financial sector developments, and emerging risks to financial stability.",
         "evidence_ids": [
-          8,
-          9
+          2
+        ]
+      },
+      {
+        "text": "It assessed progress on inter-regulatory matters including implementation of recommendations of the Committee for Study of Investment and its Financing in India and simplifying KYC processes.",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "Members emphasized close monitoring of emerging challenges, particularly weather-related uncertainty and geopolitical tensions.",
+        "evidence_ids": [
+          5
         ]
       }
     ],
-    "status": "insufficient_supported_facts",
+    "status": "complete",
     "verification": "ai_source_check_not_independent"
   }
 ]

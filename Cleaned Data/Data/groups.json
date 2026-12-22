@@ -1,34 +1,28 @@
 {
-  "group_hash": "e2d30c507420f1afe33e1b38150e19c7fc7610935981b58b86873641dcdd08a6",
+  "group_hash": "80649c5c55ed68b9d18f9d5f18c8a5f26d71e18af0b3335b468a192a41f65a83",
   "groups": [
     {
-      "id": "ed09da3c4081a02c8fe9",
+      "id": "ac6ca32d71ab1186d2e6",
       "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220"
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230"
       ]
     },
     {
-      "id": "c8bb2ad967ee711086a8",
+      "id": "bad74d8359e6338c0190",
       "urls": [
-        "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151314"
+        "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
       ]
     },
     {
-      "id": "52ebae2a3a561380b96a",
+      "id": "8bcbcc29150b9503880c",
       "urls": [
-        "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+        "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
       ]
     },
     {
-      "id": "f0fc7e3dd2a16d8298b3",
+      "id": "d9434e5452933b408477",
       "urls": [
-        "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
-      ]
-    },
-    {
-      "id": "f244e535399f8e030121",
-      "urls": [
-        "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
       ]
     }
   ]
