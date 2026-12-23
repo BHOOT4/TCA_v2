@@ -1,28 +1,70 @@
 {
-  "group_hash": "80649c5c55ed68b9d18f9d5f18c8a5f26d71e18af0b3335b468a192a41f65a83",
+  "group_hash": "bfc2c26004aae4c7ed0dcb673d0ceb1bb0184259c5b992155172bc5aa0536e7a",
   "groups": [
     {
-      "id": "ac6ca32d71ab1186d2e6",
+      "id": "2bf43f169a287aa6f9d9",
       "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64230"
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236"
       ]
     },
     {
-      "id": "bad74d8359e6338c0190",
+      "id": "a28b65d7948f309612eb",
       "urls": [
-        "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0"
       ]
     },
     {
-      "id": "8bcbcc29150b9503880c",
+      "id": "281e2112974941943351",
       "urls": [
-        "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0"
       ]
     },
     {
-      "id": "d9434e5452933b408477",
+      "id": "2bf27341b306b03c99d5",
       "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64233"
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0"
+      ]
+    },
+    {
+      "id": "85d7e275bd9dd61a7ea9",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0"
+      ]
+    },
+    {
+      "id": "d0ef29752276372fc47d",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0"
+      ]
+    },
+    {
+      "id": "67854b658f3e2ba07ea4",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0"
+      ]
+    },
+    {
+      "id": "c37ff80b8ae0036f5b81",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0"
+      ]
+    },
+    {
+      "id": "73549b2bc6740df59774",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13798&Mode=0"
+      ]
+    },
+    {
+      "id": "7a57b5a826f91d08204a",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13797&Mode=0"
+      ]
+    },
+    {
+      "id": "a3a7d7d7375293986f11",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0"
       ]
     }
   ]

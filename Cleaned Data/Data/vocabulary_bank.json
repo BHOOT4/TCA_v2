@@ -11806,5 +11806,1942 @@
     ],
     "antonym_status": "complete",
     "synonym_status": "complete"
+  },
+  "v8|tenure|noun|employment term": {
+    "hindi_meaning": "कार्यकाल",
+    "english_meaning": "the period of time a person holds an office",
+    "synonyms": [
+      "term",
+      "incumbency",
+      "duration"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|stipulate|verb|legal requirement": {
+    "hindi_meaning": "निर्धारित करना",
+    "english_meaning": "demanded or specified as part of an agreement",
+    "synonyms": [
+      "specify",
+      "prescribe"
+    ],
+    "antonyms": [
+      "neglect",
+      "ignore",
+      "disregard"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|remediation|noun|compliance correction": {
+    "hindi_meaning": "उपचार या सुधार",
+    "english_meaning": "the action of remedying or correcting something, such as a breach",
+    "synonyms": [
+      "rectification",
+      "correction",
+      "redress"
+    ],
+    "antonyms": [
+      "deterioration",
+      "damage",
+      "aggravation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|nodal point|phrase|communication role": {
+    "hindi_meaning": "मुख्य केंद्र बिंदु",
+    "english_meaning": "a central point of connection or communication",
+    "synonyms": [
+      "hub",
+      "nexus",
+      "focal point"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|materiality|noun|audit concept": {
+    "hindi_meaning": "महत्वपूर्णता",
+    "english_meaning": "the quality of being significant or relevant",
+    "synonyms": [
+      "significance",
+      "importance",
+      "relevance"
+    ],
+    "antonyms": [
+      "triviality",
+      "insignificance",
+      "irrelevance"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|mutatis mutandis|phrase|legal expression": {
+    "hindi_meaning": "आवश्यक परिवर्तनों के साथ",
+    "english_meaning": "with the necessary changes having been made",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|robust|adjective|system quality": {
+    "hindi_meaning": "मजबूत",
+    "english_meaning": "strong and unlikely to fail or break",
+    "synonyms": [
+      "sturdy",
+      "resilient",
+      "durable"
+    ],
+    "antonyms": [
+      "fragile",
+      "weak",
+      "flimsy"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|liquidity|noun|finance": {
+    "hindi_meaning": "तरलता",
+    "english_meaning": "the availability of liquid assets to a market or company",
+    "synonyms": [
+      "solvency",
+      "cash flow",
+      "convertibility"
+    ],
+    "antonyms": [
+      "illiquidity"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|vet|verb|review process": {
+    "hindi_meaning": "जांचना या परीक्षण करना",
+    "english_meaning": "to make a careful and critical examination of something",
+    "synonyms": [
+      "examine",
+      "scrutinize",
+      "inspect"
+    ],
+    "antonyms": [
+      "ignore",
+      "neglect"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|nodal point of contact|phrase|communication role": {
+    "hindi_meaning": "संपर्क का मुख्य केंद्र",
+    "english_meaning": "a central person or entity for communication",
+    "synonyms": [
+      "central hub",
+      "focal point",
+      "liaison"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|risk-based internal audit|phrase|auditing methodology": {
+    "hindi_meaning": "जोखिम-आधारित आंतरिक ऑडिट",
+    "english_meaning": "audit approach focusing on high-risk areas",
+    "synonyms": [
+      "risk-oriented audit",
+      "risk-based assessment"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|materiality|noun|accounting/audit concept": {
+    "hindi_meaning": "महत्वपूर्णता या सारभूतता",
+    "english_meaning": "the quality of being significant or relevant",
+    "synonyms": [
+      "significance",
+      "importance",
+      "relevance"
+    ],
+    "antonyms": [
+      "insignificance",
+      "triviality",
+      "irrelevance"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|systemic relevance|phrase|economic stability": {
+    "hindi_meaning": "प्रणालीगत प्रासंगिकता",
+    "english_meaning": "importance to the stability of an entire system",
+    "synonyms": [
+      "systemic importance",
+      "structural significance"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|compliance risk|phrase|financial risk": {
+    "hindi_meaning": "अनुपालन जोखिम",
+    "english_meaning": "the risk of legal or regulatory sanctions and material financial loss",
+    "synonyms": [
+      "regulatory risk"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|sanction|noun|legal penalty": {
+    "hindi_meaning": "प्रतिबंध या दंड",
+    "english_meaning": "penalties for disobeying a law or rule",
+    "synonyms": [
+      "penalty",
+      "punishment",
+      "restriction"
+    ],
+    "antonyms": [
+      "reward",
+      "allowance",
+      "permission"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|assurance|noun|audit/compliance": {
+    "hindi_meaning": "आश्वासन या भरोसा",
+    "english_meaning": "the act of providing confidence or certainty through independent review",
+    "synonyms": [
+      "guarantee",
+      "certainty",
+      "confidence"
+    ],
+    "antonyms": [
+      "doubt",
+      "uncertainty",
+      "distrust"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|commensurate|adjective|proportionality": {
+    "hindi_meaning": "अनुरूप / समानुपातिक",
+    "english_meaning": "corresponding in size or degree",
+    "synonyms": [
+      "proportional",
+      "equivalent",
+      "corresponding"
+    ],
+    "antonyms": [
+      "disproportionate",
+      "incommensurable",
+      "unsuitable"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|articulate|verb|policy communication": {
+    "hindi_meaning": "स्पष्ट रूप से व्यक्त करना",
+    "english_meaning": "expressing or clearly stating objectives and roles",
+    "synonyms": [
+      "enunciating",
+      "expressing",
+      "stating"
+    ],
+    "antonyms": [
+      "mumbling",
+      "obscuring",
+      "suppressing"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|autonomy|noun|organizational structure": {
+    "hindi_meaning": "स्वायत्तता / स्वशासन",
+    "english_meaning": "the right or condition of self-government or independence",
+    "synonyms": [
+      "independence",
+      "self-rule",
+      "sovereignty"
+    ],
+    "antonyms": [
+      "dependence",
+      "subjugation",
+      "subordination"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|discharge|verb|professional duty": {
+    "hindi_meaning": "निर्वहन करना / पूरा करना",
+    "english_meaning": "to perform or carry out a duty or responsibility",
+    "synonyms": [
+      "execute",
+      "fulfill",
+      "perform"
+    ],
+    "antonyms": [
+      "neglect",
+      "abandon",
+      "refuse"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|conflict of interest|phrase|ethics/governance": {
+    "hindi_meaning": "हितों का टकराव",
+    "english_meaning": "situations where personal interests might influence professional duties",
+    "synonyms": [
+      "clash of interests",
+      "competing interests",
+      "ethical dilemma"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|remuneration|noun|compensation": {
+    "hindi_meaning": "पारिश्रमिक / मेहनताना",
+    "english_meaning": "money paid for work or services",
+    "synonyms": [
+      "compensation",
+      "payment"
+    ],
+    "antonyms": [
+      "fine",
+      "penalty",
+      "forfeit"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|outsource|verb|business operations": {
+    "hindi_meaning": "बाहरी स्रोत से प्राप्त",
+    "english_meaning": "obtaining goods or services from an outside supplier",
+    "synonyms": [
+      "contracted",
+      "subcontracted",
+      "delegated"
+    ],
+    "antonyms": [
+      "insourced",
+      "internalized"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|risk appetite|phrase|risk management": {
+    "hindi_meaning": "जोखिम सहने की क्षमता",
+    "english_meaning": "the amount of risk an organization is willing to accept",
+    "synonyms": [
+      "risk tolerance",
+      "risk threshold",
+      "risk exposure"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|granular|adjective|data detail": {
+    "hindi_meaning": "दानेदार; सूक्ष्म विवरण वाला",
+    "english_meaning": "consisting of small components; highly detailed",
+    "synonyms": [
+      "detailed",
+      "fine-grained"
+    ],
+    "antonyms": [
+      "coarse",
+      "vague",
+      "general"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|escalate|verb|reporting process": {
+    "hindi_meaning": "उच्चाधिकारी को भेजना; बढ़ाना",
+    "english_meaning": "to refer a matter to a higher authority",
+    "synonyms": [
+      "refer",
+      "intensify"
+    ],
+    "antonyms": [
+      "de-escalate",
+      "downgrade",
+      "demote"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|interim|adjective|temporary status": {
+    "hindi_meaning": "अंतरिम; अस्थायी",
+    "english_meaning": "intended to last for a short time until a permanent replacement is found",
+    "synonyms": [
+      "provisional",
+      "temporary"
+    ],
+    "antonyms": [
+      "permanent",
+      "final",
+      "perpetual"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|harmonise|verb|regulatory alignment": {
+    "hindi_meaning": "सामंजस्य बिठाना; सुसंगत बनाना",
+    "english_meaning": "making different rules or instructions consistent with each other",
+    "synonyms": [
+      "aligning",
+      "standardising"
+    ],
+    "antonyms": [
+      "conflicting",
+      "clashing",
+      "disrupting"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|consolidate|verb|regulatory consolidation": {
+    "hindi_meaning": "समेकित करना; मजबूत करना",
+    "english_meaning": "combining several things into a single more effective or coherent whole",
+    "synonyms": [
+      "merging",
+      "unifying"
+    ],
+    "antonyms": [
+      "separating",
+      "dividing",
+      "dissolving"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|control functions|phrase|risk management": {
+    "hindi_meaning": "नियंत्रण कार्य",
+    "english_meaning": "internal processes and roles designed to manage risks and ensure compliance",
+    "synonyms": [
+      "oversight mechanisms",
+      "risk management processes",
+      "compliance controls"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|regulated entity|phrase|financial regulation": {
+    "hindi_meaning": "विनियमित संस्थाएं",
+    "english_meaning": "organizations that are subject to supervision by a regulatory authority",
+    "synonyms": [
+      "supervised organizations",
+      "subject entities"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|consequent|adjective|causal relationship": {
+    "hindi_meaning": "परिणामस्वरूप; फलस्वरूप",
+    "english_meaning": "following as a result or effect",
+    "synonyms": [
+      "ensuing",
+      "resulting"
+    ],
+    "antonyms": [
+      "antecedent",
+      "preceding",
+      "prior"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|modification|noun|regulatory changes": {
+    "hindi_meaning": "संशोधन",
+    "english_meaning": "changes or adjustments made to a document or rule",
+    "synonyms": [
+      "alterations",
+      "adjustments",
+      "amendments"
+    ],
+    "antonyms": [
+      "stagnation",
+      "preservation"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|suitably|adverb|manner of action": {
+    "hindi_meaning": "उचित रूप से",
+    "english_meaning": "in a manner that is appropriate or proper for the circumstances",
+    "synonyms": [
+      "appropriately",
+      "fittingly",
+      "properly"
+    ],
+    "antonyms": [
+      "inappropriately",
+      "unsuitably",
+      "improperly"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|incorporate|verb|integration of content": {
+    "hindi_meaning": "शामिल किया गया",
+    "english_meaning": "included as part of a whole",
+    "synonyms": [
+      "integrated",
+      "included",
+      "merged"
+    ],
+    "antonyms": [
+      "excluded",
+      "separated",
+      "detached"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|governance|noun|corporate management": {
+    "hindi_meaning": "शासन/प्रशासन",
+    "english_meaning": "the system of rules, practices, and processes by which a firm is directed and controlled",
+    "synonyms": [
+      "administration",
+      "management",
+      "regulation"
+    ],
+    "antonyms": [
+      "anarchy",
+      "chaos",
+      "lawlessness"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|financial institution|phrase|financial sector": {
+    "hindi_meaning": "वित्तीय संस्थान",
+    "english_meaning": "entities that provide financial services to clients or members",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|non-banking financial company|phrase|financial sector": {
+    "hindi_meaning": "गैर-बैंकिंग वित्तीय कंपनियां",
+    "english_meaning": "companies that provide banking-like services without holding a full banking license",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|credit information company|phrase|financial services": {
+    "hindi_meaning": "क्रेडिट सूचना कंपनियां",
+    "english_meaning": "agencies that collect and maintain data on individual and corporate credit histories",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|asset reconstruction company|phrase|financial services": {
+    "hindi_meaning": "परिसंपत्ति पुनर्निर्माण कंपनियां",
+    "english_meaning": "entities that buy bad loans from banks to recover the value",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|amendment|noun|legal modification": {
+    "hindi_meaning": "संशोधन",
+    "english_meaning": "a formal change or addition to a legal document",
+    "synonyms": [
+      "alteration",
+      "modification",
+      "revision"
+    ],
+    "antonyms": [
+      "preservation",
+      "maintenance"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|compliance risk|phrase|banking risk": {
+    "hindi_meaning": "अनुपालन जोखिम",
+    "english_meaning": "the risk of legal or regulatory sanctions and financial loss",
+    "synonyms": [
+      "regulatory risk",
+      "legal risk"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|sanction|noun|regulatory penalty": {
+    "hindi_meaning": "प्रतिबंध या दंड",
+    "english_meaning": "penalties or punishments imposed for disobeying a law or rule",
+    "synonyms": [
+      "penalty",
+      "punishment",
+      "restriction"
+    ],
+    "antonyms": [
+      "reward",
+      "allowance",
+      "approval"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|self-regulatory organization|phrase|industry governance": {
+    "hindi_meaning": "स्व-नियामक संगठन",
+    "english_meaning": "an entity that establishes and enforces industry standards for its members",
+    "synonyms": [
+      "self-governing body",
+      "industry regulator"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|oversight|noun|governance supervision": {
+    "hindi_meaning": "निगरानी या देखरेख",
+    "english_meaning": "the action of overseeing something; supervision",
+    "synonyms": [
+      "supervision",
+      "surveillance",
+      "scrutiny"
+    ],
+    "antonyms": [
+      "neglect",
+      "disregard"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|autonomy|noun|operational independence": {
+    "hindi_meaning": "स्वायत्तता",
+    "english_meaning": "the right or condition of self-government or independence",
+    "synonyms": [
+      "independence",
+      "self-rule",
+      "liberty"
+    ],
+    "antonyms": [
+      "dependence",
+      "subjugation",
+      "subordination"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|conflict of interest|phrase|ethical risk": {
+    "hindi_meaning": "हितों का टकराव",
+    "english_meaning": "situations where personal interests clash with professional duties",
+    "synonyms": [
+      "clash of interests",
+      "ethical dilemma"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|corporate governance|phrase|management framework": {
+    "hindi_meaning": "कॉर्पोरेट प्रशासन",
+    "english_meaning": "the system of rules, practices, and processes by which a firm is directed",
+    "synonyms": [
+      "corporate management",
+      "business administration"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|escalate|verb|reporting procedure": {
+    "hindi_meaning": "उच्च स्तर पर भेजना (मामले को)",
+    "english_meaning": "to refer a matter to a higher level of authority",
+    "synonyms": [
+      "refer",
+      "transmit"
+    ],
+    "antonyms": [
+      "downgrade",
+      "demote",
+      "defer"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|adherence|noun|regulatory compliance": {
+    "hindi_meaning": "अनुपालन या निष्ठा",
+    "english_meaning": "attachment or commitment to a person, cause, or belief; following a rule",
+    "synonyms": [
+      "compliance",
+      "observance",
+      "devotion"
+    ],
+    "antonyms": [
+      "noncompliance",
+      "defiance",
+      "disobedience"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|remediation|noun|corrective action": {
+    "hindi_meaning": "उपचार या सुधार",
+    "english_meaning": "the action of remedying something, such as a breach",
+    "synonyms": [
+      "rectification",
+      "correction",
+      "remedy"
+    ],
+    "antonyms": [
+      "damage",
+      "aggravation",
+      "worsening"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|methodology|noun|technical process": {
+    "hindi_meaning": "कार्यप्रणाली",
+    "english_meaning": "a system of methods used in a particular area of study or activity",
+    "synonyms": [
+      "procedure",
+      "system",
+      "technique"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|ambit|noun|jurisdictional scope": {
+    "hindi_meaning": "सीमा या परिधि",
+    "english_meaning": "the scope, extent, or bounds of something",
+    "synonyms": [
+      "scope",
+      "purview",
+      "range"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|scrutiny|noun|audit examination": {
+    "hindi_meaning": "सूक्ष्म जांच या छानबीन",
+    "english_meaning": "critical observation or examination",
+    "synonyms": [
+      "inspection",
+      "examination"
+    ],
+    "antonyms": [
+      "neglect",
+      "oversight",
+      "disregard"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|anti-money laundering|phrase|financial crime prevention": {
+    "hindi_meaning": "मनी लॉन्ड्रिंग विरोधी",
+    "english_meaning": "laws, regulations, and procedures intended to prevent criminals from disguising illegally obtained funds as legitimate income",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|corrective measure|phrase|remedial action": {
+    "hindi_meaning": "सुधारात्मक उपाय",
+    "english_meaning": "actions taken to rectify a problem or error",
+    "synonyms": [
+      "remedial actions",
+      "rectifications",
+      "solutions"
+    ],
+    "antonyms": [
+      "deteriorations",
+      "exacerbations",
+      "failures"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|inherent risk|phrase|risk assessment": {
+    "hindi_meaning": "अंतर्निहित जोखिम",
+    "english_meaning": "the natural level of risk that exists in an activity before any controls are applied",
+    "synonyms": [
+      "intrinsic risk",
+      "innate risk",
+      "natural risk"
+    ],
+    "antonyms": [
+      "residual risk",
+      "mitigated risk"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|mitigate|verb|risk reduction": {
+    "hindi_meaning": "कम करना / 완화하다",
+    "english_meaning": "to make less severe, serious, or painful",
+    "synonyms": [
+      "alleviate",
+      "attenuate"
+    ],
+    "antonyms": [
+      "aggravate",
+      "exacerbate",
+      "intensify"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|amplify|verb|risk intensification": {
+    "hindi_meaning": "बढ़ाना / विस्तार करना",
+    "english_meaning": "to increase the volume, size, or intensity of something",
+    "synonyms": [
+      "augment",
+      "magnify",
+      "intensify"
+    ],
+    "antonyms": [
+      "diminish",
+      "reduce",
+      "attenuate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|interim appointment|phrase|personnel management": {
+    "hindi_meaning": "अंतरिम नियुक्ति",
+    "english_meaning": "a temporary assignment to a position",
+    "synonyms": [
+      "temporary appointment",
+      "provisional appointment",
+      "interim assignment"
+    ],
+    "antonyms": [
+      "permanent appointment",
+      "tenured position"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|regulatory sanction|phrase|legal penalty": {
+    "hindi_meaning": "नियामक प्रतिबंध",
+    "english_meaning": "penalties imposed by a regulatory body",
+    "synonyms": [
+      "regulatory penalties",
+      "statutory sanctions",
+      "administrative penalties"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|material financial loss|phrase|finance term": {
+    "hindi_meaning": "महत्वपूर्ण वित्तीय हानि",
+    "english_meaning": "a significant or consequential loss of money",
+    "synonyms": [
+      "substantial financial loss",
+      "significant monetary loss",
+      "considerable financial loss"
+    ],
+    "antonyms": [
+      "immaterial loss",
+      "negligible loss"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|self-regulatory organization|phrase|governance structure": {
+    "hindi_meaning": "स्व-नियामक संगठन",
+    "english_meaning": "an entity that establishes and enforces industry standards",
+    "synonyms": [
+      "self-governing body",
+      "industry self-regulator",
+      "self-regulatory agency"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|internal audit function|phrase|auditing": {
+    "hindi_meaning": "आंतरिक लेखापरीक्षा कार्य",
+    "english_meaning": "an independent activity designed to evaluate risk management and control",
+    "synonyms": [
+      "internal audit department",
+      "internal audit unit",
+      "internal audit activity"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|internal control system|phrase|risk management": {
+    "hindi_meaning": "आंतरिक नियंत्रण प्रणाली",
+    "english_meaning": "rules and controls governing organizational and operational structure",
+    "synonyms": [
+      "internal control framework",
+      "organizational controls",
+      "operational oversight"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|senior management|phrase|corporate hierarchy": {
+    "hindi_meaning": "वरिष्ठ प्रबंधन",
+    "english_meaning": "the core management team of a bank",
+    "synonyms": [
+      "executive leadership",
+      "top management",
+      "senior executives"
+    ],
+    "antonyms": [
+      "junior staff",
+      "subordinates",
+      "front-line employees"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|requisite|adjective|formal requirement": {
+    "hindi_meaning": "अनिवार्य",
+    "english_meaning": "made necessary by particular circumstances or regulations",
+    "synonyms": [
+      "required",
+      "mandatory",
+      "essential"
+    ],
+    "antonyms": [
+      "optional",
+      "unnecessary",
+      "discretionary"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|incumbent|adjective|professional status": {
+    "hindi_meaning": "वर्तमान पदधारी",
+    "english_meaning": "currently holding an office or position",
+    "synonyms": [
+      "current",
+      "present",
+      "existing"
+    ],
+    "antonyms": [
+      "former",
+      "previous",
+      "past"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|audited balance sheet|phrase|accounting": {
+    "hindi_meaning": "लेखापरीक्षित तुलन पत्र",
+    "english_meaning": "a financial statement verified by an independent auditor",
+    "synonyms": [
+      "audited financial statement",
+      "verified balance sheet",
+      "certified statement of affairs"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|risk profile|phrase|risk management": {
+    "hindi_meaning": "जोखिम प्रोफ़ाइल",
+    "english_meaning": "the aggregate of all risks faced by an entity",
+    "synonyms": [
+      "risk assessment",
+      "risk exposure",
+      "risk landscape"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|concurrent audit function|phrase|auditing": {
+    "hindi_meaning": "समानांतर लेखापरीक्षा कार्य",
+    "english_meaning": "real-time audit of transactions as they occur",
+    "synonyms": [
+      "real-time audit",
+      "continuous audit",
+      "ongoing audit"
+    ],
+    "antonyms": [
+      "post-audit",
+      "retrospective audit",
+      "periodic audit"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|designate|verb|appointment": {
+    "hindi_meaning": "नामित करना",
+    "english_meaning": "to officially assign a role or status",
+    "synonyms": [
+      "appoint",
+      "assign",
+      "nominate"
+    ],
+    "antonyms": [
+      "dismiss",
+      "remove",
+      "revoke"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|enforcement|noun|legal action": {
+    "hindi_meaning": "प्रवर्तन",
+    "english_meaning": "the act of compelling observance of or compliance with a law",
+    "synonyms": [
+      "implementation",
+      "application",
+      "execution"
+    ],
+    "antonyms": [
+      "violation",
+      "disregard",
+      "neglect"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|expedient|adjective|policy suitability": {
+    "hindi_meaning": "सुविधाजनक (परंतु अनैतिक)",
+    "english_meaning": "convenient and practical although possibly improper or immoral",
+    "synonyms": [
+      "advantageous",
+      "pragmatic",
+      "opportunistic"
+    ],
+    "antonyms": [
+      "unsuitable",
+      "improper",
+      "ineffectual"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|compliance risk|noun|risk management": {
+    "hindi_meaning": "अनुपालन जोखिम",
+    "english_meaning": "the risk of legal or regulatory sanctions and financial loss",
+    "synonyms": [
+      "regulatory risk",
+      "compliance exposure",
+      "legal risk"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|regulatory sanction|noun|legal penalty": {
+    "hindi_meaning": "नियामक प्रतिबंध",
+    "english_meaning": "penalties imposed by a regulatory body",
+    "synonyms": [
+      "regulatory penalties",
+      "disciplinary actions",
+      "legal sanctions"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|self-regulatory organization|noun|governance structure": {
+    "hindi_meaning": "स्व-नियामक संगठन",
+    "english_meaning": "an entity that establishes and enforces industry standards",
+    "synonyms": [
+      "self-governing body",
+      "industry regulator",
+      "self-regulatory agency"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|control function|noun|corporate governance": {
+    "hindi_meaning": "नियंत्रण कार्य",
+    "english_meaning": "roles providing independent assessment and assurance",
+    "synonyms": [
+      "oversight roles",
+      "monitoring functions",
+      "governance roles"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|assets under management|noun|financial metric": {
+    "hindi_meaning": "प्रबंधित परिसंपत्तियां",
+    "english_meaning": "the total market value of investments managed by an entity",
+    "synonyms": [
+      "managed assets",
+      "investment portfolio value",
+      "total assets managed"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|domain knowledge|noun|professional expertise": {
+    "hindi_meaning": "विषय विशेषज्ञता",
+    "english_meaning": "expertise in a specific field or area",
+    "synonyms": [
+      "subject matter expertise",
+      "specialized knowledge",
+      "field expertise"
+    ],
+    "antonyms": [
+      "ignorance",
+      "unfamiliarity",
+      "amateurism"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|expedient|adjective|policy necessity": {
+    "hindi_meaning": "उपयुक्त या सुविधाजनक",
+    "english_meaning": "convenient and practical for a particular purpose",
+    "synonyms": [
+      "advantageous",
+      "pragmatic",
+      "suitable"
+    ],
+    "antonyms": [
+      "inappropriate",
+      "unsuitable",
+      "ineffectual"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|hereinafter|adverb|legal terminology": {
+    "hindi_meaning": "इसके बाद / इस दस्तावेज़ में आगे",
+    "english_meaning": "later in this document",
+    "synonyms": [
+      "subsequently",
+      "hereafter",
+      "afterwards"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|compliance risk|phrase|risk management": {
+    "hindi_meaning": "अनुपालन जोखिम",
+    "english_meaning": "risk of legal or regulatory sanctions and financial loss",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|regulatory sanctions|phrase|legal penalty": {
+    "hindi_meaning": "नियामक प्रतिबंध",
+    "english_meaning": "penalties imposed by a regulatory body",
+    "synonyms": [
+      "regulatory penalties",
+      "statutory sanctions",
+      "legal enforcement"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|material financial loss|phrase|financial impact": {
+    "hindi_meaning": "महत्वपूर्ण वित्तीय हानि",
+    "english_meaning": "significant loss of money that affects decision making",
+    "synonyms": [
+      "substantial financial loss",
+      "significant monetary loss",
+      "considerable financial deficit"
+    ],
+    "antonyms": [
+      "negligible financial loss",
+      "minor financial loss",
+      "insignificant loss"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|code of conduct|phrase|ethics and policy": {
+    "hindi_meaning": "आचार संहिता",
+    "english_meaning": "set of rules outlining social norms and responsibilities",
+    "synonyms": [
+      "ethical guidelines",
+      "rules of behavior",
+      "standards of conduct"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|control function|phrase|corporate governance": {
+    "hindi_meaning": "नियंत्रण कार्य",
+    "english_meaning": "functions providing objective assessment and assurance independent of business",
+    "synonyms": [
+      "oversight functions",
+      "governance mechanisms",
+      "monitoring roles"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|commensurate with|phrase|proportionality": {
+    "hindi_meaning": "के अनुरूप",
+    "english_meaning": "in proportion to or corresponding in size or degree",
+    "synonyms": [
+      "proportionate to",
+      "equivalent to",
+      "corresponding to"
+    ],
+    "antonyms": [
+      "disproportionate to",
+      "inconsistent with",
+      "unrelated to"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|autonomy|noun|organizational independence": {
+    "hindi_meaning": "स्वायत्तता",
+    "english_meaning": "the right or condition of self-government",
+    "synonyms": [
+      "independence",
+      "self-rule",
+      "sovereignty"
+    ],
+    "antonyms": [
+      "dependence",
+      "subjugation",
+      "subordination"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|discharge responsibilities|phrase|professional duty": {
+    "hindi_meaning": "अपनी जिम्मेदारियों को निभाना",
+    "english_meaning": "to perform or carry out duties",
+    "synonyms": [
+      "fulfill duties",
+      "execute responsibilities",
+      "carry out obligations"
+    ],
+    "antonyms": [
+      "neglect duties",
+      "evade responsibilities",
+      "abandon obligations"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|conflict of interest|phrase|ethics and compliance": {
+    "hindi_meaning": "हितों का टकराव",
+    "english_meaning": "situations where a person's interests could compromise judgment",
+    "synonyms": [
+      "clash of interests",
+      "competing interests",
+      "ethical dilemma"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|revenue generation|phrase|business activity": {
+    "hindi_meaning": "राजस्व सृजन",
+    "english_meaning": "the process of earning income",
+    "synonyms": [
+      "income production",
+      "profit making",
+      "revenue creation"
+    ],
+    "antonyms": [
+      "revenue loss",
+      "expenditure",
+      "deficit"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|corporate governance framework|phrase|management structure": {
+    "hindi_meaning": "कॉर्पोरेट गवर्नेंस ढांचा",
+    "english_meaning": "system of rules and practices by which a company is directed",
+    "synonyms": [
+      "management structure",
+      "regulatory framework",
+      "governance system"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|domain knowledge|phrase|professional expertise": {
+    "hindi_meaning": "विषय विशेषज्ञता",
+    "english_meaning": "expertise in a specific field or area",
+    "synonyms": [
+      "subject expertise",
+      "specialized knowledge",
+      "field proficiency"
+    ],
+    "antonyms": [
+      "ignorance",
+      "unfamiliarity",
+      "amateurism"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|stipulated tenure|phrase|employment terms": {
+    "hindi_meaning": "निर्धारित कार्यकाल",
+    "english_meaning": "the period of time specified in an agreement or rule",
+    "synonyms": [
+      "fixed term",
+      "prescribed period",
+      "set duration"
+    ],
+    "antonyms": [
+      "indefinite period",
+      "unspecified term",
+      "open-ended tenure"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|remediation of breaches|phrase|compliance corrective action": {
+    "hindi_meaning": "उल्लंघनों का निवारण",
+    "english_meaning": "the act of fixing violations of rules or laws",
+    "synonyms": [
+      "rectification of violations",
+      "correction of breaches",
+      "remedying infractions"
+    ],
+    "antonyms": [
+      "perpetuation of breaches",
+      "violation",
+      "non-compliance"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|nodal point|phrase|communication": {
+    "hindi_meaning": "मुख्य संपर्क बिंदु",
+    "english_meaning": "a central point of contact or connection",
+    "synonyms": [
+      "hub",
+      "nexus",
+      "focal point"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|outsourced activity|phrase|business operations": {
+    "hindi_meaning": "बाहरी संस्थाओं को सौंपे गए कार्य",
+    "english_meaning": "tasks performed by a third party rather than the organization itself",
+    "synonyms": [
+      "contracted tasks",
+      "externalized operations",
+      "subcontracted work"
+    ],
+    "antonyms": [
+      "in-house activities",
+      "internalized tasks",
+      "core operations"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|materiality|noun|auditing": {
+    "hindi_meaning": "महत्वपूर्णता / सारभूतता",
+    "english_meaning": "the quality of being significant or relevant to financial decisions",
+    "synonyms": [
+      "significance",
+      "importance",
+      "relevance"
+    ],
+    "antonyms": [
+      "insignificance",
+      "triviality",
+      "irrelevance"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|systemic relevance|phrase|macroeconomics": {
+    "hindi_meaning": "प्रणालीगत प्रासंगिकता",
+    "english_meaning": "importance to the stability of the entire system",
+    "synonyms": [
+      "systemic importance",
+      "structural significance",
+      "integral relevance"
+    ],
+    "antonyms": [
+      "peripheral relevance",
+      "isolated importance",
+      "marginal significance"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|supervisory concern|phrase|regulation": {
+    "hindi_meaning": "पर्यवेक्षी चिंताएं",
+    "english_meaning": "issues identified by regulators that require attention",
+    "synonyms": [
+      "regulatory issues",
+      "oversight concerns",
+      "supervisory matters"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|interim appointment|phrase|employment": {
+    "hindi_meaning": "अंतरिम नियुक्ति",
+    "english_meaning": "a temporary assignment to a position",
+    "synonyms": [
+      "provisional appointment",
+      "temporary assignment",
+      "interim placement"
+    ],
+    "antonyms": [
+      "permanent appointment",
+      "tenured position",
+      "fixed appointment"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|asset reconstruction company|noun|banking sector entity": {
+    "hindi_meaning": "परिसंपत्ति पुनर्निर्माण कंपनियां",
+    "english_meaning": "entities that buy bad loans from banks to recover the value",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|securitisation|noun|finance process": {
+    "hindi_meaning": "प्रतिभूतिकरण",
+    "english_meaning": "the process of turning assets into tradable securities",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|functionally report|verb|organizational reporting": {
+    "hindi_meaning": "कार्यात्मक रूप से रिपोर्ट करना",
+    "english_meaning": "to report based on professional duties rather than administrative hierarchy",
+    "synonyms": [
+      "report professionally",
+      "submit functionally"
+    ],
+    "antonyms": [
+      "administratively report",
+      "hierarchically report"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|inter alia|adverb|legal latin": {
+    "hindi_meaning": "अन्य बातों के साथ",
+    "english_meaning": "among other things",
+    "synonyms": [
+      "amongst others",
+      "including",
+      "partly"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|statutory|adjective|legal status": {
+    "hindi_meaning": "वैधानिक",
+    "english_meaning": "required, permitted, or enacted by statute",
+    "synonyms": [
+      "legal",
+      "legislative",
+      "regulatory"
+    ],
+    "antonyms": [
+      "illegal",
+      "unauthorized",
+      "extrajudicial"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|nodal point|noun|communication hub": {
+    "hindi_meaning": "मुख्य बिंदु / संपर्क केंद्र",
+    "english_meaning": "a central point of connection or communication",
+    "synonyms": [
+      "hub",
+      "nexus",
+      "focal point"
+    ],
+    "antonyms": [
+      "periphery",
+      "extremity",
+      "margin"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|governance system|noun|corporate management": {
+    "hindi_meaning": "शासन प्रणाली",
+    "english_meaning": "the framework of rules and processes by which an organization is directed",
+    "synonyms": [
+      "management frameworks",
+      "regulatory structures",
+      "administrative systems"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|systemic relevance|noun|macroeconomic risk": {
+    "hindi_meaning": "प्रणालीगत प्रासंगिकता",
+    "english_meaning": "importance to the stability of the entire financial system",
+    "synonyms": [
+      "systemic significance",
+      "structural importance",
+      "macro-relevance"
+    ],
+    "antonyms": [
+      "isolated importance",
+      "local relevance",
+      "individual significance"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|quorum|noun|meeting procedure": {
+    "hindi_meaning": "गणपूर्ति",
+    "english_meaning": "the minimum number of members required to make a meeting valid",
+    "synonyms": [
+      "minimum attendance",
+      "required number",
+      "threshold"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|liquidity assessment|phrase|financial analysis": {
+    "hindi_meaning": "तरलता मूल्यांकन",
+    "english_meaning": "evaluating the ability to meet short-term financial obligations",
+    "synonyms": [
+      "cash flow analysis",
+      "solvency evaluation",
+      "liquidity testing"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|credit sanction process|phrase|banking operations": {
+    "hindi_meaning": "ऋण स्वीकृति प्रक्रिया",
+    "english_meaning": "the procedure for approving loans or credit",
+    "synonyms": [
+      "loan approval procedure",
+      "credit authorization process",
+      "lending approval workflow"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|adhere|noun|regulatory compliance": {
+    "hindi_meaning": "अनुपालन",
+    "english_meaning": "attachment or commitment to a person, cause, or rule",
+    "synonyms": [
+      "compliance",
+      "observance",
+      "conformity"
+    ],
+    "antonyms": [
+      "defiance",
+      "noncompliance",
+      "violation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|systemic relevance|phrase|economic impact": {
+    "hindi_meaning": "प्रणालीगत प्रासंगिकता",
+    "english_meaning": "importance to the stability of an entire system",
+    "synonyms": [
+      "systemic importance",
+      "structural significance",
+      "system-wide impact"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|exhaustive|adjective|testing depth": {
+    "hindi_meaning": "विस्तृत या व्यापक",
+    "english_meaning": "including all elements or aspects; thorough",
+    "synonyms": [
+      "comprehensive",
+      "thorough",
+      "all-inclusive"
+    ],
+    "antonyms": [
+      "partial",
+      "incomplete",
+      "superficial"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|stipulate|verb|policy regulation": {
+    "hindi_meaning": "शर्त रखना या निर्दिष्ट करना",
+    "english_meaning": "to specify a requirement within a policy",
+    "synonyms": [
+      "specify",
+      "prescribe"
+    ],
+    "antonyms": [
+      "neglect",
+      "ignore",
+      "waive"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|vigilance|noun|monitoring": {
+    "hindi_meaning": "सतर्कता",
+    "english_meaning": "the action or state of keeping careful watch for danger",
+    "synonyms": [
+      "watchfulness",
+      "alertness"
+    ],
+    "antonyms": [
+      "negligence",
+      "inattention",
+      "indifference"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|inherent risk|phrase|risk management": {
+    "hindi_meaning": "अंतर्निहित जोखिम",
+    "english_meaning": "risks that exist naturally before any controls are applied",
+    "synonyms": [
+      "intrinsic risks",
+      "innate risks",
+      "natural risks"
+    ],
+    "antonyms": [
+      "mitigated risks",
+      "residual risks",
+      "controlled risks"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|amplify|verb|risk increase": {
+    "hindi_meaning": "बढ़ाना या तीव्र करना",
+    "english_meaning": "to increase the volume or intensity of something",
+    "synonyms": [
+      "augment",
+      "intensify",
+      "magnify"
+    ],
+    "antonyms": [
+      "diminish",
+      "reduce",
+      "attenuate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|discharge|verb|duty performance": {
+    "hindi_meaning": "निर्वहन करना",
+    "english_meaning": "to perform or carry out a duty",
+    "synonyms": [
+      "execute",
+      "fulfill",
+      "perform"
+    ],
+    "antonyms": [
+      "neglect",
+      "abandon",
+      "fail"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|functionally report|phrase|reporting structure": {
+    "hindi_meaning": "कार्यात्मक रूप से रिपोर्ट करना",
+    "english_meaning": "reporting based on professional duties rather than administrative hierarchy",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|systemic relevance|phrase|economic risk": {
+    "hindi_meaning": "प्रणालीगत प्रासंगिकता",
+    "english_meaning": "importance to the stability of the entire system",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|stipulate|verb|regulatory requirement": {
+    "hindi_meaning": "शर्त रखना",
+    "english_meaning": "to specify a requirement in an agreement",
+    "synonyms": [
+      "specify",
+      "prescribe"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|intimation|noun|formal notice": {
+    "hindi_meaning": "सूचना या संकेत",
+    "english_meaning": "an official announcement or notification",
+    "synonyms": [
+      "notification",
+      "announcement",
+      "indication"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|interim appointment|phrase|human resources": {
+    "hindi_meaning": "अंतरिम नियुक्ति",
+    "english_meaning": "a temporary assignment to a position",
+    "synonyms": [
+      "provisional appointment",
+      "temporary assignment",
+      "acting appointment"
+    ],
+    "antonyms": [
+      "permanent appointment",
+      "tenured position",
+      "fixed appointment"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|fit and proper|phrase|regulatory standard": {
+    "hindi_meaning": "उचित और योग्य",
+    "english_meaning": "meeting the standards of integrity and competence for a role",
+    "synonyms": [
+      "suitable",
+      "qualified",
+      "competent"
+    ],
+    "antonyms": [
+      "unfit",
+      "unqualified",
+      "incompetent"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|control functions|phrase|corporate governance": {
+    "hindi_meaning": "नियंत्रण कार्य",
+    "english_meaning": "functions with responsibility independent from business functions to provide assessment",
+    "synonyms": [
+      "oversight functions",
+      "governance roles",
+      "monitoring duties"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|assurance|noun|audit and control": {
+    "hindi_meaning": "आश्वासन या आश्वासन देना",
+    "english_meaning": "the act of providing confidence or certainty through assessment",
+    "synonyms": [
+      "guarantee",
+      "certainty",
+      "confirmation"
+    ],
+    "antonyms": [
+      "doubt",
+      "uncertainty",
+      "denial"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|functionally report|phrase|organizational hierarchy": {
+    "hindi_meaning": "कार्यात्मक रूप से रिपोर्ट करना",
+    "english_meaning": "to report regarding specific duties or tasks",
+    "synonyms": [
+      "task-based reporting",
+      "operational reporting",
+      "functional accountability"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|administratively report|phrase|organizational hierarchy": {
+    "hindi_meaning": "प्रशासनिक रूप से रिपोर्ट करना",
+    "english_meaning": "to report regarding day-to-day management and personnel matters",
+    "synonyms": [
+      "managerial reporting",
+      "administrative reporting",
+      "executive reporting"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|outsourced activities|phrase|business operations": {
+    "hindi_meaning": "बाहरी स्रोतों से कराई गई गतिविधियाँ",
+    "english_meaning": "tasks performed by third-party providers rather than internal staff",
+    "synonyms": [
+      "contracted tasks",
+      "externalized activities",
+      "subcontracted work"
+    ],
+    "antonyms": [
+      "insourced activities",
+      "internal operations",
+      "in-house tasks"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|materiality|noun|accounting principle": {
+    "hindi_meaning": "महत्वपूर्णता",
+    "english_meaning": "the importance or significance of an amount or event in financial reporting",
+    "synonyms": [
+      "significance",
+      "importance",
+      "consequence"
+    ],
+    "antonyms": [
+      "immateriality",
+      "insignificance",
+      "triviality"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|systemic relevance|phrase|macroeconomic risk": {
+    "hindi_meaning": "प्रणालीगत प्रासंगिकता",
+    "english_meaning": "importance to the stability of the entire system",
+    "synonyms": [
+      "systemic importance",
+      "structural significance",
+      "macroeconomic criticality"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|supervisory concerns|phrase|regulatory oversight": {
+    "hindi_meaning": "पर्यवेक्षी चिंताएं",
+    "english_meaning": "issues that attract the attention of regulators",
+    "synonyms": [
+      "regulatory issues",
+      "oversight matters",
+      "supervisory apprehensions"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|designate|verb|appointment process": {
+    "hindi_meaning": "नियुक्त करना",
+    "english_meaning": "to officially assign a particular role or status",
+    "synonyms": [
+      "appoint",
+      "assign",
+      "nominate"
+    ],
+    "antonyms": [
+      "dismiss",
+      "remove",
+      "revoke"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|robust|adjective|system strength": {
+    "hindi_meaning": "मजबूत",
+    "english_meaning": "strong and unlikely to fail",
+    "synonyms": [
+      "resilient",
+      "sturdy",
+      "durable"
+    ],
+    "antonyms": [
+      "fragile",
+      "weak",
+      "vulnerable"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|adherence|noun|compliance": {
+    "hindi_meaning": "अनुपालन",
+    "english_meaning": "attachment or commitment to a person, cause, or rule",
+    "synonyms": [
+      "compliance",
+      "observance",
+      "conformity"
+    ],
+    "antonyms": [
+      "noncompliance",
+      "defiance",
+      "violation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|proviso|noun|legal condition": {
+    "hindi_meaning": "शर्त",
+    "english_meaning": "a condition or qualification attached to an agreement",
+    "synonyms": [
+      "condition",
+      "stipulation",
+      "provision"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|exempt|adjective|regulatory exemption": {
+    "hindi_meaning": "मुक्त",
+    "english_meaning": "free from an obligation or requirement",
+    "synonyms": [
+      "immune",
+      "excused",
+      "released"
+    ],
+    "antonyms": [
+      "liable",
+      "subject",
+      "obligated"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|articulate|verb|communication": {
+    "hindi_meaning": "स्पष्ट रूप से व्यक्त करना",
+    "english_meaning": "expressing ideas or roles clearly",
+    "synonyms": [
+      "enunciating",
+      "stating",
+      "declaring"
+    ],
+    "antonyms": [
+      "mumbling",
+      "obscuring",
+      "suppressing"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
   }
 }

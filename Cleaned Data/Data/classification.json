@@ -1,155 +1,125 @@
 {
-  "sha256": "cb041c012052a1a264544516e0675c888a633c01f02f88742b530b943a36a032",
+  "sha256": "1c971f65e5a5f76167665933e76a578e208d5f88d3debc2fb606bc5ae8b87ff6",
   "scores": {
-    "d9434e5452933b408477": {
-      "id": "d9434e5452933b408477",
-      "upsc": 75,
-      "banking": 75,
-      "ssc": 60,
-      "category": "Policy & Governance",
+    "d0ef29752276372fc47d": {
+      "id": "d0ef29752276372fc47d",
+      "upsc": 85,
+      "banking": 95,
+      "ssc": 75,
+      "category": "Regulatory Policy",
       "eligible": true,
-      "event": "34th Meeting of FSDC Sub-Committee, Dec 2026",
-      "entity": "Financial Stability and Development Council"
-    },
-    "a7384db09c25c276e3f9": {
-      "id": "a7384db09c25c276e3f9",
-      "upsc": 20,
-      "banking": 30,
-      "ssc": 20,
-      "category": "Market Operations",
-      "eligible": false,
-      "event": "Routine VRR auction under LAF",
+      "event": "RBI amends governance directions for Urban Co-operative Banks (UCBs) regarding control functions and MD/CEO appointments, effective April 2027",
       "entity": "Reserve Bank of India"
     },
-    "d48b91d15867d1c81bca": {
-      "id": "d48b91d15867d1c81bca",
-      "upsc": 20,
-      "banking": 30,
-      "ssc": 20,
-      "category": "Market Operations",
-      "eligible": false,
-      "event": "Routine Auction of Government Dated Securities",
-      "entity": "Government of India"
+    "67854b658f3e2ba07ea4": {
+      "id": "67854b658f3e2ba07ea4",
+      "upsc": 80,
+      "banking": 95,
+      "ssc": 70,
+      "category": "Regulatory Policy",
+      "eligible": true,
+      "event": "RBI amends governance directions for All India Financial Institutions (AIFIs) regarding risk management, compliance, and internal audit functions",
+      "entity": "All India Financial Institutions"
+    },
+    "c37ff80b8ae0036f5b81": {
+      "id": "c37ff80b8ae0036f5b81",
+      "upsc": 80,
+      "banking": 95,
+      "ssc": 70,
+      "category": "Regulatory Policy",
+      "eligible": true,
+      "event": "RBI amends governance directions for Regional Rural Banks (RRBs) including mandatory Risk Management Committee of the Board (RMCB)",
+      "entity": "Regional Rural Banks"
+    },
+    "73549b2bc6740df59774": {
+      "id": "73549b2bc6740df59774",
+      "upsc": 75,
+      "banking": 90,
+      "ssc": 65,
+      "category": "Regulatory Policy",
+      "eligible": true,
+      "event": "RBI amends governance directions for Local Area Banks regarding control functions and internal audit requirements",
+      "entity": "Local Area Banks"
+    },
+    "7a57b5a826f91d08204a": {
+      "id": "7a57b5a826f91d08204a",
+      "upsc": 75,
+      "banking": 90,
+      "ssc": 65,
+      "category": "Regulatory Policy",
+      "eligible": true,
+      "event": "RBI amends governance directions for Payments Banks regarding Risk Management Committee and control function reporting",
+      "entity": "Payments Banks"
+    },
+    "a3a7d7d7375293986f11": {
+      "id": "a3a7d7d7375293986f11",
+      "upsc": 75,
+      "banking": 90,
+      "ssc": 65,
+      "category": "Regulatory Policy",
+      "eligible": true,
+      "event": "RBI amends governance directions for Small Finance Banks regarding control functions and appointment protocols for key officers",
+      "entity": "Small Finance Banks"
     },
     "23ded68d04fc4ae6b575": {
       "id": "23ded68d04fc4ae6b575",
-      "upsc": 40,
-      "banking": 0,
-      "ssc": 30,
-      "category": "Science & Technology",
-      "eligible": false,
-      "event": "NASA Moon Base Mission Control vision update, Dec 2026",
-      "entity": "NASA"
-    },
-    "aeb6f128bde20867581a": {
-      "id": "aeb6f128bde20867581a",
-      "upsc": 45,
-      "banking": 0,
-      "ssc": 35,
-      "category": "Science & Technology",
-      "eligible": false,
-      "event": "SpaceX Super Heavy Booster transport for Artemis support, Dec 2026",
-      "entity": "SpaceX"
-    },
-    "ac6ca32d71ab1186d2e6": {
-      "id": "ac6ca32d71ab1186d2e6",
-      "upsc": 85,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Banking & Economy",
-      "eligible": true,
-      "event": "RBI issues Master Directions on Secondary Market Transactions in Government Securities, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "c2616efe866e181298d6": {
-      "id": "c2616efe866e181298d6",
       "upsc": 30,
       "banking": 0,
       "ssc": 20,
       "category": "Science & Technology",
       "eligible": false,
-      "event": "ESA Gaia mission star motion data visualization, Dec 2026",
-      "entity": "ESA"
-    },
-    "96e5af4574c86620fd8e": {
-      "id": "96e5af4574c86620fd8e",
-      "upsc": 35,
-      "banking": 0,
-      "ssc": 25,
-      "category": "Science & Technology",
-      "eligible": false,
-      "event": "Mars Curiosity rover sedimentological imaging at Valle Grande, Dec 2026",
+      "event": "NASA Moon Base Mission Control vision update, Dec 2026",
       "entity": "NASA"
     },
-    "bad74d8359e6338c0190": {
-      "id": "bad74d8359e6338c0190",
+    "2bf43f169a287aa6f9d9": {
+      "id": "2bf43f169a287aa6f9d9",
       "upsc": 75,
-      "banking": 0,
-      "ssc": 60,
-      "category": "Science & Technology",
+      "banking": 95,
+      "ssc": 70,
+      "category": "Banking Regulation",
       "eligible": true,
-      "event": "NASA awards $160M contract for Moon Base LID-1 payload development, Dec 2026",
-      "entity": "NASA"
+      "event": "RBI Amendment Directions on harmonising and consolidating Control Functions, Dec 2026",
+      "entity": "Reserve Bank of India"
     },
-    "ffc0746352c3f1befd86": {
-      "id": "ffc0746352c3f1befd86",
-      "upsc": 40,
-      "banking": 0,
-      "ssc": 30,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Artemis II lunar flyby mission completion, April 2026",
-      "entity": "NASA"
-    },
-    "823db97135de9db345af": {
-      "id": "823db97135de9db345af",
-      "upsc": 65,
-      "banking": 0,
-      "ssc": 50,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "LRO spacecraft fuel efficiency breakthrough for extended mission until 2040",
-      "entity": "Lunar Reconnaissance Orbiter"
-    },
-    "8bcbcc29150b9503880c": {
-      "id": "8bcbcc29150b9503880c",
+    "a28b65d7948f309612eb": {
+      "id": "a28b65d7948f309612eb",
       "upsc": 75,
-      "banking": 0,
-      "ssc": 60,
-      "category": "Science & Technology",
+      "banking": 95,
+      "ssc": 70,
+      "category": "Banking Regulation",
       "eligible": true,
-      "event": "Launch and first images of Nancy Grace Roman Space Telescope, Aug-Dec 2026",
-      "entity": "Nancy Grace Roman Space Telescope"
+      "event": "RBI Amendment Directions for Asset Reconstruction Companies (ARCs) regarding Compliance and Internal Audit, Dec 2026",
+      "entity": "Reserve Bank of India"
     },
-    "5028b7446f974d8e82d4": {
-      "id": "5028b7446f974d8e82d4",
-      "upsc": 60,
-      "banking": 0,
-      "ssc": 45,
-      "category": "Science & Technology",
+    "281e2112974941943351": {
+      "id": "281e2112974941943351",
+      "upsc": 75,
+      "banking": 95,
+      "ssc": 70,
+      "category": "Banking Regulation",
       "eligible": true,
-      "event": "End of Mars Odyssey mission after 25 years, Dec 2026",
-      "entity": "Mars Odyssey"
+      "event": "RBI Amendment Directions for Credit Information Companies (CICs) regarding Control Functions, Dec 2026",
+      "entity": "Reserve Bank of India"
     },
-    "9913a1954fe4b31a6b92": {
-      "id": "9913a1954fe4b31a6b92",
-      "upsc": 65,
-      "banking": 0,
-      "ssc": 55,
-      "category": "Science & Technology",
+    "2bf27341b306b03c99d5": {
+      "id": "2bf27341b306b03c99d5",
+      "upsc": 75,
+      "banking": 95,
+      "ssc": 70,
+      "category": "Banking Regulation",
       "eligible": true,
-      "event": "Confirmation of differentiated interior of dwarf planet Haumea via Hubble data",
-      "entity": "Hubble Space Telescope"
+      "event": "RBI Amendment Directions for NBFC Governance and Control Functions, Dec 2026",
+      "entity": "Reserve Bank of India"
     },
-    "b5d40e673c906e0ed771": {
-      "id": "b5d40e673c906e0ed771",
-      "upsc": 0,
-      "banking": 10,
-      "ssc": 0,
-      "category": "Banking",
-      "eligible": false,
-      "event": "Routine 28-day Variable Rate Repo (VRR) auction",
-      "entity": "RBI"
+    "85d7e275bd9dd61a7ea9": {
+      "id": "85d7e275bd9dd61a7ea9",
+      "upsc": 75,
+      "banking": 95,
+      "ssc": 70,
+      "category": "Banking Regulation",
+      "eligible": true,
+      "event": "RBI Amendment Directions for Rural Co-operative Banks Governance, Dec 2026",
+      "entity": "Reserve Bank of India"
     }
   }
 }

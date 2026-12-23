@@ -1,7 +1,7 @@
 [
   {
-    "id": "ac6ca32d71ab1186d2e6",
-    "article_key": "c963bf33eca8324cd7ada9dde59ee5f689a6d04349a3cc07e1bd6e36f1542367",
+    "id": "281e2112974941943351",
+    "article_key": "5537f26bf3cf281981f9ed57c0225481aa0d5c15dc61938e43268162e58ed8a7",
     "topic": "reserve bank of india",
     "static_facts": [],
     "status": "pending",
@@ -9,34 +9,90 @@
     "review_required": true
   },
   {
-    "id": "8bcbcc29150b9503880c",
-    "article_key": "0420a47f16fe101a6ca0635a053732ef67dd8e9d18bde702cd3edffef92ffc31",
-    "topic": "nancy grace roman space telescope",
-    "static_facts": [
-      {
-        "fact": "Nancy Grace Roman Space Telescope — Named after: Nancy Roman.",
-        "source": "https://www.wikidata.org/wiki/Q7998593",
-        "reference_url": "https://www.wiareport.com/2020/06/nasa-names-its-new-space-telescope-after-nancy-grace-roman/",
-        "verification": "reference_present_not_independently_checked"
-      }
-    ],
-    "status": "reference_review_required",
-    "count": 1,
-    "review_required": true
-  },
-  {
-    "id": "bad74d8359e6338c0190",
-    "article_key": "9143b1815aaf2a384f4fcfbf3f79a87ece826f731b378bfac65275c6cbcd7a70",
-    "topic": "national aeronautics and space administration",
+    "id": "2bf27341b306b03c99d5",
+    "article_key": "db6374098afbbcba31b1a2ed489fc4835b6802c8e9c68a450424f2480e017a4b",
+    "topic": "reserve bank of india",
     "static_facts": [],
     "status": "pending",
     "count": 0,
     "review_required": true
   },
   {
-    "id": "d9434e5452933b408477",
-    "article_key": "4502bbf2acf4f4c5178469216f7342feadf8cb3fb3ac207769c222ff97fd0555",
-    "topic": "financial stability and development council",
+    "id": "2bf43f169a287aa6f9d9",
+    "article_key": "ef1217353f682adc7c6f16c291c28d1c09fc833a2f871135811c1e82511a84ec",
+    "topic": "reserve bank of india",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "67854b658f3e2ba07ea4",
+    "article_key": "1633561e5e626b99a4f2f1b86ce2a1ed9a736bac1bb96982c91cdde9df15afa9",
+    "topic": "all india financial institutions",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "85d7e275bd9dd61a7ea9",
+    "article_key": "359abce8954e740eacecc29a3f7f5e366b38e90ec88471df6d6dd660356ed584",
+    "topic": "reserve bank of india",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "a28b65d7948f309612eb",
+    "article_key": "cbc83fe7f7beb4499d55968fc84222a523c103a36f2aa599b6566cd32f00c664",
+    "topic": "reserve bank of india",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "c37ff80b8ae0036f5b81",
+    "article_key": "03e69574fc961ec2b1604daa32df7adf24a99d06e0f9b7c69e5e286c6d00edb3",
+    "topic": "regional rural banks",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "d0ef29752276372fc47d",
+    "article_key": "bb2177d91e68e03095f92ead695803ed158d19804b7f0aea9967b55927f3e5ea",
+    "topic": "reserve bank of india",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "73549b2bc6740df59774",
+    "article_key": "70e76699f84e0aa241506ed8a715afacf32fcb294f0df87b7720447c30528f81",
+    "topic": "local area banks",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "7a57b5a826f91d08204a",
+    "article_key": "a30b506a8894b17e396911b122fd248af463be90387dbf59574b413e5eb09ac2",
+    "topic": "payments banks",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "a3a7d7d7375293986f11",
+    "article_key": "328dabdf61afd3edffaafbc7710b758463ec493303d904ffa9a1daeaf2ade759",
+    "topic": "small finance banks",
     "static_facts": [],
     "status": "pending",
     "count": 0,

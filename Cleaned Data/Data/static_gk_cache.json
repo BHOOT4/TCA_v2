@@ -52,5 +52,25 @@
       }
     ],
     "status": "reference_review_required"
+  },
+  "local area banks": {
+    "facts": [],
+    "status": "pending"
+  },
+  "payments banks": {
+    "facts": [],
+    "status": "pending"
+  },
+  "all india financial institutions": {
+    "facts": [],
+    "status": "pending"
+  },
+  "regional rural banks": {
+    "facts": [],
+    "status": "pending"
+  },
+  "small finance banks": {
+    "facts": [],
+    "status": "pending"
   }
 }
