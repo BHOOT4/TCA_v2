@@ -15,7 +15,7 @@
       "ssc": 70,
       "category": "Banking Regulation",
       "eligible": true,
-      "event": "RBI Amendment Directions for Credit Information Companies (CICs) regarding Control Functions, Dec 2026",
+      "event": "RBI Amendment Directions 2026 for Credit Information Companies regarding Control Functions",
       "entity": "Reserve Bank of India"
     },
     "exam_labels": [
@@ -82,7 +82,7 @@
       }
     ],
     "topic": "Reserve Bank of India",
-    "event": "RBI Amendment Directions for Credit Information Companies (CICs) regarding Control Functions, Dec 2026",
+    "event": "RBI Amendment Directions 2026 for Credit Information Companies regarding Control Functions",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -103,7 +103,7 @@
       "ssc": 70,
       "category": "Banking Regulation",
       "eligible": true,
-      "event": "RBI Amendment Directions for NBFC Governance and Control Functions, Dec 2026",
+      "event": "RBI Amendment Directions 2026 for NBFC Governance and Control Functions",
       "entity": "Reserve Bank of India"
     },
     "exam_labels": [
@@ -214,55 +214,7 @@
       }
     ],
     "topic": "Reserve Bank of India",
-    "event": "RBI Amendment Directions for NBFC Governance and Control Functions, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "2bf43f169a287aa6f9d9",
-    "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236"
-    ],
-    "published": "2026-12-22T15:35:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "2bf43f169a287aa6f9d9",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "RBI Amendment Directions on harmonising and consolidating Control Functions, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "|       | The Reserve Bank of India had issued the Draft Directions harmonising and consolidating instructions on Control Functions, applicable to all regulated entities, on June 10, 2026, inviting feedback from regulated entities, members of public and other stakeholders.\n\nFeedback received on the above Draft Directions have been examined and the consequent modifications have been suitably incorporated in the final Amendment Directions.\n\nAccordingly, the Reserve Bank has today issued the following Amendment Directions:       Reserve Bank of India (Commercial Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Payments Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Local Area Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks – Governance) Amendment Directions, 2026 Reserve Bank of India (All India Financial Institutions – Miscellaneous) Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Non-Banking Financial Companies – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1758 |  |",
-    "article_method": "extractive_modular",
-    "source_hash": "ec79bd648253017ef9998e3cf747a46caa4b209cf2f51624f778c9fed079db9c",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "|       | The Reserve Bank of India had issued the Draft Directions harmonising and consolidating instructions on Control Functions, applicable to all regulated entities, on June 10, 2026, inviting feedback from regulated entities, members of public and other stakeholders."
-      },
-      {
-        "id": 2,
-        "text": "Feedback received on the above Draft Directions have been examined and the consequent modifications have been suitably incorporated in the final Amendment Directions."
-      },
-      {
-        "id": 5,
-        "text": "Accordingly, the Reserve Bank has today issued the following Amendment Directions:       Reserve Bank of India (Commercial Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Small Finance Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Payments Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Local Area Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Regional Rural Banks – Governance) Amendment Directions, 2026 Reserve Bank of India (All India Financial Institutions – Miscellaneous) Amendment Directions, 2026 Reserve Bank of India (Urban Co-operative Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Rural Co-operative Banks – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Non-Banking Financial Companies – Governance) Second Amendment Directions, 2026 Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1758 |  |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "RBI Amendment Directions on harmonising and consolidating Control Functions, Dec 2026",
+    "event": "RBI Amendment Directions 2026 for NBFC Governance and Control Functions",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -283,8 +235,8 @@
       "ssc": 70,
       "category": "Regulatory Policy",
       "eligible": true,
-      "event": "RBI amends governance directions for All India Financial Institutions (AIFIs) regarding risk management, compliance, and internal audit functions",
-      "entity": "All India Financial Institutions"
+      "event": "RBI Amendment Directions for All India Financial Institutions Governance, 2026",
+      "entity": "Reserve Bank of India"
     },
     "exam_labels": [
       "upsc",
@@ -385,8 +337,8 @@
         "text": "Any appointment, re-appointment, interim appointment, premature exit, or change in tenure of the CRO, CCO and HIA, prior intimation of at least five working days shall be provided to the Department of Supervision, Reserve Bank of India."
       }
     ],
-    "topic": "All India Financial Institutions",
-    "event": "RBI amends governance directions for All India Financial Institutions (AIFIs) regarding risk management, compliance, and internal audit functions",
+    "topic": "Reserve Bank of India",
+    "event": "RBI Amendment Directions for All India Financial Institutions Governance, 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -407,7 +359,7 @@
       "ssc": 70,
       "category": "Banking Regulation",
       "eligible": true,
-      "event": "RBI Amendment Directions for Rural Co-operative Banks Governance, Dec 2026",
+      "event": "RBI Amendment Directions 2026 for Rural Co-operative Banks Governance",
       "entity": "Reserve Bank of India"
     },
     "exam_labels": [
@@ -486,7 +438,7 @@
       }
     ],
     "topic": "Reserve Bank of India",
-    "event": "RBI Amendment Directions for Rural Co-operative Banks Governance, Dec 2026",
+    "event": "RBI Amendment Directions 2026 for Rural Co-operative Banks Governance",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -507,7 +459,7 @@
       "ssc": 70,
       "category": "Banking Regulation",
       "eligible": true,
-      "event": "RBI Amendment Directions for Asset Reconstruction Companies (ARCs) regarding Compliance and Internal Audit, Dec 2026",
+      "event": "RBI Amendment Directions 2026 for Asset Reconstruction Companies regarding Compliance and Internal Audit functions",
       "entity": "Reserve Bank of India"
     },
     "exam_labels": [
@@ -558,7 +510,7 @@
       }
     ],
     "topic": "Reserve Bank of India",
-    "event": "RBI Amendment Directions for Asset Reconstruction Companies (ARCs) regarding Compliance and Internal Audit, Dec 2026",
+    "event": "RBI Amendment Directions 2026 for Asset Reconstruction Companies regarding Compliance and Internal Audit functions",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -579,8 +531,8 @@
       "ssc": 70,
       "category": "Regulatory Policy",
       "eligible": true,
-      "event": "RBI amends governance directions for Regional Rural Banks (RRBs) including mandatory Risk Management Committee of the Board (RMCB)",
-      "entity": "Regional Rural Banks"
+      "event": "RBI Amendment Directions for Regional Rural Banks Governance, 2026",
+      "entity": "Reserve Bank of India"
     },
     "exam_labels": [
       "upsc",
@@ -741,8 +693,8 @@
         "text": "Such intimation shall be accompanied by the candidate’s profile and a confirmation from the competent authority stating that the candidate is ‘fit and proper’."
       }
     ],
-    "topic": "Regional Rural Banks",
-    "event": "RBI amends governance directions for Regional Rural Banks (RRBs) including mandatory Risk Management Committee of the Board (RMCB)",
+    "topic": "Reserve Bank of India",
+    "event": "RBI Amendment Directions for Regional Rural Banks Governance, 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -763,7 +715,7 @@
       "ssc": 75,
       "category": "Regulatory Policy",
       "eligible": true,
-      "event": "RBI amends governance directions for Urban Co-operative Banks (UCBs) regarding control functions and MD/CEO appointments, effective April 2027",
+      "event": "RBI Amendment Directions for Urban Co-operative Banks Governance, 2026",
       "entity": "Reserve Bank of India"
     },
     "exam_labels": [
@@ -826,7 +778,7 @@
       }
     ],
     "topic": "Reserve Bank of India",
-    "event": "RBI amends governance directions for Urban Co-operative Banks (UCBs) regarding control functions and MD/CEO appointments, effective April 2027",
+    "event": "RBI Amendment Directions for Urban Co-operative Banks Governance, 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -847,8 +799,8 @@
       "ssc": 65,
       "category": "Regulatory Policy",
       "eligible": true,
-      "event": "RBI amends governance directions for Local Area Banks regarding control functions and internal audit requirements",
-      "entity": "Local Area Banks"
+      "event": "RBI Amendment Directions for Local Area Banks Governance, 2026",
+      "entity": "Reserve Bank of India"
     },
     "exam_labels": [
       "upsc",
@@ -908,8 +860,8 @@
         "text": "The Internal Audit Function shall: (1) provide independent evaluation of the bank's internal control, risk management and governance systems and processes of the entire bank, including the bank’s outsourced activities so as to provide assurance across the entire organisation. (2) ordinarily have the tenure of its staff fixed at not less than three years; and (3) audit all significant activities over a defined cycle (ordinarily not exceeding three years), with high-risk areas reviewed more frequently, using Risk-based Internal Audit (RBIA) approach, focusing on areas of higher risk, materiality, systemic relevance and supervisory concerns as given in para 23K."
       }
     ],
-    "topic": "Local Area Banks",
-    "event": "RBI amends governance directions for Local Area Banks regarding control functions and internal audit requirements",
+    "topic": "Reserve Bank of India",
+    "event": "RBI Amendment Directions for Local Area Banks Governance, 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -930,8 +882,8 @@
       "ssc": 65,
       "category": "Regulatory Policy",
       "eligible": true,
-      "event": "RBI amends governance directions for Payments Banks regarding Risk Management Committee and control function reporting",
-      "entity": "Payments Banks"
+      "event": "RBI Amendment Directions for Payments Banks Governance, 2026",
+      "entity": "Reserve Bank of India"
     },
     "exam_labels": [
       "upsc",
@@ -1083,8 +1035,8 @@
         "text": "Such intimation / request for approval shall be accompanied by the candidate’s profile and a confirmation from the competent authority stating that the candidate is ‘Fit-and-Proper’."
       }
     ],
-    "topic": "Payments Banks",
-    "event": "RBI amends governance directions for Payments Banks regarding Risk Management Committee and control function reporting",
+    "topic": "Reserve Bank of India",
+    "event": "RBI Amendment Directions for Payments Banks Governance, 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -1105,8 +1057,8 @@
       "ssc": 65,
       "category": "Regulatory Policy",
       "eligible": true,
-      "event": "RBI amends governance directions for Small Finance Banks regarding control functions and appointment protocols for key officers",
-      "entity": "Small Finance Banks"
+      "event": "RBI Amendment Directions for Small Finance Banks Governance, 2026",
+      "entity": "Reserve Bank of India"
     },
     "exam_labels": [
       "upsc",
@@ -1178,8 +1130,87 @@
         "text": "Such intimation shall be accompanied by the candidate’s profile and a confirmation from the competent authority stating that the candidate is ‘Fit-and-Proper’."
       }
     ],
-    "topic": "Small Finance Banks",
-    "event": "RBI amends governance directions for Small Finance Banks regarding control functions and appointment protocols for key officers",
+    "topic": "Reserve Bank of India",
+    "event": "RBI Amendment Directions for Small Finance Banks Governance, 2026",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "7980afe341d966dd59ae",
+    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+    "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+    "source_urls": [
+      "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+    ],
+    "published": "2026-12-23T16:02:41+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "7980afe341d966dd59ae",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 70,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "NASA Curiosity Rover achieves longest-operating Mars surface mission record, Dec 2026",
+      "entity": "NASA"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest operating spacecraft on another world — a record achieved Dec. 23, 2026, the 5,112th Martian day, or sol, of the mission.\n\nSince landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.\n\nSnapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind.\n\nTwo years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater.\n\nOn Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer).\n\nCuriosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2.5-meter-long) robotic arm.\n\nThink of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.” The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth.\n\nThe rover’s Mast Camera, or Mastcam, took a second series of images on Dec. 17 to fill in scenery at the top of the selfie.\n\nJoseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations.\n\n“It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.” Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio.\n\nMalin Space Science Systems in San Diego built and operates both MAHLI and Mastcam.",
+    "article_method": "extractive_modular",
+    "source_hash": "0be7b43614189646d491f01b64d962cd674b1917c7fa713c57977f8ff8436c53",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest operating spacecraft on another world — a record achieved Dec. 23, 2026, the 5,112th Martian day, or sol, of the mission."
+      },
+      {
+        "id": 2,
+        "text": "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars."
+      },
+      {
+        "id": 3,
+        "text": "Snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind."
+      },
+      {
+        "id": 5,
+        "text": "Two years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater."
+      },
+      {
+        "id": 7,
+        "text": "On Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer)."
+      },
+      {
+        "id": 9,
+        "text": "Curiosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2.5-meter-long) robotic arm."
+      },
+      {
+        "id": 10,
+        "text": "Think of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.” The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth."
+      },
+      {
+        "id": 11,
+        "text": "The rover’s Mast Camera, or Mastcam, took a second series of images on Dec. 17 to fill in scenery at the top of the selfie."
+      },
+      {
+        "id": 15,
+        "text": "Joseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations."
+      },
+      {
+        "id": 18,
+        "text": "“It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.” Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio."
+      },
+      {
+        "id": 19,
+        "text": "Malin Space Science Systems in San Diego built and operates both MAHLI and Mastcam."
+      }
+    ],
+    "topic": "NASA",
+    "event": "NASA Curiosity Rover achieves longest-operating Mars surface mission record, Dec 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false

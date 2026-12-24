@@ -13743,5 +13743,339 @@
     ],
     "antonym_status": "complete",
     "synonym_status": "complete"
+  },
+  "v8|stitch together|phrase|digital processing": {
+    "hindi_meaning": "जोड़कर बनाना",
+    "english_meaning": "to combine multiple parts into a single whole",
+    "synonyms": [
+      "assembled",
+      "joined",
+      "integrated"
+    ],
+    "antonyms": [
+      "separated",
+      "disassembled",
+      "detached"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|choreograph|verb|coordinated planning": {
+    "hindi_meaning": "नियोजित या व्यवस्थित",
+    "english_meaning": "planned and coordinated complex movements",
+    "synonyms": [
+      "orchestrated",
+      "coordinated",
+      "arranged"
+    ],
+    "antonyms": [
+      "uncoordinated",
+      "disorganized",
+      "random"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|adapt|verb|modification": {
+    "hindi_meaning": "अनुकूलित किया गया",
+    "english_meaning": "modified to suit a new purpose or condition",
+    "synonyms": [
+      "adjusted",
+      "modified",
+      "altered"
+    ],
+    "antonyms": [
+      "preserved",
+      "maintained",
+      "unaltered"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|wear|noun|mechanical degradation": {
+    "hindi_meaning": "घिसावट",
+    "english_meaning": "damage caused by long-term use",
+    "synonyms": [
+      "erosion",
+      "deterioration",
+      "attrition"
+    ],
+    "antonyms": [
+      "repair",
+      "restoration",
+      "renewal"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|testament|noun|evidence/proof": {
+    "hindi_meaning": "प्रमाण या साक्ष्य",
+    "english_meaning": "something that serves as evidence or proof",
+    "synonyms": [
+      "evidence",
+      "proof",
+      "attestation"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|valuable|adjective|utility": {
+    "hindi_meaning": "बहुमूल्य",
+    "english_meaning": "extremely useful or important",
+    "synonyms": [
+      "precious",
+      "invaluable",
+      "essential"
+    ],
+    "antonyms": [
+      "worthless",
+      "trivial",
+      "useless"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|spacecraft|noun|aerospace technology": {
+    "hindi_meaning": "अंतरिक्ष यान",
+    "english_meaning": "a vehicle used for traveling in space",
+    "synonyms": [
+      "spaceship",
+      "starship",
+      "space vehicle"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|achieve|verb|attainment": {
+    "hindi_meaning": "प्राप्त किया",
+    "english_meaning": "successfully reached a goal or record",
+    "synonyms": [
+      "accomplished",
+      "attained",
+      "realized"
+    ],
+    "antonyms": [
+      "failed",
+      "lost",
+      "forfeited"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|dust-covered|adjective|physical description": {
+    "hindi_meaning": "धूल से ढका हुआ",
+    "english_meaning": "covered with a layer of fine powder",
+    "synonyms": [
+      "dusty",
+      "grimy",
+      "sooty"
+    ],
+    "antonyms": [
+      "clean",
+      "polished",
+      "spotless"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|loom|verb|visual appearance": {
+    "hindi_meaning": "मंडराता हुआ या उभरता हुआ",
+    "english_meaning": "appearing as a large, often threatening shape",
+    "synonyms": [
+      "emerging",
+      "towering",
+      "impending"
+    ],
+    "antonyms": [
+      "receding",
+      "vanishing",
+      "fading"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|ascend|verb|upward movement": {
+    "hindi_meaning": "ऊपर चढ़ना",
+    "english_meaning": "moving upward or climbing",
+    "synonyms": [
+      "climbing",
+      "rising",
+      "mounting"
+    ],
+    "antonyms": [
+      "descending",
+      "falling",
+      "declining"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|foothill|noun|geographical feature": {
+    "hindi_meaning": "पहाड़ी की तलहटी",
+    "english_meaning": "low hills at the base of a mountain range",
+    "synonyms": [
+      "piedmont",
+      "outskirts"
+    ],
+    "antonyms": [
+      "summit",
+      "peak",
+      "crest"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|ascent|noun|upward movement": {
+    "hindi_meaning": "चढ़ाई",
+    "english_meaning": "the act of rising or climbing upward",
+    "synonyms": [
+      "climb",
+      "rise",
+      "elevation"
+    ],
+    "antonyms": [
+      "descent",
+      "decline",
+      "drop"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|robotic arm|phrase|engineering component": {
+    "hindi_meaning": "रोबोटिक भुजा",
+    "english_meaning": "a mechanical device used for manipulation",
+    "synonyms": [
+      "manipulator",
+      "mechanical arm",
+      "robotic limb"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|conflict of interest|phrase|ethics and governance": {
+    "hindi_meaning": "हितों का टकराव",
+    "english_meaning": "a situation in which a person or organization is involved in multiple interests, one of which could corrupt decision-making",
+    "synonyms": [
+      "clash of interests",
+      "competing interests",
+      "dual loyalty"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|nodal point|phrase|communication structure": {
+    "hindi_meaning": "मुख्य केंद्र बिंदु",
+    "english_meaning": "a central point in a network or system",
+    "synonyms": [
+      "hub",
+      "focal point",
+      "nexus"
+    ],
+    "antonyms": [
+      "periphery",
+      "margin",
+      "extremity"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|ambit|noun|scope of authority": {
+    "hindi_meaning": "सीमा या दायरा",
+    "english_meaning": "the scope, extent, or bounds of something",
+    "synonyms": [
+      "scope",
+      "purview",
+      "range"
+    ],
+    "antonyms": [
+      "limitation",
+      "restriction",
+      "boundary"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|scrutiny|noun|oversight": {
+    "hindi_meaning": "सूक्ष्म जांच",
+    "english_meaning": "critical observation or examination",
+    "synonyms": [
+      "inspection",
+      "examination",
+      "analysis"
+    ],
+    "antonyms": [
+      "neglect",
+      "disregard",
+      "oversight"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|fit and proper|adjective|regulatory standard": {
+    "hindi_meaning": "योग्य और उपयुक्त",
+    "english_meaning": "meeting the standards of integrity, competence, and financial soundness required for a role",
+    "synonyms": [
+      "suitable",
+      "qualified",
+      "competent"
+    ],
+    "antonyms": [
+      "unfit",
+      "incompetent",
+      "unsuitable"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|preparation|noun|preparatory action": {
+    "hindi_meaning": "तैयारियाँ",
+    "english_meaning": "actions taken in advance to get ready for something",
+    "synonyms": [
+      "arrangements",
+      "readiness"
+    ],
+    "antonyms": [
+      "neglect",
+      "unpreparedness",
+      "disorganization"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|simulation|noun|scientific modeling": {
+    "hindi_meaning": "अनुकरण या कृत्रिम मॉडल",
+    "english_meaning": "imitation of a situation or process",
+    "synonyms": [
+      "modeling",
+      "imitation",
+      "replication"
+    ],
+    "antonyms": [
+      "reality",
+      "actuality",
+      "fact"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|operate|verb|functional state": {
+    "hindi_meaning": "संचालन करना",
+    "english_meaning": "functioning or being in use",
+    "synonyms": [
+      "functioning",
+      "running",
+      "working"
+    ],
+    "antonyms": [
+      "stalling",
+      "ceasing",
+      "halting"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
   }
 }

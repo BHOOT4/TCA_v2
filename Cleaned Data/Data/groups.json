@@ -1,12 +1,6 @@
 {
-  "group_hash": "bfc2c26004aae4c7ed0dcb673d0ceb1bb0184259c5b992155172bc5aa0536e7a",
+  "group_hash": "9e1fe28560f8d4a45a85dadf5c0c77556c8f7b4f10293703bd35f87c2b5b5ab5",
   "groups": [
-    {
-      "id": "2bf43f169a287aa6f9d9",
-      "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64236"
-      ]
-    },
     {
       "id": "a28b65d7948f309612eb",
       "urls": [
@@ -65,6 +59,12 @@
       "id": "a3a7d7d7375293986f11",
       "urls": [
         "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0"
+      ]
+    },
+    {
+      "id": "7980afe341d966dd59ae",
+      "urls": [
+        "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
       ]
     }
   ]

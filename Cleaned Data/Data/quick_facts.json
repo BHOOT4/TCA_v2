@@ -92,51 +92,6 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "2bf43f169a287aa6f9d9",
-    "article_key": "ef1217353f682adc7c6f16c291c28d1c09fc833a2f871135811c1e82511a84ec",
-    "quick_facts": [
-      "The Reserve Bank of India issued Draft Directions on June 10, 2026, to harmonise and consolidate instructions on Control Functions for all regulated entities.",
-      "Feedback received on the Draft Directions was examined and modifications were incorporated into final Amendment Directions.",
-      "The Reserve Bank has today issued several Amendment Directions, including Second Amendment Directions for 2026.",
-      "The issued directions cover entities such as Commercial Banks, Small Finance Banks, Payments Banks, and Local Area Banks.",
-      "Other Amendment Directions issued include those for Regional Rural Banks, All India Financial Institutions, Urban Co-operative Banks, and Rural Co-operative Banks."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued Draft Directions on June 10, 2026, to harmonise and consolidate instructions on Control Functions for all regulated entities.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "Feedback received on the Draft Directions was examined and modifications were incorporated into final Amendment Directions.",
-        "evidence_ids": [
-          2
-        ]
-      },
-      {
-        "text": "The Reserve Bank has today issued several Amendment Directions, including Second Amendment Directions for 2026.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "The issued directions cover entities such as Commercial Banks, Small Finance Banks, Payments Banks, and Local Area Banks.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "Other Amendment Directions issued include those for Regional Rural Banks, All India Financial Institutions, Urban Co-operative Banks, and Rural Co-operative Banks.",
-        "evidence_ids": [
-          5
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
     "id": "67854b658f3e2ba07ea4",
     "article_key": "1633561e5e626b99a4f2f1b86ce2a1ed9a736bac1bb96982c91cdde9df15afa9",
     "quick_facts": [
@@ -278,7 +233,7 @@
     "quick_facts": [
       "The Reserve Bank of India issued the Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 on December 22, 2026.",
       "These Directions shall come into effect from April 1, 2027.",
-      "An RRB with asset size ₹5000 crore or above shall establish Risk Management, Compliance and Internal Audit functions headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
+      "A RRB with asset size ₹5000 crore or above shall establish Risk Management, Compliance and Internal Audit functions headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
       "A RRB with asset size less than ₹5000 crore is also expected to establish the Risk Management, Compliance and Internal Audit functions commensurate with their size, complexity and risk / business profile as per their Board approved internal policies."
     ],
     "fact_evidence": [
@@ -295,7 +250,7 @@
         ]
       },
       {
-        "text": "An RRB with asset size ₹5000 crore or above shall establish Risk Management, Compliance and Internal Audit functions headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
+        "text": "A RRB with asset size ₹5000 crore or above shall establish Risk Management, Compliance and Internal Audit functions headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
         "evidence_ids": [
           15
         ]
@@ -314,20 +269,27 @@
     "id": "d0ef29752276372fc47d",
     "article_key": "bb2177d91e68e03095f92ead695803ed158d19804b7f0aea9967b55927f3e5ea",
     "quick_facts": [
-      "These Directions shall come into effect on April 1, 2027.",
-      "The appointment, reappointment, and termination of appointment of a Managing Director / Chief Executive Officer (MD / CEO) shall require the previous approval of the RBI, except for UCBs having deposits less than ₹100 crore as per preceding year’s audited balance sheet and Salary Earners’ Co-operative Banks.",
+      "The Reserve Bank of India issued the Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
+      "These Directions shall come into effect on April 1, 2027, and modify the Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025.",
+      "The appointment, reappointment, and termination of appointment of a Managing Director / Chief Executive Officer (MD / CEO) require the previous approval of the RBI, except for UCBs having deposits less than ₹100 crore as per preceding year’s audited balance sheet and Salary Earners’ Co-operative Banks.",
       "A UCB having total assets of ₹5000 crore or above (as per audited balance sheet as on March 31 of the previous financial year) shall establish Risk Management Function, headed by a Chief Risk Officer (CRO).",
       "A UCB shall establish Compliance and Internal Audit functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively."
     ],
     "fact_evidence": [
       {
-        "text": "These Directions shall come into effect on April 1, 2027.",
+        "text": "The Reserve Bank of India issued the Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "These Directions shall come into effect on April 1, 2027, and modify the Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025.",
         "evidence_ids": [
           5
         ]
       },
       {
-        "text": "The appointment, reappointment, and termination of appointment of a Managing Director / Chief Executive Officer (MD / CEO) shall require the previous approval of the RBI, except for UCBs having deposits less than ₹100 crore as per preceding year’s audited balance sheet and Salary Earners’ Co-operative Banks.",
+        "text": "The appointment, reappointment, and termination of appointment of a Managing Director / Chief Executive Officer (MD / CEO) require the previous approval of the RBI, except for UCBs having deposits less than ₹100 crore as per preceding year’s audited balance sheet and Salary Earners’ Co-operative Banks.",
         "evidence_ids": [
           7,
           8
@@ -336,6 +298,7 @@
       {
         "text": "A UCB having total assets of ₹5000 crore or above (as per audited balance sheet as on March 31 of the previous financial year) shall establish Risk Management Function, headed by a Chief Risk Officer (CRO).",
         "evidence_ids": [
+          10,
           11
         ]
       },
@@ -346,7 +309,7 @@
         ]
       }
     ],
-    "status": "insufficient_supported_facts",
+    "status": "complete",
     "verification": "ai_source_check_not_independent"
   },
   {
@@ -478,6 +441,51 @@
         "text": "Any appointment, re-appointment, interim appointment, premature exit, or change in tenure of the CRO, CCO and HIA requires prior intimation of at least five working days to the Department of Supervision, Reserve Bank of India.",
         "evidence_ids": [
           75
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "7980afe341d966dd59ae",
+    "article_key": "8401e0411176280b444ff340f7b34d33429295047590de9b258849e386a66653",
+    "quick_facts": [
+      "NASA’s Curiosity Mars rover became the longest operating spacecraft on another world on Dec. 23, 2026, the 5,112th Martian day of the mission.",
+      "The rover has operated for 5,112 Martian days, or sols, since landing in Gale Crater in 2012.",
+      "A new selfie was snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, in a valley nicknamed “Valle Grande.”",
+      "The new selfie consists of an initial 57 images captured on Dec. 11 by MAHLI and stitched together on Earth.",
+      "Joseph Carsten, the rover driver at NASA JPL, adapted the arm motion process to reduce wear on a rover arm for this latest selfie."
+    ],
+    "fact_evidence": [
+      {
+        "text": "NASA’s Curiosity Mars rover became the longest operating spacecraft on another world on Dec. 23, 2026, the 5,112th Martian day of the mission.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The rover has operated for 5,112 Martian days, or sols, since landing in Gale Crater in 2012.",
+        "evidence_ids": [
+          2
+        ]
+      },
+      {
+        "text": "A new selfie was snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, in a valley nicknamed “Valle Grande.”",
+        "evidence_ids": [
+          3
+        ]
+      },
+      {
+        "text": "The new selfie consists of an initial 57 images captured on Dec. 11 by MAHLI and stitched together on Earth.",
+        "evidence_ids": [
+          10
+        ]
+      },
+      {
+        "text": "Joseph Carsten, the rover driver at NASA JPL, adapted the arm motion process to reduce wear on a rover arm for this latest selfie.",
+        "evidence_ids": [
+          15
         ]
       }
     ],

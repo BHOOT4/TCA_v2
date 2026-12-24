@@ -18,18 +18,9 @@
     "review_required": true
   },
   {
-    "id": "2bf43f169a287aa6f9d9",
-    "article_key": "ef1217353f682adc7c6f16c291c28d1c09fc833a2f871135811c1e82511a84ec",
-    "topic": "reserve bank of india",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
     "id": "67854b658f3e2ba07ea4",
     "article_key": "1633561e5e626b99a4f2f1b86ce2a1ed9a736bac1bb96982c91cdde9df15afa9",
-    "topic": "all india financial institutions",
+    "topic": "reserve bank of india",
     "static_facts": [],
     "status": "pending",
     "count": 0,
@@ -56,7 +47,7 @@
   {
     "id": "c37ff80b8ae0036f5b81",
     "article_key": "03e69574fc961ec2b1604daa32df7adf24a99d06e0f9b7c69e5e286c6d00edb3",
-    "topic": "regional rural banks",
+    "topic": "reserve bank of india",
     "static_facts": [],
     "status": "pending",
     "count": 0,
@@ -74,7 +65,7 @@
   {
     "id": "73549b2bc6740df59774",
     "article_key": "70e76699f84e0aa241506ed8a715afacf32fcb294f0df87b7720447c30528f81",
-    "topic": "local area banks",
+    "topic": "reserve bank of india",
     "static_facts": [],
     "status": "pending",
     "count": 0,
@@ -83,7 +74,7 @@
   {
     "id": "7a57b5a826f91d08204a",
     "article_key": "a30b506a8894b17e396911b122fd248af463be90387dbf59574b413e5eb09ac2",
-    "topic": "payments banks",
+    "topic": "reserve bank of india",
     "static_facts": [],
     "status": "pending",
     "count": 0,
@@ -92,7 +83,16 @@
   {
     "id": "a3a7d7d7375293986f11",
     "article_key": "328dabdf61afd3edffaafbc7710b758463ec493303d904ffa9a1daeaf2ade759",
-    "topic": "small finance banks",
+    "topic": "reserve bank of india",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "7980afe341d966dd59ae",
+    "article_key": "8401e0411176280b444ff340f7b34d33429295047590de9b258849e386a66653",
+    "topic": "national aeronautics and space administration",
     "static_facts": [],
     "status": "pending",
     "count": 0,
