@@ -1,66 +1,6 @@
 {
-  "sha256": "4db537f6193d232323768236ceb59cb4dea25de18eaa42ffeaf10f8f3b43e3aa",
+  "sha256": "b4ea2c62860110d937c897b136640d4a8f34a0ffb9a496ca9155062ac105526f",
   "scores": {
-    "d0ef29752276372fc47d": {
-      "id": "d0ef29752276372fc47d",
-      "upsc": 85,
-      "banking": 95,
-      "ssc": 75,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "RBI Amendment Directions for Urban Co-operative Banks Governance, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "67854b658f3e2ba07ea4": {
-      "id": "67854b658f3e2ba07ea4",
-      "upsc": 80,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "RBI Amendment Directions for All India Financial Institutions Governance, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "c37ff80b8ae0036f5b81": {
-      "id": "c37ff80b8ae0036f5b81",
-      "upsc": 80,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "RBI Amendment Directions for Regional Rural Banks Governance, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "73549b2bc6740df59774": {
-      "id": "73549b2bc6740df59774",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 65,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "RBI Amendment Directions for Local Area Banks Governance, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "7a57b5a826f91d08204a": {
-      "id": "7a57b5a826f91d08204a",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 65,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "RBI Amendment Directions for Payments Banks Governance, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "a3a7d7d7375293986f11": {
-      "id": "a3a7d7d7375293986f11",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 65,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "RBI Amendment Directions for Small Finance Banks Governance, 2026",
-      "entity": "Reserve Bank of India"
-    },
     "7980afe341d966dd59ae": {
       "id": "7980afe341d966dd59ae",
       "upsc": 75,
@@ -68,57 +8,37 @@
       "ssc": 70,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "NASA Curiosity Rover achieves longest-operating Mars surface mission record, Dec 2026",
+      "event": "NASA Curiosity Rover achieves longest-operating Martian surface mission record, Dec 2026",
       "entity": "NASA"
     },
-    "bf39ef35da4a42942914": {
-      "id": "bf39ef35da4a42942914",
+    "20962a259991c4a86a99": {
+      "id": "20962a259991c4a86a99",
+      "upsc": 85,
+      "banking": 95,
+      "ssc": 80,
+      "category": "Banking & Economy",
+      "eligible": true,
+      "event": "RBI issues consolidated Directions for Payment Systems (Miscellaneous), 2026",
+      "entity": "Reserve Bank of India"
+    },
+    "bf0af3b73ddcaa8b179b": {
+      "id": "bf0af3b73ddcaa8b179b",
+      "upsc": 85,
+      "banking": 95,
+      "ssc": 80,
+      "category": "Banking & Economy",
+      "eligible": true,
+      "event": "RBI issues consolidated Directions for Digital Payments Customer Protection, 2026",
+      "entity": "Reserve Bank of India"
+    },
+    "566b67d3d6076e4a591b": {
+      "id": "566b67d3d6076e4a591b",
       "upsc": 0,
-      "banking": 20,
+      "banking": 40,
       "ssc": 0,
-      "category": "Finance",
+      "category": "Awards/Schemes",
       "eligible": false,
-      "event": "Routine T-Bill auction results",
-      "entity": "Government of India"
-    },
-    "a28b65d7948f309612eb": {
-      "id": "a28b65d7948f309612eb",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "RBI Amendment Directions 2026 for Asset Reconstruction Companies regarding Compliance and Internal Audit functions",
-      "entity": "Reserve Bank of India"
-    },
-    "281e2112974941943351": {
-      "id": "281e2112974941943351",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "RBI Amendment Directions 2026 for Credit Information Companies regarding Control Functions",
-      "entity": "Reserve Bank of India"
-    },
-    "2bf27341b306b03c99d5": {
-      "id": "2bf27341b306b03c99d5",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "RBI Amendment Directions 2026 for NBFC Governance and Control Functions",
-      "entity": "Reserve Bank of India"
-    },
-    "85d7e275bd9dd61a7ea9": {
-      "id": "85d7e275bd9dd61a7ea9",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 70,
-      "category": "Banking Regulation",
-      "eligible": true,
-      "event": "RBI Amendment Directions 2026 for Rural Co-operative Banks Governance",
+      "event": "Declaration of result for RBI scheme for writing Hindi books on Economics",
       "entity": "Reserve Bank of India"
     }
   }

@@ -1,1757 +1,4 @@
 {
-  "281e2112974941943351": {
-    "article_key": "5537f26bf3cf281981f9ed57c0225481aa0d5c15dc61938e43268162e58ed8a7",
-    "requests": [
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed by an authority",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical for a particular purpose",
-        "key": "v8|expedient|adjective|policy necessity"
-      },
-      {
-        "word": "hereinafter",
-        "lemma": "hereinafter",
-        "pos": "adverb",
-        "sense": "later in this document",
-        "key": "v8|hereinafter|adverb|legal terminology"
-      },
-      {
-        "word": "Compliance Risk",
-        "lemma": "compliance risk",
-        "pos": "phrase",
-        "sense": "risk of legal or regulatory sanctions and financial loss",
-        "key": "v8|compliance risk|phrase|risk management"
-      },
-      {
-        "word": "regulatory sanctions",
-        "lemma": "regulatory sanctions",
-        "pos": "phrase",
-        "sense": "penalties imposed by a regulatory body",
-        "key": "v8|regulatory sanctions|phrase|legal penalty"
-      },
-      {
-        "word": "material financial loss",
-        "lemma": "material financial loss",
-        "pos": "phrase",
-        "sense": "significant loss of money that affects decision making",
-        "key": "v8|material financial loss|phrase|financial impact"
-      },
-      {
-        "word": "codes of conduct",
-        "lemma": "code of conduct",
-        "pos": "phrase",
-        "sense": "set of rules outlining social norms and responsibilities",
-        "key": "v8|code of conduct|phrase|ethics and policy"
-      },
-      {
-        "word": "Control Functions",
-        "lemma": "control function",
-        "pos": "phrase",
-        "sense": "functions providing objective assessment and assurance",
-        "key": "v8|control function|phrase|corporate governance"
-      },
-      {
-        "word": "commensurate with",
-        "lemma": "commensurate with",
-        "pos": "phrase",
-        "sense": "in proportion to or corresponding with",
-        "key": "v8|commensurate with|phrase|proportionality"
-      },
-      {
-        "word": "autonomy",
-        "lemma": "autonomy",
-        "pos": "noun",
-        "sense": "the right or condition of self-government",
-        "key": "v8|autonomy|noun|organizational independence"
-      },
-      {
-        "word": "discharge their responsibilities",
-        "lemma": "discharge responsibilities",
-        "pos": "phrase",
-        "sense": "to perform or carry out duties",
-        "key": "v8|discharge responsibilities|phrase|professional duty"
-      },
-      {
-        "word": "conflicts of interest",
-        "lemma": "conflict of interest",
-        "pos": "phrase",
-        "sense": "situations where personal interests clash with professional duties",
-        "key": "v8|conflict of interest|phrase|ethics and compliance"
-      },
-      {
-        "word": "revenue generation",
-        "lemma": "revenue generation",
-        "pos": "phrase",
-        "sense": "the process of earning income",
-        "key": "v8|revenue generation|phrase|business activity"
-      },
-      {
-        "word": "corporate governance framework",
-        "lemma": "corporate governance framework",
-        "pos": "phrase",
-        "sense": "system of rules and practices by which a company is directed",
-        "key": "v8|corporate governance framework|phrase|management structure"
-      },
-      {
-        "word": "domain knowledge",
-        "lemma": "domain knowledge",
-        "pos": "phrase",
-        "sense": "expertise in a specific field or area",
-        "key": "v8|domain knowledge|phrase|professional expertise"
-      },
-      {
-        "word": "stipulated tenure",
-        "lemma": "stipulated tenure",
-        "pos": "phrase",
-        "sense": "the period of time specified in an agreement",
-        "key": "v8|stipulated tenure|phrase|employment terms"
-      },
-      {
-        "word": "remediation of breaches",
-        "lemma": "remediation of breaches",
-        "pos": "phrase",
-        "sense": "the act of fixing violations of rules or laws",
-        "key": "v8|remediation of breaches|phrase|compliance corrective action"
-      },
-      {
-        "word": "vet",
-        "lemma": "vet",
-        "pos": "verb",
-        "sense": "to examine or check something carefully",
-        "key": "v8|vet|verb|review process"
-      },
-      {
-        "word": "nodal point of contact",
-        "lemma": "nodal point of contact",
-        "pos": "phrase",
-        "sense": "a central person or entity for communication",
-        "key": "v8|nodal point of contact|phrase|communication role"
-      },
-      {
-        "word": "Risk-Based Internal Audit",
-        "lemma": "risk-based internal audit",
-        "pos": "phrase",
-        "sense": "audit approach focusing on high-risk areas",
-        "key": "v8|risk-based internal audit|phrase|auditing methodology"
-      },
-      {
-        "word": "materiality",
-        "lemma": "materiality",
-        "pos": "noun",
-        "sense": "the quality of being significant or relevant",
-        "key": "v8|materiality|noun|accounting/audit concept"
-      },
-      {
-        "word": "systemic relevance",
-        "lemma": "systemic relevance",
-        "pos": "phrase",
-        "sense": "importance to the stability of an entire system",
-        "key": "v8|systemic relevance|phrase|economic stability"
-      }
-    ]
-  },
-  "2bf27341b306b03c99d5": {
-    "article_key": "db6374098afbbcba31b1a2ed489fc4835b6802c8e9c68a450424f2480e017a4b",
-    "requests": [
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed by an authority",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical for a particular purpose",
-        "key": "v8|expedient|adjective|policy necessity"
-      },
-      {
-        "word": "Compliance Risk",
-        "lemma": "compliance risk",
-        "pos": "phrase",
-        "sense": "the risk of legal or regulatory sanctions and material financial loss",
-        "key": "v8|compliance risk|phrase|financial risk"
-      },
-      {
-        "word": "sanctions",
-        "lemma": "sanction",
-        "pos": "noun",
-        "sense": "penalties for disobeying a law or rule",
-        "key": "v8|sanction|noun|legal penalty"
-      },
-      {
-        "word": "Control Functions",
-        "lemma": "control function",
-        "pos": "phrase",
-        "sense": "functions with responsibility independent from business functions to provide assessment and assurance",
-        "key": "v8|control function|phrase|corporate governance"
-      },
-      {
-        "word": "assurance",
-        "lemma": "assurance",
-        "pos": "noun",
-        "sense": "the act of providing confidence or certainty through independent review",
-        "key": "v8|assurance|noun|audit/compliance"
-      },
-      {
-        "word": "commensurate",
-        "lemma": "commensurate",
-        "pos": "adjective",
-        "sense": "corresponding in size or degree",
-        "key": "v8|commensurate|adjective|proportionality"
-      },
-      {
-        "word": "articulating",
-        "lemma": "articulate",
-        "pos": "verb",
-        "sense": "expressing ideas or roles clearly and distinctly",
-        "key": "v8|articulate|verb|policy communication"
-      },
-      {
-        "word": "autonomy",
-        "lemma": "autonomy",
-        "pos": "noun",
-        "sense": "the right or condition of self-government or independence",
-        "key": "v8|autonomy|noun|organizational structure"
-      },
-      {
-        "word": "discharge",
-        "lemma": "discharge",
-        "pos": "verb",
-        "sense": "to perform or carry out a duty or responsibility",
-        "key": "v8|discharge|verb|professional duty"
-      },
-      {
-        "word": "conflicts of interest",
-        "lemma": "conflict of interest",
-        "pos": "phrase",
-        "sense": "situations where personal interests might influence professional duties",
-        "key": "v8|conflict of interest|phrase|ethics/governance"
-      },
-      {
-        "word": "remuneration",
-        "lemma": "remuneration",
-        "pos": "noun",
-        "sense": "money paid for work or a service",
-        "key": "v8|remuneration|noun|compensation"
-      },
-      {
-        "word": "outsourced",
-        "lemma": "outsource",
-        "pos": "verb",
-        "sense": "obtaining goods or services from an outside supplier",
-        "key": "v8|outsource|verb|business operations"
-      },
-      {
-        "word": "risk appetite",
-        "lemma": "risk appetite",
-        "pos": "phrase",
-        "sense": "the amount of risk an organization is willing to accept in pursuit of objectives",
-        "key": "v8|risk appetite|phrase|risk management"
-      },
-      {
-        "word": "tenure",
-        "lemma": "tenure",
-        "pos": "noun",
-        "sense": "the period of time during which someone holds an office or position",
-        "key": "v8|tenure|noun|employment term"
-      },
-      {
-        "word": "stipulated",
-        "lemma": "stipulate",
-        "pos": "verb",
-        "sense": "demanded or specified as part of an agreement",
-        "key": "v8|stipulate|verb|legal requirement"
-      },
-      {
-        "word": "remediation",
-        "lemma": "remediation",
-        "pos": "noun",
-        "sense": "the action of remedying or correcting something, such as a breach",
-        "key": "v8|remediation|noun|compliance correction"
-      },
-      {
-        "word": "vet",
-        "lemma": "vet",
-        "pos": "verb",
-        "sense": "to make a careful and critical examination of something",
-        "key": "v8|vet|verb|review process"
-      },
-      {
-        "word": "nodal point",
-        "lemma": "nodal point",
-        "pos": "phrase",
-        "sense": "a central point of connection or communication",
-        "key": "v8|nodal point|phrase|communication role"
-      },
-      {
-        "word": "materiality",
-        "lemma": "materiality",
-        "pos": "noun",
-        "sense": "the quality of being relevant or significant to financial statements",
-        "key": "v8|materiality|noun|audit concept"
-      },
-      {
-        "word": "mutatis mutandis",
-        "lemma": "mutatis mutandis",
-        "pos": "phrase",
-        "sense": "with the necessary changes having been made",
-        "key": "v8|mutatis mutandis|phrase|legal expression"
-      },
-      {
-        "word": "robust",
-        "lemma": "robust",
-        "pos": "adjective",
-        "sense": "strong and unlikely to fail or break",
-        "key": "v8|robust|adjective|system quality"
-      },
-      {
-        "word": "liquidity",
-        "lemma": "liquidity",
-        "pos": "noun",
-        "sense": "the availability of liquid assets to a market or company",
-        "key": "v8|liquidity|noun|finance"
-      },
-      {
-        "word": "granular",
-        "lemma": "granular",
-        "pos": "adjective",
-        "sense": "consisting of small components; highly detailed",
-        "key": "v8|granular|adjective|data detail"
-      },
-      {
-        "word": "escalate",
-        "lemma": "escalate",
-        "pos": "verb",
-        "sense": "to refer a matter to a higher level of authority",
-        "key": "v8|escalate|verb|reporting process"
-      },
-      {
-        "word": "interim",
-        "lemma": "interim",
-        "pos": "adjective",
-        "sense": "intended to last for a short time until a permanent replacement is found",
-        "key": "v8|interim|adjective|temporary status"
-      }
-    ]
-  },
-  "67854b658f3e2ba07ea4": {
-    "article_key": "1633561e5e626b99a4f2f1b86ce2a1ed9a736bac1bb96982c91cdde9df15afa9",
-    "requests": [
-      {
-        "word": "amendment",
-        "lemma": "amendment",
-        "pos": "noun",
-        "sense": "a minor change or addition designed to improve a text or piece of legislation",
-        "key": "v8|amendment|noun|legal modification"
-      },
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed a power, right, or privilege",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical although possibly improper or immoral",
-        "key": "v8|expedient|adjective|policy necessity"
-      },
-      {
-        "word": "compliance risk",
-        "lemma": "compliance risk",
-        "pos": "phrase",
-        "sense": "the risk of legal or regulatory sanctions, material financial loss, or loss to reputation",
-        "key": "v8|compliance risk|phrase|banking risk"
-      },
-      {
-        "word": "sanctions",
-        "lemma": "sanction",
-        "pos": "noun",
-        "sense": "penalties or punishments imposed for disobeying a law or rule",
-        "key": "v8|sanction|noun|regulatory penalty"
-      },
-      {
-        "word": "self-regulatory organization",
-        "lemma": "self-regulatory organization",
-        "pos": "phrase",
-        "sense": "an entity that establishes and enforces industry standards for its members",
-        "key": "v8|self-regulatory organization|phrase|industry governance"
-      },
-      {
-        "word": "commensurate",
-        "lemma": "commensurate",
-        "pos": "adjective",
-        "sense": "corresponding in size or degree; in proportion",
-        "key": "v8|commensurate|adjective|proportionality"
-      },
-      {
-        "word": "oversight",
-        "lemma": "oversight",
-        "pos": "noun",
-        "sense": "the action of overseeing something; supervision",
-        "key": "v8|oversight|noun|governance supervision"
-      },
-      {
-        "word": "articulating",
-        "lemma": "articulate",
-        "pos": "verb",
-        "sense": "expressing an idea or feeling fluently and coherently",
-        "key": "v8|articulate|verb|policy communication"
-      },
-      {
-        "word": "autonomy",
-        "lemma": "autonomy",
-        "pos": "noun",
-        "sense": "the right or condition of self-government or independence",
-        "key": "v8|autonomy|noun|operational independence"
-      },
-      {
-        "word": "conflicts of interest",
-        "lemma": "conflict of interest",
-        "pos": "phrase",
-        "sense": "a situation in which a person is in a position to derive personal benefit from actions or decisions made in their official capacity",
-        "key": "v8|conflict of interest|phrase|ethical risk"
-      },
-      {
-        "word": "remuneration",
-        "lemma": "remuneration",
-        "pos": "noun",
-        "sense": "money paid for work or a service",
-        "key": "v8|remuneration|noun|compensation"
-      },
-      {
-        "word": "corporate governance",
-        "lemma": "corporate governance",
-        "pos": "phrase",
-        "sense": "the system of rules, practices, and processes by which a firm is directed and controlled",
-        "key": "v8|corporate governance|phrase|management framework"
-      },
-      {
-        "word": "risk appetite",
-        "lemma": "risk appetite",
-        "pos": "phrase",
-        "sense": "the amount and type of risk that an organization is willing to take in order to meet its strategic objectives",
-        "key": "v8|risk appetite|phrase|risk management"
-      },
-      {
-        "word": "stipulated",
-        "lemma": "stipulate",
-        "pos": "verb",
-        "sense": "demanded or specified as part of a bargain or agreement",
-        "key": "v8|stipulate|verb|legal requirement"
-      },
-      {
-        "word": "domain knowledge",
-        "lemma": "domain knowledge",
-        "pos": "phrase",
-        "sense": "expertise in a specific field or area of study",
-        "key": "v8|domain knowledge|phrase|professional expertise"
-      },
-      {
-        "word": "tenure",
-        "lemma": "tenure",
-        "pos": "noun",
-        "sense": "the period of time during which someone holds an important job or office",
-        "key": "v8|tenure|noun|employment term"
-      },
-      {
-        "word": "escalate",
-        "lemma": "escalate",
-        "pos": "verb",
-        "sense": "to increase rapidly or to refer a matter to a higher authority",
-        "key": "v8|escalate|verb|reporting procedure"
-      },
-      {
-        "word": "adherence",
-        "lemma": "adherence",
-        "pos": "noun",
-        "sense": "attachment or commitment to a person, cause, or belief; following a rule",
-        "key": "v8|adherence|noun|regulatory compliance"
-      },
-      {
-        "word": "remediation",
-        "lemma": "remediation",
-        "pos": "noun",
-        "sense": "the action of remedying something, in particular correcting a deficiency or error",
-        "key": "v8|remediation|noun|corrective action"
-      },
-      {
-        "word": "vet",
-        "lemma": "vet",
-        "pos": "verb",
-        "sense": "to make a careful and critical examination of something",
-        "key": "v8|vet|verb|review process"
-      },
-      {
-        "word": "methodology",
-        "lemma": "methodology",
-        "pos": "noun",
-        "sense": "a system of methods used in a particular area of study or activity",
-        "key": "v8|methodology|noun|technical process"
-      },
-      {
-        "word": "ambit",
-        "lemma": "ambit",
-        "pos": "noun",
-        "sense": "the scope, extent, or bounds of something",
-        "key": "v8|ambit|noun|jurisdictional scope"
-      },
-      {
-        "word": "scrutiny",
-        "lemma": "scrutiny",
-        "pos": "noun",
-        "sense": "critical observation or examination",
-        "key": "v8|scrutiny|noun|audit examination"
-      },
-      {
-        "word": "anti-money laundering",
-        "lemma": "anti-money laundering",
-        "pos": "phrase",
-        "sense": "laws, regulations, and procedures intended to prevent criminals from disguising illegally obtained funds as legitimate income",
-        "key": "v8|anti-money laundering|phrase|financial crime prevention"
-      },
-      {
-        "word": "corrective measures",
-        "lemma": "corrective measure",
-        "pos": "phrase",
-        "sense": "actions taken to rectify a problem or error",
-        "key": "v8|corrective measure|phrase|remedial action"
-      },
-      {
-        "word": "inherent risks",
-        "lemma": "inherent risk",
-        "pos": "phrase",
-        "sense": "the natural level of risk that exists in an activity before any controls are applied",
-        "key": "v8|inherent risk|phrase|risk assessment"
-      },
-      {
-        "word": "mitigate",
-        "lemma": "mitigate",
-        "pos": "verb",
-        "sense": "to make something less severe, serious, or painful",
-        "key": "v8|mitigate|verb|risk reduction"
-      },
-      {
-        "word": "amplify",
-        "lemma": "amplify",
-        "pos": "verb",
-        "sense": "to increase the volume, size, or intensity of something",
-        "key": "v8|amplify|verb|risk intensification"
-      },
-      {
-        "word": "interim appointment",
-        "lemma": "interim appointment",
-        "pos": "phrase",
-        "sense": "a temporary assignment to a position",
-        "key": "v8|interim appointment|phrase|personnel management"
-      }
-    ]
-  },
-  "85d7e275bd9dd61a7ea9": {
-    "article_key": "359abce8954e740eacecc29a3f7f5e366b38e90ec88471df6d6dd660356ed584",
-    "requests": [
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed by an authority",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical although possibly improper or immoral",
-        "key": "v8|expedient|adjective|policy decision"
-      },
-      {
-        "word": "hereinafter",
-        "lemma": "hereinafter",
-        "pos": "adverb",
-        "sense": "in the following part of this document",
-        "key": "v8|hereinafter|adverb|legal terminology"
-      },
-      {
-        "word": "Compliance Risk",
-        "lemma": "compliance risk",
-        "pos": "phrase",
-        "sense": "the risk of legal or regulatory sanctions and material financial loss",
-        "key": "v8|compliance risk|phrase|banking risk"
-      },
-      {
-        "word": "regulatory sanctions",
-        "lemma": "regulatory sanction",
-        "pos": "phrase",
-        "sense": "penalties imposed by a regulatory body",
-        "key": "v8|regulatory sanction|phrase|legal penalty"
-      },
-      {
-        "word": "material financial loss",
-        "lemma": "material financial loss",
-        "pos": "phrase",
-        "sense": "a significant or consequential loss of money",
-        "key": "v8|material financial loss|phrase|finance term"
-      },
-      {
-        "word": "self-regulatory organization",
-        "lemma": "self-regulatory organization",
-        "pos": "phrase",
-        "sense": "an entity that establishes and enforces industry standards",
-        "key": "v8|self-regulatory organization|phrase|governance structure"
-      },
-      {
-        "word": "Control Functions",
-        "lemma": "control function",
-        "pos": "phrase",
-        "sense": "functions providing objective assessment and assurance independent from business",
-        "key": "v8|control function|phrase|corporate governance"
-      },
-      {
-        "word": "Internal Audit Function",
-        "lemma": "internal audit function",
-        "pos": "phrase",
-        "sense": "an independent activity designed to evaluate risk management and control",
-        "key": "v8|internal audit function|phrase|auditing"
-      },
-      {
-        "word": "Internal Control System",
-        "lemma": "internal control system",
-        "pos": "phrase",
-        "sense": "rules and controls governing organizational and operational structure",
-        "key": "v8|internal control system|phrase|risk management"
-      },
-      {
-        "word": "Senior Management",
-        "lemma": "senior management",
-        "pos": "phrase",
-        "sense": "the core management team of a bank",
-        "key": "v8|senior management|phrase|corporate hierarchy"
-      },
-      {
-        "word": "requisite",
-        "lemma": "requisite",
-        "pos": "adjective",
-        "sense": "made necessary by particular circumstances or regulations",
-        "key": "v8|requisite|adjective|formal requirement"
-      },
-      {
-        "word": "incumbent",
-        "lemma": "incumbent",
-        "pos": "adjective",
-        "sense": "currently holding an office or position",
-        "key": "v8|incumbent|adjective|professional status"
-      },
-      {
-        "word": "audited balance sheet",
-        "lemma": "audited balance sheet",
-        "pos": "phrase",
-        "sense": "a financial statement verified by an independent auditor",
-        "key": "v8|audited balance sheet|phrase|accounting"
-      },
-      {
-        "word": "commensurate",
-        "lemma": "commensurate",
-        "pos": "adjective",
-        "sense": "corresponding in size or degree",
-        "key": "v8|commensurate|adjective|proportionality"
-      },
-      {
-        "word": "risk profile",
-        "lemma": "risk profile",
-        "pos": "phrase",
-        "sense": "the aggregate of all risks faced by an entity",
-        "key": "v8|risk profile|phrase|risk management"
-      },
-      {
-        "word": "Concurrent Audit Function",
-        "lemma": "concurrent audit function",
-        "pos": "phrase",
-        "sense": "real-time audit of transactions as they occur",
-        "key": "v8|concurrent audit function|phrase|auditing"
-      },
-      {
-        "word": "designate",
-        "lemma": "designate",
-        "pos": "verb",
-        "sense": "officially assign a status or role",
-        "key": "v8|designate|verb|appointment"
-      },
-      {
-        "word": "domain knowledge",
-        "lemma": "domain knowledge",
-        "pos": "phrase",
-        "sense": "expertise in a specific field or area",
-        "key": "v8|domain knowledge|phrase|professional expertise"
-      },
-      {
-        "word": "tenure",
-        "lemma": "tenure",
-        "pos": "noun",
-        "sense": "the period of time during which someone holds an office",
-        "key": "v8|tenure|noun|employment term"
-      },
-      {
-        "word": "stipulated",
-        "lemma": "stipulate",
-        "pos": "verb",
-        "sense": "demanded or specified as part of an agreement",
-        "key": "v8|stipulate|verb|legal requirement"
-      },
-      {
-        "word": "nodal point",
-        "lemma": "nodal point",
-        "pos": "phrase",
-        "sense": "a central point of contact or connection",
-        "key": "v8|nodal point|phrase|communication"
-      },
-      {
-        "word": "outsourced activities",
-        "lemma": "outsourced activity",
-        "pos": "phrase",
-        "sense": "tasks performed by a third party rather than the organization itself",
-        "key": "v8|outsourced activity|phrase|business operations"
-      },
-      {
-        "word": "materiality",
-        "lemma": "materiality",
-        "pos": "noun",
-        "sense": "the quality of being significant or relevant to financial decisions",
-        "key": "v8|materiality|noun|auditing"
-      },
-      {
-        "word": "systemic relevance",
-        "lemma": "systemic relevance",
-        "pos": "phrase",
-        "sense": "importance to the stability of the entire system",
-        "key": "v8|systemic relevance|phrase|macroeconomics"
-      },
-      {
-        "word": "supervisory concerns",
-        "lemma": "supervisory concern",
-        "pos": "phrase",
-        "sense": "issues identified by regulators that require attention",
-        "key": "v8|supervisory concern|phrase|regulation"
-      },
-      {
-        "word": "interim appointment",
-        "lemma": "interim appointment",
-        "pos": "phrase",
-        "sense": "a temporary assignment to a position",
-        "key": "v8|interim appointment|phrase|employment"
-      }
-    ]
-  },
-  "a28b65d7948f309612eb": {
-    "article_key": "cbc83fe7f7beb4499d55968fc84222a523c103a36f2aa599b6566cd32f00c664",
-    "requests": [
-      {
-        "word": "Asset Reconstruction Companies",
-        "lemma": "asset reconstruction company",
-        "pos": "noun",
-        "sense": "entities that buy bad loans from banks to recover the value",
-        "key": "v8|asset reconstruction company|noun|banking sector entity"
-      },
-      {
-        "word": "Amendment",
-        "lemma": "amendment",
-        "pos": "noun",
-        "sense": "a formal change or addition to a legal document",
-        "key": "v8|amendment|noun|legal modification"
-      },
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed a power or right",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "Securitisation",
-        "lemma": "securitisation",
-        "pos": "noun",
-        "sense": "the process of turning assets into tradable securities",
-        "key": "v8|securitisation|noun|finance process"
-      },
-      {
-        "word": "Enforcement",
-        "lemma": "enforcement",
-        "pos": "noun",
-        "sense": "the act of compelling observance of or compliance with a law",
-        "key": "v8|enforcement|noun|legal action"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical although possibly improper or immoral",
-        "key": "v8|expedient|adjective|policy suitability"
-      },
-      {
-        "word": "Compliance Risk",
-        "lemma": "compliance risk",
-        "pos": "noun",
-        "sense": "the risk of legal or regulatory sanctions and financial loss",
-        "key": "v8|compliance risk|noun|risk management"
-      },
-      {
-        "word": "regulatory sanctions",
-        "lemma": "regulatory sanction",
-        "pos": "noun",
-        "sense": "penalties imposed by a regulatory body",
-        "key": "v8|regulatory sanction|noun|legal penalty"
-      },
-      {
-        "word": "self-regulatory organization",
-        "lemma": "self-regulatory organization",
-        "pos": "noun",
-        "sense": "an entity that establishes and enforces industry standards",
-        "key": "v8|self-regulatory organization|noun|governance structure"
-      },
-      {
-        "word": "Control Functions",
-        "lemma": "control function",
-        "pos": "noun",
-        "sense": "roles providing independent assessment and assurance",
-        "key": "v8|control function|noun|corporate governance"
-      },
-      {
-        "word": "commensurate",
-        "lemma": "commensurate",
-        "pos": "adjective",
-        "sense": "corresponding in size or degree",
-        "key": "v8|commensurate|adjective|proportionality"
-      },
-      {
-        "word": "assets under management",
-        "lemma": "assets under management",
-        "pos": "noun",
-        "sense": "the total market value of investments managed by an entity",
-        "key": "v8|assets under management|noun|financial metric"
-      },
-      {
-        "word": "domain knowledge",
-        "lemma": "domain knowledge",
-        "pos": "noun",
-        "sense": "expertise in a specific field or area",
-        "key": "v8|domain knowledge|noun|professional expertise"
-      },
-      {
-        "word": "tenure",
-        "lemma": "tenure",
-        "pos": "noun",
-        "sense": "the period of time during which someone holds an office",
-        "key": "v8|tenure|noun|employment term"
-      },
-      {
-        "word": "stipulated",
-        "lemma": "stipulate",
-        "pos": "verb",
-        "sense": "demanded or specified as part of an agreement",
-        "key": "v8|stipulate|verb|legal requirement"
-      },
-      {
-        "word": "functionally report",
-        "lemma": "functionally report",
-        "pos": "verb",
-        "sense": "reporting based on professional duties rather than administrative hierarchy",
-        "key": "v8|functionally report|verb|organizational reporting"
-      },
-      {
-        "word": "inter-alia",
-        "lemma": "inter alia",
-        "pos": "adverb",
-        "sense": "among other things",
-        "key": "v8|inter alia|adverb|legal latin"
-      },
-      {
-        "word": "statutory",
-        "lemma": "statutory",
-        "pos": "adjective",
-        "sense": "required, permitted, or enacted by statute",
-        "key": "v8|statutory|adjective|legal status"
-      },
-      {
-        "word": "remediation of breaches",
-        "lemma": "remediation of breaches",
-        "pos": "phrase",
-        "sense": "the act of fixing violations of rules or laws",
-        "key": "v8|remediation of breaches|phrase|compliance corrective action"
-      },
-      {
-        "word": "vet",
-        "lemma": "vet",
-        "pos": "verb",
-        "sense": "to make a careful and critical examination of something",
-        "key": "v8|vet|verb|review process"
-      },
-      {
-        "word": "nodal point",
-        "lemma": "nodal point",
-        "pos": "noun",
-        "sense": "a central point of connection or communication",
-        "key": "v8|nodal point|noun|communication hub"
-      },
-      {
-        "word": "governance systems",
-        "lemma": "governance system",
-        "pos": "noun",
-        "sense": "the framework of rules and processes by which an organization is directed",
-        "key": "v8|governance system|noun|corporate management"
-      },
-      {
-        "word": "materiality",
-        "lemma": "materiality",
-        "pos": "noun",
-        "sense": "the quality of being significant or relevant to decision making",
-        "key": "v8|materiality|noun|audit concept"
-      },
-      {
-        "word": "systemic relevance",
-        "lemma": "systemic relevance",
-        "pos": "noun",
-        "sense": "importance to the stability of the entire financial system",
-        "key": "v8|systemic relevance|noun|macroeconomic risk"
-      }
-    ]
-  },
-  "c37ff80b8ae0036f5b81": {
-    "article_key": "03e69574fc961ec2b1604daa32df7adf24a99d06e0f9b7c69e5e286c6d00edb3",
-    "requests": [
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed by an authority",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical although possibly improper or immoral",
-        "key": "v8|expedient|adjective|policy decision"
-      },
-      {
-        "word": "Compliance Risk",
-        "lemma": "compliance risk",
-        "pos": "phrase",
-        "sense": "the risk of legal or regulatory sanctions and material financial loss",
-        "key": "v8|compliance risk|phrase|banking risk"
-      },
-      {
-        "word": "sanctions",
-        "lemma": "sanction",
-        "pos": "noun",
-        "sense": "penalties for disobeying a law or rule",
-        "key": "v8|sanction|noun|legal penalty"
-      },
-      {
-        "word": "Control Functions",
-        "lemma": "control function",
-        "pos": "phrase",
-        "sense": "functions with responsibility independent from business functions to provide assessment",
-        "key": "v8|control function|phrase|corporate governance"
-      },
-      {
-        "word": "quorum",
-        "lemma": "quorum",
-        "pos": "noun",
-        "sense": "the minimum number of members required to make a meeting valid",
-        "key": "v8|quorum|noun|meeting procedure"
-      },
-      {
-        "word": "commensurate",
-        "lemma": "commensurate",
-        "pos": "adjective",
-        "sense": "in proportion to the size, complexity and risk profile",
-        "key": "v8|commensurate|adjective|proportionality"
-      },
-      {
-        "word": "articulating",
-        "lemma": "articulate",
-        "pos": "verb",
-        "sense": "expressing or clearly stating objectives and roles",
-        "key": "v8|articulate|verb|policy communication"
-      },
-      {
-        "word": "autonomy",
-        "lemma": "autonomy",
-        "pos": "noun",
-        "sense": "the right or condition of self-government or independence",
-        "key": "v8|autonomy|noun|organizational structure"
-      },
-      {
-        "word": "conflicts of interest",
-        "lemma": "conflict of interest",
-        "pos": "phrase",
-        "sense": "situations where a person's interests could compromise judgment",
-        "key": "v8|conflict of interest|phrase|ethics and compliance"
-      },
-      {
-        "word": "remuneration",
-        "lemma": "remuneration",
-        "pos": "noun",
-        "sense": "money paid for work or a service",
-        "key": "v8|remuneration|noun|compensation"
-      },
-      {
-        "word": "outsourced",
-        "lemma": "outsource",
-        "pos": "verb",
-        "sense": "obtaining goods or services from an outside supplier",
-        "key": "v8|outsource|verb|business operations"
-      },
-      {
-        "word": "risk appetite",
-        "lemma": "risk appetite",
-        "pos": "phrase",
-        "sense": "the amount of risk an organization is willing to accept",
-        "key": "v8|risk appetite|phrase|risk management"
-      },
-      {
-        "word": "tenure",
-        "lemma": "tenure",
-        "pos": "noun",
-        "sense": "the period of time during which someone holds an office",
-        "key": "v8|tenure|noun|employment term"
-      },
-      {
-        "word": "stipulated",
-        "lemma": "stipulate",
-        "pos": "verb",
-        "sense": "demanded or specified as part of an agreement",
-        "key": "v8|stipulate|verb|legal requirement"
-      },
-      {
-        "word": "escalate",
-        "lemma": "escalate",
-        "pos": "verb",
-        "sense": "to refer a matter to a higher level of authority",
-        "key": "v8|escalate|verb|reporting procedure"
-      },
-      {
-        "word": "robust",
-        "lemma": "robust",
-        "pos": "adjective",
-        "sense": "strong and unlikely to fail or break",
-        "key": "v8|robust|adjective|system quality"
-      },
-      {
-        "word": "liquidity assessments",
-        "lemma": "liquidity assessment",
-        "pos": "phrase",
-        "sense": "evaluating the ability to meet short-term financial obligations",
-        "key": "v8|liquidity assessment|phrase|financial analysis"
-      },
-      {
-        "word": "granular",
-        "lemma": "granular",
-        "pos": "adjective",
-        "sense": "consisting of small components; highly detailed",
-        "key": "v8|granular|adjective|data detail"
-      },
-      {
-        "word": "credit sanction process",
-        "lemma": "credit sanction process",
-        "pos": "phrase",
-        "sense": "the procedure for approving loans or credit",
-        "key": "v8|credit sanction process|phrase|banking operations"
-      },
-      {
-        "word": "adherence",
-        "lemma": "adhere",
-        "pos": "noun",
-        "sense": "attachment or commitment to a person, cause, or rule",
-        "key": "v8|adhere|noun|regulatory compliance"
-      },
-      {
-        "word": "remediation",
-        "lemma": "remediation",
-        "pos": "noun",
-        "sense": "the action of remedying something, such as a breach",
-        "key": "v8|remediation|noun|corrective action"
-      },
-      {
-        "word": "vet",
-        "lemma": "vet",
-        "pos": "verb",
-        "sense": "to make a careful and critical examination of something",
-        "key": "v8|vet|verb|review process"
-      },
-      {
-        "word": "nodal point",
-        "lemma": "nodal point",
-        "pos": "phrase",
-        "sense": "a central point of connection or communication",
-        "key": "v8|nodal point|phrase|communication role"
-      },
-      {
-        "word": "materiality",
-        "lemma": "materiality",
-        "pos": "noun",
-        "sense": "the quality of being relevant or significant",
-        "key": "v8|materiality|noun|audit concept"
-      },
-      {
-        "word": "systemic relevance",
-        "lemma": "systemic relevance",
-        "pos": "phrase",
-        "sense": "importance to the stability of the entire system",
-        "key": "v8|systemic relevance|phrase|economic impact"
-      },
-      {
-        "word": "exhaustive",
-        "lemma": "exhaustive",
-        "pos": "adjective",
-        "sense": "including all elements or aspects; thorough",
-        "key": "v8|exhaustive|adjective|testing depth"
-      },
-      {
-        "word": "stipulates",
-        "lemma": "stipulate",
-        "pos": "verb",
-        "sense": "to specify a requirement within a policy",
-        "key": "v8|stipulate|verb|policy regulation"
-      },
-      {
-        "word": "vigilance",
-        "lemma": "vigilance",
-        "pos": "noun",
-        "sense": "the action or state of keeping careful watch for danger",
-        "key": "v8|vigilance|noun|monitoring"
-      },
-      {
-        "word": "inherent risks",
-        "lemma": "inherent risk",
-        "pos": "phrase",
-        "sense": "risks that exist naturally before any controls are applied",
-        "key": "v8|inherent risk|phrase|risk management"
-      },
-      {
-        "word": "mitigate",
-        "lemma": "mitigate",
-        "pos": "verb",
-        "sense": "to make less severe, serious, or painful",
-        "key": "v8|mitigate|verb|risk reduction"
-      },
-      {
-        "word": "amplify",
-        "lemma": "amplify",
-        "pos": "verb",
-        "sense": "to increase the volume or intensity of something",
-        "key": "v8|amplify|verb|risk increase"
-      },
-      {
-        "word": "interim appointment",
-        "lemma": "interim appointment",
-        "pos": "phrase",
-        "sense": "a temporary placement in a position",
-        "key": "v8|interim appointment|phrase|human resources"
-      },
-      {
-        "word": "fit and proper",
-        "lemma": "fit and proper",
-        "pos": "phrase",
-        "sense": "meeting the required standards of integrity and competence",
-        "key": "v8|fit and proper|phrase|regulatory standard"
-      }
-    ]
-  },
-  "d0ef29752276372fc47d": {
-    "article_key": "bb2177d91e68e03095f92ead695803ed158d19804b7f0aea9967b55927f3e5ea",
-    "requests": [
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed by an authority",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical for a particular purpose",
-        "key": "v8|expedient|adjective|policy decision"
-      },
-      {
-        "word": "hereinafter",
-        "lemma": "hereinafter",
-        "pos": "adverb",
-        "sense": "in the following part of this document",
-        "key": "v8|hereinafter|adverb|legal terminology"
-      },
-      {
-        "word": "Compliance Risk",
-        "lemma": "compliance risk",
-        "pos": "phrase",
-        "sense": "the risk of legal or regulatory sanctions and material financial loss",
-        "key": "v8|compliance risk|phrase|banking risk"
-      },
-      {
-        "word": "regulatory sanctions",
-        "lemma": "regulatory sanctions",
-        "pos": "phrase",
-        "sense": "penalties imposed by a regulatory body",
-        "key": "v8|regulatory sanctions|phrase|legal penalty"
-      },
-      {
-        "word": "self-regulatory organization",
-        "lemma": "self-regulatory organization",
-        "pos": "phrase",
-        "sense": "an entity that establishes and enforces industry standards",
-        "key": "v8|self-regulatory organization|phrase|governance structure"
-      },
-      {
-        "word": "Control Functions",
-        "lemma": "control functions",
-        "pos": "phrase",
-        "sense": "functions providing objective assessment and assurance independent from business",
-        "key": "v8|control functions|phrase|corporate governance"
-      },
-      {
-        "word": "assurance",
-        "lemma": "assurance",
-        "pos": "noun",
-        "sense": "the act of providing confidence or certainty through assessment",
-        "key": "v8|assurance|noun|audit and control"
-      },
-      {
-        "word": "audited balance sheet",
-        "lemma": "audited balance sheet",
-        "pos": "phrase",
-        "sense": "a financial statement verified by an independent auditor",
-        "key": "v8|audited balance sheet|phrase|accounting"
-      },
-      {
-        "word": "incumbent",
-        "lemma": "incumbent",
-        "pos": "adjective",
-        "sense": "currently holding an office or position",
-        "key": "v8|incumbent|adjective|professional status"
-      },
-      {
-        "word": "commensurate with",
-        "lemma": "commensurate with",
-        "pos": "phrase",
-        "sense": "in proportion to or corresponding in size or degree",
-        "key": "v8|commensurate with|phrase|proportionality"
-      },
-      {
-        "word": "risk profile",
-        "lemma": "risk profile",
-        "pos": "phrase",
-        "sense": "the aggregate of all risks faced by an entity",
-        "key": "v8|risk profile|phrase|risk management"
-      },
-      {
-        "word": "domain knowledge",
-        "lemma": "domain knowledge",
-        "pos": "phrase",
-        "sense": "expertise in a specific field or area",
-        "key": "v8|domain knowledge|phrase|professional expertise"
-      },
-      {
-        "word": "stipulated tenure",
-        "lemma": "stipulated tenure",
-        "pos": "phrase",
-        "sense": "the period of time specified in an agreement or rule",
-        "key": "v8|stipulated tenure|phrase|employment terms"
-      },
-      {
-        "word": "functionally report",
-        "lemma": "functionally report",
-        "pos": "phrase",
-        "sense": "to report regarding specific duties or tasks",
-        "key": "v8|functionally report|phrase|organizational hierarchy"
-      },
-      {
-        "word": "administratively report",
-        "lemma": "administratively report",
-        "pos": "phrase",
-        "sense": "to report regarding day-to-day management and personnel matters",
-        "key": "v8|administratively report|phrase|organizational hierarchy"
-      },
-      {
-        "word": "outsourced activities",
-        "lemma": "outsourced activities",
-        "pos": "phrase",
-        "sense": "tasks performed by third-party providers rather than internal staff",
-        "key": "v8|outsourced activities|phrase|business operations"
-      },
-      {
-        "word": "materiality",
-        "lemma": "materiality",
-        "pos": "noun",
-        "sense": "the importance or significance of an amount or event in financial reporting",
-        "key": "v8|materiality|noun|accounting principle"
-      },
-      {
-        "word": "systemic relevance",
-        "lemma": "systemic relevance",
-        "pos": "phrase",
-        "sense": "importance to the stability of the entire system",
-        "key": "v8|systemic relevance|phrase|macroeconomic risk"
-      },
-      {
-        "word": "supervisory concerns",
-        "lemma": "supervisory concerns",
-        "pos": "phrase",
-        "sense": "issues that attract the attention of regulators",
-        "key": "v8|supervisory concerns|phrase|regulatory oversight"
-      },
-      {
-        "word": "interim appointment",
-        "lemma": "interim appointment",
-        "pos": "phrase",
-        "sense": "a temporary assignment to a position",
-        "key": "v8|interim appointment|phrase|human resources"
-      }
-    ]
-  },
-  "73549b2bc6740df59774": {
-    "article_key": "70e76699f84e0aa241506ed8a715afacf32fcb294f0df87b7720447c30528f81",
-    "requests": [
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed by an authority",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical although possibly improper or immoral",
-        "key": "v8|expedient|adjective|policy necessity"
-      },
-      {
-        "word": "hereinafter",
-        "lemma": "hereinafter",
-        "pos": "adverb",
-        "sense": "in the following part of this document",
-        "key": "v8|hereinafter|adverb|legal terminology"
-      },
-      {
-        "word": "Compliance Risk",
-        "lemma": "compliance risk",
-        "pos": "phrase",
-        "sense": "the risk of legal or regulatory sanctions and material financial loss",
-        "key": "v8|compliance risk|phrase|banking risk"
-      },
-      {
-        "word": "sanctions",
-        "lemma": "sanction",
-        "pos": "noun",
-        "sense": "penalties for disobeying a law or rule",
-        "key": "v8|sanction|noun|legal penalty"
-      },
-      {
-        "word": "Control Functions",
-        "lemma": "control functions",
-        "pos": "phrase",
-        "sense": "functions with responsibility independent from business functions to provide assessment",
-        "key": "v8|control functions|phrase|corporate governance"
-      },
-      {
-        "word": "commensurate",
-        "lemma": "commensurate",
-        "pos": "adjective",
-        "sense": "in proportion to the size or complexity",
-        "key": "v8|commensurate|adjective|proportionality"
-      },
-      {
-        "word": "autonomy",
-        "lemma": "autonomy",
-        "pos": "noun",
-        "sense": "the right or condition of self-government or independence",
-        "key": "v8|autonomy|noun|organizational structure"
-      },
-      {
-        "word": "discharge",
-        "lemma": "discharge",
-        "pos": "verb",
-        "sense": "to perform or carry out a duty or responsibility",
-        "key": "v8|discharge|verb|professional duty"
-      },
-      {
-        "word": "conflicts of interest",
-        "lemma": "conflict of interest",
-        "pos": "phrase",
-        "sense": "situations where a person's interests could compromise judgment",
-        "key": "v8|conflict of interest|phrase|ethics and compliance"
-      },
-      {
-        "word": "remuneration",
-        "lemma": "remuneration",
-        "pos": "noun",
-        "sense": "money paid for work or a service",
-        "key": "v8|remuneration|noun|compensation"
-      },
-      {
-        "word": "outsourced",
-        "lemma": "outsource",
-        "pos": "verb",
-        "sense": "obtaining goods or services from an outside supplier",
-        "key": "v8|outsource|verb|business operations"
-      },
-      {
-        "word": "corporate governance",
-        "lemma": "corporate governance",
-        "pos": "phrase",
-        "sense": "the system of rules, practices, and processes by which a firm is directed",
-        "key": "v8|corporate governance|phrase|management framework"
-      },
-      {
-        "word": "designate",
-        "lemma": "designate",
-        "pos": "verb",
-        "sense": "to officially assign a particular role or status",
-        "key": "v8|designate|verb|appointment process"
-      },
-      {
-        "word": "domain knowledge",
-        "lemma": "domain knowledge",
-        "pos": "phrase",
-        "sense": "expertise in a specific field or area",
-        "key": "v8|domain knowledge|phrase|professional expertise"
-      },
-      {
-        "word": "tenure",
-        "lemma": "tenure",
-        "pos": "noun",
-        "sense": "the period of time during which someone holds an office",
-        "key": "v8|tenure|noun|employment term"
-      },
-      {
-        "word": "stipulated",
-        "lemma": "stipulate",
-        "pos": "verb",
-        "sense": "demanded or specified as part of an agreement",
-        "key": "v8|stipulate|verb|legal requirement"
-      },
-      {
-        "word": "risk appetite",
-        "lemma": "risk appetite",
-        "pos": "phrase",
-        "sense": "the amount of risk an organization is willing to accept",
-        "key": "v8|risk appetite|phrase|risk management"
-      },
-      {
-        "word": "robust",
-        "lemma": "robust",
-        "pos": "adjective",
-        "sense": "strong and unlikely to fail or break",
-        "key": "v8|robust|adjective|system strength"
-      },
-      {
-        "word": "liquidity assessments",
-        "lemma": "liquidity assessment",
-        "pos": "phrase",
-        "sense": "evaluating the ability to meet short-term financial obligations",
-        "key": "v8|liquidity assessment|phrase|financial analysis"
-      },
-      {
-        "word": "granular",
-        "lemma": "granular",
-        "pos": "adjective",
-        "sense": "consisting of small components; highly detailed",
-        "key": "v8|granular|adjective|data detail"
-      },
-      {
-        "word": "escalate",
-        "lemma": "escalate",
-        "pos": "verb",
-        "sense": "to refer a matter to a higher level of authority",
-        "key": "v8|escalate|verb|reporting procedure"
-      },
-      {
-        "word": "adherence",
-        "lemma": "adherence",
-        "pos": "noun",
-        "sense": "attachment or commitment to a person, cause, or rule",
-        "key": "v8|adherence|noun|compliance"
-      },
-      {
-        "word": "remediation",
-        "lemma": "remediation",
-        "pos": "noun",
-        "sense": "the action of remedying something, such as a breach",
-        "key": "v8|remediation|noun|corrective action"
-      },
-      {
-        "word": "vet",
-        "lemma": "vet",
-        "pos": "verb",
-        "sense": "to make a careful and critical examination of something",
-        "key": "v8|vet|verb|review process"
-      },
-      {
-        "word": "nodal point",
-        "lemma": "nodal point",
-        "pos": "phrase",
-        "sense": "a central point of connection or communication",
-        "key": "v8|nodal point|phrase|communication role"
-      },
-      {
-        "word": "materiality",
-        "lemma": "materiality",
-        "pos": "noun",
-        "sense": "the quality of being relevant or significant",
-        "key": "v8|materiality|noun|audit concept"
-      },
-      {
-        "word": "systemic relevance",
-        "lemma": "systemic relevance",
-        "pos": "phrase",
-        "sense": "importance to the stability of an entire system",
-        "key": "v8|systemic relevance|phrase|economic impact"
-      }
-    ]
-  },
-  "a3a7d7d7375293986f11": {
-    "article_key": "328dabdf61afd3edffaafbc7710b758463ec493303d904ffa9a1daeaf2ade759",
-    "requests": [
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed by an authority",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical for a particular purpose",
-        "key": "v8|expedient|adjective|policy necessity"
-      },
-      {
-        "word": "hereinafter",
-        "lemma": "hereinafter",
-        "pos": "adverb",
-        "sense": "later in this document",
-        "key": "v8|hereinafter|adverb|legal terminology"
-      },
-      {
-        "word": "proviso",
-        "lemma": "proviso",
-        "pos": "noun",
-        "sense": "a condition or qualification attached to an agreement",
-        "key": "v8|proviso|noun|legal condition"
-      },
-      {
-        "word": "exempt",
-        "lemma": "exempt",
-        "pos": "adjective",
-        "sense": "free from an obligation or requirement",
-        "key": "v8|exempt|adjective|regulatory exemption"
-      },
-      {
-        "word": "Compliance Risk",
-        "lemma": "compliance risk",
-        "pos": "phrase",
-        "sense": "the risk of legal or regulatory sanctions and financial loss",
-        "key": "v8|compliance risk|phrase|banking risk"
-      },
-      {
-        "word": "sanctions",
-        "lemma": "sanction",
-        "pos": "noun",
-        "sense": "penalties for disobeying a law or rule",
-        "key": "v8|sanction|noun|legal penalty"
-      },
-      {
-        "word": "Control Functions",
-        "lemma": "control function",
-        "pos": "phrase",
-        "sense": "functions providing objective assessment and assurance independent of business",
-        "key": "v8|control function|phrase|corporate governance"
-      },
-      {
-        "word": "commensurate",
-        "lemma": "commensurate",
-        "pos": "adjective",
-        "sense": "corresponding in size or degree",
-        "key": "v8|commensurate|adjective|proportionality"
-      },
-      {
-        "word": "articulating",
-        "lemma": "articulate",
-        "pos": "verb",
-        "sense": "expressing ideas or roles clearly",
-        "key": "v8|articulate|verb|communication"
-      },
-      {
-        "word": "autonomy",
-        "lemma": "autonomy",
-        "pos": "noun",
-        "sense": "the right or condition of self-government",
-        "key": "v8|autonomy|noun|organizational independence"
-      },
-      {
-        "word": "discharge",
-        "lemma": "discharge",
-        "pos": "verb",
-        "sense": "to perform or carry out a duty",
-        "key": "v8|discharge|verb|duty performance"
-      },
-      {
-        "word": "conflicts of interest",
-        "lemma": "conflict of interest",
-        "pos": "phrase",
-        "sense": "situations where personal interests clash with professional duties",
-        "key": "v8|conflict of interest|phrase|ethical risk"
-      },
-      {
-        "word": "remuneration",
-        "lemma": "remuneration",
-        "pos": "noun",
-        "sense": "money paid for work or services",
-        "key": "v8|remuneration|noun|compensation"
-      },
-      {
-        "word": "outsourced",
-        "lemma": "outsource",
-        "pos": "verb",
-        "sense": "obtaining goods or services from an outside supplier",
-        "key": "v8|outsource|verb|business operations"
-      },
-      {
-        "word": "corporate governance",
-        "lemma": "corporate governance",
-        "pos": "phrase",
-        "sense": "the system of rules, practices, and processes by which a firm is directed",
-        "key": "v8|corporate governance|phrase|management framework"
-      },
-      {
-        "word": "designate",
-        "lemma": "designate",
-        "pos": "verb",
-        "sense": "to officially assign a role or status",
-        "key": "v8|designate|verb|appointment"
-      },
-      {
-        "word": "domain knowledge",
-        "lemma": "domain knowledge",
-        "pos": "phrase",
-        "sense": "expertise in a specific field or area",
-        "key": "v8|domain knowledge|phrase|professional expertise"
-      },
-      {
-        "word": "tenure",
-        "lemma": "tenure",
-        "pos": "noun",
-        "sense": "the period of time a person holds an office",
-        "key": "v8|tenure|noun|employment term"
-      },
-      {
-        "word": "stipulated",
-        "lemma": "stipulate",
-        "pos": "verb",
-        "sense": "demanded or specified as part of an agreement",
-        "key": "v8|stipulate|verb|legal requirement"
-      },
-      {
-        "word": "functionally report",
-        "lemma": "functionally report",
-        "pos": "phrase",
-        "sense": "reporting based on professional duties rather than administrative hierarchy",
-        "key": "v8|functionally report|phrase|reporting structure"
-      },
-      {
-        "word": "risk appetite",
-        "lemma": "risk appetite",
-        "pos": "phrase",
-        "sense": "the amount of risk an organization is willing to accept",
-        "key": "v8|risk appetite|phrase|risk management"
-      },
-      {
-        "word": "robust",
-        "lemma": "robust",
-        "pos": "adjective",
-        "sense": "strong and unlikely to fail",
-        "key": "v8|robust|adjective|system strength"
-      },
-      {
-        "word": "liquidity assessments",
-        "lemma": "liquidity assessment",
-        "pos": "phrase",
-        "sense": "evaluating the ability to meet short-term financial obligations",
-        "key": "v8|liquidity assessment|phrase|financial analysis"
-      },
-      {
-        "word": "granular",
-        "lemma": "granular",
-        "pos": "adjective",
-        "sense": "consisting of small components; highly detailed",
-        "key": "v8|granular|adjective|data detail"
-      },
-      {
-        "word": "escalate",
-        "lemma": "escalate",
-        "pos": "verb",
-        "sense": "to refer a matter to a higher authority",
-        "key": "v8|escalate|verb|reporting process"
-      },
-      {
-        "word": "nodal point",
-        "lemma": "nodal point",
-        "pos": "phrase",
-        "sense": "a central point of connection or communication",
-        "key": "v8|nodal point|phrase|communication role"
-      },
-      {
-        "word": "materiality",
-        "lemma": "materiality",
-        "pos": "noun",
-        "sense": "the quality of being significant or relevant",
-        "key": "v8|materiality|noun|audit concept"
-      },
-      {
-        "word": "systemic relevance",
-        "lemma": "systemic relevance",
-        "pos": "phrase",
-        "sense": "importance to the stability of the entire system",
-        "key": "v8|systemic relevance|phrase|economic risk"
-      },
-      {
-        "word": "stipulates",
-        "lemma": "stipulate",
-        "pos": "verb",
-        "sense": "to specify a requirement in an agreement",
-        "key": "v8|stipulate|verb|regulatory requirement"
-      },
-      {
-        "word": "intimation",
-        "lemma": "intimation",
-        "pos": "noun",
-        "sense": "an official announcement or notification",
-        "key": "v8|intimation|noun|formal notice"
-      },
-      {
-        "word": "Fit-and-Proper",
-        "lemma": "fit and proper",
-        "pos": "phrase",
-        "sense": "meeting the standards of integrity and competence for a role",
-        "key": "v8|fit and proper|phrase|regulatory standard"
-      }
-    ]
-  },
   "7980afe341d966dd59ae": {
     "article_key": "8401e0411176280b444ff340f7b34d33429295047590de9b258849e386a66653",
     "requests": [
@@ -1890,8 +137,167 @@
       }
     ]
   },
-  "7a57b5a826f91d08204a": {
-    "article_key": "a30b506a8894b17e396911b122fd248af463be90387dbf59574b413e5eb09ac2",
+  "bf0af3b73ddcaa8b179b": {
+    "article_key": "20b6f593fef94ff61ec8741fabad14ca15ca158149e343817e64119fd3ce7891",
+    "requests": [
+      {
+        "word": "conferred",
+        "lemma": "confer",
+        "pos": "verb",
+        "sense": "granted or bestowed (powers/rights)",
+        "key": "v8|confer|verb|legal authority"
+      },
+      {
+        "word": "expedient",
+        "lemma": "expedient",
+        "pos": "adjective",
+        "sense": "convenient and practical for a particular purpose",
+        "key": "v8|expedient|adjective|policy necessity"
+      },
+      {
+        "word": "consolidates",
+        "lemma": "consolidate",
+        "pos": "verb",
+        "sense": "combining several things into a single more effective whole",
+        "key": "v8|consolidate|verb|regulatory action"
+      },
+      {
+        "word": "hereinafter",
+        "lemma": "hereinafter",
+        "pos": "adverb",
+        "sense": "from this point onwards in a document",
+        "key": "v8|hereinafter|adverb|legal terminology"
+      },
+      {
+        "word": "not attributable to",
+        "lemma": "not attributable to",
+        "pos": "phrase",
+        "sense": "not caused by or belonging to a specific person",
+        "key": "v8|not attributable to|phrase|liability assignment"
+      },
+      {
+        "word": "resolve",
+        "lemma": "resolve",
+        "pos": "verb",
+        "sense": "to find a solution to a problem or dispute",
+        "key": "v8|resolve|verb|dispute resolution"
+      },
+      {
+        "word": "compensation",
+        "lemma": "compensation",
+        "pos": "noun",
+        "sense": "money awarded to someone for loss or injury",
+        "key": "v8|compensation|noun|financial remedy"
+      },
+      {
+        "word": "originator",
+        "lemma": "originator",
+        "pos": "noun",
+        "sense": "the person or entity that initiates a transaction",
+        "key": "v8|originator|noun|banking participant"
+      },
+      {
+        "word": "beneficiary",
+        "lemma": "beneficiary",
+        "pos": "noun",
+        "sense": "the person or entity receiving funds",
+        "key": "v8|beneficiary|noun|banking participant"
+      },
+      {
+        "word": "effected",
+        "lemma": "effect",
+        "pos": "verb",
+        "sense": "to bring about or make happen (a transaction/credit)",
+        "key": "v8|effect|verb|transaction execution"
+      },
+      {
+        "word": "suo moto",
+        "lemma": "suo moto",
+        "pos": "phrase",
+        "sense": "on its own motion; without a formal request",
+        "key": "v8|suo moto|phrase|legal procedure"
+      },
+      {
+        "word": "redress",
+        "lemma": "redress",
+        "pos": "noun",
+        "sense": "remedy or compensation for a wrong or grievance",
+        "key": "v8|redress|noun|consumer protection"
+      },
+      {
+        "word": "grievances",
+        "lemma": "grievance",
+        "pos": "noun",
+        "sense": "complaints about unfair treatment",
+        "key": "v8|grievance|noun|customer service"
+      },
+      {
+        "word": "lodging",
+        "lemma": "lodge",
+        "pos": "verb",
+        "sense": "to formally present a complaint or dispute",
+        "key": "v8|lodge|verb|legal process"
+      },
+      {
+        "word": "irrespective of",
+        "lemma": "irrespective of",
+        "pos": "phrase",
+        "sense": "regardless of something",
+        "key": "v8|irrespective of|phrase|conditional scope"
+      },
+      {
+        "word": "on-us or off-us",
+        "lemma": "on-us or off-us",
+        "pos": "phrase",
+        "sense": "transactions within the same bank versus between different banks",
+        "key": "v8|on-us or off-us|phrase|banking technical term"
+      },
+      {
+        "word": "transparency",
+        "lemma": "transparency",
+        "pos": "noun",
+        "sense": "the quality of being open and honest",
+        "key": "v8|transparency|noun|corporate governance"
+      },
+      {
+        "word": "comply with",
+        "lemma": "comply with",
+        "pos": "phrase",
+        "sense": "to act in accordance with a rule or order",
+        "key": "v8|comply with|phrase|regulatory compliance"
+      },
+      {
+        "word": "derogation",
+        "lemma": "derogation",
+        "pos": "noun",
+        "sense": "the relaxation of a rule or law",
+        "key": "v8|derogation|noun|legal terminology"
+      },
+      {
+        "word": "harmonisation",
+        "lemma": "harmonisation",
+        "pos": "noun",
+        "sense": "the process of making different systems consistent",
+        "key": "v8|harmonisation|noun|standardization"
+      },
+      {
+        "word": "auto-reversal",
+        "lemma": "auto-reversal",
+        "pos": "noun",
+        "sense": "automatic undoing of a failed transaction",
+        "key": "v8|auto-reversal|noun|banking technical term"
+      },
+      {
+        "word": "revocation",
+        "lemma": "revocation",
+        "pos": "noun",
+        "sense": "the official cancellation of a decision or mandate",
+        "key": "v8|revocation|noun|legal/banking action"
+      }
+    ]
+  },
+  "20962a259991c4a86a99": {
+    "article_key": "fc6965d9f878e3cc2e0196de096a6075b65aab535d9664fe8529c9e7dbc8d7a1",
     "requests": [
       {
         "word": "conferred",
@@ -1905,98 +311,119 @@
         "lemma": "expedient",
         "pos": "adjective",
         "sense": "convenient and practical although possibly improper or immoral",
-        "key": "v8|expedient|adjective|policy decision"
+        "key": "v8|expedient|adjective|policy necessity"
       },
       {
-        "word": "proviso",
-        "lemma": "proviso",
-        "pos": "noun",
-        "sense": "a condition or qualification attached to an agreement",
-        "key": "v8|proviso|noun|legal condition"
-      },
-      {
-        "word": "exempt",
-        "lemma": "exempt",
-        "pos": "adjective",
-        "sense": "free from an obligation or requirement",
-        "key": "v8|exempt|adjective|regulatory exemption"
-      },
-      {
-        "word": "Compliance Risk",
-        "lemma": "compliance risk",
-        "pos": "phrase",
-        "sense": "the risk of legal or regulatory sanctions and material financial loss",
-        "key": "v8|compliance risk|phrase|banking risk"
-      },
-      {
-        "word": "sanctions",
-        "lemma": "sanction",
-        "pos": "noun",
-        "sense": "penalties for disobeying a law or rule",
-        "key": "v8|sanction|noun|legal penalty"
-      },
-      {
-        "word": "Control Functions",
-        "lemma": "control function",
-        "pos": "phrase",
-        "sense": "functions with responsibility independent from business functions to provide objective assessment",
-        "key": "v8|control function|phrase|corporate governance"
-      },
-      {
-        "word": "quorum",
-        "lemma": "quorum",
-        "pos": "noun",
-        "sense": "the minimum number of members of an assembly that must be present to make proceedings valid",
-        "key": "v8|quorum|noun|meeting procedure"
-      },
-      {
-        "word": "commensurate",
-        "lemma": "commensurate",
-        "pos": "adjective",
-        "sense": "corresponding in size or degree; in proportion",
-        "key": "v8|commensurate|adjective|proportionality"
-      },
-      {
-        "word": "articulating",
-        "lemma": "articulate",
+        "word": "consolidates",
+        "lemma": "consolidate",
         "pos": "verb",
-        "sense": "expressing ideas or roles clearly",
-        "key": "v8|articulate|verb|policy communication"
+        "sense": "combining several things into a single more effective or coherent whole",
+        "key": "v8|consolidate|verb|regulatory action"
       },
       {
-        "word": "autonomy",
-        "lemma": "autonomy",
-        "pos": "noun",
-        "sense": "the right or condition of self-government or independence",
-        "key": "v8|autonomy|noun|organizational independence"
-      },
-      {
-        "word": "conflicts of interest",
-        "lemma": "conflict of interest",
+        "word": "pertaining to",
+        "lemma": "pertain to",
         "pos": "phrase",
-        "sense": "a situation in which a person or organization is involved in multiple interests, one of which could corrupt decision-making",
-        "key": "v8|conflict of interest|phrase|ethics and governance"
+        "sense": "relating to or applicable to",
+        "key": "v8|pertain to|phrase|legal relation"
       },
       {
-        "word": "remuneration",
-        "lemma": "remuneration",
+        "word": "onboarded",
+        "lemma": "onboard",
+        "pos": "verb",
+        "sense": "the process of integrating a new user or entity into a system",
+        "key": "v8|onboard|verb|business process"
+      },
+      {
+        "word": "interoperable",
+        "lemma": "interoperable",
+        "pos": "adjective",
+        "sense": "the ability of different systems or devices to work together",
+        "key": "v8|interoperable|adjective|technical capability"
+      },
+      {
+        "word": "proprietary",
+        "lemma": "proprietary",
+        "pos": "adjective",
+        "sense": "relating to an owner or ownership; protected by trademark or patent",
+        "key": "v8|proprietary|adjective|intellectual property"
+      },
+      {
+        "word": "consultative",
+        "lemma": "consultative",
+        "pos": "adjective",
+        "sense": "involving discussion or seeking advice",
+        "key": "v8|consultative|adjective|policy process"
+      },
+      {
+        "word": "infrastructure",
+        "lemma": "infrastructure",
         "pos": "noun",
-        "sense": "money paid for work or a service",
-        "key": "v8|remuneration|noun|compensation"
+        "sense": "the basic physical and organizational structures needed for operation",
+        "key": "v8|infrastructure|noun|technical systems"
       },
       {
-        "word": "risk appetite",
-        "lemma": "risk appetite",
+        "word": "operationalisation",
+        "lemma": "operationalisation",
+        "pos": "noun",
+        "sense": "the process of making something functional or ready for use",
+        "key": "v8|operationalisation|noun|business implementation"
+      },
+      {
+        "word": "desirous",
+        "lemma": "desirous",
+        "pos": "adjective",
+        "sense": "having or characterized by desire; wanting to do something",
+        "key": "v8|desirous|adjective|formal intent"
+      },
+      {
+        "word": "proximity",
+        "lemma": "proximity",
+        "pos": "noun",
+        "sense": "nearness in space, time, or relationship",
+        "key": "v8|proximity|noun|physical distance"
+      },
+      {
+        "word": "explicit consent",
+        "lemma": "explicit consent",
         "pos": "phrase",
-        "sense": "the amount and type of risk that an organization is willing to take in order to meet its strategic objectives",
-        "key": "v8|risk appetite|phrase|risk management"
+        "sense": "clearly and directly stated permission",
+        "key": "v8|explicit consent|phrase|legal requirement"
       },
       {
-        "word": "tenure",
-        "lemma": "tenure",
+        "word": "relaxation",
+        "lemma": "relaxation",
         "pos": "noun",
-        "sense": "the period of time during which someone holds an important job or office",
-        "key": "v8|tenure|noun|employment term"
+        "sense": "the act of making a rule or law less strict",
+        "key": "v8|relaxation|noun|regulatory easing"
+      },
+      {
+        "word": "replenishment",
+        "lemma": "replenishment",
+        "pos": "noun",
+        "sense": "the act of filling something up again",
+        "key": "v8|replenishment|noun|financial transaction"
+      },
+      {
+        "word": "streamline",
+        "lemma": "streamline",
+        "pos": "verb",
+        "sense": "to make an organization or system more efficient and effective",
+        "key": "v8|streamline|verb|process improvement"
+      },
+      {
+        "word": "authenticity",
+        "lemma": "authenticity",
+        "pos": "noun",
+        "sense": "the quality of being real or true",
+        "key": "v8|authenticity|noun|security verification"
+      },
+      {
+        "word": "due diligence",
+        "lemma": "due diligence",
+        "pos": "phrase",
+        "sense": "reasonable steps taken by a person in order to avoid committing an offense",
+        "key": "v8|due diligence|phrase|legal compliance"
       },
       {
         "word": "stipulated",
@@ -2006,102 +433,46 @@
         "key": "v8|stipulate|verb|legal requirement"
       },
       {
-        "word": "robust",
-        "lemma": "robust",
+        "word": "regulated entities",
+        "lemma": "regulated entity",
+        "pos": "phrase",
+        "sense": "organizations subject to oversight by a governing body",
+        "key": "v8|regulated entity|phrase|financial regulation"
+      },
+      {
+        "word": "broad base",
+        "lemma": "broad base",
+        "pos": "phrase",
+        "sense": "to expand the range or scope of something",
+        "key": "v8|broad base|phrase|economic expansion"
+      },
+      {
+        "word": "pre-sanctioned",
+        "lemma": "pre-sanctioned",
         "pos": "adjective",
-        "sense": "strong and healthy; vigorous or sturdy",
-        "key": "v8|robust|adjective|system strength"
+        "sense": "approved in advance",
+        "key": "v8|pre-sanctioned|adjective|banking credit"
       },
       {
-        "word": "liquidity assessments",
-        "lemma": "liquidity assessment",
-        "pos": "phrase",
-        "sense": "evaluating the ability of an entity to meet its short-term financial obligations",
-        "key": "v8|liquidity assessment|phrase|financial analysis"
-      },
-      {
-        "word": "escalate",
-        "lemma": "escalate",
-        "pos": "verb",
-        "sense": "to increase rapidly or to refer a matter to a higher authority",
-        "key": "v8|escalate|verb|reporting procedure"
-      },
-      {
-        "word": "adherence",
-        "lemma": "adherence",
-        "pos": "noun",
-        "sense": "attachment or commitment to a person, cause, or belief; following rules",
-        "key": "v8|adherence|noun|regulatory compliance"
-      },
-      {
-        "word": "remediation",
-        "lemma": "remediation",
-        "pos": "noun",
-        "sense": "the action of remedying something, in particular correcting a deficiency or breach",
-        "key": "v8|remediation|noun|corrective action"
-      },
-      {
-        "word": "vet",
-        "lemma": "vet",
-        "pos": "verb",
-        "sense": "make a careful and critical examination of something",
-        "key": "v8|vet|verb|review process"
-      },
-      {
-        "word": "nodal point",
-        "lemma": "nodal point",
-        "pos": "phrase",
-        "sense": "a central point in a network or system",
-        "key": "v8|nodal point|phrase|communication structure"
-      },
-      {
-        "word": "materiality",
-        "lemma": "materiality",
-        "pos": "noun",
-        "sense": "the quality of being relevant or significant",
-        "key": "v8|materiality|noun|audit concept"
-      },
-      {
-        "word": "ambit",
-        "lemma": "ambit",
-        "pos": "noun",
-        "sense": "the scope, extent, or bounds of something",
-        "key": "v8|ambit|noun|scope of authority"
-      },
-      {
-        "word": "scrutiny",
-        "lemma": "scrutiny",
-        "pos": "noun",
-        "sense": "critical observation or examination",
-        "key": "v8|scrutiny|noun|oversight"
-      },
-      {
-        "word": "anti-money laundering",
-        "lemma": "anti-money laundering",
-        "pos": "phrase",
-        "sense": "laws and regulations designed to stop the practice of generating income through illegal actions",
-        "key": "v8|anti-money laundering|phrase|financial crime prevention"
-      },
-      {
-        "word": "inherent risks",
-        "lemma": "inherent risk",
-        "pos": "phrase",
-        "sense": "the natural level of risk that exists before any controls are applied",
-        "key": "v8|inherent risk|phrase|risk assessment"
-      },
-      {
-        "word": "mitigate",
-        "lemma": "mitigate",
-        "pos": "verb",
-        "sense": "make less severe, serious, or painful",
-        "key": "v8|mitigate|verb|risk reduction"
-      },
-      {
-        "word": "fit-and-proper",
-        "lemma": "fit and proper",
+        "word": "cross-border",
+        "lemma": "cross-border",
         "pos": "adjective",
-        "sense": "meeting the standards of integrity, competence, and financial soundness required for a role",
-        "key": "v8|fit and proper|adjective|regulatory standard"
+        "sense": "involving movement between two different countries",
+        "key": "v8|cross-border|adjective|international finance"
+      },
+      {
+        "word": "reconciliation",
+        "lemma": "reconciliation",
+        "pos": "noun",
+        "sense": "the process of ensuring two sets of records are in agreement",
+        "key": "v8|reconciliation|noun|accounting process"
+      },
+      {
+        "word": "extant",
+        "lemma": "extant",
+        "pos": "adjective",
+        "sense": "still in existence; surviving",
+        "key": "v8|extant|adjective|legal status"
       }
     ]
   }

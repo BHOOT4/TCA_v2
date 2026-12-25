@@ -14077,5 +14077,594 @@
     ],
     "antonym_status": "complete",
     "synonym_status": "complete"
+  },
+  "v8|desirous|adjective|formal intent": {
+    "hindi_meaning": "इच्छुक",
+    "english_meaning": "having or characterized by desire; wanting to do something",
+    "synonyms": [
+      "eager",
+      "keen",
+      "inclined"
+    ],
+    "antonyms": [
+      "indifferent",
+      "unwilling",
+      "disinclined"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|proximity|noun|physical distance": {
+    "hindi_meaning": "निकटता",
+    "english_meaning": "nearness in space, time, or relationship",
+    "synonyms": [
+      "closeness",
+      "adjacency"
+    ],
+    "antonyms": [
+      "distance",
+      "remoteness",
+      "separation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|explicit consent|phrase|legal requirement": {
+    "hindi_meaning": "स्पष्ट सहमति",
+    "english_meaning": "clearly and directly stated permission",
+    "synonyms": [
+      "express permission",
+      "direct authorization",
+      "unambiguous consent"
+    ],
+    "antonyms": [
+      "implied consent",
+      "tacit agreement",
+      "vague permission"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|relaxation|noun|regulatory easing": {
+    "hindi_meaning": "ढील या शिथिलता",
+    "english_meaning": "the act of making a rule or law less strict",
+    "synonyms": [
+      "easing",
+      "loosening",
+      "mitigation"
+    ],
+    "antonyms": [
+      "restriction",
+      "tightening",
+      "enforcement"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|replenishment|noun|financial transaction": {
+    "hindi_meaning": "पुनर्भरण",
+    "english_meaning": "the act of filling something up again",
+    "synonyms": [
+      "refill",
+      "restoration",
+      "renewal"
+    ],
+    "antonyms": [
+      "depletion",
+      "exhaustion",
+      "reduction"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|streamline|verb|process improvement": {
+    "hindi_meaning": "सुव्यवस्थित करना",
+    "english_meaning": "to make an organization or system more efficient and effective",
+    "synonyms": [
+      "optimize",
+      "simplify",
+      "rationalize"
+    ],
+    "antonyms": [
+      "complicate",
+      "obstruct",
+      "impede"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|authenticity|noun|security verification": {
+    "hindi_meaning": "प्रमाणिकता",
+    "english_meaning": "the quality of being real or true",
+    "synonyms": [
+      "genuineness",
+      "validity",
+      "veracity"
+    ],
+    "antonyms": [
+      "falseness",
+      "artificiality",
+      "invalidity"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|due diligence|phrase|legal compliance": {
+    "hindi_meaning": "उचित तत्परता",
+    "english_meaning": "reasonable steps taken by a person in order to avoid committing an offense",
+    "synonyms": [
+      "prudence",
+      "carefulness",
+      "thoroughness"
+    ],
+    "antonyms": [
+      "negligence",
+      "carelessness",
+      "imprudence"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|originator|noun|banking participant": {
+    "hindi_meaning": "प्रवर्तक / लेन-देन शुरू करने वाला",
+    "english_meaning": "the person or entity that initiates a transaction",
+    "synonyms": [
+      "initiator",
+      "author",
+      "founder"
+    ],
+    "antonyms": [
+      "recipient",
+      "follower"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|beneficiary|noun|banking participant": {
+    "hindi_meaning": "लाभार्थी",
+    "english_meaning": "the person or entity receiving funds",
+    "synonyms": [
+      "recipient",
+      "payee",
+      "legatee"
+    ],
+    "antonyms": [
+      "payer",
+      "donor"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|effect|verb|transaction execution": {
+    "hindi_meaning": "निष्पादित करना / अमल में लाना",
+    "english_meaning": "to bring about or make happen (a transaction/credit)",
+    "synonyms": [
+      "execute",
+      "implement",
+      "accomplish"
+    ],
+    "antonyms": [
+      "prevent",
+      "abort",
+      "stifle"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|suo moto|phrase|legal procedure": {
+    "hindi_meaning": "स्वतः संज्ञान लेना",
+    "english_meaning": "on its own motion; without a formal request",
+    "synonyms": [
+      "spontaneously",
+      "voluntarily",
+      "automatically"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|redress|noun|consumer protection": {
+    "hindi_meaning": "निवारण / क्षतिपूर्ति",
+    "english_meaning": "remedy or compensation for a wrong or grievance",
+    "synonyms": [
+      "remedy",
+      "reparation",
+      "compensation"
+    ],
+    "antonyms": [
+      "injury",
+      "wrong",
+      "damage"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|grievance|noun|customer service": {
+    "hindi_meaning": "शिकायतें",
+    "english_meaning": "complaints about unfair treatment",
+    "synonyms": [
+      "complaints",
+      "objections"
+    ],
+    "antonyms": [
+      "satisfaction",
+      "approval",
+      "contentment"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|lodge|verb|legal process": {
+    "hindi_meaning": "दर्ज करना / प्रस्तुत करना",
+    "english_meaning": "to formally present a complaint or dispute",
+    "synonyms": [
+      "file",
+      "submit",
+      "register"
+    ],
+    "antonyms": [
+      "withdraw",
+      "retract",
+      "remove"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|irrespective of|phrase|conditional scope": {
+    "hindi_meaning": "के बावजूद / बिना परवाह किए",
+    "english_meaning": "regardless of something",
+    "synonyms": [
+      "regardless of",
+      "notwithstanding",
+      "despite"
+    ],
+    "antonyms": [
+      "dependent on",
+      "contingent upon"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|on-us or off-us|phrase|banking technical term": {
+    "hindi_meaning": "एक ही बैंक के भीतर या अलग-अलग बैंकों के बीच के लेनदेन",
+    "english_meaning": "transactions occurring within the same bank versus between different banks",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|transparency|noun|corporate governance": {
+    "hindi_meaning": "पारदर्शिता",
+    "english_meaning": "the quality of being open, honest, and easy to perceive",
+    "synonyms": [
+      "clarity",
+      "translucency",
+      "openness"
+    ],
+    "antonyms": [
+      "opacity",
+      "secrecy",
+      "ambiguity"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|comply with|phrase|regulatory compliance": {
+    "hindi_meaning": "अनुपालन करना",
+    "english_meaning": "to act in accordance with a rule, order, or request",
+    "synonyms": [
+      "adhere to",
+      "obey",
+      "conform to"
+    ],
+    "antonyms": [
+      "violate",
+      "defy",
+      "disobey"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|derogation|noun|legal terminology": {
+    "hindi_meaning": "छूट या नियम में ढील",
+    "english_meaning": "the relaxation or partial repeal of a rule or law",
+    "synonyms": [
+      "exception",
+      "exemption",
+      "relaxation"
+    ],
+    "antonyms": [
+      "enforcement",
+      "strictness",
+      "application"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|harmonisation|noun|standardization": {
+    "hindi_meaning": "सामंजस्य या एकरूपता",
+    "english_meaning": "the process of making different systems or rules consistent",
+    "synonyms": [
+      "standardization",
+      "coordination",
+      "integration"
+    ],
+    "antonyms": [
+      "discord",
+      "discrepancy",
+      "differentiation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|auto-reversal|noun|banking technical term": {
+    "hindi_meaning": "स्वचालित प्रतिवर्तन",
+    "english_meaning": "the automatic undoing or reversal of a failed transaction",
+    "synonyms": [
+      "automatic reversal",
+      "self-correction",
+      "automated rollback"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|revocation|noun|legal/banking action": {
+    "hindi_meaning": "निरसन या रद्द करना",
+    "english_meaning": "the official cancellation of a decision, law, or mandate",
+    "synonyms": [
+      "cancellation",
+      "annulment",
+      "nullification"
+    ],
+    "antonyms": [
+      "ratification",
+      "validation",
+      "enactment"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|broad base|phrase|economic expansion": {
+    "hindi_meaning": "विस्तृत आधार",
+    "english_meaning": "to expand the range or scope of something",
+    "synonyms": [
+      "diversify",
+      "broaden",
+      "expand"
+    ],
+    "antonyms": [
+      "narrow",
+      "limit",
+      "restrict"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|pre-sanctioned|adjective|banking credit": {
+    "hindi_meaning": "पूर्व-अनुमोदित",
+    "english_meaning": "approved in advance",
+    "synonyms": [
+      "pre-approved",
+      "authorized",
+      "pre-authorized"
+    ],
+    "antonyms": [
+      "unauthorized",
+      "unapproved",
+      "pending"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|cross-border|adjective|international finance": {
+    "hindi_meaning": "सीमा पार",
+    "english_meaning": "involving movement between two different countries",
+    "synonyms": [
+      "international",
+      "transnational",
+      "interstate"
+    ],
+    "antonyms": [
+      "domestic",
+      "internal",
+      "local"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|reconciliation|noun|accounting process": {
+    "hindi_meaning": "समाधान या मिलान",
+    "english_meaning": "the process of ensuring two sets of records are in agreement",
+    "synonyms": [
+      "alignment",
+      "settlement"
+    ],
+    "antonyms": [
+      "discrepancy",
+      "discord",
+      "conflict"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|extant|adjective|legal status": {
+    "hindi_meaning": "वर्तमान में विद्यमान",
+    "english_meaning": "still in existence; surviving",
+    "synonyms": [
+      "existing",
+      "surviving"
+    ],
+    "antonyms": [
+      "extinct",
+      "defunct",
+      "vanished"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|not attributable to|phrase|liability assignment": {
+    "hindi_meaning": "के कारण नहीं",
+    "english_meaning": "not caused by or belonging to a specific person",
+    "synonyms": [
+      "unrelated",
+      "unconnected",
+      "independent"
+    ],
+    "antonyms": [
+      "attributable",
+      "caused",
+      "ascribable"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|resolve|verb|dispute resolution": {
+    "hindi_meaning": "सुलझाना",
+    "english_meaning": "to find a solution to a problem or dispute",
+    "synonyms": [
+      "settle",
+      "solve",
+      "remedy"
+    ],
+    "antonyms": [
+      "complicate",
+      "aggravate",
+      "perpetuate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|compensation|noun|financial remedy": {
+    "hindi_meaning": "मुआवजा",
+    "english_meaning": "money awarded to someone for loss or injury",
+    "synonyms": [
+      "reparation",
+      "indemnity",
+      "reimbursement"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|consolidate|verb|regulatory action": {
+    "hindi_meaning": "एकीकृत करना / सुदृढ़ करना",
+    "english_meaning": "combining several things into a single more effective whole",
+    "synonyms": [
+      "merge",
+      "unify",
+      "amalgamate"
+    ],
+    "antonyms": [
+      "separate",
+      "divide",
+      "disperse"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|pertain to|phrase|legal relation": {
+    "hindi_meaning": "के संबंध में / से संबंधित",
+    "english_meaning": "relating to or applicable to",
+    "synonyms": [
+      "regarding",
+      "concerning",
+      "relating to"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|onboard|verb|business process": {
+    "hindi_meaning": "प्रणाली में शामिल करना",
+    "english_meaning": "the process of integrating a new user or entity into a system",
+    "synonyms": [
+      "integrate",
+      "incorporate",
+      "enroll"
+    ],
+    "antonyms": [
+      "remove",
+      "exclude",
+      "dismiss"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|interoperable|adjective|technical capability": {
+    "hindi_meaning": "अंतःक्रियाशील / परस्पर क्रिया करने योग्य",
+    "english_meaning": "the ability of different systems or devices to work together",
+    "synonyms": [
+      "compatible",
+      "interconnected",
+      "integratable"
+    ],
+    "antonyms": [
+      "incompatible",
+      "isolated",
+      "disparate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|proprietary|adjective|intellectual property": {
+    "hindi_meaning": "स्वामित्व वाला / निजी",
+    "english_meaning": "relating to an owner or ownership; protected by trademark or patent",
+    "synonyms": [
+      "patented",
+      "exclusive",
+      "owned"
+    ],
+    "antonyms": [
+      "public",
+      "open-source",
+      "unowned"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|consultative|adjective|policy process": {
+    "hindi_meaning": "परामर्शदात्री",
+    "english_meaning": "involving discussion or seeking advice",
+    "synonyms": [
+      "deliberative",
+      "advisory",
+      "discursive"
+    ],
+    "antonyms": [
+      "dictatorial",
+      "unilateral",
+      "arbitrary"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|infrastructure|noun|technical systems": {
+    "hindi_meaning": "बुनियादी ढांचा",
+    "english_meaning": "the basic physical and organizational structures needed for operation",
+    "synonyms": [
+      "framework",
+      "foundation",
+      "base"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|operationalisation|noun|business implementation": {
+    "hindi_meaning": "परिचालन",
+    "english_meaning": "the process of making something functional or ready for use",
+    "synonyms": [
+      "implementation",
+      "execution",
+      "actualization"
+    ],
+    "antonyms": [
+      "stagnation",
+      "inactivation",
+      "suspension"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
   }
 }

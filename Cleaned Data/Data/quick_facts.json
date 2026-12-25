@@ -1,43 +1,46 @@
 [
   {
-    "id": "281e2112974941943351",
-    "article_key": "5537f26bf3cf281981f9ed57c0225481aa0d5c15dc61938e43268162e58ed8a7",
+    "id": "20962a259991c4a86a99",
+    "article_key": "fc6965d9f878e3cc2e0196de096a6075b65aab535d9664fe8529c9e7dbc8d7a1",
     "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions shall come into effect on July 1, 2027.",
-      "A CIC shall establish Compliance and Internal Audit Functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
-      "CCO and HIA shall ordinarily be appointed / designated for a fixed tenure of not less than three years and shall be eligible for re-appointment.",
-      "The CCO shall be the nodal point of contact between the CIC and the RBI."
+      "The Reserve Bank of India (RBI) issued the “Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026” on December 24, 2026, to consolidate miscellaneous circulars pertaining to payment systems.",
+      "The provisions of these Directions are applicable to payment system providers and system participants.",
+      "To reinforce acceptance infrastructure and enhance efficiency, the two existing interoperable QR codes, UPI QR and Bharat QR, shall continue, and no new proprietary QR codes shall be launched by any PSO for any payment transaction.",
+      "Offline payment transactions may be offered without Additional Factor of Authentication (AFA) with an upper limit of ₹500 per transaction and a total limit of ₹2,000 on a payment instrument.",
+      "For UPI Lite, enhanced limits are set at ₹1,000 per transaction with a total limit of ₹5,000."
     ],
     "fact_evidence": [
       {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Credit Information Companies) Amendment Directions, 2026 on December 22, 2026.",
+        "text": "The Reserve Bank of India (RBI) issued the “Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026” on December 24, 2026, to consolidate miscellaneous circulars pertaining to payment systems.",
         "evidence_ids": [
-          0
+          0,
+          3
         ]
       },
       {
-        "text": "These Directions shall come into effect on July 1, 2027.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "A CIC shall establish Compliance and Internal Audit Functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
+        "text": "The provisions of these Directions are applicable to payment system providers and system participants.",
         "evidence_ids": [
           6
         ]
       },
       {
-        "text": "CCO and HIA shall ordinarily be appointed / designated for a fixed tenure of not less than three years and shall be eligible for re-appointment.",
+        "text": "To reinforce acceptance infrastructure and enhance efficiency, the two existing interoperable QR codes, UPI QR and Bharat QR, shall continue, and no new proprietary QR codes shall be launched by any PSO for any payment transaction.",
         "evidence_ids": [
-          23
+          36
         ]
       },
       {
-        "text": "The CCO shall be the nodal point of contact between the CIC and the RBI.",
+        "text": "Offline payment transactions may be offered without Additional Factor of Authentication (AFA) with an upper limit of ₹500 per transaction and a total limit of ₹2,000 on a payment instrument.",
         "evidence_ids": [
-          31
+          54,
+          55,
+          56
+        ]
+      },
+      {
+        "text": "For UPI Lite, enhanced limits are set at ₹1,000 per transaction with a total limit of ₹5,000.",
+        "evidence_ids": [
+          57
         ]
       }
     ],
@@ -45,402 +48,46 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "2bf27341b306b03c99d5",
-    "article_key": "db6374098afbbcba31b1a2ed489fc4835b6802c8e9c68a450424f2480e017a4b",
+    "id": "bf0af3b73ddcaa8b179b",
+    "article_key": "20b6f593fef94ff61ec8741fabad14ca15ca158149e343817e64119fd3ce7891",
     "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions shall come into effect on April 1, 2027.",
-      "An NBFC shall establish Compliance and Internal Audit functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
-      "An NBFC having total assets of ₹5000 crore or above shall constitute a Risk Management Committee of the Board (RMCB) and establish a Risk Management Function headed by a Chief Risk Officer (CRO).",
-      "Every NBFC-D, irrespective of its assets size, shall constitute an RMCB and establish a Risk Management Function headed by a CRO."
+      "The Reserve Bank of India issued the “Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026” on December 24, 2026.",
+      "These Directions apply to payment system providers and system participants, including banks and non-banks, for domestic transactions within India.",
+      "All operators and participants of authorised payment systems must resolve failed transactions within the prescribed Turn Around Time (TAT) and pay compensation for delays.",
+      "Financial compensation for failed transactions shall be effected to the customer’s account suo moto, without waiting for a complaint or claim.",
+      "Each Payment System Operator (PSO) shall make available an ODR system for resolving disputes and grievances arising out of failed transactions."
     ],
     "fact_evidence": [
       {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Non-Banking Financial Companies - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
+        "text": "The Reserve Bank of India issued the “Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026” on December 24, 2026.",
         "evidence_ids": [
-          0
+          0,
+          3
         ]
       },
       {
-        "text": "These Directions shall come into effect on April 1, 2027.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "An NBFC shall establish Compliance and Internal Audit functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
-        "evidence_ids": [
-          7
-        ]
-      },
-      {
-        "text": "An NBFC having total assets of ₹5000 crore or above shall constitute a Risk Management Committee of the Board (RMCB) and establish a Risk Management Function headed by a Chief Risk Officer (CRO).",
-        "evidence_ids": [
-          61,
-          64
-        ]
-      },
-      {
-        "text": "Every NBFC-D, irrespective of its assets size, shall constitute an RMCB and establish a Risk Management Function headed by a CRO.",
-        "evidence_ids": [
-          62,
-          65
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "67854b658f3e2ba07ea4",
-    "article_key": "1633561e5e626b99a4f2f1b86ce2a1ed9a736bac1bb96982c91cdde9df15afa9",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (All India Financial Institutions – Miscellaneous) Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions, which modify the 2025 Directions, shall come into effect from July 1, 2027.",
-      "An AIFI shall establish Risk Management, Compliance and Internal Audit functions, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
-      "The CRO, CCO and HIA shall ordinarily be appointed for a fixed tenure of not less than three years.",
-      "Any appointment, re-appointment, interim appointment, premature exit, or change in tenure of the CRO, CCO and HIA requires prior intimation of at least five working days to the Department of Supervision, Reserve Bank of India."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (All India Financial Institutions – Miscellaneous) Amendment Directions, 2026 on December 22, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "These Directions, which modify the 2025 Directions, shall come into effect from July 1, 2027.",
-        "evidence_ids": [
-          6
-        ]
-      },
-      {
-        "text": "An AIFI shall establish Risk Management, Compliance and Internal Audit functions, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
-        "evidence_ids": [
-          8
-        ]
-      },
-      {
-        "text": "The CRO, CCO and HIA shall ordinarily be appointed for a fixed tenure of not less than three years.",
-        "evidence_ids": [
-          30
-        ]
-      },
-      {
-        "text": "Any appointment, re-appointment, interim appointment, premature exit, or change in tenure of the CRO, CCO and HIA requires prior intimation of at least five working days to the Department of Supervision, Reserve Bank of India.",
-        "evidence_ids": [
-          75
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "85d7e275bd9dd61a7ea9",
-    "article_key": "359abce8954e740eacecc29a3f7f5e366b38e90ec88471df6d6dd660356ed584",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions shall modify the Reserve Bank of India (Rural Co-operative Banks - Governance) Directions, 2025 and come into effect on July 1, 2027.",
-      "An RCB having total assets of ₹5000 crore or above shall establish a Risk Management Function headed by a Chief Risk Officer (CRO).",
-      "An RCB shall establish Compliance and Internal Audit functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
-      "In an RCB having deposits exceeding ₹1000 crore, any appointment, premature exit, or change in tenure of CRO, CCO and HIA shall be reported to NABARD at least five working days in advance."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Rural Co-operative Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "These Directions shall modify the Reserve Bank of India (Rural Co-operative Banks - Governance) Directions, 2025 and come into effect on July 1, 2027.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "An RCB having total assets of ₹5000 crore or above shall establish a Risk Management Function headed by a Chief Risk Officer (CRO).",
+        "text": "These Directions apply to payment system providers and system participants, including banks and non-banks, for domestic transactions within India.",
         "evidence_ids": [
           6,
-          7
-        ]
-      },
-      {
-        "text": "An RCB shall establish Compliance and Internal Audit functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
-        "evidence_ids": [
-          10
-        ]
-      },
-      {
-        "text": "In an RCB having deposits exceeding ₹1000 crore, any appointment, premature exit, or change in tenure of CRO, CCO and HIA shall be reported to NABARD at least five working days in advance.",
-        "evidence_ids": [
-          85
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "a28b65d7948f309612eb",
-    "article_key": "cbc83fe7f7beb4499d55968fc84222a523c103a36f2aa599b6566cd32f00c664",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions shall come into effect on July 1, 2027, and modify the Reserve Bank of India (Asset Reconstruction Companies) Directions, 2025.",
-      "An ARC shall establish Compliance and Internal Audit Functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
-      "An ARC shall appoint suitably senior employees, not more than three levels below the MD / CEO, as CCO and HIA, with the approval of the Board.",
-      "An ARC having assets under management (AUM) up to ₹5000 crore may appoint suitably senior officers as CCO and HIA."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026 on December 22, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "These Directions shall come into effect on July 1, 2027, and modify the Reserve Bank of India (Asset Reconstruction Companies) Directions, 2025.",
-        "evidence_ids": [
-          4
-        ]
-      },
-      {
-        "text": "An ARC shall establish Compliance and Internal Audit Functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
-        "evidence_ids": [
-          7
-        ]
-      },
-      {
-        "text": "An ARC shall appoint suitably senior employees, not more than three levels below the MD / CEO, as CCO and HIA, with the approval of the Board.",
-        "evidence_ids": [
           24
         ]
       },
       {
-        "text": "An ARC having assets under management (AUM) up to ₹5000 crore may appoint suitably senior officers as CCO and HIA.",
+        "text": "All operators and participants of authorised payment systems must resolve failed transactions within the prescribed Turn Around Time (TAT) and pay compensation for delays.",
         "evidence_ids": [
-          25
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "c37ff80b8ae0036f5b81",
-    "article_key": "03e69574fc961ec2b1604daa32df7adf24a99d06e0f9b7c69e5e286c6d00edb3",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions shall come into effect from April 1, 2027.",
-      "A RRB with asset size ₹5000 crore or above shall establish Risk Management, Compliance and Internal Audit functions headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
-      "A RRB with asset size less than ₹5000 crore is also expected to establish the Risk Management, Compliance and Internal Audit functions commensurate with their size, complexity and risk / business profile as per their Board approved internal policies."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Regional Rural Banks - Governance) Amendment Directions, 2026 on December 22, 2026.",
-        "evidence_ids": [
-          0
+          20
         ]
       },
       {
-        "text": "These Directions shall come into effect from April 1, 2027.",
+        "text": "Financial compensation for failed transactions shall be effected to the customer’s account suo moto, without waiting for a complaint or claim.",
         "evidence_ids": [
-          5
+          35
         ]
       },
       {
-        "text": "A RRB with asset size ₹5000 crore or above shall establish Risk Management, Compliance and Internal Audit functions headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
+        "text": "Each Payment System Operator (PSO) shall make available an ODR system for resolving disputes and grievances arising out of failed transactions.",
         "evidence_ids": [
-          15
-        ]
-      },
-      {
-        "text": "A RRB with asset size less than ₹5000 crore is also expected to establish the Risk Management, Compliance and Internal Audit functions commensurate with their size, complexity and risk / business profile as per their Board approved internal policies.",
-        "evidence_ids": [
-          16
-        ]
-      }
-    ],
-    "status": "insufficient_supported_facts",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "d0ef29752276372fc47d",
-    "article_key": "bb2177d91e68e03095f92ead695803ed158d19804b7f0aea9967b55927f3e5ea",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions shall come into effect on April 1, 2027, and modify the Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025.",
-      "The appointment, reappointment, and termination of appointment of a Managing Director / Chief Executive Officer (MD / CEO) require the previous approval of the RBI, except for UCBs having deposits less than ₹100 crore as per preceding year’s audited balance sheet and Salary Earners’ Co-operative Banks.",
-      "A UCB having total assets of ₹5000 crore or above (as per audited balance sheet as on March 31 of the previous financial year) shall establish Risk Management Function, headed by a Chief Risk Officer (CRO).",
-      "A UCB shall establish Compliance and Internal Audit functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Urban Co-operative Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "These Directions shall come into effect on April 1, 2027, and modify the Reserve Bank of India (Urban Co-operative Banks - Governance) Directions, 2025.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "The appointment, reappointment, and termination of appointment of a Managing Director / Chief Executive Officer (MD / CEO) require the previous approval of the RBI, except for UCBs having deposits less than ₹100 crore as per preceding year’s audited balance sheet and Salary Earners’ Co-operative Banks.",
-        "evidence_ids": [
-          7,
-          8
-        ]
-      },
-      {
-        "text": "A UCB having total assets of ₹5000 crore or above (as per audited balance sheet as on March 31 of the previous financial year) shall establish Risk Management Function, headed by a Chief Risk Officer (CRO).",
-        "evidence_ids": [
-          10,
-          11
-        ]
-      },
-      {
-        "text": "A UCB shall establish Compliance and Internal Audit functions, headed by a Chief Compliance Officer (CCO) and a Head of Internal Audit (HIA), respectively.",
-        "evidence_ids": [
-          15
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "73549b2bc6740df59774",
-    "article_key": "70e76699f84e0aa241506ed8a715afacf32fcb294f0df87b7720447c30528f81",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions shall come into effect from April 1, 2027.",
-      "A bank shall establish Risk Management, Compliance and Internal Audit functions, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
-      "CRO, CCO and HIA shall ordinarily be appointed/designated for a fixed tenure of not less than three years and shall be eligible for reappointment.",
-      "The CCO shall be the nodal point of contact between the bank and RBI."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Local Area Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "These Directions shall come into effect from April 1, 2027.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "A bank shall establish Risk Management, Compliance and Internal Audit functions, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
-        "evidence_ids": [
-          8
-        ]
-      },
-      {
-        "text": "CRO, CCO and HIA shall ordinarily be appointed/designated for a fixed tenure of not less than three years and shall be eligible for reappointment.",
-        "evidence_ids": [
-          26
-        ]
-      },
-      {
-        "text": "The CCO shall be the nodal point of contact between the bank and RBI.",
-        "evidence_ids": [
-          40
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "7a57b5a826f91d08204a",
-    "article_key": "a30b506a8894b17e396911b122fd248af463be90387dbf59574b413e5eb09ac2",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions shall come into effect from April 1, 2027.",
-      "Non-scheduled Payment Banks shall be exempt from provisions in Chapter VIII pertaining to ‘Appointment of Chief Financial Officer and Chief Technical Officer.”",
-      "A bank shall establish Risk Management, Compliance and Internal Audit functions, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
-      "Any appointment, re-appointment, interim appointment, premature exit, or change in tenure of the CRO, CCO and HIA requires prior intimation of at least five working days to the Department of Supervision, Reserve Bank of India."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Payments Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "These Directions shall come into effect from April 1, 2027.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "Non-scheduled Payment Banks shall be exempt from provisions in Chapter VIII pertaining to ‘Appointment of Chief Financial Officer and Chief Technical Officer.”",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "A bank shall establish Risk Management, Compliance and Internal Audit functions, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
-        "evidence_ids": [
-          16
-        ]
-      },
-      {
-        "text": "Any appointment, re-appointment, interim appointment, premature exit, or change in tenure of the CRO, CCO and HIA requires prior intimation of at least five working days to the Department of Supervision, Reserve Bank of India.",
-        "evidence_ids": [
-          72
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "a3a7d7d7375293986f11",
-    "article_key": "328dabdf61afd3edffaafbc7710b758463ec493303d904ffa9a1daeaf2ade759",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-      "These Directions shall come into effect from April 1, 2027.",
-      "Non-scheduled Small Finance Banks shall be exempt from the provisions in Chapter-VIII pertaining to ‘Appointment of Chief Financial Officer and Chief Technical Officer’.",
-      "A bank shall establish Risk Management, Compliance and Internal Audit functions, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
-      "Any appointment, re-appointment, interim appointment, premature exit, or change in tenure of the CRO, CCO and HIA requires prior intimation of at least five working days to the Department of Supervision, Reserve Bank of India."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Small Finance Banks - Governance) Second Amendment Directions, 2026 on December 22, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "These Directions shall come into effect from April 1, 2027.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "Non-scheduled Small Finance Banks shall be exempt from the provisions in Chapter-VIII pertaining to ‘Appointment of Chief Financial Officer and Chief Technical Officer’.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "A bank shall establish Risk Management, Compliance and Internal Audit functions, headed by a Chief Risk Officer (CRO), Chief Compliance Officer (CCO) and Head of Internal Audit (HIA), respectively.",
-        "evidence_ids": [
-          8
-        ]
-      },
-      {
-        "text": "Any appointment, re-appointment, interim appointment, premature exit, or change in tenure of the CRO, CCO and HIA requires prior intimation of at least five working days to the Department of Supervision, Reserve Bank of India.",
-        "evidence_ids": [
-          75
+          42
         ]
       }
     ],
