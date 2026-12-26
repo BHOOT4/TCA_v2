@@ -1,5 +1,5 @@
 {
-  "group_hash": "0e3f27467bedf86014d32223391250394dfd9e2a3eea1774da0611b208c6414f",
+  "group_hash": "614d67496172cb565a94fcaeace9c71ae5102ea6487459103b25dc6203b30ee8",
   "groups": [
     {
       "id": "20962a259991c4a86a99",
@@ -14,9 +14,27 @@
       ]
     },
     {
-      "id": "7980afe341d966dd59ae",
+      "id": "cd77e614d6c11d7ac12d",
       "urls": [
-        "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+        "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+      ]
+    },
+    {
+      "id": "c1b642f09203404f6d9a",
+      "urls": [
+        "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+      ]
+    },
+    {
+      "id": "5418b6f75e844c1d1591",
+      "urls": [
+        "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151322"
+      ]
+    },
+    {
+      "id": "0092c554ba20ae8158a3",
+      "urls": [
+        "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
       ]
     }
   ]

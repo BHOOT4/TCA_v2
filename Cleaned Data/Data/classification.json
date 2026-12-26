@@ -1,34 +1,94 @@
 {
-  "sha256": "b4ea2c62860110d937c897b136640d4a8f34a0ffb9a496ca9155062ac105526f",
+  "sha256": "42ad9997d7c33ac04dbd9dc710a80af4ff54763f13d9d2761149a1c1300993d4",
   "scores": {
-    "7980afe341d966dd59ae": {
-      "id": "7980afe341d966dd59ae",
+    "8d0a388468812d0c4afb": {
+      "id": "8d0a388468812d0c4afb",
+      "upsc": 40,
+      "banking": 0,
+      "ssc": 30,
+      "category": "Science & Technology",
+      "eligible": false,
+      "event": "Observation of star-forming region S106",
+      "entity": "Sharpless 2-106"
+    },
+    "cd77e614d6c11d7ac12d": {
+      "id": "cd77e614d6c11d7ac12d",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Discovery of magnetic siphoning in exoplanet DS Tucanae A b",
+      "entity": "DS Tucanae A b"
+    },
+    "44a238c09a9fcbdabdda": {
+      "id": "44a238c09a9fcbdabdda",
+      "upsc": 35,
+      "banking": 0,
+      "ssc": 30,
+      "category": "Science & Technology",
+      "eligible": false,
+      "event": "X-ray observation of NGC 2264 star cluster",
+      "entity": "NGC 2264"
+    },
+    "0092c554ba20ae8158a3": {
+      "id": "0092c554ba20ae8158a3",
       "upsc": 75,
       "banking": 0,
       "ssc": 70,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "NASA Curiosity Rover achieves longest-operating Martian surface mission record, Dec 2026",
+      "event": "Curiosity rover becomes longest-running spacecraft on another world surface",
+      "entity": "NASA Curiosity Rover"
+    },
+    "c1b642f09203404f6d9a": {
+      "id": "c1b642f09203404f6d9a",
+      "upsc": 80,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Development of MoonFall lunar drone mission for South Pole reconnaissance",
+      "entity": "NASA MoonFall Mission"
+    },
+    "5418b6f75e844c1d1591": {
+      "id": "5418b6f75e844c1d1591",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 60,
+      "category": "Economy",
+      "eligible": true,
+      "event": "Growth of India's Capital Goods sector (2019-2025)",
+      "entity": "Capital Goods Industry"
+    },
+    "7980afe341d966dd59ae": {
+      "id": "7980afe341d966dd59ae",
+      "upsc": 65,
+      "banking": 0,
+      "ssc": 50,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "NASA Curiosity Rover longest-operating Mars surface mission record",
       "entity": "NASA"
     },
     "20962a259991c4a86a99": {
       "id": "20962a259991c4a86a99",
-      "upsc": 85,
+      "upsc": 75,
       "banking": 95,
       "ssc": 80,
-      "category": "Banking & Economy",
+      "category": "Banking/Policy",
       "eligible": true,
-      "event": "RBI issues consolidated Directions for Payment Systems (Miscellaneous), 2026",
+      "event": "RBI (Payment Systems – Miscellaneous) Directions, 2026",
       "entity": "Reserve Bank of India"
     },
     "bf0af3b73ddcaa8b179b": {
       "id": "bf0af3b73ddcaa8b179b",
-      "upsc": 85,
+      "upsc": 75,
       "banking": 95,
       "ssc": 80,
-      "category": "Banking & Economy",
+      "category": "Banking/Policy",
       "eligible": true,
-      "event": "RBI issues consolidated Directions for Digital Payments Customer Protection, 2026",
+      "event": "RBI (Digital Payments – Customer Protection) Directions, 2026",
       "entity": "Reserve Bank of India"
     },
     "566b67d3d6076e4a591b": {
@@ -38,8 +98,18 @@
       "ssc": 0,
       "category": "Awards/Schemes",
       "eligible": false,
-      "event": "Declaration of result for RBI scheme for writing Hindi books on Economics",
+      "event": "Result declaration for Hindi book writing scheme",
       "entity": "Reserve Bank of India"
+    },
+    "0d6532f1a7a839a6e37c": {
+      "id": "0d6532f1a7a839a6e37c",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "General Interest",
+      "eligible": false,
+      "event": "Astronomy Picture of the Day (Art reproduction)",
+      "entity": "NASA"
     }
   }
 }

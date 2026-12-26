@@ -95,48 +95,173 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "7980afe341d966dd59ae",
-    "article_key": "8401e0411176280b444ff340f7b34d33429295047590de9b258849e386a66653",
+    "id": "cd77e614d6c11d7ac12d",
+    "article_key": "91012b02c1cc09b8ed95d888a92f16f6fb16e47a2b6a38163fa901aa615e7b70",
     "quick_facts": [
-      "NASA’s Curiosity Mars rover became the longest operating spacecraft on another world on Dec. 23, 2026, the 5,112th Martian day of the mission.",
-      "The rover has operated for 5,112 Martian days, or sols, since landing in Gale Crater in 2012.",
-      "A new selfie was snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, in a valley nicknamed “Valle Grande.”",
-      "The new selfie consists of an initial 57 images captured on Dec. 11 by MAHLI and stitched together on Earth.",
-      "Joseph Carsten, the rover driver at NASA JPL, adapted the arm motion process to reduce wear on a rover arm for this latest selfie."
+      "Astronomers using NASA’s Hubble Space Telescope found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "The planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers).",
+      "A team led by lead author Leonardo dos Santos first observed DS Tuc A b with Hubble in 2020.",
+      "Observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second).",
+      "Researchers estimate that the planet may be losing material at a rate of more than four Earth masses per 1 billion years."
     ],
     "fact_evidence": [
       {
-        "text": "NASA’s Curiosity Mars rover became the longest operating spacecraft on another world on Dec. 23, 2026, the 5,112th Martian day of the mission.",
+        "text": "Astronomers using NASA’s Hubble Space Telescope found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
         "evidence_ids": [
-          0
+          5
         ]
       },
       {
-        "text": "The rover has operated for 5,112 Martian days, or sols, since landing in Gale Crater in 2012.",
+        "text": "The planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers).",
         "evidence_ids": [
-          2
+          9
         ]
       },
       {
-        "text": "A new selfie was snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, in a valley nicknamed “Valle Grande.”",
+        "text": "A team led by lead author Leonardo dos Santos first observed DS Tuc A b with Hubble in 2020.",
+        "evidence_ids": [
+          12
+        ]
+      },
+      {
+        "text": "Observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second).",
+        "evidence_ids": [
+          19
+        ]
+      },
+      {
+        "text": "Researchers estimate that the planet may be losing material at a rate of more than four Earth masses per 1 billion years.",
+        "evidence_ids": [
+          28
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "c1b642f09203404f6d9a",
+    "article_key": "c898a052e27d16a21dd8dc95b306e425015d468c929858dcc795ab3d83e64aab",
+    "quick_facts": [
+      "NASA's Jet Propulsion Laboratory is moving forward with MoonFall, a mission to send a group of flying drones to the Moon’s South Pole region.",
+      "In 2028, the mission will send a trio of 550-pound (250-kilogram) propulsive drones to scout the lunar surface.",
+      "The mission will launch from Cape Canaveral Space Force Station in Florida aboard a Blue Origin New Glenn rocket.",
+      "The goal is to demonstrate drone viability for future exploration and transmit images and science data back to Earth."
+    ],
+    "fact_evidence": [
+      {
+        "text": "NASA's Jet Propulsion Laboratory is moving forward with MoonFall, a mission to send a group of flying drones to the Moon’s South Pole region.",
+        "evidence_ids": [
+          3,
+          4
+        ]
+      },
+      {
+        "text": "In 2028, the mission will send a trio of 550-pound (250-kilogram) propulsive drones to scout the lunar surface.",
+        "evidence_ids": [
+          11,
+          13,
+          14
+        ]
+      },
+      {
+        "text": "The mission will launch from Cape Canaveral Space Force Station in Florida aboard a Blue Origin New Glenn rocket.",
+        "evidence_ids": [
+          15
+        ]
+      },
+      {
+        "text": "The goal is to demonstrate drone viability for future exploration and transmit images and science data back to Earth.",
+        "evidence_ids": [
+          18
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "0092c554ba20ae8158a3",
+    "article_key": "8a136333e5e188e01e0f028bfbe4653de2e456c4a75993765facae59ed4af813",
+    "quick_facts": [
+      "NASA’s Mars rover Curiosity took an image looking west along a resistant ridge on Dec. 20, 2026 — Sol 5109.",
+      "The mission has celebrated 15 years since launch, 14 years roving in Gale crater, more than 0.6 miles (1 kilometer) of elevation climbed, and 49 rock samples drilled on Mars.",
+      "On sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world.",
+      "The title of longest running spacecraft is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111.",
+      "Curiosity will take a rest over 14 sols, with 10 sols of REMS only activities, before driving away on sol 5123."
+    ],
+    "fact_evidence": [
+      {
+        "text": "NASA’s Mars rover Curiosity took an image looking west along a resistant ridge on Dec. 20, 2026 — Sol 5109.",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "The mission has celebrated 15 years since launch, 14 years roving in Gale crater, more than 0.6 miles (1 kilometer) of elevation climbed, and 49 rock samples drilled on Mars.",
         "evidence_ids": [
           3
         ]
       },
       {
-        "text": "The new selfie consists of an initial 57 images captured on Dec. 11 by MAHLI and stitched together on Earth.",
+        "text": "On sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world.",
         "evidence_ids": [
-          10
+          5
         ]
       },
       {
-        "text": "Joseph Carsten, the rover driver at NASA JPL, adapted the arm motion process to reduce wear on a rover arm for this latest selfie.",
+        "text": "The title of longest running spacecraft is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111.",
         "evidence_ids": [
-          15
+          6
+        ]
+      },
+      {
+        "text": "Curiosity will take a rest over 14 sols, with 10 sols of REMS only activities, before driving away on sol 5123.",
+        "evidence_ids": [
+          9,
+          19
         ]
       }
     ],
     "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "5418b6f75e844c1d1591",
+    "article_key": "bccf32eda47202b2648b0271f8d68d2a19124969a0d969bda3f86e6d8839b418",
+    "quick_facts": [
+      "The sector contributes about 1.9% to India’s GDP and supports initiatives such as Make in India and Atmanirbhar Bharat.",
+      "Production across heavy engineering equipment and other capital-goods sub-sectors rose from ₹2.87 lakh crore in 2019-20 to ₹5.70 lakh crore in 2024-25.",
+      "Across eight major capital goods sub-sectors, combined exports increased from ₹19,790 crore in 2020-21 to ₹33,356 crore in 2024-25, representing a rise of approximately ~68.5%.",
+      "Phase II was notified in January 2022 with an outlay of ₹1,207 crore, including ₹975 crore in budgetary support and ₹232 crore in industry contribution."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The sector contributes about 1.9% to India’s GDP and supports initiatives such as Make in India and Atmanirbhar Bharat.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "Production across heavy engineering equipment and other capital-goods sub-sectors rose from ₹2.87 lakh crore in 2019-20 to ₹5.70 lakh crore in 2024-25.",
+        "evidence_ids": [
+          9
+        ]
+      },
+      {
+        "text": "Across eight major capital goods sub-sectors, combined exports increased from ₹19,790 crore in 2020-21 to ₹33,356 crore in 2024-25, representing a rise of approximately ~68.5%.",
+        "evidence_ids": [
+          20
+        ]
+      },
+      {
+        "text": "Phase II was notified in January 2022 with an outlay of ₹1,207 crore, including ₹975 crore in budgetary support and ₹232 crore in industry contribution.",
+        "evidence_ids": [
+          26
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
     "verification": "ai_source_check_not_independent"
   }
 ]

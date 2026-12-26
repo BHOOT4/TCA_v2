@@ -10,12 +10,12 @@
     "date_status": "feed_date",
     "classification": {
       "id": "20962a259991c4a86a99",
-      "upsc": 85,
+      "upsc": 75,
       "banking": 95,
       "ssc": 80,
-      "category": "Banking & Economy",
+      "category": "Banking/Policy",
       "eligible": true,
-      "event": "RBI issues consolidated Directions for Payment Systems (Miscellaneous), 2026",
+      "event": "RBI (Payment Systems – Miscellaneous) Directions, 2026",
       "entity": "Reserve Bank of India"
     },
     "exam_labels": [
@@ -198,7 +198,7 @@
       }
     ],
     "topic": "Reserve Bank of India",
-    "event": "RBI issues consolidated Directions for Payment Systems (Miscellaneous), 2026",
+    "event": "RBI (Payment Systems – Miscellaneous) Directions, 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
@@ -214,12 +214,12 @@
     "date_status": "feed_date",
     "classification": {
       "id": "bf0af3b73ddcaa8b179b",
-      "upsc": 85,
+      "upsc": 75,
       "banking": 95,
       "ssc": 80,
-      "category": "Banking & Economy",
+      "category": "Banking/Policy",
       "eligible": true,
-      "event": "RBI issues consolidated Directions for Digital Payments Customer Protection, 2026",
+      "event": "RBI (Digital Payments – Customer Protection) Directions, 2026",
       "entity": "Reserve Bank of India"
     },
     "exam_labels": [
@@ -306,86 +306,342 @@
       }
     ],
     "topic": "Reserve Bank of India",
-    "event": "RBI issues consolidated Directions for Digital Payments Customer Protection, 2026",
+    "event": "RBI (Digital Payments – Customer Protection) Directions, 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
   },
   {
-    "id": "7980afe341d966dd59ae",
-    "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-    "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+    "id": "cd77e614d6c11d7ac12d",
+    "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+    "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
     "source_urls": [
-      "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
     ],
-    "published": "2026-12-23T16:02:41+00:00",
+    "published": "2026-12-24T10:00:00+00:00",
     "date_status": "feed_date",
     "classification": {
-      "id": "7980afe341d966dd59ae",
-      "upsc": 75,
+      "id": "cd77e614d6c11d7ac12d",
+      "upsc": 85,
       "banking": 0,
-      "ssc": 70,
+      "ssc": 75,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "NASA Curiosity Rover achieves longest-operating Martian surface mission record, Dec 2026",
-      "entity": "NASA"
+      "event": "Discovery of magnetic siphoning in exoplanet DS Tucanae A b",
+      "entity": "DS Tucanae A b"
     },
     "exam_labels": [
       "upsc",
       "ssc"
     ],
     "primary_exam": "upsc",
-    "article": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest operating spacecraft on another world — a record achieved Dec. 23, 2026, the 5,112th Martian day, or sol, of the mission.\n\nSince landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.\n\nSnapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind.\n\nTwo years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater.\n\nOn Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer).\n\nCuriosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2.5-meter-long) robotic arm.\n\nThink of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.” The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth.\n\nThe rover’s Mast Camera, or Mastcam, took a second series of images on Dec. 17 to fill in scenery at the top of the selfie.\n\nJoseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations.\n\n“It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.” Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio.\n\nMalin Space Science Systems in San Diego built and operates both MAHLI and Mastcam.",
+    "article": "Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field.\n\nThis represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.\n\nThe finding, published Thursday in Nature Astronomy, illustrates the extreme environments that planets can be exposed to in their early lives.\n\nThe planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers).\n\nIts host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth.\n\nWhen NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method, astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.\n\nA team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020.\n\nHubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study.\n\nUltraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas.\n\nThe puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second).\n\nAfter comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s magnetic field lines and funneled toward the star.\n\nResearchers estimate that the planet may be losing material at a rate of more than four Earth masses per 1 billion years.\n\nConsidering that the planet is less than 15 times the mass of Earth, this might suggest an eventual total evaporation of the massive atmosphere, leaving only a dense, rocky core.",
     "article_method": "extractive_modular",
-    "source_hash": "0be7b43614189646d491f01b64d962cd674b1917c7fa713c57977f8ff8436c53",
+    "source_hash": "48f9417384f7dd821fb86b97430b0a14bed105f39ebe98243876228f7acaa013",
     "selected_sentences": [
       {
-        "id": 0,
-        "text": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest operating spacecraft on another world — a record achieved Dec. 23, 2026, the 5,112th Martian day, or sol, of the mission."
-      },
-      {
-        "id": 2,
-        "text": "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars."
-      },
-      {
-        "id": 3,
-        "text": "Snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind."
-      },
-      {
         "id": 5,
-        "text": "Two years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater."
+        "text": "Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field."
+      },
+      {
+        "id": 6,
+        "text": "This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction."
       },
       {
         "id": 7,
-        "text": "On Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer)."
+        "text": "The finding, published Thursday in Nature Astronomy, illustrates the extreme environments that planets can be exposed to in their early lives."
       },
       {
         "id": 9,
-        "text": "Curiosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2.5-meter-long) robotic arm."
+        "text": "The planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers)."
       },
       {
         "id": 10,
-        "text": "Think of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.” The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth."
+        "text": "Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth."
       },
       {
         "id": 11,
-        "text": "The rover’s Mast Camera, or Mastcam, took a second series of images on Dec. 17 to fill in scenery at the top of the selfie."
+        "text": "When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method, astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star."
       },
       {
-        "id": 15,
-        "text": "Joseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations."
+        "id": 12,
+        "text": "A team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020."
       },
       {
-        "id": 18,
-        "text": "“It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.” Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio."
+        "id": 13,
+        "text": "Hubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study."
+      },
+      {
+        "id": 14,
+        "text": "Ultraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas."
       },
       {
         "id": 19,
-        "text": "Malin Space Science Systems in San Diego built and operates both MAHLI and Mastcam."
+        "text": "The puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second)."
+      },
+      {
+        "id": 22,
+        "text": "After comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s magnetic field lines and funneled toward the star."
+      },
+      {
+        "id": 28,
+        "text": "Researchers estimate that the planet may be losing material at a rate of more than four Earth masses per 1 billion years."
+      },
+      {
+        "id": 29,
+        "text": "Considering that the planet is less than 15 times the mass of Earth, this might suggest an eventual total evaporation of the massive atmosphere, leaving only a dense, rocky core."
       }
     ],
-    "topic": "NASA",
-    "event": "NASA Curiosity Rover achieves longest-operating Martian surface mission record, Dec 2026",
+    "topic": "DS Tucanae A b",
+    "event": "Discovery of magnetic siphoning in exoplanet DS Tucanae A b",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "c1b642f09203404f6d9a",
+    "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+    "source_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+    "source_urls": [
+      "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+    ],
+    "published": "2026-12-23T17:00:09+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "c1b642f09203404f6d9a",
+      "upsc": 80,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Development of MoonFall lunar drone mission for South Pole reconnaissance",
+      "entity": "NASA MoonFall Mission"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "Credit: NASA/JPL-Caltech Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California.\n\nThe mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpost.\n\nSince NASA announced MoonFall in March 2026, a team of about 140 JPL engineers and specialists has worked to refine the mission concept and drone design, construct prototypes, test systems in real and simulated environments, and plan the build-out of hardware.\n\nThe mission will send a trio of much larger, 550-pound (250-kilogram) propulsive drones to scout the lunar surface in 2028.\n\nUnlike this quadcopter, the trio of MoonFall drones heading to the Moon in 2028 will be powered by six small rocket engines fueled by hydrazine monopropellant.\n\nCredit: NASA/JPL-Caltech By the end of 2028, a trio of three-legged drones — each about 6.6 feet (2 meters) in diameter and 3.8 feet (1.2 meters) tall — will fly to the Moon (a fourth drone will stay on Earth as a spare).\n\nThe mission will launch from Cape Canaveral Space Force Station in Florida aboard a Blue Origin New Glenn rocket.\n\nA customized version of Firefly Aerospace’s Elytra Dark spacecraft will separate from the rocket and transport the drones from Earth orbit to the Moon, then deploy them about 22 miles (35 kilometers) above the lunar surface.\n\nEach 550-pound (250-kilogram) drone will employ six small rocket engines to autonomously land in separate, strategically important locations.\n\nThen, during the daylight hours of a single lunar day (about 14 Earth days), the drones will make up to four parabolic hops, with each drone aiming to cover about 3.1 miles (5 kilometers) in total. (Their total range will depend on the amount of fuel they expend on their initial descent to the surface.) The goal is to demonstrate the viability of MoonFall drones for future exploration and science endeavors while also transmitting never-before-seen images and other science data back to Earth.\n\nAdvanced simplicity To get up-close views of the Moon’s surface, the mission will feature a new camera system called Lunar Dashcam, developed at JPL and based on the entry, descent, and landing camera system that captured the arrival of NASA’s Perseverance rover at Mars.\n\nLunar Dashcam features 10 ultrahigh-definition (24-megapixel) cameras for taking time-lapse images of the landscape, making maps, and documenting the effects of drones’ thrusters and footpads on lunar regolith — data that could support future Moon landings.\n\nThere also will be a seismometer developed and provided by Caltech, which manages JPL for NASA, part of a survive-the-night-payload called the Cold Avionics Survival Technology Lunar Experiment, or CASTLE.\n\nThe Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe.\n\nThe Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments.\n\nEach drone will be about 6.6 feet (2 meters) in diameter and 3.8 feet (1.2 meters) tall, weighing 550 pounds (250 kilograms) when fully fueled.\n\nThose arrays will enable the drones to recharge their batteries after each hop.\n\nThey need to hop again within about 72 hours due to the changing angle of the Sun as the lunar day progresses.\n\nWhen the drones run out of propellant amid fading sunlight at the end of that first lunar day, the mission will prepare to activate CASTLE, which is designed to operate for about 18 months and will rely on its own radio and antennas to communicate directly with Earth once the Sun comes up again.",
+    "article_method": "extractive_modular",
+    "source_hash": "23f55823c6d05705e487c2414daffe5c78ece05efa3f69623ba37c52091154f8",
+    "selected_sentences": [
+      {
+        "id": 3,
+        "text": "Credit: NASA/JPL-Caltech Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California."
+      },
+      {
+        "id": 4,
+        "text": "The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpost."
+      },
+      {
+        "id": 5,
+        "text": "Since NASA announced MoonFall in March 2026, a team of about 140 JPL engineers and specialists has worked to refine the mission concept and drone design, construct prototypes, test systems in real and simulated environments, and plan the build-out of hardware."
+      },
+      {
+        "id": 11,
+        "text": "The mission will send a trio of much larger, 550-pound (250-kilogram) propulsive drones to scout the lunar surface in 2028."
+      },
+      {
+        "id": 13,
+        "text": "Unlike this quadcopter, the trio of MoonFall drones heading to the Moon in 2028 will be powered by six small rocket engines fueled by hydrazine monopropellant."
+      },
+      {
+        "id": 14,
+        "text": "Credit: NASA/JPL-Caltech By the end of 2028, a trio of three-legged drones — each about 6.6 feet (2 meters) in diameter and 3.8 feet (1.2 meters) tall — will fly to the Moon (a fourth drone will stay on Earth as a spare)."
+      },
+      {
+        "id": 15,
+        "text": "The mission will launch from Cape Canaveral Space Force Station in Florida aboard a Blue Origin New Glenn rocket."
+      },
+      {
+        "id": 16,
+        "text": "A customized version of Firefly Aerospace’s Elytra Dark spacecraft will separate from the rocket and transport the drones from Earth orbit to the Moon, then deploy them about 22 miles (35 kilometers) above the lunar surface."
+      },
+      {
+        "id": 17,
+        "text": "Each 550-pound (250-kilogram) drone will employ six small rocket engines to autonomously land in separate, strategically important locations."
+      },
+      {
+        "id": 18,
+        "text": "Then, during the daylight hours of a single lunar day (about 14 Earth days), the drones will make up to four parabolic hops, with each drone aiming to cover about 3.1 miles (5 kilometers) in total. (Their total range will depend on the amount of fuel they expend on their initial descent to the surface.) The goal is to demonstrate the viability of MoonFall drones for future exploration and science endeavors while also transmitting never-before-seen images and other science data back to Earth."
+      },
+      {
+        "id": 21,
+        "text": "Advanced simplicity To get up-close views of the Moon’s surface, the mission will feature a new camera system called Lunar Dashcam, developed at JPL and based on the entry, descent, and landing camera system that captured the arrival of NASA’s Perseverance rover at Mars."
+      },
+      {
+        "id": 22,
+        "text": "Lunar Dashcam features 10 ultrahigh-definition (24-megapixel) cameras for taking time-lapse images of the landscape, making maps, and documenting the effects of drones’ thrusters and footpads on lunar regolith — data that could support future Moon landings."
+      },
+      {
+        "id": 23,
+        "text": "There also will be a seismometer developed and provided by Caltech, which manages JPL for NASA, part of a survive-the-night-payload called the Cold Avionics Survival Technology Lunar Experiment, or CASTLE."
+      },
+      {
+        "id": 26,
+        "text": "The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe."
+      },
+      {
+        "id": 27,
+        "text": "The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
+      },
+      {
+        "id": 29,
+        "text": "Each drone will be about 6.6 feet (2 meters) in diameter and 3.8 feet (1.2 meters) tall, weighing 550 pounds (250 kilograms) when fully fueled."
+      },
+      {
+        "id": 34,
+        "text": "Those arrays will enable the drones to recharge their batteries after each hop."
+      },
+      {
+        "id": 35,
+        "text": "They need to hop again within about 72 hours due to the changing angle of the Sun as the lunar day progresses."
+      },
+      {
+        "id": 36,
+        "text": "When the drones run out of propellant amid fading sunlight at the end of that first lunar day, the mission will prepare to activate CASTLE, which is designed to operate for about 18 months and will rely on its own radio and antennas to communicate directly with Earth once the Sun comes up again."
+      }
+    ],
+    "topic": "NASA MoonFall Mission",
+    "event": "Development of MoonFall lunar drone mission for South Pole reconnaissance",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "0092c554ba20ae8158a3",
+    "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+    "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+    "source_urls": [
+      "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+    ],
+    "published": "2026-12-23T22:42:08+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "0092c554ba20ae8158a3",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 70,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Curiosity rover becomes longest-running spacecraft on another world surface",
+      "entity": "NASA Curiosity Rover"
+    },
+    "exam_labels": [
+      "upsc",
+      "ssc"
+    ],
+    "primary_exam": "upsc",
+    "article": "Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars This image, looking west along the resistant ridge that NASA’s Mars rover Curiosity is currently exploring, was taken by the Left Navigation Camera (Navcam) on Dec. 20, 2026 — Sol 5109, or Martian day 5,109 of the Mars Science Laboratory mission — at 16:17:59 UTC.\n\nWe celebrated 15 years since launch, 14 years roving in Gale crater, more than 0.6 miles (1 kilometer) of elevation climbed, more than 5000 sols planned and 49 rock samples drilled on Mars.\n\nOn sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world.\n\nThat title is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111.\n\nAfter all these achievements, Curiosity will get to take a bit of a hard-earned rest over the 14 sols, with 10 sols of REMS only activities.\n\nFittingly, we are currently at a very interesting exposure of darker toned, more resistant bedrock which forms a layer that can be traced over hundreds of meters from orbit, and in Mastcam and Navcam images.\n\nWe will get ChemCam LIBS and APXS chemistry on examples of the bedrock and apparent nodules, and MAHLI close up imaging and Mastcam imaging to examine the textures in more detail.\n\nCuriosity will drive away on sol 5123, along the resistant ridge to another block of interest derived from this ridge.",
+    "article_method": "extractive_modular",
+    "source_hash": "ba90c54ed06f52de64f196f702a3b3e5b73c19ccd8ac45c7633871e9ef872572",
+    "selected_sentences": [
+      {
+        "id": 1,
+        "text": "Mission Updates Science Overview Instruments Highlights Exploration Goals News and Features Multimedia Curiosity Raw Images Images Videos Audio Mosaics More Resources Mars Missions Mars Perseverance Rover Mars Curiosity Rover Mars Reconnaissance Orbiter Mars Odyssey More Mars Missions Mars Home 3 min read Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars This image, looking west along the resistant ridge that NASA’s Mars rover Curiosity is currently exploring, was taken by the Left Navigation Camera (Navcam) on Dec. 20, 2026 — Sol 5109, or Martian day 5,109 of the Mars Science Laboratory mission — at 16:17:59 UTC."
+      },
+      {
+        "id": 3,
+        "text": "We celebrated 15 years since launch, 14 years roving in Gale crater, more than 0.6 miles (1 kilometer) of elevation climbed, more than 5000 sols planned and 49 rock samples drilled on Mars."
+      },
+      {
+        "id": 5,
+        "text": "On sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world."
+      },
+      {
+        "id": 6,
+        "text": "That title is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111."
+      },
+      {
+        "id": 9,
+        "text": "After all these achievements, Curiosity will get to take a bit of a hard-earned rest over the 14 sols, with 10 sols of REMS only activities."
+      },
+      {
+        "id": 11,
+        "text": "Fittingly, we are currently at a very interesting exposure of darker toned, more resistant bedrock which forms a layer that can be traced over hundreds of meters from orbit, and in Mastcam and Navcam images."
+      },
+      {
+        "id": 14,
+        "text": "We will get ChemCam LIBS and APXS chemistry on examples of the bedrock and apparent nodules, and MAHLI close up imaging and Mastcam imaging to examine the textures in more detail."
+      },
+      {
+        "id": 19,
+        "text": "Curiosity will drive away on sol 5123, along the resistant ridge to another block of interest derived from this ridge."
+      }
+    ],
+    "topic": "NASA Curiosity Rover",
+    "event": "Curiosity rover becomes longest-running spacecraft on another world surface",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "5418b6f75e844c1d1591",
+    "title": "Capital Goods: Powering India’s Industrial Growth",
+    "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151322",
+    "source_urls": [
+      "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151322"
+    ],
+    "published": "2026-12-26T00:00:00+05:30",
+    "date_status": "listing_date",
+    "classification": {
+      "id": "5418b6f75e844c1d1591",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 60,
+      "category": "Economy",
+      "eligible": true,
+      "event": "Growth of India's Capital Goods sector (2019-2025)",
+      "entity": "Capital Goods Industry"
+    },
+    "exam_labels": [
+      "upsc"
+    ],
+    "primary_exam": "upsc",
+    "article": "The sector contributes about 1.9% to India’s GDP and supports initiatives such as Make in India and Atmanirbhar Bharat.\n| What are Capital Goods?\n\nCapital goods are plant, machinery, equipment and accessories used directly or indirectly for manufacturing goods or providing services.\n\nProduction across heavy engineering equipment and other capital-goods sub-sectors rose from ₹2.87 lakh crore in 2019-20 to ₹5.70 lakh crore in 2024-25.\n\nBetween 2019-20 and 2024-25:\n- Earthmoving and mining machinery production increased from ₹31,028 crore to ₹80,750 crore, a rise of 160.3%.\n- Printing machinery increased from ₹12,678 crore to ₹29,716 crore, up 134.4%.\n- Machine tools rose from ₹6,152 crore to ₹14,286 crore, an increase of 132.2%.\n- Plastic-processing machinery more than doubled from ₹2,350 crore to ₹4,827 crore.\n- Heavy electrical engineering equipment increased from ₹1.79 lakh crore to ₹3.84 lakh crore, up 121.97%.\n- Food-processing machinery more than doubled to ₹15,249 crore.\n- Textile machinery increased from ₹5,355 crore to ₹10,461 crore.\n- Dies, moulds and press tools rose to ₹18,400 crore, while process plant equipment reached ₹31,505 crore.\n| Capital Goods Across Industrial Applications Capital goods support production across different parts of the economy.\n\nAcross eight major capital goods sub-sectors, combined exports increased from ₹19,790 crore in 2020-21 to ₹33,356 crore in 2024-25, representing a rise of approximately ~68.5%.\n\nTheir exports rose ~18.4% year-on-year, from US$ 79.52 billion to US$ 94.12 billion during April-November 2026-27.\n\nIts experiential and demonstration centres spread awareness about Industry 4.0 among Indian manufacturing industries and provide a common platform for resource sharing. | \nPhase II: Scaling Up Technology and Capability\nPhase II was notified in January 2022 with an outlay of ₹1,207 crore, including ₹975 crore in budgetary support and ₹232 crore in industry contribution.\n\nThe scheme’s support can be presented through various practical areas:\n| Measure | Purpose | Progress (As on August 2026) | \n| Setting up of New Advanced CoEs and augmentation of Existing CoEs | To accelerate R&D through collaboration between leading academic institutions and private companies engaged in research. | 7 CoEs across six states; a) new centres at IIT Roorkee in Uttarakhand, ARAI in Pune, Maharashtra, and IIT BHU in Varanasi, Uttar Pradesh, and; b) expansion of existing centres at IIT Delhi, IISc Bengaluru, Si’Tarc in Coimbatore, and AMTDC at IIT Madras in Tamil Nadu | \n| Setting up of CEFCs and augmentation of existing CEFCs | To provide industrial units with demonstrations, training, consultancy, hands-on guidance, R&D services and awareness programmes. | 4 CEFCs projects; a) expanding the centres at IISc’s Smart Factory in Bengaluru, Karnataka, and C4i4 in Pune, Maharashtra, and; b) new centres at ARAI in Pune and BHEL in Trichy, Tamil Nadu | \n| Promotion of skilling in Capital Goods Sector | Sector Skill Councils (SSCs) to help develop Qualification Packs (QPs) for skill levels 6 and above; which covers specialized technical skills under National Skill Qualification Framework (NSQF).\n\nQPs for skill levels 6 and above. | \n| Augmentation of Existing Testing and Certification Centres | To meet the testing needs of the capital goods and automotive sectors across mechanical, electrical, chemical, structural, metallurgical and electronic parameters. | Facilities are being expanded at ARAI in Pune, CMTI in Bengaluru, BHEL in Madhya Pradesh and Telangana, IAHT and IMTT in Punjab, and the Fluid Control Research Institute in Kerala | \n| Setting up of Industry Accelerators for Technology Development | Selected academic institutions or industry bodies will act as accelerators, developing indigenous technologies tailored to sectors that are currently import-dependent. | 9 Industry Accelerators supported: 3 in Bengaluru, 3 in Tamil Nadu, and 1 each in Pune, Punjab and Uttarakhand | \nNew Initiatives to Strengthen Capital Goods Manufacturing\nTo further strengthen domestic capital-goods capacity, two additional initiatives were announced in 2026:\n- Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem: The Scheme was approved in November 2026, with an outlay of ₹11,000 crore.",
+    "article_method": "extractive_modular",
+    "source_hash": "9eddef730fcbb8a6995754bbac7d2f6894b0bc719853816c1a5edb86109b5f82",
+    "selected_sentences": [
+      {
+        "id": 4,
+        "text": "The sector contributes about 1.9% to India’s GDP and supports initiatives such as Make in India and Atmanirbhar Bharat.\n| What are Capital Goods?"
+      },
+      {
+        "id": 5,
+        "text": "Capital goods are plant, machinery, equipment and accessories used directly or indirectly for manufacturing goods or providing services."
+      },
+      {
+        "id": 9,
+        "text": "Production across heavy engineering equipment and other capital-goods sub-sectors rose from ₹2.87 lakh crore in 2019-20 to ₹5.70 lakh crore in 2024-25."
+      },
+      {
+        "id": 12,
+        "text": "Between 2019-20 and 2024-25:\n- Earthmoving and mining machinery production increased from ₹31,028 crore to ₹80,750 crore, a rise of 160.3%.\n- Printing machinery increased from ₹12,678 crore to ₹29,716 crore, up 134.4%.\n- Machine tools rose from ₹6,152 crore to ₹14,286 crore, an increase of 132.2%.\n- Plastic-processing machinery more than doubled from ₹2,350 crore to ₹4,827 crore.\n- Heavy electrical engineering equipment increased from ₹1.79 lakh crore to ₹3.84 lakh crore, up 121.97%.\n- Food-processing machinery more than doubled to ₹15,249 crore.\n- Textile machinery increased from ₹5,355 crore to ₹10,461 crore.\n- Dies, moulds and press tools rose to ₹18,400 crore, while process plant equipment reached ₹31,505 crore.\n| Capital Goods Across Industrial Applications Capital goods support production across different parts of the economy."
+      },
+      {
+        "id": 20,
+        "text": "Across eight major capital goods sub-sectors, combined exports increased from ₹19,790 crore in 2020-21 to ₹33,356 crore in 2024-25, representing a rise of approximately ~68.5%."
+      },
+      {
+        "id": 22,
+        "text": "Their exports rose ~18.4% year-on-year, from US$ 79.52 billion to US$ 94.12 billion during April-November 2026-27."
+      },
+      {
+        "id": 26,
+        "text": "Its experiential and demonstration centres spread awareness about Industry 4.0 among Indian manufacturing industries and provide a common platform for resource sharing. | \nPhase II: Scaling Up Technology and Capability\nPhase II was notified in January 2022 with an outlay of ₹1,207 crore, including ₹975 crore in budgetary support and ₹232 crore in industry contribution."
+      },
+      {
+        "id": 27,
+        "text": "The scheme’s support can be presented through various practical areas:\n| Measure | Purpose | Progress (As on August 2026) | \n| Setting up of New Advanced CoEs and augmentation of Existing CoEs | To accelerate R&D through collaboration between leading academic institutions and private companies engaged in research. | 7 CoEs across six states; a) new centres at IIT Roorkee in Uttarakhand, ARAI in Pune, Maharashtra, and IIT BHU in Varanasi, Uttar Pradesh, and; b) expansion of existing centres at IIT Delhi, IISc Bengaluru, Si’Tarc in Coimbatore, and AMTDC at IIT Madras in Tamil Nadu | \n| Setting up of CEFCs and augmentation of existing CEFCs | To provide industrial units with demonstrations, training, consultancy, hands-on guidance, R&D services and awareness programmes. | 4 CEFCs projects; a) expanding the centres at IISc’s Smart Factory in Bengaluru, Karnataka, and C4i4 in Pune, Maharashtra, and; b) new centres at ARAI in Pune and BHEL in Trichy, Tamil Nadu | \n| Promotion of skilling in Capital Goods Sector | Sector Skill Councils (SSCs) to help develop Qualification Packs (QPs) for skill levels 6 and above; which covers specialized technical skills under National Skill Qualification Framework (NSQF)."
+      },
+      {
+        "id": 29,
+        "text": "QPs for skill levels 6 and above. | \n| Augmentation of Existing Testing and Certification Centres | To meet the testing needs of the capital goods and automotive sectors across mechanical, electrical, chemical, structural, metallurgical and electronic parameters. | Facilities are being expanded at ARAI in Pune, CMTI in Bengaluru, BHEL in Madhya Pradesh and Telangana, IAHT and IMTT in Punjab, and the Fluid Control Research Institute in Kerala | \n| Setting up of Industry Accelerators for Technology Development | Selected academic institutions or industry bodies will act as accelerators, developing indigenous technologies tailored to sectors that are currently import-dependent. | 9 Industry Accelerators supported: 3 in Bengaluru, 3 in Tamil Nadu, and 1 each in Pune, Punjab and Uttarakhand | \nNew Initiatives to Strengthen Capital Goods Manufacturing\nTo further strengthen domestic capital-goods capacity, two additional initiatives were announced in 2026:\n- Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem: The Scheme was approved in November 2026, with an outlay of ₹11,000 crore."
+      }
+    ],
+    "topic": "Capital Goods Industry",
+    "event": "Growth of India's Capital Goods sector (2019-2025)",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false

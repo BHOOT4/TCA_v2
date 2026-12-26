@@ -1,301 +1,4 @@
 {
-  "7980afe341d966dd59ae": {
-    "article_key": "8401e0411176280b444ff340f7b34d33429295047590de9b258849e386a66653",
-    "requests": [
-      {
-        "word": "Preparations",
-        "lemma": "preparation",
-        "pos": "noun",
-        "sense": "actions taken in advance to get ready for something",
-        "key": "v8|preparation|noun|preparatory action"
-      },
-      {
-        "word": "Simulations",
-        "lemma": "simulation",
-        "pos": "noun",
-        "sense": "imitation of a situation or process",
-        "key": "v8|simulation|noun|scientific modeling"
-      },
-      {
-        "word": "Underway",
-        "lemma": "underway",
-        "pos": "adjective",
-        "sense": "currently in progress",
-        "key": "v8|underway|adjective|ongoing process"
-      },
-      {
-        "word": "operating",
-        "lemma": "operate",
-        "pos": "verb",
-        "sense": "functioning or being in use",
-        "key": "v8|operate|verb|functional state"
-      },
-      {
-        "word": "spacecraft",
-        "lemma": "spacecraft",
-        "pos": "noun",
-        "sense": "a vehicle used for traveling in space",
-        "key": "v8|spacecraft|noun|aerospace technology"
-      },
-      {
-        "word": "achieved",
-        "lemma": "achieve",
-        "pos": "verb",
-        "sense": "successfully reached a goal or record",
-        "key": "v8|achieve|verb|attainment"
-      },
-      {
-        "word": "dust-covered",
-        "lemma": "dust-covered",
-        "pos": "adjective",
-        "sense": "covered with a layer of fine powder",
-        "key": "v8|dust-covered|adjective|physical description"
-      },
-      {
-        "word": "looming",
-        "lemma": "loom",
-        "pos": "verb",
-        "sense": "appearing as a large, often threatening shape",
-        "key": "v8|loom|verb|visual appearance"
-      },
-      {
-        "word": "ascending",
-        "lemma": "ascend",
-        "pos": "verb",
-        "sense": "moving upward or climbing",
-        "key": "v8|ascend|verb|upward movement"
-      },
-      {
-        "word": "foothills",
-        "lemma": "foothill",
-        "pos": "noun",
-        "sense": "low hills at the base of a mountain range",
-        "key": "v8|foothill|noun|geographical feature"
-      },
-      {
-        "word": "ascent",
-        "lemma": "ascent",
-        "pos": "noun",
-        "sense": "the act of rising or climbing upward",
-        "key": "v8|ascent|noun|upward movement"
-      },
-      {
-        "word": "robotic arm",
-        "lemma": "robotic arm",
-        "pos": "phrase",
-        "sense": "a mechanical device used for manipulation",
-        "key": "v8|robotic arm|phrase|engineering component"
-      },
-      {
-        "word": "stitched together",
-        "lemma": "stitch together",
-        "pos": "phrase",
-        "sense": "to combine multiple parts into a single whole",
-        "key": "v8|stitch together|phrase|digital processing"
-      },
-      {
-        "word": "choreographed",
-        "lemma": "choreograph",
-        "pos": "verb",
-        "sense": "planned and coordinated complex movements",
-        "key": "v8|choreograph|verb|coordinated planning"
-      },
-      {
-        "word": "adapted",
-        "lemma": "adapt",
-        "pos": "verb",
-        "sense": "modified to suit a new purpose or condition",
-        "key": "v8|adapt|verb|modification"
-      },
-      {
-        "word": "wear",
-        "lemma": "wear",
-        "pos": "noun",
-        "sense": "damage caused by long-term use",
-        "key": "v8|wear|noun|mechanical degradation"
-      },
-      {
-        "word": "testament",
-        "lemma": "testament",
-        "pos": "noun",
-        "sense": "something that serves as evidence or proof",
-        "key": "v8|testament|noun|evidence/proof"
-      },
-      {
-        "word": "valuable",
-        "lemma": "valuable",
-        "pos": "adjective",
-        "sense": "extremely useful or important",
-        "key": "v8|valuable|adjective|utility"
-      },
-      {
-        "word": "portfolio",
-        "lemma": "portfolio",
-        "pos": "noun",
-        "sense": "a range of projects or programs managed by an organization",
-        "key": "v8|portfolio|noun|organizational management"
-      }
-    ]
-  },
-  "bf0af3b73ddcaa8b179b": {
-    "article_key": "20b6f593fef94ff61ec8741fabad14ca15ca158149e343817e64119fd3ce7891",
-    "requests": [
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed (powers/rights)",
-        "key": "v8|confer|verb|legal authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical for a particular purpose",
-        "key": "v8|expedient|adjective|policy necessity"
-      },
-      {
-        "word": "consolidates",
-        "lemma": "consolidate",
-        "pos": "verb",
-        "sense": "combining several things into a single more effective whole",
-        "key": "v8|consolidate|verb|regulatory action"
-      },
-      {
-        "word": "hereinafter",
-        "lemma": "hereinafter",
-        "pos": "adverb",
-        "sense": "from this point onwards in a document",
-        "key": "v8|hereinafter|adverb|legal terminology"
-      },
-      {
-        "word": "not attributable to",
-        "lemma": "not attributable to",
-        "pos": "phrase",
-        "sense": "not caused by or belonging to a specific person",
-        "key": "v8|not attributable to|phrase|liability assignment"
-      },
-      {
-        "word": "resolve",
-        "lemma": "resolve",
-        "pos": "verb",
-        "sense": "to find a solution to a problem or dispute",
-        "key": "v8|resolve|verb|dispute resolution"
-      },
-      {
-        "word": "compensation",
-        "lemma": "compensation",
-        "pos": "noun",
-        "sense": "money awarded to someone for loss or injury",
-        "key": "v8|compensation|noun|financial remedy"
-      },
-      {
-        "word": "originator",
-        "lemma": "originator",
-        "pos": "noun",
-        "sense": "the person or entity that initiates a transaction",
-        "key": "v8|originator|noun|banking participant"
-      },
-      {
-        "word": "beneficiary",
-        "lemma": "beneficiary",
-        "pos": "noun",
-        "sense": "the person or entity receiving funds",
-        "key": "v8|beneficiary|noun|banking participant"
-      },
-      {
-        "word": "effected",
-        "lemma": "effect",
-        "pos": "verb",
-        "sense": "to bring about or make happen (a transaction/credit)",
-        "key": "v8|effect|verb|transaction execution"
-      },
-      {
-        "word": "suo moto",
-        "lemma": "suo moto",
-        "pos": "phrase",
-        "sense": "on its own motion; without a formal request",
-        "key": "v8|suo moto|phrase|legal procedure"
-      },
-      {
-        "word": "redress",
-        "lemma": "redress",
-        "pos": "noun",
-        "sense": "remedy or compensation for a wrong or grievance",
-        "key": "v8|redress|noun|consumer protection"
-      },
-      {
-        "word": "grievances",
-        "lemma": "grievance",
-        "pos": "noun",
-        "sense": "complaints about unfair treatment",
-        "key": "v8|grievance|noun|customer service"
-      },
-      {
-        "word": "lodging",
-        "lemma": "lodge",
-        "pos": "verb",
-        "sense": "to formally present a complaint or dispute",
-        "key": "v8|lodge|verb|legal process"
-      },
-      {
-        "word": "irrespective of",
-        "lemma": "irrespective of",
-        "pos": "phrase",
-        "sense": "regardless of something",
-        "key": "v8|irrespective of|phrase|conditional scope"
-      },
-      {
-        "word": "on-us or off-us",
-        "lemma": "on-us or off-us",
-        "pos": "phrase",
-        "sense": "transactions within the same bank versus between different banks",
-        "key": "v8|on-us or off-us|phrase|banking technical term"
-      },
-      {
-        "word": "transparency",
-        "lemma": "transparency",
-        "pos": "noun",
-        "sense": "the quality of being open and honest",
-        "key": "v8|transparency|noun|corporate governance"
-      },
-      {
-        "word": "comply with",
-        "lemma": "comply with",
-        "pos": "phrase",
-        "sense": "to act in accordance with a rule or order",
-        "key": "v8|comply with|phrase|regulatory compliance"
-      },
-      {
-        "word": "derogation",
-        "lemma": "derogation",
-        "pos": "noun",
-        "sense": "the relaxation of a rule or law",
-        "key": "v8|derogation|noun|legal terminology"
-      },
-      {
-        "word": "harmonisation",
-        "lemma": "harmonisation",
-        "pos": "noun",
-        "sense": "the process of making different systems consistent",
-        "key": "v8|harmonisation|noun|standardization"
-      },
-      {
-        "word": "auto-reversal",
-        "lemma": "auto-reversal",
-        "pos": "noun",
-        "sense": "automatic undoing of a failed transaction",
-        "key": "v8|auto-reversal|noun|banking technical term"
-      },
-      {
-        "word": "revocation",
-        "lemma": "revocation",
-        "pos": "noun",
-        "sense": "the official cancellation of a decision or mandate",
-        "key": "v8|revocation|noun|legal/banking action"
-      }
-    ]
-  },
   "20962a259991c4a86a99": {
     "article_key": "fc6965d9f878e3cc2e0196de096a6075b65aab535d9664fe8529c9e7dbc8d7a1",
     "requests": [
@@ -473,6 +176,780 @@
         "pos": "adjective",
         "sense": "still in existence; surviving",
         "key": "v8|extant|adjective|legal status"
+      }
+    ]
+  },
+  "bf0af3b73ddcaa8b179b": {
+    "article_key": "20b6f593fef94ff61ec8741fabad14ca15ca158149e343817e64119fd3ce7891",
+    "requests": [
+      {
+        "word": "conferred",
+        "lemma": "confer",
+        "pos": "verb",
+        "sense": "granted or bestowed (powers/rights)",
+        "key": "v8|confer|verb|legal authority"
+      },
+      {
+        "word": "expedient",
+        "lemma": "expedient",
+        "pos": "adjective",
+        "sense": "convenient and practical for a particular purpose",
+        "key": "v8|expedient|adjective|policy necessity"
+      },
+      {
+        "word": "consolidates",
+        "lemma": "consolidate",
+        "pos": "verb",
+        "sense": "combining several things into a single more effective whole",
+        "key": "v8|consolidate|verb|regulatory action"
+      },
+      {
+        "word": "hereinafter",
+        "lemma": "hereinafter",
+        "pos": "adverb",
+        "sense": "from this point onwards in a document",
+        "key": "v8|hereinafter|adverb|legal terminology"
+      },
+      {
+        "word": "not attributable to",
+        "lemma": "not attributable to",
+        "pos": "phrase",
+        "sense": "not caused by or belonging to a specific person",
+        "key": "v8|not attributable to|phrase|liability assignment"
+      },
+      {
+        "word": "resolve",
+        "lemma": "resolve",
+        "pos": "verb",
+        "sense": "to find a solution to a problem or dispute",
+        "key": "v8|resolve|verb|dispute resolution"
+      },
+      {
+        "word": "compensation",
+        "lemma": "compensation",
+        "pos": "noun",
+        "sense": "money awarded to someone for loss or injury",
+        "key": "v8|compensation|noun|financial remedy"
+      },
+      {
+        "word": "originator",
+        "lemma": "originator",
+        "pos": "noun",
+        "sense": "the person or entity that initiates a transaction",
+        "key": "v8|originator|noun|banking participant"
+      },
+      {
+        "word": "beneficiary",
+        "lemma": "beneficiary",
+        "pos": "noun",
+        "sense": "the person or entity receiving funds",
+        "key": "v8|beneficiary|noun|banking participant"
+      },
+      {
+        "word": "effected",
+        "lemma": "effect",
+        "pos": "verb",
+        "sense": "to bring about or make happen (a transaction/credit)",
+        "key": "v8|effect|verb|transaction execution"
+      },
+      {
+        "word": "suo moto",
+        "lemma": "suo moto",
+        "pos": "phrase",
+        "sense": "on its own motion; without a formal request",
+        "key": "v8|suo moto|phrase|legal procedure"
+      },
+      {
+        "word": "redress",
+        "lemma": "redress",
+        "pos": "noun",
+        "sense": "remedy or compensation for a wrong or grievance",
+        "key": "v8|redress|noun|consumer protection"
+      },
+      {
+        "word": "grievances",
+        "lemma": "grievance",
+        "pos": "noun",
+        "sense": "complaints about unfair treatment",
+        "key": "v8|grievance|noun|customer service"
+      },
+      {
+        "word": "lodging",
+        "lemma": "lodge",
+        "pos": "verb",
+        "sense": "to formally present a complaint or dispute",
+        "key": "v8|lodge|verb|legal process"
+      },
+      {
+        "word": "irrespective of",
+        "lemma": "irrespective of",
+        "pos": "phrase",
+        "sense": "regardless of something",
+        "key": "v8|irrespective of|phrase|conditional scope"
+      },
+      {
+        "word": "on-us or off-us",
+        "lemma": "on-us or off-us",
+        "pos": "phrase",
+        "sense": "transactions within the same bank versus between different banks",
+        "key": "v8|on-us or off-us|phrase|banking technical term"
+      },
+      {
+        "word": "transparency",
+        "lemma": "transparency",
+        "pos": "noun",
+        "sense": "the quality of being open and honest",
+        "key": "v8|transparency|noun|corporate governance"
+      },
+      {
+        "word": "comply with",
+        "lemma": "comply with",
+        "pos": "phrase",
+        "sense": "to act in accordance with a rule or order",
+        "key": "v8|comply with|phrase|regulatory compliance"
+      },
+      {
+        "word": "derogation",
+        "lemma": "derogation",
+        "pos": "noun",
+        "sense": "the relaxation of a rule or law",
+        "key": "v8|derogation|noun|legal terminology"
+      },
+      {
+        "word": "harmonisation",
+        "lemma": "harmonisation",
+        "pos": "noun",
+        "sense": "the process of making different systems consistent",
+        "key": "v8|harmonisation|noun|standardization"
+      },
+      {
+        "word": "auto-reversal",
+        "lemma": "auto-reversal",
+        "pos": "noun",
+        "sense": "automatic undoing of a failed transaction",
+        "key": "v8|auto-reversal|noun|banking technical term"
+      },
+      {
+        "word": "revocation",
+        "lemma": "revocation",
+        "pos": "noun",
+        "sense": "the official cancellation of a decision or mandate",
+        "key": "v8|revocation|noun|legal/banking action"
+      }
+    ]
+  },
+  "0092c554ba20ae8158a3": {
+    "article_key": "8a136333e5e188e01e0f028bfbe4653de2e456c4a75993765facae59ed4af813",
+    "requests": [
+      {
+        "word": "resistant",
+        "lemma": "resistant",
+        "pos": "adjective",
+        "sense": "able to withstand pressure or force",
+        "key": "v8|resistant|adjective|physical property"
+      },
+      {
+        "word": "ridge",
+        "lemma": "ridge",
+        "pos": "noun",
+        "sense": "a long narrow hilltop, mountain range, or watershed",
+        "key": "v8|ridge|noun|geological feature"
+      },
+      {
+        "word": "elevation",
+        "lemma": "elevation",
+        "pos": "noun",
+        "sense": "the height above a given level, especially sea level",
+        "key": "v8|elevation|noun|geographical measurement"
+      },
+      {
+        "word": "drilled",
+        "lemma": "drill",
+        "pos": "verb",
+        "sense": "to make a hole in something with a tool",
+        "key": "v8|drill|verb|mechanical action"
+      },
+      {
+        "word": "spacecraft",
+        "lemma": "spacecraft",
+        "pos": "noun",
+        "sense": "a vehicle used for traveling in space",
+        "key": "v8|spacecraft|noun|aerospace technology"
+      },
+      {
+        "word": "achievements",
+        "lemma": "achievement",
+        "pos": "noun",
+        "sense": "things done successfully, typically by effort, courage, or skill",
+        "key": "v8|achievement|noun|accomplishment"
+      },
+      {
+        "word": "hard-earned",
+        "lemma": "hard-earned",
+        "pos": "adjective",
+        "sense": "obtained through great effort",
+        "key": "v8|hard-earned|adjective|descriptive adjective"
+      },
+      {
+        "word": "exposure",
+        "lemma": "exposure",
+        "pos": "noun",
+        "sense": "an area of rock or soil that is visible or uncovered",
+        "key": "v8|exposure|noun|geological term"
+      },
+      {
+        "word": "bedrock",
+        "lemma": "bedrock",
+        "pos": "noun",
+        "sense": "the solid rock underlying loose deposits such as soil",
+        "key": "v8|bedrock|noun|geological term"
+      },
+      {
+        "word": "traced",
+        "lemma": "trace",
+        "pos": "verb",
+        "sense": "to find or discover by investigation",
+        "key": "v8|trace|verb|analytical action"
+      },
+      {
+        "word": "orbit",
+        "lemma": "orbit",
+        "pos": "noun",
+        "sense": "the curved path of a celestial object or spacecraft",
+        "key": "v8|orbit|noun|astronomy term"
+      },
+      {
+        "word": "nodules",
+        "lemma": "nodule",
+        "pos": "noun",
+        "sense": "small swelling or lump",
+        "key": "v8|nodule|noun|geological feature"
+      },
+      {
+        "word": "imaging",
+        "lemma": "imaging",
+        "pos": "noun",
+        "sense": "the process of producing an image",
+        "key": "v8|imaging|noun|technical process"
+      },
+      {
+        "word": "textures",
+        "lemma": "texture",
+        "pos": "noun",
+        "sense": "the feel, appearance, or consistency of a surface or substance",
+        "key": "v8|texture|noun|physical property"
+      },
+      {
+        "word": "derived",
+        "lemma": "derive",
+        "pos": "verb",
+        "sense": "obtained from a specified source",
+        "key": "v8|derive|verb|logical connection"
+      }
+    ]
+  },
+  "cd77e614d6c11d7ac12d": {
+    "article_key": "91012b02c1cc09b8ed95d888a92f16f6fb16e47a2b6a38163fa901aa615e7b70",
+    "requests": [
+      {
+        "word": "funneled",
+        "lemma": "funnel",
+        "pos": "verb",
+        "sense": "directed or moved through a narrow space or toward a specific destination",
+        "key": "v8|funnel|verb|directional movement"
+      },
+      {
+        "word": "magnetic field",
+        "lemma": "magnetic field",
+        "pos": "phrase",
+        "sense": "the region around a magnetic material or moving electric charge within which the force of magnetism acts",
+        "key": "v8|magnetic field|phrase|physics term"
+      },
+      {
+        "word": "magnetic siphoning",
+        "lemma": "magnetic siphoning",
+        "pos": "phrase",
+        "sense": "the process where a magnetic field draws material away from a planet",
+        "key": "v8|magnetic siphoning|phrase|astrophysical phenomenon"
+      },
+      {
+        "word": "phenomenon",
+        "lemma": "phenomenon",
+        "pos": "noun",
+        "sense": "a fact or situation that is observed to exist or happen",
+        "key": "v8|phenomenon|noun|general observation"
+      },
+      {
+        "word": "magnetic star-planet interaction",
+        "lemma": "magnetic star-planet interaction",
+        "pos": "phrase",
+        "sense": "the physical interaction between the magnetic fields of a star and a planet",
+        "key": "v8|magnetic star-planet interaction|phrase|astrophysical phenomenon"
+      },
+      {
+        "word": "illustrates",
+        "lemma": "illustrate",
+        "pos": "verb",
+        "sense": "serves as an example of something",
+        "key": "v8|illustrate|verb|demonstrative action"
+      },
+      {
+        "word": "extreme environments",
+        "lemma": "extreme environment",
+        "pos": "phrase",
+        "sense": "conditions that are very harsh or unusual",
+        "key": "v8|extreme environment|phrase|environmental condition"
+      },
+      {
+        "word": "orbits",
+        "lemma": "orbit",
+        "pos": "verb",
+        "sense": "moves in a curved path around a star or planet",
+        "key": "v8|orbit|verb|astronomical motion"
+      },
+      {
+        "word": "host star",
+        "lemma": "host star",
+        "pos": "phrase",
+        "sense": "the star that a planet revolves around",
+        "key": "v8|host star|phrase|astronomical term"
+      },
+      {
+        "word": "transit method",
+        "lemma": "transit method",
+        "pos": "phrase",
+        "sense": "a technique used to detect planets by observing the dimming of a star as a planet passes in front of it",
+        "key": "v8|transit method|phrase|scientific method"
+      },
+      {
+        "word": "atmospheric escape",
+        "lemma": "atmospheric escape",
+        "pos": "phrase",
+        "sense": "the process by which a planet loses its gases to space",
+        "key": "v8|atmospheric escape|phrase|planetary science"
+      },
+      {
+        "word": "ultraviolet light",
+        "lemma": "ultraviolet light",
+        "pos": "phrase",
+        "sense": "electromagnetic radiation with a wavelength shorter than that of visible light",
+        "key": "v8|ultraviolet light|phrase|physics term"
+      },
+      {
+        "word": "high-resolution spectra",
+        "lemma": "high-resolution spectra",
+        "pos": "phrase",
+        "sense": "detailed patterns of light used to identify chemical compositions",
+        "key": "v8|high-resolution spectra|phrase|scientific measurement"
+      },
+      {
+        "word": "streaming",
+        "lemma": "stream",
+        "pos": "verb",
+        "sense": "moving in a continuous flow",
+        "key": "v8|stream|verb|fluid motion"
+      },
+      {
+        "word": "magnetic field lines",
+        "lemma": "magnetic field line",
+        "pos": "phrase",
+        "sense": "imaginary lines used to represent the direction and strength of a magnetic field",
+        "key": "v8|magnetic field line|phrase|physics term"
+      },
+      {
+        "word": "evaporation",
+        "lemma": "evaporation",
+        "pos": "noun",
+        "sense": "the process of turning from liquid or solid into gas",
+        "key": "v8|evaporation|noun|physical process"
+      },
+      {
+        "word": "rocky core",
+        "lemma": "rocky core",
+        "pos": "phrase",
+        "sense": "the solid, central part of a planet composed of rock",
+        "key": "v8|rocky core|phrase|planetary structure"
+      }
+    ]
+  },
+  "c1b642f09203404f6d9a": {
+    "article_key": "c898a052e27d16a21dd8dc95b306e425015d468c929858dcc795ab3d83e64aab",
+    "requests": [
+      {
+        "word": "pioneering",
+        "lemma": "pioneering",
+        "pos": "adjective",
+        "sense": "involving new ideas or methods",
+        "key": "v8|pioneering|adjective|innovation descriptor"
+      },
+      {
+        "word": "outpost",
+        "lemma": "outpost",
+        "pos": "noun",
+        "sense": "a remote station or settlement",
+        "key": "v8|outpost|noun|geopolitical/spatial term"
+      },
+      {
+        "word": "refine",
+        "lemma": "refine",
+        "pos": "verb",
+        "sense": "to improve something by making small changes",
+        "key": "v8|refine|verb|process improvement"
+      },
+      {
+        "word": "prototypes",
+        "lemma": "prototype",
+        "pos": "noun",
+        "sense": "first or preliminary models of something",
+        "key": "v8|prototype|noun|engineering term"
+      },
+      {
+        "word": "simulated",
+        "lemma": "simulate",
+        "pos": "adjective",
+        "sense": "imitation of a real-world process or system",
+        "key": "v8|simulate|adjective|scientific methodology"
+      },
+      {
+        "word": "build-out",
+        "lemma": "build-out",
+        "pos": "noun",
+        "sense": "the process of constructing or expanding something",
+        "key": "v8|build-out|noun|infrastructure term"
+      },
+      {
+        "word": "propulsive",
+        "lemma": "propulsive",
+        "pos": "adjective",
+        "sense": "relating to the act of driving or pushing forward",
+        "key": "v8|propulsive|adjective|physics/engineering"
+      },
+      {
+        "word": "monopropellant",
+        "lemma": "monopropellant",
+        "pos": "noun",
+        "sense": "a fuel that requires only one component to burn",
+        "key": "v8|monopropellant|noun|aerospace chemistry"
+      },
+      {
+        "word": "spare",
+        "lemma": "spare",
+        "pos": "noun",
+        "sense": "an extra item kept in case of need",
+        "key": "v8|spare|noun|logistics term"
+      },
+      {
+        "word": "deploy",
+        "lemma": "deploy",
+        "pos": "verb",
+        "sense": "to move into position for effective use",
+        "key": "v8|deploy|verb|operational action"
+      },
+      {
+        "word": "autonomously",
+        "lemma": "autonomously",
+        "pos": "adverb",
+        "sense": "acting independently without human control",
+        "key": "v8|autonomously|adverb|robotics/ai"
+      },
+      {
+        "word": "parabolic",
+        "lemma": "parabolic",
+        "pos": "adjective",
+        "sense": "relating to a curve shaped like a parabola",
+        "key": "v8|parabolic|adjective|mathematical/physics"
+      },
+      {
+        "word": "expend",
+        "lemma": "expend",
+        "pos": "verb",
+        "sense": "to use up a resource such as fuel or time",
+        "key": "v8|expend|verb|resource management"
+      },
+      {
+        "word": "viability",
+        "lemma": "viability",
+        "pos": "noun",
+        "sense": "ability to work successfully",
+        "key": "v8|viability|noun|feasibility assessment"
+      },
+      {
+        "word": "endeavors",
+        "lemma": "endeavor",
+        "pos": "noun",
+        "sense": "earnest attempts or serious efforts",
+        "key": "v8|endeavor|noun|formal activity"
+      },
+      {
+        "word": "time-lapse",
+        "lemma": "time-lapse",
+        "pos": "adjective",
+        "sense": "a technique of photographing objects at intervals",
+        "key": "v8|time-lapse|adjective|imaging technique"
+      },
+      {
+        "word": "regolith",
+        "lemma": "regolith",
+        "pos": "noun",
+        "sense": "layer of loose rocky material covering bedrock",
+        "key": "v8|regolith|noun|geology/planetary science"
+      },
+      {
+        "word": "seismometer",
+        "lemma": "seismometer",
+        "pos": "noun",
+        "sense": "instrument that measures vibrations of the earth",
+        "key": "v8|seismometer|noun|scientific instrument"
+      },
+      {
+        "word": "payload",
+        "lemma": "payload",
+        "pos": "noun",
+        "sense": "the part of a vehicle that carries cargo",
+        "key": "v8|payload|noun|aerospace/logistics"
+      },
+      {
+        "word": "spectrometer",
+        "lemma": "spectrometer",
+        "pos": "noun",
+        "sense": "instrument used to measure properties of light",
+        "key": "v8|spectrometer|noun|scientific instrument"
+      },
+      {
+        "word": "abundance",
+        "lemma": "abundance",
+        "pos": "noun",
+        "sense": "a very large quantity of something",
+        "key": "v8|abundance|noun|quantitative measure"
+      },
+      {
+        "word": "geophysical",
+        "lemma": "geophysical",
+        "pos": "adjective",
+        "sense": "relating to the physical properties of the earth",
+        "key": "v8|geophysical|adjective|earth science"
+      },
+      {
+        "word": "arrays",
+        "lemma": "array",
+        "pos": "noun",
+        "sense": "an ordered arrangement of objects or data",
+        "key": "v8|array|noun|technical configuration"
+      }
+    ]
+  },
+  "5418b6f75e844c1d1591": {
+    "article_key": "bccf32eda47202b2648b0271f8d68d2a19124969a0d969bda3f86e6d8839b418",
+    "requests": [
+      {
+        "word": "contributes",
+        "lemma": "contribute",
+        "pos": "verb",
+        "sense": "to play a part in producing or causing something",
+        "key": "v8|contribute|verb|economic contribution"
+      },
+      {
+        "word": "initiatives",
+        "lemma": "initiative",
+        "pos": "noun",
+        "sense": "new plans or strategies to achieve a goal",
+        "key": "v8|initiative|noun|policy implementation"
+      },
+      {
+        "word": "Capital goods",
+        "lemma": "capital good",
+        "pos": "noun",
+        "sense": "physical assets used in the production of goods and services",
+        "key": "v8|capital good|noun|economic terminology"
+      },
+      {
+        "word": "machinery",
+        "lemma": "machinery",
+        "pos": "noun",
+        "sense": "machines collectively, especially those used in an industry",
+        "key": "v8|machinery|noun|industrial equipment"
+      },
+      {
+        "word": "manufacturing",
+        "lemma": "manufacture",
+        "pos": "noun",
+        "sense": "the making of articles on a large scale using machinery",
+        "key": "v8|manufacture|noun|industrial process"
+      },
+      {
+        "word": "sub-sectors",
+        "lemma": "sub-sector",
+        "pos": "noun",
+        "sense": "smaller parts of a larger economic sector",
+        "key": "v8|sub-sector|noun|economic classification"
+      },
+      {
+        "word": "Earthmoving",
+        "lemma": "earthmoving",
+        "pos": "adjective",
+        "sense": "relating to the movement of large quantities of soil or rock",
+        "key": "v8|earthmoving|adjective|industrial category"
+      },
+      {
+        "word": "doubled",
+        "lemma": "double",
+        "pos": "verb",
+        "sense": "to become twice as much or as many",
+        "key": "v8|double|verb|statistical growth"
+      },
+      {
+        "word": "process plant equipment",
+        "lemma": "process plant equipment",
+        "pos": "noun",
+        "sense": "machinery used in industrial processing plants",
+        "key": "v8|process plant equipment|noun|technical equipment"
+      },
+      {
+        "word": "industrial applications",
+        "lemma": "industrial application",
+        "pos": "noun",
+        "sense": "the practical use of technology or goods in industry",
+        "key": "v8|industrial application|noun|technical usage"
+      },
+      {
+        "word": "combined exports",
+        "lemma": "combined export",
+        "pos": "noun",
+        "sense": "the total value of goods sent to other countries",
+        "key": "v8|combined export|noun|trade statistics"
+      },
+      {
+        "word": "year-on-year",
+        "lemma": "year-on-year",
+        "pos": "adverb",
+        "sense": "comparing a period with the same period in the previous year",
+        "key": "v8|year-on-year|adverb|economic comparison"
+      },
+      {
+        "word": "experiential",
+        "lemma": "experiential",
+        "pos": "adjective",
+        "sense": "based on or involving experience and observation",
+        "key": "v8|experiential|adjective|educational method"
+      },
+      {
+        "word": "demonstration centres",
+        "lemma": "demonstration centre",
+        "pos": "noun",
+        "sense": "facilities used to show how something works",
+        "key": "v8|demonstration centre|noun|technical training"
+      },
+      {
+        "word": "resource sharing",
+        "lemma": "resource sharing",
+        "pos": "noun",
+        "sense": "the act of making resources available to multiple users",
+        "key": "v8|resource sharing|noun|operational strategy"
+      },
+      {
+        "word": "Scaling Up",
+        "lemma": "scale up",
+        "pos": "phrase",
+        "sense": "increasing the size, amount, or production of something",
+        "key": "v8|scale up|phrase|business growth"
+      },
+      {
+        "word": "notified",
+        "lemma": "notify",
+        "pos": "verb",
+        "sense": "officially announced or made known",
+        "key": "v8|notify|verb|legal/policy action"
+      },
+      {
+        "word": "outlay",
+        "lemma": "outlay",
+        "pos": "noun",
+        "sense": "an amount of money spent on something",
+        "key": "v8|outlay|noun|financial expenditure"
+      },
+      {
+        "word": "budgetary support",
+        "lemma": "budgetary support",
+        "pos": "noun",
+        "sense": "financial assistance provided through a government budget",
+        "key": "v8|budgetary support|noun|fiscal policy"
+      },
+      {
+        "word": "augmentation",
+        "lemma": "augmentation",
+        "pos": "noun",
+        "sense": "the action of making something greater by adding to it",
+        "key": "v8|augmentation|noun|capacity increase"
+      },
+      {
+        "word": "accelerate",
+        "lemma": "accelerate",
+        "pos": "verb",
+        "sense": "to increase the speed or rate of something",
+        "key": "v8|accelerate|verb|process improvement"
+      },
+      {
+        "word": "collaboration",
+        "lemma": "collaboration",
+        "pos": "noun",
+        "sense": "the action of working with someone to produce something",
+        "key": "v8|collaboration|noun|professional cooperation"
+      },
+      {
+        "word": "consultancy",
+        "lemma": "consultancy",
+        "pos": "noun",
+        "sense": "the provision of expert advice",
+        "key": "v8|consultancy|noun|professional services"
+      },
+      {
+        "word": "hands-on guidance",
+        "lemma": "hands-on guidance",
+        "pos": "phrase",
+        "sense": "practical, direct instruction or help",
+        "key": "v8|hands-on guidance|phrase|technical training"
+      },
+      {
+        "word": "skilling",
+        "lemma": "skilling",
+        "pos": "noun",
+        "sense": "the process of learning new skills",
+        "key": "v8|skilling|noun|workforce development"
+      },
+      {
+        "word": "metallurgical",
+        "lemma": "metallurgical",
+        "pos": "adjective",
+        "sense": "relating to the branch of science concerned with metals",
+        "key": "v8|metallurgical|adjective|scientific field"
+      },
+      {
+        "word": "indigenous technologies",
+        "lemma": "indigenous technology",
+        "pos": "noun",
+        "sense": "technologies developed within a particular country",
+        "key": "v8|indigenous technology|noun|national development"
+      },
+      {
+        "word": "import-dependent",
+        "lemma": "import-dependent",
+        "pos": "adjective",
+        "sense": "relying on foreign countries for goods or services",
+        "key": "v8|import-dependent|adjective|economic status"
+      },
+      {
+        "word": "strengthen",
+        "lemma": "strengthen",
+        "pos": "verb",
+        "sense": "to make something stronger or more effective",
+        "key": "v8|strengthen|verb|capacity building"
+      },
+      {
+        "word": "ecosystem",
+        "lemma": "ecosystem",
+        "pos": "noun",
+        "sense": "a complex network or interconnected system",
+        "key": "v8|ecosystem|noun|industrial environment"
       }
     ]
   }
