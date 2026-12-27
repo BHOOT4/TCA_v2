@@ -338,406 +338,6 @@
       }
     ]
   },
-  "0092c554ba20ae8158a3": {
-    "article_key": "8a136333e5e188e01e0f028bfbe4653de2e456c4a75993765facae59ed4af813",
-    "requests": [
-      {
-        "word": "resistant",
-        "lemma": "resistant",
-        "pos": "adjective",
-        "sense": "able to withstand pressure or force",
-        "key": "v8|resistant|adjective|physical property"
-      },
-      {
-        "word": "ridge",
-        "lemma": "ridge",
-        "pos": "noun",
-        "sense": "a long narrow hilltop, mountain range, or watershed",
-        "key": "v8|ridge|noun|geological feature"
-      },
-      {
-        "word": "elevation",
-        "lemma": "elevation",
-        "pos": "noun",
-        "sense": "the height above a given level, especially sea level",
-        "key": "v8|elevation|noun|geographical measurement"
-      },
-      {
-        "word": "drilled",
-        "lemma": "drill",
-        "pos": "verb",
-        "sense": "to make a hole in something with a tool",
-        "key": "v8|drill|verb|mechanical action"
-      },
-      {
-        "word": "spacecraft",
-        "lemma": "spacecraft",
-        "pos": "noun",
-        "sense": "a vehicle used for traveling in space",
-        "key": "v8|spacecraft|noun|aerospace technology"
-      },
-      {
-        "word": "achievements",
-        "lemma": "achievement",
-        "pos": "noun",
-        "sense": "things done successfully, typically by effort, courage, or skill",
-        "key": "v8|achievement|noun|accomplishment"
-      },
-      {
-        "word": "hard-earned",
-        "lemma": "hard-earned",
-        "pos": "adjective",
-        "sense": "obtained through great effort",
-        "key": "v8|hard-earned|adjective|descriptive adjective"
-      },
-      {
-        "word": "exposure",
-        "lemma": "exposure",
-        "pos": "noun",
-        "sense": "an area of rock or soil that is visible or uncovered",
-        "key": "v8|exposure|noun|geological term"
-      },
-      {
-        "word": "bedrock",
-        "lemma": "bedrock",
-        "pos": "noun",
-        "sense": "the solid rock underlying loose deposits such as soil",
-        "key": "v8|bedrock|noun|geological term"
-      },
-      {
-        "word": "traced",
-        "lemma": "trace",
-        "pos": "verb",
-        "sense": "to find or discover by investigation",
-        "key": "v8|trace|verb|analytical action"
-      },
-      {
-        "word": "orbit",
-        "lemma": "orbit",
-        "pos": "noun",
-        "sense": "the curved path of a celestial object or spacecraft",
-        "key": "v8|orbit|noun|astronomy term"
-      },
-      {
-        "word": "nodules",
-        "lemma": "nodule",
-        "pos": "noun",
-        "sense": "small swelling or lump",
-        "key": "v8|nodule|noun|geological feature"
-      },
-      {
-        "word": "imaging",
-        "lemma": "imaging",
-        "pos": "noun",
-        "sense": "the process of producing an image",
-        "key": "v8|imaging|noun|technical process"
-      },
-      {
-        "word": "textures",
-        "lemma": "texture",
-        "pos": "noun",
-        "sense": "the feel, appearance, or consistency of a surface or substance",
-        "key": "v8|texture|noun|physical property"
-      },
-      {
-        "word": "derived",
-        "lemma": "derive",
-        "pos": "verb",
-        "sense": "obtained from a specified source",
-        "key": "v8|derive|verb|logical connection"
-      }
-    ]
-  },
-  "cd77e614d6c11d7ac12d": {
-    "article_key": "91012b02c1cc09b8ed95d888a92f16f6fb16e47a2b6a38163fa901aa615e7b70",
-    "requests": [
-      {
-        "word": "funneled",
-        "lemma": "funnel",
-        "pos": "verb",
-        "sense": "directed or moved through a narrow space or toward a specific destination",
-        "key": "v8|funnel|verb|directional movement"
-      },
-      {
-        "word": "magnetic field",
-        "lemma": "magnetic field",
-        "pos": "phrase",
-        "sense": "the region around a magnetic material or moving electric charge within which the force of magnetism acts",
-        "key": "v8|magnetic field|phrase|physics term"
-      },
-      {
-        "word": "magnetic siphoning",
-        "lemma": "magnetic siphoning",
-        "pos": "phrase",
-        "sense": "the process where a magnetic field draws material away from a planet",
-        "key": "v8|magnetic siphoning|phrase|astrophysical phenomenon"
-      },
-      {
-        "word": "phenomenon",
-        "lemma": "phenomenon",
-        "pos": "noun",
-        "sense": "a fact or situation that is observed to exist or happen",
-        "key": "v8|phenomenon|noun|general observation"
-      },
-      {
-        "word": "magnetic star-planet interaction",
-        "lemma": "magnetic star-planet interaction",
-        "pos": "phrase",
-        "sense": "the physical interaction between the magnetic fields of a star and a planet",
-        "key": "v8|magnetic star-planet interaction|phrase|astrophysical phenomenon"
-      },
-      {
-        "word": "illustrates",
-        "lemma": "illustrate",
-        "pos": "verb",
-        "sense": "serves as an example of something",
-        "key": "v8|illustrate|verb|demonstrative action"
-      },
-      {
-        "word": "extreme environments",
-        "lemma": "extreme environment",
-        "pos": "phrase",
-        "sense": "conditions that are very harsh or unusual",
-        "key": "v8|extreme environment|phrase|environmental condition"
-      },
-      {
-        "word": "orbits",
-        "lemma": "orbit",
-        "pos": "verb",
-        "sense": "moves in a curved path around a star or planet",
-        "key": "v8|orbit|verb|astronomical motion"
-      },
-      {
-        "word": "host star",
-        "lemma": "host star",
-        "pos": "phrase",
-        "sense": "the star that a planet revolves around",
-        "key": "v8|host star|phrase|astronomical term"
-      },
-      {
-        "word": "transit method",
-        "lemma": "transit method",
-        "pos": "phrase",
-        "sense": "a technique used to detect planets by observing the dimming of a star as a planet passes in front of it",
-        "key": "v8|transit method|phrase|scientific method"
-      },
-      {
-        "word": "atmospheric escape",
-        "lemma": "atmospheric escape",
-        "pos": "phrase",
-        "sense": "the process by which a planet loses its gases to space",
-        "key": "v8|atmospheric escape|phrase|planetary science"
-      },
-      {
-        "word": "ultraviolet light",
-        "lemma": "ultraviolet light",
-        "pos": "phrase",
-        "sense": "electromagnetic radiation with a wavelength shorter than that of visible light",
-        "key": "v8|ultraviolet light|phrase|physics term"
-      },
-      {
-        "word": "high-resolution spectra",
-        "lemma": "high-resolution spectra",
-        "pos": "phrase",
-        "sense": "detailed patterns of light used to identify chemical compositions",
-        "key": "v8|high-resolution spectra|phrase|scientific measurement"
-      },
-      {
-        "word": "streaming",
-        "lemma": "stream",
-        "pos": "verb",
-        "sense": "moving in a continuous flow",
-        "key": "v8|stream|verb|fluid motion"
-      },
-      {
-        "word": "magnetic field lines",
-        "lemma": "magnetic field line",
-        "pos": "phrase",
-        "sense": "imaginary lines used to represent the direction and strength of a magnetic field",
-        "key": "v8|magnetic field line|phrase|physics term"
-      },
-      {
-        "word": "evaporation",
-        "lemma": "evaporation",
-        "pos": "noun",
-        "sense": "the process of turning from liquid or solid into gas",
-        "key": "v8|evaporation|noun|physical process"
-      },
-      {
-        "word": "rocky core",
-        "lemma": "rocky core",
-        "pos": "phrase",
-        "sense": "the solid, central part of a planet composed of rock",
-        "key": "v8|rocky core|phrase|planetary structure"
-      }
-    ]
-  },
-  "c1b642f09203404f6d9a": {
-    "article_key": "c898a052e27d16a21dd8dc95b306e425015d468c929858dcc795ab3d83e64aab",
-    "requests": [
-      {
-        "word": "pioneering",
-        "lemma": "pioneering",
-        "pos": "adjective",
-        "sense": "involving new ideas or methods",
-        "key": "v8|pioneering|adjective|innovation descriptor"
-      },
-      {
-        "word": "outpost",
-        "lemma": "outpost",
-        "pos": "noun",
-        "sense": "a remote station or settlement",
-        "key": "v8|outpost|noun|geopolitical/spatial term"
-      },
-      {
-        "word": "refine",
-        "lemma": "refine",
-        "pos": "verb",
-        "sense": "to improve something by making small changes",
-        "key": "v8|refine|verb|process improvement"
-      },
-      {
-        "word": "prototypes",
-        "lemma": "prototype",
-        "pos": "noun",
-        "sense": "first or preliminary models of something",
-        "key": "v8|prototype|noun|engineering term"
-      },
-      {
-        "word": "simulated",
-        "lemma": "simulate",
-        "pos": "adjective",
-        "sense": "imitation of a real-world process or system",
-        "key": "v8|simulate|adjective|scientific methodology"
-      },
-      {
-        "word": "build-out",
-        "lemma": "build-out",
-        "pos": "noun",
-        "sense": "the process of constructing or expanding something",
-        "key": "v8|build-out|noun|infrastructure term"
-      },
-      {
-        "word": "propulsive",
-        "lemma": "propulsive",
-        "pos": "adjective",
-        "sense": "relating to the act of driving or pushing forward",
-        "key": "v8|propulsive|adjective|physics/engineering"
-      },
-      {
-        "word": "monopropellant",
-        "lemma": "monopropellant",
-        "pos": "noun",
-        "sense": "a fuel that requires only one component to burn",
-        "key": "v8|monopropellant|noun|aerospace chemistry"
-      },
-      {
-        "word": "spare",
-        "lemma": "spare",
-        "pos": "noun",
-        "sense": "an extra item kept in case of need",
-        "key": "v8|spare|noun|logistics term"
-      },
-      {
-        "word": "deploy",
-        "lemma": "deploy",
-        "pos": "verb",
-        "sense": "to move into position for effective use",
-        "key": "v8|deploy|verb|operational action"
-      },
-      {
-        "word": "autonomously",
-        "lemma": "autonomously",
-        "pos": "adverb",
-        "sense": "acting independently without human control",
-        "key": "v8|autonomously|adverb|robotics/ai"
-      },
-      {
-        "word": "parabolic",
-        "lemma": "parabolic",
-        "pos": "adjective",
-        "sense": "relating to a curve shaped like a parabola",
-        "key": "v8|parabolic|adjective|mathematical/physics"
-      },
-      {
-        "word": "expend",
-        "lemma": "expend",
-        "pos": "verb",
-        "sense": "to use up a resource such as fuel or time",
-        "key": "v8|expend|verb|resource management"
-      },
-      {
-        "word": "viability",
-        "lemma": "viability",
-        "pos": "noun",
-        "sense": "ability to work successfully",
-        "key": "v8|viability|noun|feasibility assessment"
-      },
-      {
-        "word": "endeavors",
-        "lemma": "endeavor",
-        "pos": "noun",
-        "sense": "earnest attempts or serious efforts",
-        "key": "v8|endeavor|noun|formal activity"
-      },
-      {
-        "word": "time-lapse",
-        "lemma": "time-lapse",
-        "pos": "adjective",
-        "sense": "a technique of photographing objects at intervals",
-        "key": "v8|time-lapse|adjective|imaging technique"
-      },
-      {
-        "word": "regolith",
-        "lemma": "regolith",
-        "pos": "noun",
-        "sense": "layer of loose rocky material covering bedrock",
-        "key": "v8|regolith|noun|geology/planetary science"
-      },
-      {
-        "word": "seismometer",
-        "lemma": "seismometer",
-        "pos": "noun",
-        "sense": "instrument that measures vibrations of the earth",
-        "key": "v8|seismometer|noun|scientific instrument"
-      },
-      {
-        "word": "payload",
-        "lemma": "payload",
-        "pos": "noun",
-        "sense": "the part of a vehicle that carries cargo",
-        "key": "v8|payload|noun|aerospace/logistics"
-      },
-      {
-        "word": "spectrometer",
-        "lemma": "spectrometer",
-        "pos": "noun",
-        "sense": "instrument used to measure properties of light",
-        "key": "v8|spectrometer|noun|scientific instrument"
-      },
-      {
-        "word": "abundance",
-        "lemma": "abundance",
-        "pos": "noun",
-        "sense": "a very large quantity of something",
-        "key": "v8|abundance|noun|quantitative measure"
-      },
-      {
-        "word": "geophysical",
-        "lemma": "geophysical",
-        "pos": "adjective",
-        "sense": "relating to the physical properties of the earth",
-        "key": "v8|geophysical|adjective|earth science"
-      },
-      {
-        "word": "arrays",
-        "lemma": "array",
-        "pos": "noun",
-        "sense": "an ordered arrangement of objects or data",
-        "key": "v8|array|noun|technical configuration"
-      }
-    ]
-  },
   "5418b6f75e844c1d1591": {
     "article_key": "bccf32eda47202b2648b0271f8d68d2a19124969a0d969bda3f86e6d8839b418",
     "requests": [
@@ -950,6 +550,193 @@
         "pos": "noun",
         "sense": "a complex network or interconnected system",
         "key": "v8|ecosystem|noun|industrial environment"
+      }
+    ]
+  },
+  "9d53c16cd5f293a20f95": {
+    "article_key": "d8c91ca1f084e32acde95310bfb5f4659bbd5b63ae2ff4d1310d4c950a942990",
+    "requests": [
+      {
+        "word": "Liabilities",
+        "lemma": "liability",
+        "pos": "noun",
+        "sense": "financial obligations or debts owed by an entity",
+        "key": "v8|liability|noun|accounting term"
+      },
+      {
+        "word": "Assets",
+        "lemma": "asset",
+        "pos": "noun",
+        "sense": "resources with economic value owned by an entity",
+        "key": "v8|asset|noun|accounting term"
+      },
+      {
+        "word": "provisional",
+        "lemma": "provisional",
+        "pos": "adjective",
+        "sense": "subject to change; not final or permanent",
+        "key": "v8|provisional|adjective|data status"
+      },
+      {
+        "word": "rounding off",
+        "lemma": "round off",
+        "pos": "phrase",
+        "sense": "to express a number to a less exact value for simplicity",
+        "key": "v8|round off|phrase|mathematical process"
+      },
+      {
+        "word": "Foreign Exchange Reserves",
+        "lemma": "foreign exchange reserves",
+        "pos": "phrase",
+        "sense": "assets held by a central bank in foreign currencies",
+        "key": "v8|foreign exchange reserves|phrase|macroeconomics"
+      },
+      {
+        "word": "SDRs",
+        "lemma": "sdr",
+        "pos": "noun",
+        "sense": "Special Drawing Rights; an international reserve asset created by the IMF",
+        "key": "v8|sdr|noun|international finance"
+      },
+      {
+        "word": "currency swap arrangements",
+        "lemma": "currency swap arrangement",
+        "pos": "phrase",
+        "sense": "agreements to exchange one currency for another at a set rate",
+        "key": "v8|currency swap arrangement|phrase|financial instrument"
+      },
+      {
+        "word": "Scheduled Commercial Banks",
+        "lemma": "scheduled commercial bank",
+        "pos": "phrase",
+        "sense": "banks included in the second schedule of a central bank act",
+        "key": "v8|scheduled commercial bank|phrase|banking regulation"
+      },
+      {
+        "word": "Outstanding",
+        "lemma": "outstanding",
+        "pos": "adjective",
+        "sense": "remaining unpaid or unresolved; currently existing",
+        "key": "v8|outstanding|adjective|financial status"
+      },
+      {
+        "word": "Aggregate Deposits",
+        "lemma": "aggregate deposit",
+        "pos": "phrase",
+        "sense": "the total sum of all deposits held by banks",
+        "key": "v8|aggregate deposit|phrase|banking metric"
+      },
+      {
+        "word": "Demand",
+        "lemma": "demand",
+        "pos": "noun",
+        "sense": "deposits that can be withdrawn at any time without notice",
+        "key": "v8|demand|noun|banking term"
+      },
+      {
+        "word": "Time",
+        "lemma": "time",
+        "pos": "noun",
+        "sense": "deposits held for a fixed period (term deposits)",
+        "key": "v8|time|noun|banking term"
+      },
+      {
+        "word": "Borrowings",
+        "lemma": "borrowing",
+        "pos": "noun",
+        "sense": "funds obtained from lenders",
+        "key": "v8|borrowing|noun|finance"
+      },
+      {
+        "word": "merger",
+        "lemma": "merger",
+        "pos": "noun",
+        "sense": "the combining of two or more entities into one",
+        "key": "v8|merger|noun|corporate action"
+      },
+      {
+        "word": "Money Stock",
+        "lemma": "money stock",
+        "pos": "phrase",
+        "sense": "the total amount of money in circulation within an economy",
+        "key": "v8|money stock|phrase|macroeconomics"
+      },
+      {
+        "word": "Net Bank Credit",
+        "lemma": "net bank credit",
+        "pos": "phrase",
+        "sense": "the difference between total bank credit and interbank liabilities",
+        "key": "v8|net bank credit|phrase|banking metric"
+      },
+      {
+        "word": "Liquidity Operations",
+        "lemma": "liquidity operation",
+        "pos": "phrase",
+        "sense": "actions taken by a central bank to manage money supply",
+        "key": "v8|liquidity operation|phrase|monetary policy"
+      },
+      {
+        "word": "Liquidity Adjustment Facility",
+        "lemma": "liquidity adjustment facility",
+        "pos": "phrase",
+        "sense": "a tool used by central banks to manage short-term liquidity",
+        "key": "v8|liquidity adjustment facility|phrase|monetary policy"
+      },
+      {
+        "word": "Standing Liquidity Facilities",
+        "lemma": "standing liquidity facility",
+        "pos": "phrase",
+        "sense": "permanent facilities for banks to borrow or lend overnight",
+        "key": "v8|standing liquidity facility|phrase|monetary policy"
+      },
+      {
+        "word": "OMO",
+        "lemma": "omo",
+        "pos": "noun",
+        "sense": "Open Market Operations; buying or selling securities to regulate money",
+        "key": "v8|omo|noun|monetary policy"
+      },
+      {
+        "word": "Net Injection",
+        "lemma": "net injection",
+        "pos": "phrase",
+        "sense": "the net addition of liquidity into the banking system",
+        "key": "v8|net injection|phrase|monetary policy"
+      },
+      {
+        "word": "Absorption",
+        "lemma": "absorb",
+        "pos": "noun",
+        "sense": "the removal of liquidity from the banking system",
+        "key": "v8|absorb|noun|monetary policy"
+      },
+      {
+        "word": "Repo",
+        "lemma": "repo",
+        "pos": "noun",
+        "sense": "Repurchase agreement; a short-term borrowing mechanism",
+        "key": "v8|repo|noun|monetary policy"
+      },
+      {
+        "word": "Reverse Repo",
+        "lemma": "reverse repo",
+        "pos": "phrase",
+        "sense": "a mechanism where the central bank borrows from commercial banks",
+        "key": "v8|reverse repo|phrase|monetary policy"
+      },
+      {
+        "word": "MSF",
+        "lemma": "msf",
+        "pos": "noun",
+        "sense": "Marginal Standing Facility; a window for banks to borrow overnight",
+        "key": "v8|msf|noun|monetary policy"
+      },
+      {
+        "word": "SDF",
+        "lemma": "sdf",
+        "pos": "noun",
+        "sense": "Standing Deposit Facility; a tool for absorbing excess liquidity",
+        "key": "v8|sdf|noun|monetary policy"
       }
     ]
   }

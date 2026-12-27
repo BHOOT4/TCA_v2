@@ -1005,291 +1005,100 @@
     "status": "complete"
   },
   {
-    "id": "cd77e614d6c11d7ac12d",
-    "article_key": "91012b02c1cc09b8ed95d888a92f16f6fb16e47a2b6a38163fa901aa615e7b70",
+    "id": "9d53c16cd5f293a20f95",
+    "article_key": "d8c91ca1f084e32acde95310bfb5f4659bbd5b63ae2ff4d1310d4c950a942990",
     "vocabulary": [
       {
-        "word": "host star",
-        "lemma": "host star",
-        "pos": "phrase",
-        "sense": "the star that a planet revolves around",
-        "key": "v8|host star|phrase|astronomical term",
-        "hindi_meaning": "मेजबान तारा",
-        "english_meaning": "the star that a planet revolves around",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "transit method",
-        "lemma": "transit method",
-        "pos": "phrase",
-        "sense": "a technique used to detect planets by observing the dimming of a star as a planet passes in front of it",
-        "key": "v8|transit method|phrase|scientific method",
-        "hindi_meaning": "पारगमन विधि",
-        "english_meaning": "a technique used to detect planets by observing the dimming of a star as a planet passes in front of it",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "atmospheric escape",
-        "lemma": "atmospheric escape",
-        "pos": "phrase",
-        "sense": "the process by which a planet loses its gases to space",
-        "key": "v8|atmospheric escape|phrase|planetary science",
-        "hindi_meaning": "वायुमंडलीय पलायन",
-        "english_meaning": "the process by which a planet loses its gases to space",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "ultraviolet light",
-        "lemma": "ultraviolet light",
-        "pos": "phrase",
-        "sense": "electromagnetic radiation with a wavelength shorter than that of visible light",
-        "key": "v8|ultraviolet light|phrase|physics term",
-        "hindi_meaning": "पराबैंगनी प्रकाश",
-        "english_meaning": "electromagnetic radiation with a wavelength shorter than that of visible light",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "high-resolution spectra",
-        "lemma": "high-resolution spectra",
-        "pos": "phrase",
-        "sense": "detailed patterns of light used to identify chemical compositions",
-        "key": "v8|high-resolution spectra|phrase|scientific measurement",
-        "hindi_meaning": "उच्च-रिज़ॉल्यूशन स्पेक्ट्रा",
-        "english_meaning": "detailed patterns of light used to identify chemical compositions",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "streaming",
-        "lemma": "stream",
-        "pos": "verb",
-        "sense": "moving in a continuous flow",
-        "key": "v8|stream|verb|fluid motion",
-        "hindi_meaning": "प्रवाह करना",
-        "english_meaning": "moving in a continuous flow",
+        "word": "Liabilities",
+        "lemma": "liability",
+        "pos": "noun",
+        "sense": "financial obligations or debts owed by an entity",
+        "key": "v8|liability|noun|accounting term",
+        "hindi_meaning": "देयताएं / देनदारियां",
+        "english_meaning": "financial obligations or debts owed by an entity",
         "synonyms": [
-          "flowing",
-          "coursing"
+          "debts",
+          "obligations",
+          "encumbrances"
         ],
         "antonyms": [
-          "stagnating",
-          "halting",
-          "stopping"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "magnetic field lines",
-        "lemma": "magnetic field line",
-        "pos": "phrase",
-        "sense": "imaginary lines used to represent the direction and strength of a magnetic field",
-        "key": "v8|magnetic field line|phrase|physics term",
-        "hindi_meaning": "चुंबकीय क्षेत्र रेखाएं",
-        "english_meaning": "imaginary lines used to represent the direction and strength of a magnetic field",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "technical_term"
-      },
-      {
-        "word": "evaporation",
-        "lemma": "evaporation",
-        "pos": "noun",
-        "sense": "the process of turning from liquid or solid into gas",
-        "key": "v8|evaporation|noun|physical process",
-        "hindi_meaning": "वाष्पीकरण",
-        "english_meaning": "the process of turning from liquid or solid into gas",
-        "synonyms": [
-          "vaporization",
-          "volatilization"
-        ],
-        "antonyms": [
-          "condensation",
-          "solidification",
-          "freezing"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      }
-    ],
-    "vocabulary_pending": [
-      {
-        "word": "funneled",
-        "lemma": "funnel",
-        "pos": "verb",
-        "sense": "directed or moved through a narrow space or toward a specific destination",
-        "key": "v8|funnel|verb|directional movement"
-      },
-      {
-        "word": "magnetic field",
-        "lemma": "magnetic field",
-        "pos": "phrase",
-        "sense": "the region around a magnetic material or moving electric charge within which the force of magnetism acts",
-        "key": "v8|magnetic field|phrase|physics term"
-      },
-      {
-        "word": "magnetic siphoning",
-        "lemma": "magnetic siphoning",
-        "pos": "phrase",
-        "sense": "the process where a magnetic field draws material away from a planet",
-        "key": "v8|magnetic siphoning|phrase|astrophysical phenomenon"
-      },
-      {
-        "word": "phenomenon",
-        "lemma": "phenomenon",
-        "pos": "noun",
-        "sense": "a fact or situation that is observed to exist or happen",
-        "key": "v8|phenomenon|noun|general observation"
-      },
-      {
-        "word": "magnetic star-planet interaction",
-        "lemma": "magnetic star-planet interaction",
-        "pos": "phrase",
-        "sense": "the physical interaction between the magnetic fields of a star and a planet",
-        "key": "v8|magnetic star-planet interaction|phrase|astrophysical phenomenon"
-      },
-      {
-        "word": "illustrates",
-        "lemma": "illustrate",
-        "pos": "verb",
-        "sense": "serves as an example of something",
-        "key": "v8|illustrate|verb|demonstrative action"
-      },
-      {
-        "word": "extreme environments",
-        "lemma": "extreme environment",
-        "pos": "phrase",
-        "sense": "conditions that are very harsh or unusual",
-        "key": "v8|extreme environment|phrase|environmental condition"
-      },
-      {
-        "word": "orbits",
-        "lemma": "orbit",
-        "pos": "verb",
-        "sense": "moves in a curved path around a star or planet",
-        "key": "v8|orbit|verb|astronomical motion"
-      },
-      {
-        "word": "rocky core",
-        "lemma": "rocky core",
-        "pos": "phrase",
-        "sense": "the solid, central part of a planet composed of rock",
-        "key": "v8|rocky core|phrase|planetary structure"
-      }
-    ],
-    "status": "pending"
-  },
-  {
-    "id": "c1b642f09203404f6d9a",
-    "article_key": "c898a052e27d16a21dd8dc95b306e425015d468c929858dcc795ab3d83e64aab",
-    "vocabulary": [
-      {
-        "word": "monopropellant",
-        "lemma": "monopropellant",
-        "pos": "noun",
-        "sense": "a fuel that requires only one component to burn",
-        "key": "v8|monopropellant|noun|aerospace chemistry",
-        "hindi_meaning": "एकल प्रणोदक",
-        "english_meaning": "a fuel that requires only one component to burn",
-        "synonyms": [],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "spare",
-        "lemma": "spare",
-        "pos": "noun",
-        "sense": "an extra item kept in case of need",
-        "key": "v8|spare|noun|logistics term",
-        "hindi_meaning": "अतिरिक्त वस्तु / स्पेयर",
-        "english_meaning": "an extra item kept in case of need",
-        "synonyms": [
-          "reserve",
-          "backup",
-          "extra"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "deploy",
-        "lemma": "deploy",
-        "pos": "verb",
-        "sense": "to move into position for effective use",
-        "key": "v8|deploy|verb|operational action",
-        "hindi_meaning": "तैनात करना / तैनात करना",
-        "english_meaning": "to move into position for effective use",
-        "synonyms": [
-          "position",
-          "station",
-          "array"
-        ],
-        "antonyms": [
-          "withdraw",
-          "recall",
-          "retract"
+          "assets",
+          "credits",
+          "receivables"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "autonomously",
-        "lemma": "autonomously",
-        "pos": "adverb",
-        "sense": "acting independently without human control",
-        "key": "v8|autonomously|adverb|robotics/ai",
-        "hindi_meaning": "स्वायत्त रूप से",
-        "english_meaning": "acting independently without human control",
+        "word": "Assets",
+        "lemma": "asset",
+        "pos": "noun",
+        "sense": "resources with economic value owned by an entity",
+        "key": "v8|asset|noun|accounting term",
+        "hindi_meaning": "संपत्तियां",
+        "english_meaning": "resources with economic value owned by an entity",
         "synonyms": [
-          "independently",
-          "automatically",
-          "self-sufficiently"
+          "possessions",
+          "holdings",
+          "property"
         ],
         "antonyms": [
-          "manually",
-          "dependently",
-          "subordinately"
+          "liabilities",
+          "debts",
+          "obligations"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "parabolic",
-        "lemma": "parabolic",
+        "word": "provisional",
+        "lemma": "provisional",
         "pos": "adjective",
-        "sense": "relating to a curve shaped like a parabola",
-        "key": "v8|parabolic|adjective|mathematical/physics",
-        "hindi_meaning": "परवलयाकार",
-        "english_meaning": "relating to a curve shaped like a parabola",
+        "sense": "subject to change; not final or permanent",
+        "key": "v8|provisional|adjective|data status",
+        "hindi_meaning": "अनंतिम / अस्थायी",
+        "english_meaning": "subject to change; not final",
+        "synonyms": [
+          "temporary",
+          "tentative",
+          "transitory"
+        ],
+        "antonyms": [
+          "permanent",
+          "final",
+          "conclusive"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "vocabulary"
+      },
+      {
+        "word": "Foreign Exchange Reserves",
+        "lemma": "foreign exchange reserves",
+        "pos": "phrase",
+        "sense": "assets held by a central bank in foreign currencies",
+        "key": "v8|foreign exchange reserves|phrase|macroeconomics",
+        "hindi_meaning": "विदेशी मुद्रा भंडार",
+        "english_meaning": "assets held on reserve by a central bank in foreign currencies",
+        "synonyms": [
+          "foreign currency reserves",
+          "forex reserves"
+        ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "SDRs",
+        "lemma": "sdr",
+        "pos": "noun",
+        "sense": "Special Drawing Rights; an international reserve asset created by the IMF",
+        "key": "v8|sdr|noun|international finance",
+        "hindi_meaning": "विशेष आहरण अधिकार",
+        "english_meaning": "Special Drawing Rights; an international reserve asset created by the IMF",
         "synonyms": [],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
@@ -1297,134 +1106,183 @@
         "kind": "vocabulary"
       },
       {
-        "word": "expend",
-        "lemma": "expend",
-        "pos": "verb",
-        "sense": "to use up a resource such as fuel or time",
-        "key": "v8|expend|verb|resource management",
-        "hindi_meaning": "खर्च करना / व्यय करना",
-        "english_meaning": "to use up a resource such as fuel or time",
+        "word": "Scheduled Commercial Banks",
+        "lemma": "scheduled commercial bank",
+        "pos": "phrase",
+        "sense": "banks included in the second schedule of a central bank act",
+        "key": "v8|scheduled commercial bank|phrase|banking regulation",
+        "hindi_meaning": "अनुसूचित वाणिज्यिक बैंक",
+        "english_meaning": "banks included in the second schedule of a central bank act",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Borrowings",
+        "lemma": "borrowing",
+        "pos": "noun",
+        "sense": "funds obtained from lenders",
+        "key": "v8|borrowing|noun|finance",
+        "hindi_meaning": "उधार",
+        "english_meaning": "funds obtained from external sources",
         "synonyms": [
-          "consume",
-          "utilize",
-          "deplete"
+          "loans",
+          "debt",
+          "indebtedness"
         ],
         "antonyms": [
-          "conserve",
-          "save",
-          "accumulate"
+          "lending",
+          "credit",
+          "savings"
         ],
         "antonym_status": "complete",
         "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "viability",
-        "lemma": "viability",
+        "word": "merger",
+        "lemma": "merger",
         "pos": "noun",
-        "sense": "ability to work successfully",
-        "key": "v8|viability|noun|feasibility assessment",
-        "hindi_meaning": "व्यवहार्यता / जीवनक्षमता",
-        "english_meaning": "ability to work successfully",
+        "sense": "the combining of two or more entities into one",
+        "key": "v8|merger|noun|corporate action",
+        "hindi_meaning": "विलय",
+        "english_meaning": "the combining of two entities into one",
         "synonyms": [
-          "feasibility",
-          "workability"
+          "combination",
+          "amalgamation",
+          "consolidation"
         ],
         "antonyms": [
-          "unfeasibility",
-          "impracticability",
-          "failure"
+          "separation",
+          "division",
+          "split"
         ],
         "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "endeavors",
-        "lemma": "endeavor",
-        "pos": "noun",
-        "sense": "earnest attempts or serious efforts",
-        "key": "v8|endeavor|noun|formal activity",
-        "hindi_meaning": "प्रयास / प्रयत्न",
-        "english_meaning": "earnest attempts or serious efforts",
+        "word": "Money Stock",
+        "lemma": "money stock",
+        "pos": "phrase",
+        "sense": "the total amount of money in circulation within an economy",
+        "key": "v8|money stock|phrase|macroeconomics",
+        "hindi_meaning": "मुद्रा भंडार",
+        "english_meaning": "the total amount of money in circulation within an economy",
         "synonyms": [
-          "undertakings",
-          "efforts"
+          "money supply",
+          "monetary stock",
+          "currency supply"
         ],
-        "antonyms": [
-          "idleness",
-          "inactivity",
-          "negligence"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
       },
       {
-        "word": "time-lapse",
-        "lemma": "time-lapse",
-        "pos": "adjective",
-        "sense": "a technique of photographing objects at intervals",
-        "key": "v8|time-lapse|adjective|imaging technique",
-        "hindi_meaning": "समय-अंतराल (फोटोग्राफी तकनीक)",
-        "english_meaning": "a technique of photographing objects at intervals to show movement over time",
+        "word": "Liquidity Operations",
+        "lemma": "liquidity operation",
+        "pos": "phrase",
+        "sense": "actions taken by a central bank to manage money supply",
+        "key": "v8|liquidity operation|phrase|monetary policy",
+        "hindi_meaning": "तरलता संचालन",
+        "english_meaning": "actions taken by a central bank to manage the money supply",
         "synonyms": [
-          "interval-based",
-          "accelerated"
+          "liquidity management",
+          "monetary intervention",
+          "liquidity control"
         ],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Liquidity Adjustment Facility",
+        "lemma": "liquidity adjustment facility",
+        "pos": "phrase",
+        "sense": "a tool used by central banks to manage short-term liquidity",
+        "key": "v8|liquidity adjustment facility|phrase|monetary policy",
+        "hindi_meaning": "तरलता समायोजन सुविधा",
+        "english_meaning": "a mechanism used by central banks to manage short-term liquidity",
+        "synonyms": [],
+        "antonyms": [],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "OMO",
+        "lemma": "omo",
+        "pos": "noun",
+        "sense": "Open Market Operations; buying or selling securities to regulate money",
+        "key": "v8|omo|noun|monetary policy",
+        "hindi_meaning": "खुला बाजार परिचालन",
+        "english_meaning": "Open Market Operations; buying or selling securities to influence money supply",
+        "synonyms": [],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
         "synonym_status": "fewer_genuine_equivalents",
         "kind": "vocabulary"
       },
       {
-        "word": "regolith",
-        "lemma": "regolith",
-        "pos": "noun",
-        "sense": "layer of loose rocky material covering bedrock",
-        "key": "v8|regolith|noun|geology/planetary science",
-        "hindi_meaning": "रेगोलिथ (चट्टानी मलबे की परत)",
-        "english_meaning": "layer of loose rocky material covering bedrock",
+        "word": "Net Injection",
+        "lemma": "net injection",
+        "pos": "phrase",
+        "sense": "the net addition of liquidity into the banking system",
+        "key": "v8|net injection|phrase|monetary policy",
+        "hindi_meaning": "शुद्ध अंतःक्षेपण",
+        "english_meaning": "the net addition of liquidity into the banking system",
         "synonyms": [
-          "debris",
-          "detritus"
+          "net infusion",
+          "net addition",
+          "net supply"
         ],
         "antonyms": [
-          "bedrock"
+          "net withdrawal",
+          "net absorption",
+          "net drain"
         ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
+        "antonym_status": "complete",
+        "synonym_status": "complete",
+        "kind": "technical_term"
+      },
+      {
+        "word": "Absorption",
+        "lemma": "absorb",
+        "pos": "noun",
+        "sense": "the removal of liquidity from the banking system",
+        "key": "v8|absorb|noun|monetary policy",
+        "hindi_meaning": "तरलता का अवशोषण (बैंकिंग प्रणाली से नकदी कम करना)",
+        "english_meaning": "The removal of liquidity from the banking system",
+        "synonyms": [
+          "withdrawal",
+          "extraction",
+          "consumption"
+        ],
+        "antonyms": [
+          "injection",
+          "infusion",
+          "provision"
+        ],
+        "antonym_status": "complete",
+        "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "seismometer",
-        "lemma": "seismometer",
+        "word": "Repo",
+        "lemma": "repo",
         "pos": "noun",
-        "sense": "instrument that measures vibrations of the earth",
-        "key": "v8|seismometer|noun|scientific instrument",
-        "hindi_meaning": "भूकंपमापी",
-        "english_meaning": "instrument that measures vibrations of the earth",
+        "sense": "Repurchase agreement; a short-term borrowing mechanism",
+        "key": "v8|repo|noun|monetary policy",
+        "hindi_meaning": "रेपो (पुनर्खरीद समझौता)",
+        "english_meaning": "Repurchase agreement; a short-term borrowing mechanism",
         "synonyms": [
-          "seismograph",
-          "seismoscope"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "payload",
-        "lemma": "payload",
-        "pos": "noun",
-        "sense": "the part of a vehicle that carries cargo",
-        "key": "v8|payload|noun|aerospace/logistics",
-        "hindi_meaning": "पेलोड (वाहक भार)",
-        "english_meaning": "the part of a vehicle that carries cargo",
-        "synonyms": [
-          "cargo",
-          "freight",
-          "load"
+          "repurchase agreement",
+          "collateralized loan",
+          "short-term financing"
         ],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
@@ -1432,75 +1290,49 @@
         "kind": "vocabulary"
       },
       {
-        "word": "spectrometer",
-        "lemma": "spectrometer",
+        "word": "Reverse Repo",
+        "lemma": "reverse repo",
+        "pos": "phrase",
+        "sense": "a mechanism where the central bank borrows from commercial banks",
+        "key": "v8|reverse repo|phrase|monetary policy",
+        "hindi_meaning": "रिवर्स रेपो (जब केंद्रीय बैंक वाणिज्यिक बैंकों से उधार लेता है)",
+        "english_meaning": "a mechanism where the central bank borrows from commercial banks",
+        "synonyms": [],
+        "antonyms": [
+          "repo"
+        ],
+        "antonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "fewer_genuine_equivalents",
+        "kind": "technical_term"
+      },
+      {
+        "word": "MSF",
+        "lemma": "msf",
         "pos": "noun",
-        "sense": "instrument used to measure properties of light",
-        "key": "v8|spectrometer|noun|scientific instrument",
-        "hindi_meaning": "स्पेक्ट्रोमीटर (वर्णक्रममापी)",
-        "english_meaning": "instrument used to measure properties of light",
+        "sense": "Marginal Standing Facility; a window for banks to borrow overnight",
+        "key": "v8|msf|noun|monetary policy",
+        "hindi_meaning": "एमएसएफ (सीमांत स्थायी सुविधा)",
+        "english_meaning": "Marginal Standing Facility; a window for banks to borrow overnight",
         "synonyms": [
-          "spectroscope",
-          "analyzer"
+          "overnight lending facility",
+          "emergency liquidity window",
+          "marginal standing facility"
         ],
         "antonyms": [],
         "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
+        "synonym_status": "complete",
         "kind": "vocabulary"
       },
       {
-        "word": "abundance",
-        "lemma": "abundance",
+        "word": "SDF",
+        "lemma": "sdf",
         "pos": "noun",
-        "sense": "a very large quantity of something",
-        "key": "v8|abundance|noun|quantitative measure",
-        "hindi_meaning": "प्रचुरता",
-        "english_meaning": "a very large quantity of something",
-        "synonyms": [
-          "plenty",
-          "profusion"
-        ],
-        "antonyms": [
-          "scarcity",
-          "dearth",
-          "lack"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "geophysical",
-        "lemma": "geophysical",
-        "pos": "adjective",
-        "sense": "relating to the physical properties of the earth",
-        "key": "v8|geophysical|adjective|earth science",
-        "hindi_meaning": "भू-भौतिकीय",
-        "english_meaning": "relating to the physical properties of the earth",
-        "synonyms": [
-          "geological"
-        ],
+        "sense": "Standing Deposit Facility; a tool for absorbing excess liquidity",
+        "key": "v8|sdf|noun|monetary policy",
+        "hindi_meaning": "एसडीएफ (स्थायी जमा सुविधा)",
+        "english_meaning": "Standing Deposit Facility; a tool for absorbing liquidity without collateral",
+        "synonyms": [],
         "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "fewer_genuine_equivalents",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "arrays",
-        "lemma": "array",
-        "pos": "noun",
-        "sense": "an ordered arrangement of objects or data",
-        "key": "v8|array|noun|technical configuration",
-        "hindi_meaning": "क्रमबद्ध व्यवस्था",
-        "english_meaning": "an ordered arrangement of objects or data",
-        "synonyms": [
-          "arrangement",
-          "configuration"
-        ],
-        "antonyms": [
-          "disorder",
-          "disarray"
-        ],
         "antonym_status": "fewer_genuine_equivalents",
         "synonym_status": "fewer_genuine_equivalents",
         "kind": "vocabulary"
@@ -1508,364 +1340,63 @@
     ],
     "vocabulary_pending": [
       {
-        "word": "pioneering",
-        "lemma": "pioneering",
+        "word": "rounding off",
+        "lemma": "round off",
+        "pos": "phrase",
+        "sense": "to express a number to a less exact value for simplicity",
+        "key": "v8|round off|phrase|mathematical process"
+      },
+      {
+        "word": "currency swap arrangements",
+        "lemma": "currency swap arrangement",
+        "pos": "phrase",
+        "sense": "agreements to exchange one currency for another at a set rate",
+        "key": "v8|currency swap arrangement|phrase|financial instrument"
+      },
+      {
+        "word": "Outstanding",
+        "lemma": "outstanding",
         "pos": "adjective",
-        "sense": "involving new ideas or methods",
-        "key": "v8|pioneering|adjective|innovation descriptor"
+        "sense": "remaining unpaid or unresolved; currently existing",
+        "key": "v8|outstanding|adjective|financial status"
       },
       {
-        "word": "outpost",
-        "lemma": "outpost",
+        "word": "Aggregate Deposits",
+        "lemma": "aggregate deposit",
+        "pos": "phrase",
+        "sense": "the total sum of all deposits held by banks",
+        "key": "v8|aggregate deposit|phrase|banking metric"
+      },
+      {
+        "word": "Demand",
+        "lemma": "demand",
         "pos": "noun",
-        "sense": "a remote station or settlement",
-        "key": "v8|outpost|noun|geopolitical/spatial term"
+        "sense": "deposits that can be withdrawn at any time without notice",
+        "key": "v8|demand|noun|banking term"
       },
       {
-        "word": "refine",
-        "lemma": "refine",
-        "pos": "verb",
-        "sense": "to improve something by making small changes",
-        "key": "v8|refine|verb|process improvement"
-      },
-      {
-        "word": "prototypes",
-        "lemma": "prototype",
+        "word": "Time",
+        "lemma": "time",
         "pos": "noun",
-        "sense": "first or preliminary models of something",
-        "key": "v8|prototype|noun|engineering term"
+        "sense": "deposits held for a fixed period (term deposits)",
+        "key": "v8|time|noun|banking term"
       },
       {
-        "word": "simulated",
-        "lemma": "simulate",
-        "pos": "adjective",
-        "sense": "imitation of a real-world process or system",
-        "key": "v8|simulate|adjective|scientific methodology"
+        "word": "Net Bank Credit",
+        "lemma": "net bank credit",
+        "pos": "phrase",
+        "sense": "the difference between total bank credit and interbank liabilities",
+        "key": "v8|net bank credit|phrase|banking metric"
       },
       {
-        "word": "build-out",
-        "lemma": "build-out",
-        "pos": "noun",
-        "sense": "the process of constructing or expanding something",
-        "key": "v8|build-out|noun|infrastructure term"
-      },
-      {
-        "word": "propulsive",
-        "lemma": "propulsive",
-        "pos": "adjective",
-        "sense": "relating to the act of driving or pushing forward",
-        "key": "v8|propulsive|adjective|physics/engineering"
+        "word": "Standing Liquidity Facilities",
+        "lemma": "standing liquidity facility",
+        "pos": "phrase",
+        "sense": "permanent facilities for banks to borrow or lend overnight",
+        "key": "v8|standing liquidity facility|phrase|monetary policy"
       }
     ],
     "status": "pending"
-  },
-  {
-    "id": "0092c554ba20ae8158a3",
-    "article_key": "8a136333e5e188e01e0f028bfbe4653de2e456c4a75993765facae59ed4af813",
-    "vocabulary": [
-      {
-        "word": "resistant",
-        "lemma": "resistant",
-        "pos": "adjective",
-        "sense": "able to withstand pressure or force",
-        "key": "v8|resistant|adjective|physical property",
-        "hindi_meaning": "प्रतिरोधी",
-        "english_meaning": "able to withstand pressure or force",
-        "synonyms": [
-          "immune",
-          "impervious",
-          "unyielding"
-        ],
-        "antonyms": [
-          "vulnerable",
-          "susceptible",
-          "sensitive"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "ridge",
-        "lemma": "ridge",
-        "pos": "noun",
-        "sense": "a long narrow hilltop, mountain range, or watershed",
-        "key": "v8|ridge|noun|geological feature",
-        "hindi_meaning": "कटक या पर्वत शृंखला",
-        "english_meaning": "a long narrow hilltop, mountain range, or watershed",
-        "synonyms": [
-          "crest",
-          "spine",
-          "rim"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "elevation",
-        "lemma": "elevation",
-        "pos": "noun",
-        "sense": "the height above a given level, especially sea level",
-        "key": "v8|elevation|noun|geographical measurement",
-        "hindi_meaning": "ऊंचाई",
-        "english_meaning": "the height above a given level, especially sea level",
-        "synonyms": [
-          "altitude",
-          "height",
-          "ascent"
-        ],
-        "antonyms": [
-          "depth",
-          "depression",
-          "low"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "drilled",
-        "lemma": "drill",
-        "pos": "verb",
-        "sense": "to make a hole in something with a tool",
-        "key": "v8|drill|verb|mechanical action",
-        "hindi_meaning": "छेदा हुआ",
-        "english_meaning": "to make a hole in something with a tool",
-        "synonyms": [
-          "perforated",
-          "pierced",
-          "punctured"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "spacecraft",
-        "lemma": "spacecraft",
-        "pos": "noun",
-        "sense": "a vehicle used for traveling in space",
-        "key": "v8|spacecraft|noun|aerospace technology",
-        "hindi_meaning": "अंतरिक्ष यान",
-        "english_meaning": "a vehicle used for traveling in space",
-        "synonyms": [
-          "spaceship",
-          "starship",
-          "space vehicle"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "achievements",
-        "lemma": "achievement",
-        "pos": "noun",
-        "sense": "things done successfully, typically by effort, courage, or skill",
-        "key": "v8|achievement|noun|accomplishment",
-        "hindi_meaning": "उपलब्धियां",
-        "english_meaning": "things done successfully, typically by effort, courage, or skill",
-        "synonyms": [
-          "accomplishments",
-          "feats",
-          "attainments"
-        ],
-        "antonyms": [
-          "failures",
-          "losses",
-          "deficits"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "hard-earned",
-        "lemma": "hard-earned",
-        "pos": "adjective",
-        "sense": "obtained through great effort",
-        "key": "v8|hard-earned|adjective|descriptive adjective",
-        "hindi_meaning": "कठिन परिश्रम से प्राप्त",
-        "english_meaning": "obtained through great effort",
-        "synonyms": [
-          "merited",
-          "wrought",
-          "labored"
-        ],
-        "antonyms": [
-          "easy",
-          "effortless",
-          "unearned"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "exposure",
-        "lemma": "exposure",
-        "pos": "noun",
-        "sense": "an area of rock or soil that is visible or uncovered",
-        "key": "v8|exposure|noun|geological term",
-        "hindi_meaning": "खुला हुआ हिस्सा (भूवैज्ञानिक)",
-        "english_meaning": "an area of rock or soil that is visible or uncovered",
-        "synonyms": [
-          "outcrop",
-          "uncovering",
-          "revelation"
-        ],
-        "antonyms": [
-          "concealment",
-          "coverage",
-          "obscurity"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "bedrock",
-        "lemma": "bedrock",
-        "pos": "noun",
-        "sense": "the solid rock underlying loose deposits such as soil",
-        "key": "v8|bedrock|noun|geological term",
-        "hindi_meaning": "आधारशिला या ठोस चट्टान",
-        "english_meaning": "the solid rock underlying loose deposits such as soil",
-        "synonyms": [
-          "foundation",
-          "substrate",
-          "base"
-        ],
-        "antonyms": [
-          "overburden",
-          "topsoil",
-          "sediment"
-        ],
-        "antonym_status": "complete",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "traced",
-        "lemma": "trace",
-        "pos": "verb",
-        "sense": "to find or discover by investigation",
-        "key": "v8|trace|verb|analytical action",
-        "hindi_meaning": "पता लगाना या खोज करना",
-        "english_meaning": "to find or discover by investigation",
-        "synonyms": [
-          "tracked",
-          "detected",
-          "uncovered"
-        ],
-        "antonyms": [
-          "lost",
-          "ignored"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "orbit",
-        "lemma": "orbit",
-        "pos": "noun",
-        "sense": "the curved path of a celestial object or spacecraft",
-        "key": "v8|orbit|noun|astronomy term",
-        "hindi_meaning": "कक्षा",
-        "english_meaning": "the curved path of a celestial object",
-        "synonyms": [
-          "path",
-          "trajectory",
-          "circuit"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "nodules",
-        "lemma": "nodule",
-        "pos": "noun",
-        "sense": "small swelling or lump",
-        "key": "v8|nodule|noun|geological feature",
-        "hindi_meaning": "गांठ या पिंड",
-        "english_meaning": "small swelling or lump",
-        "synonyms": [
-          "lumps",
-          "knots",
-          "protuberances"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "imaging",
-        "lemma": "imaging",
-        "pos": "noun",
-        "sense": "the process of producing an image",
-        "key": "v8|imaging|noun|technical process",
-        "hindi_meaning": "प्रतिबिंबन या चित्रण की प्रक्रिया",
-        "english_meaning": "the process of producing an image",
-        "synonyms": [
-          "visualization",
-          "photography",
-          "representation"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "textures",
-        "lemma": "texture",
-        "pos": "noun",
-        "sense": "the feel, appearance, or consistency of a surface or substance",
-        "key": "v8|texture|noun|physical property",
-        "hindi_meaning": "बनावट या सतह का गुण",
-        "english_meaning": "the feel, appearance, or consistency of a surface or substance",
-        "synonyms": [
-          "consistency",
-          "structure",
-          "feel"
-        ],
-        "antonyms": [],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      },
-      {
-        "word": "derived",
-        "lemma": "derive",
-        "pos": "verb",
-        "sense": "obtained from a specified source",
-        "key": "v8|derive|verb|logical connection",
-        "hindi_meaning": "प्राप्त किया हुआ या निकाला गया",
-        "english_meaning": "obtained from a specified source",
-        "synonyms": [
-          "obtained",
-          "extracted",
-          "sourced"
-        ],
-        "antonyms": [
-          "injected",
-          "originated"
-        ],
-        "antonym_status": "fewer_genuine_equivalents",
-        "synonym_status": "complete",
-        "kind": "vocabulary"
-      }
-    ],
-    "vocabulary_pending": [],
-    "status": "complete"
   },
   {
     "id": "5418b6f75e844c1d1591",

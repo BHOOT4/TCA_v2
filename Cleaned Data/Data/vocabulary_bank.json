@@ -15536,5 +15536,45 @@
     ],
     "antonym_status": "complete",
     "synonym_status": "complete"
+  },
+  "v8|absorb|noun|monetary policy": {
+    "hindi_meaning": "तरलता का अवशोषण (बैंकिंग प्रणाली से नकदी कम करना)",
+    "english_meaning": "The removal of liquidity from the banking system",
+    "synonyms": [
+      "withdrawal",
+      "extraction",
+      "consumption"
+    ],
+    "antonyms": [
+      "injection",
+      "infusion",
+      "provision"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|repo|noun|monetary policy": {
+    "hindi_meaning": "रेपो (पुनर्खरीद समझौता)",
+    "english_meaning": "Repurchase agreement; a short-term borrowing mechanism",
+    "synonyms": [
+      "repurchase agreement",
+      "collateralized loan",
+      "short-term financing"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|msf|noun|monetary policy": {
+    "hindi_meaning": "एमएसएफ (सीमांत स्थायी सुविधा)",
+    "english_meaning": "Marginal Standing Facility; a window for banks to borrow overnight",
+    "synonyms": [
+      "overnight lending facility",
+      "emergency liquidity window",
+      "marginal standing facility"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
   }
 }
