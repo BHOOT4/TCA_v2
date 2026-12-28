@@ -1,95 +1,55 @@
 {
-  "sha256": "6dc3cd952a32f5e2a0900fe796b973bcb4bc7649e0c4977d2b41e33fb7acdcb0",
+  "sha256": "7c994572f1042f9c221942874f3689dbe45712641bcc166db62b0b6dd835359c",
   "scores": {
-    "8d0a388468812d0c4afb": {
-      "id": "8d0a388468812d0c4afb",
-      "upsc": 40,
-      "banking": 0,
-      "ssc": 40,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Observation of star-forming region S106 via Hubble and Subaru telescopes, Dec 2026",
-      "entity": "Sharpless 2-106"
-    },
-    "cd77e614d6c11d7ac12d": {
-      "id": "cd77e614d6c11d7ac12d",
-      "upsc": 65,
-      "banking": 0,
-      "ssc": 60,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Discovery of magnetic siphoning of exoplanet DS Tucanae A b atmosphere, Dec 2026",
-      "entity": "DS Tucanae A b"
-    },
-    "9d53c16cd5f293a20f95": {
-      "id": "9d53c16cd5f293a20f95",
-      "upsc": 85,
-      "banking": 90,
-      "ssc": 80,
-      "category": "Economy & Banking",
-      "eligible": true,
-      "event": "RBI Weekly Statistical Supplement: Foreign Exchange Reserves and Money Stock data, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
     "5418b6f75e844c1d1591": {
       "id": "5418b6f75e844c1d1591",
       "upsc": 75,
-      "banking": 60,
-      "ssc": 65,
-      "category": "Economy",
+      "banking": 70,
+      "ssc": 70,
+      "category": "Economy/Industrial Growth",
       "eligible": true,
-      "event": "Growth in India's Capital Goods sector (2019-2025)",
-      "entity": "Capital Goods Industry"
+      "event": "Growth in India's Capital Goods sector production and exports (2019-2025)",
+      "entity": "Capital Goods Sector India"
     },
-    "20962a259991c4a86a99": {
-      "id": "20962a259991c4a86a99",
-      "upsc": 85,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Banking/Policy",
-      "eligible": true,
-      "event": "RBI (Payment Systems – Miscellaneous) Directions, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "bf0af3b73ddcaa8b179b": {
-      "id": "bf0af3b73ddcaa8b179b",
-      "upsc": 85,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Banking/Policy",
-      "eligible": true,
-      "event": "RBI (Digital Payments – Customer Protection) Directions, 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "566b67d3d6076e4a591b": {
-      "id": "566b67d3d6076e4a591b",
-      "upsc": 40,
-      "banking": 50,
-      "ssc": 30,
-      "category": "Awards/Schemes",
+    "285409cb3a1a9e482721": {
+      "id": "285409cb3a1a9e482721",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Science/Astronomy",
       "eligible": false,
-      "event": "RBI Scheme for Hindi books on Economics/Banking results",
-      "entity": "Reserve Bank of India"
+      "event": "Moon Corona and Halo phenomenon observation",
+      "entity": "Moon"
+    },
+    "1f9cbf386e503c2b0cca": {
+      "id": "1f9cbf386e503c2b0cca",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Science/Geography",
+      "eligible": false,
+      "event": "Satellite imagery analysis of Bear River, USA",
+      "entity": "NASA Earth Observatory"
     },
     "e04410d5b0f6b77e309a": {
       "id": "e04410d5b0f6b77e309a",
-      "upsc": 20,
+      "upsc": 0,
       "banking": 0,
-      "ssc": 10,
+      "ssc": 0,
       "category": "Science/Astronomy",
       "eligible": false,
-      "event": "Geminid Meteors observation",
-      "entity": "NASA APOD"
+      "event": "Geminid Meteor Shower observation",
+      "entity": "Asteroid 3200 Phaethon"
     },
     "0d6532f1a7a839a6e37c": {
       "id": "0d6532f1a7a839a6e37c",
-      "upsc": 10,
+      "upsc": 0,
       "banking": 0,
-      "ssc": 5,
-      "category": "Art/Culture",
+      "ssc": 0,
+      "category": "Art/History",
       "eligible": false,
-      "event": "Art feature: Starry Night by Jean-François Millet",
-      "entity": "NASA APOD"
+      "event": "Artistic analysis of Jean-François Millet's painting",
+      "entity": "Jean-François Millet"
     }
   }
 }

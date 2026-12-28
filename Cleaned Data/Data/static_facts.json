@@ -1,35 +1,8 @@
 [
   {
-    "id": "20962a259991c4a86a99",
-    "article_key": "fc6965d9f878e3cc2e0196de096a6075b65aab535d9664fe8529c9e7dbc8d7a1",
-    "topic": "reserve bank of india",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "bf0af3b73ddcaa8b179b",
-    "article_key": "20b6f593fef94ff61ec8741fabad14ca15ca158149e343817e64119fd3ce7891",
-    "topic": "reserve bank of india",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
-    "id": "9d53c16cd5f293a20f95",
-    "article_key": "d8c91ca1f084e32acde95310bfb5f4659bbd5b63ae2ff4d1310d4c950a942990",
-    "topic": "reserve bank of india",
-    "static_facts": [],
-    "status": "pending",
-    "count": 0,
-    "review_required": true
-  },
-  {
     "id": "5418b6f75e844c1d1591",
     "article_key": "bccf32eda47202b2648b0271f8d68d2a19124969a0d969bda3f86e6d8839b418",
-    "topic": "capital goods industry",
+    "topic": "capital goods sector india",
     "static_facts": [],
     "status": "pending",
     "count": 0,
