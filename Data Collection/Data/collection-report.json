@@ -1,8 +1,8 @@
 {
-  "day": "2026-12-27",
+  "day": "2026-12-28",
   "feeds": [],
   "input_count": 41,
-  "unique_count": 10,
+  "unique_count": 5,
   "duplicate_count": 1,
   "invalid_count": 0,
   "status": "ok",
@@ -15,21 +15,21 @@
   "curated_candidates": 1,
   "fallback_candidates": 39,
   "fallback_used": true,
-  "fallback_usable": 9,
-  "unusable_removed": 30,
+  "fallback_usable": 4,
+  "unusable_removed": 35,
   "article_fetch_status": {
-    "already_full": 9,
+    "already_full": 5,
     "budget_skipped": 0,
     "full_text_fetched": 1,
-    "error_page": 29,
+    "error_page": 33,
     "fetch_error:TimeoutError": 1
   },
   "stale_after_date_recovery": 0,
   "unsafe_or_error_source_removed": 0,
   "unknown_date_count": 0,
-  "usable_source_count": 10,
-  "full_text_count": 10,
+  "usable_source_count": 5,
+  "full_text_count": 5,
   "headline_only_count": 0,
   "usable_target_met": false,
-  "elapsed_seconds": 31.51
+  "elapsed_seconds": 31.93
 }
