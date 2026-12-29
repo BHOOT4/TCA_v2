@@ -1,216 +1,649 @@
 {
-  "5418b6f75e844c1d1591": {
-    "article_key": "bccf32eda47202b2648b0271f8d68d2a19124969a0d969bda3f86e6d8839b418",
+  "01733e69ea2847a02773": {
+    "article_key": "ed7233acc5be2555e163ee1920cff7fea31156ad61bf2b726e4b26865a833e01",
     "requests": [
       {
-        "word": "contributes",
-        "lemma": "contribute",
-        "pos": "verb",
-        "sense": "to play a part in producing or causing something",
-        "key": "v8|contribute|verb|economic contribution"
-      },
-      {
-        "word": "initiatives",
-        "lemma": "initiative",
+        "word": "signatories",
+        "lemma": "signatory",
         "pos": "noun",
-        "sense": "new plans or strategies to achieve a goal",
-        "key": "v8|initiative|noun|policy implementation"
+        "sense": "parties that have signed an official document or agreement",
+        "key": "v8|signatory|noun|legal agreement party"
       },
       {
-        "word": "Capital goods",
-        "lemma": "capital good",
-        "pos": "noun",
-        "sense": "physical assets used in the production of goods and services",
-        "key": "v8|capital good|noun|economic terminology"
-      },
-      {
-        "word": "machinery",
-        "lemma": "machinery",
-        "pos": "noun",
-        "sense": "machines collectively, especially those used in an industry",
-        "key": "v8|machinery|noun|industrial equipment"
-      },
-      {
-        "word": "manufacturing",
-        "lemma": "manufacture",
-        "pos": "noun",
-        "sense": "the making of articles on a large scale using machinery",
-        "key": "v8|manufacture|noun|industrial process"
-      },
-      {
-        "word": "sub-sectors",
-        "lemma": "sub-sector",
-        "pos": "noun",
-        "sense": "smaller parts of a larger economic sector",
-        "key": "v8|sub-sector|noun|economic classification"
-      },
-      {
-        "word": "Earthmoving",
-        "lemma": "earthmoving",
-        "pos": "adjective",
-        "sense": "relating to the movement of large quantities of soil or rock",
-        "key": "v8|earthmoving|adjective|industrial category"
-      },
-      {
-        "word": "doubled",
-        "lemma": "double",
-        "pos": "verb",
-        "sense": "to become twice as much or as many",
-        "key": "v8|double|verb|statistical growth"
-      },
-      {
-        "word": "process plant equipment",
-        "lemma": "process plant equipment",
-        "pos": "noun",
-        "sense": "machinery used in industrial processing plants",
-        "key": "v8|process plant equipment|noun|technical equipment"
-      },
-      {
-        "word": "industrial applications",
-        "lemma": "industrial application",
-        "pos": "noun",
-        "sense": "the practical use of technology or goods in industry",
-        "key": "v8|industrial application|noun|technical usage"
-      },
-      {
-        "word": "combined exports",
-        "lemma": "combined export",
-        "pos": "noun",
-        "sense": "the total value of goods sent to other countries",
-        "key": "v8|combined export|noun|trade statistics"
-      },
-      {
-        "word": "year-on-year",
-        "lemma": "year-on-year",
-        "pos": "adverb",
-        "sense": "comparing a period with the same period in the previous year",
-        "key": "v8|year-on-year|adverb|economic comparison"
-      },
-      {
-        "word": "experiential",
-        "lemma": "experiential",
-        "pos": "adjective",
-        "sense": "based on or involving experience and observation",
-        "key": "v8|experiential|adjective|educational method"
-      },
-      {
-        "word": "demonstration centres",
-        "lemma": "demonstration centre",
-        "pos": "noun",
-        "sense": "facilities used to show how something works",
-        "key": "v8|demonstration centre|noun|technical training"
-      },
-      {
-        "word": "resource sharing",
-        "lemma": "resource sharing",
-        "pos": "noun",
-        "sense": "the act of making resources available to multiple users",
-        "key": "v8|resource sharing|noun|operational strategy"
-      },
-      {
-        "word": "Scaling Up",
-        "lemma": "scale up",
+        "word": "principals meeting",
+        "lemma": "principals meeting",
         "pos": "phrase",
-        "sense": "increasing the size, amount, or production of something",
-        "key": "v8|scale up|phrase|business growth"
+        "sense": "a meeting of high-level leaders or decision-makers",
+        "key": "v8|principals meeting|phrase|high-level meeting"
       },
       {
-        "word": "notified",
-        "lemma": "notify",
+        "word": "scientific data sharing",
+        "lemma": "scientific data sharing",
+        "pos": "phrase",
+        "sense": "the collaborative exchange of research information",
+        "key": "v8|scientific data sharing|phrase|scientific collaboration"
+      },
+      {
+        "word": "interoperability",
+        "lemma": "interoperability",
+        "pos": "noun",
+        "sense": "the ability of different systems or organizations to work together",
+        "key": "v8|interoperability|noun|technical compatibility"
+      },
+      {
+        "word": "debris mitigation",
+        "lemma": "debris mitigation",
+        "pos": "phrase",
+        "sense": "actions taken to reduce or prevent space junk/waste",
+        "key": "v8|debris mitigation|phrase|environmental protection"
+      },
+      {
+        "word": "in quick succession",
+        "lemma": "in quick succession",
+        "pos": "phrase",
+        "sense": "happening one after another in a short period of time",
+        "key": "v8|in quick succession|phrase|temporal sequence"
+      },
+      {
+        "word": "technology demonstration payloads",
+        "lemma": "technology demonstration payload",
+        "pos": "phrase",
+        "sense": "cargo carried by a spacecraft to test new technologies",
+        "key": "v8|technology demonstration payload|phrase|aerospace technology"
+      },
+      {
+        "word": "lunar landers",
+        "lemma": "lunar lander",
+        "pos": "noun",
+        "sense": "spacecraft designed to land on the surface of the moon",
+        "key": "v8|lunar lander|noun|spacecraft type"
+      },
+      {
+        "word": "mitigate debris",
+        "lemma": "mitigate",
         "pos": "verb",
-        "sense": "officially announced or made known",
-        "key": "v8|notify|verb|legal/policy action"
+        "sense": "to make something less severe or harmful",
+        "key": "v8|mitigate|verb|risk reduction"
       },
       {
-        "word": "outlay",
-        "lemma": "outlay",
+        "word": "lunar orbit",
+        "lemma": "lunar orbit",
         "pos": "noun",
-        "sense": "an amount of money spent on something",
-        "key": "v8|outlay|noun|financial expenditure"
+        "sense": "the path of an object around the moon",
+        "key": "v8|lunar orbit|noun|astronomy term"
       },
       {
-        "word": "budgetary support",
-        "lemma": "budgetary support",
+        "word": "emerging space capabilities",
+        "lemma": "emerging space capabilities",
+        "pos": "phrase",
+        "sense": "developing technological abilities in space exploration",
+        "key": "v8|emerging space capabilities|phrase|technological development"
+      },
+      {
+        "word": "founding nations",
+        "lemma": "founding nation",
+        "pos": "phrase",
+        "sense": "countries that were original members of an agreement or organization",
+        "key": "v8|founding nation|phrase|political membership"
+      },
+      {
+        "word": "enhancing transparency",
+        "lemma": "enhance transparency",
+        "pos": "phrase",
+        "sense": "improving openness and clarity in actions or policies",
+        "key": "v8|enhance transparency|phrase|governance principle"
+      },
+      {
+        "word": "coordination among nations",
+        "lemma": "coordination",
+        "pos": "phrase",
+        "sense": "the organized working together of different countries",
+        "key": "v8|coordination|phrase|international cooperation"
+      }
+    ]
+  },
+  "6b90ccd6025b64bad0de": {
+    "article_key": "4f5cbdc3ea5de428ea7ca909b9db914af2efd47d255cee287a3e468f8b22cc1b",
+    "requests": [
+      {
+        "word": "Conversion",
+        "lemma": "conversion",
         "pos": "noun",
-        "sense": "financial assistance provided through a government budget",
-        "key": "v8|budgetary support|noun|fiscal policy"
+        "sense": "the process of changing one type of security into another",
+        "key": "v8|conversion|noun|financial transformation"
       },
       {
-        "word": "augmentation",
-        "lemma": "augmentation",
+        "word": "Securities",
+        "lemma": "security",
         "pos": "noun",
-        "sense": "the action of making something greater by adding to it",
-        "key": "v8|augmentation|noun|capacity increase"
+        "sense": "tradable financial assets such as government bonds",
+        "key": "v8|security|noun|financial instruments"
       },
       {
-        "word": "accelerate",
+        "word": "aggregate",
+        "lemma": "aggregate",
+        "pos": "adjective",
+        "sense": "formed by combining several amounts into a single whole",
+        "key": "v8|aggregate|adjective|total sum"
+      },
+      {
+        "word": "face value",
+        "lemma": "face value",
+        "pos": "noun",
+        "sense": "the nominal value of a security as stated by the issuer",
+        "key": "v8|face value|noun|banking term"
+      },
+      {
+        "word": "Bids",
+        "lemma": "bid",
+        "pos": "noun",
+        "sense": "offers to purchase a security at a specific price",
+        "key": "v8|bid|noun|auction process"
+      },
+      {
+        "word": "auction",
+        "lemma": "auction",
+        "pos": "noun",
+        "sense": "a public sale in which goods or assets are sold to the highest bidder",
+        "key": "v8|auction|noun|trading mechanism"
+      },
+      {
+        "word": "settlement",
+        "lemma": "settlement",
+        "pos": "noun",
+        "sense": "the process of completing a transaction and transferring funds/assets",
+        "key": "v8|settlement|noun|transaction completion"
+      },
+      {
+        "word": "multiples",
+        "lemma": "multiple",
+        "pos": "noun",
+        "sense": "amounts that are products of a specific number",
+        "key": "v8|multiple|noun|mathematical quantity"
+      },
+      {
+        "word": "quoted",
+        "lemma": "quote",
+        "pos": "adjective",
+        "sense": "the price of a security as stated in a market or document",
+        "key": "v8|quote|adjective|market pricing"
+      },
+      {
+        "word": "closing price",
+        "lemma": "closing price",
+        "pos": "noun",
+        "sense": "the final price at which a security is traded during a session",
+        "key": "v8|closing price|noun|market data"
+      },
+      {
+        "word": "multiple-price based auction",
+        "lemma": "multiple-price based auction",
+        "pos": "phrase",
+        "sense": "an auction where successful bidders pay their own quoted prices",
+        "key": "v8|multiple-price based auction|phrase|auction type"
+      },
+      {
+        "word": "switch ratio",
+        "lemma": "switch ratio",
+        "pos": "noun",
+        "sense": "the ratio used to determine the amount of destination security received",
+        "key": "v8|switch ratio|noun|financial calculation"
+      },
+      {
+        "word": "rounded off",
+        "lemma": "round off",
+        "pos": "verb",
+        "sense": "to express a number to a less exact value for simplicity",
+        "key": "v8|round off|verb|mathematical rounding"
+      },
+      {
+        "word": "maturing",
+        "lemma": "mature",
+        "pos": "verb",
+        "sense": "reaching the end of a financial instrument's term",
+        "key": "v8|mature|verb|bond lifecycle"
+      },
+      {
+        "word": "re-issued",
+        "lemma": "re-issue",
+        "pos": "verb",
+        "sense": "to issue a security again or in a new form",
+        "key": "v8|re-issue|verb|asset issuance"
+      },
+      {
+        "word": "cash consideration",
+        "lemma": "cash consideration",
+        "pos": "phrase",
+        "sense": "the amount of money paid in exchange for something",
+        "key": "v8|cash consideration|phrase|legal/financial payment"
+      }
+    ]
+  },
+  "90773db524fdd6a416de": {
+    "article_key": "89718754e179dc316efc483100f7ce39ee3246b3af2d4489b2ec730224d36237",
+    "requests": [
+      {
+        "word": "annual",
+        "lemma": "annual",
+        "pos": "adjective",
+        "sense": "occurring once every year",
+        "key": "v8|annual|adjective|frequency descriptor"
+      },
+      {
+        "word": "entity-wise",
+        "lemma": "entity-wise",
+        "pos": "adverb",
+        "sense": "categorized or organized by individual legal or business entities",
+        "key": "v8|entity-wise|adverb|data organization"
+      },
+      {
+        "word": "liabilities",
+        "lemma": "liability",
+        "pos": "noun",
+        "sense": "financial obligations or debts owed by an entity",
+        "key": "v8|liability|noun|accounting term"
+      },
+      {
+        "word": "assets",
+        "lemma": "asset",
+        "pos": "noun",
+        "sense": "property or items of value owned by a person or company",
+        "key": "v8|asset|noun|accounting term"
+      },
+      {
+        "word": "maturity profile",
+        "lemma": "maturity profile",
+        "pos": "phrase",
+        "sense": "the schedule of when various financial instruments or debts become due",
+        "key": "v8|maturity profile|phrase|financial scheduling"
+      },
+      {
+        "word": "financial ratios",
+        "lemma": "financial ratio",
+        "pos": "phrase",
+        "sense": "mathematical relationships between different items in financial statements",
+        "key": "v8|financial ratio|phrase|financial analysis"
+      },
+      {
+        "word": "capital to risk weighted asset ratios",
+        "lemma": "capital to risk weighted asset ratio",
+        "pos": "phrase",
+        "sense": "a measure of a bank's capital expressed as a percentage of its risk-weighted credit exposures",
+        "key": "v8|capital to risk weighted asset ratio|phrase|banking regulation"
+      },
+      {
+        "word": "non-performing assets",
+        "lemma": "non-performing asset",
+        "pos": "phrase",
+        "sense": "loans or advances that are in default or close to being in default",
+        "key": "v8|non-performing asset|phrase|banking risk"
+      },
+      {
+        "word": "exposure",
+        "lemma": "exposure",
+        "pos": "noun",
+        "sense": "the amount of money at risk in a particular sector or investment",
+        "key": "v8|exposure|noun|financial risk"
+      },
+      {
+        "word": "contingent liabilities",
+        "lemma": "contingent liability",
+        "pos": "phrase",
+        "sense": "potential liabilities that may occur depending on the outcome of an uncertain future event",
+        "key": "v8|contingent liability|phrase|accounting term"
+      },
+      {
+        "word": "scheduled commercial banks",
+        "lemma": "scheduled commercial bank",
+        "pos": "phrase",
+        "sense": "banks included in the second schedule of the Reserve Bank of India Act",
+        "key": "v8|scheduled commercial bank|phrase|banking classification"
+      },
+      {
+        "word": "priority sector advances",
+        "lemma": "priority sector advance",
+        "pos": "phrase",
+        "sense": "loans provided to specific sectors of the economy deemed important for development",
+        "key": "v8|priority sector advance|phrase|banking policy"
+      },
+      {
+        "word": "unclaimed deposits",
+        "lemma": "unclaimed deposit",
+        "pos": "phrase",
+        "sense": "money held in bank accounts that has had no activity for a long period",
+        "key": "v8|unclaimed deposit|phrase|banking term"
+      },
+      {
+        "word": "consolidated balance sheet",
+        "lemma": "consolidated balance sheet",
+        "pos": "phrase",
+        "sense": "a financial statement that combines the assets, liabilities, and equity of a parent company and its subsidiaries",
+        "key": "v8|consolidated balance sheet|phrase|accounting term"
+      },
+      {
+        "word": "time series data",
+        "lemma": "time series data",
+        "pos": "phrase",
+        "sense": "a sequence of data points recorded at specific time intervals",
+        "key": "v8|time series data|phrase|statistical term"
+      },
+      {
+        "word": "simultaneously",
+        "lemma": "simultaneously",
+        "pos": "adverb",
+        "sense": "at the same time",
+        "key": "v8|simultaneously|adverb|temporal descriptor"
+      }
+    ]
+  },
+  "4ebbad723d37750e24b0": {
+    "article_key": "462d9c025a2bf152b9a2e501b632cb1637b44781b246c4719b055eb012307c9b",
+    "requests": [
+      {
+        "word": "compliance",
+        "lemma": "compliance",
+        "pos": "noun",
+        "sense": "the act of obeying an order, rule, or law",
+        "key": "v8|compliance|noun|legal adherence"
+      },
+      {
+        "word": "resilient",
+        "lemma": "resilient",
+        "pos": "adjective",
+        "sense": "able to withstand or recover quickly from difficult conditions",
+        "key": "v8|resilient|adjective|economic stability"
+      },
+      {
+        "word": "double-digit",
+        "lemma": "double-digit",
+        "pos": "adjective",
+        "sense": "a number from 10 to 99",
+        "key": "v8|double-digit|adjective|numerical growth"
+      },
+      {
+        "word": "balance sheet",
+        "lemma": "balance sheet",
+        "pos": "noun",
+        "sense": "a statement of the assets, liabilities, and capital of a business",
+        "key": "v8|balance sheet|noun|financial accounting"
+      },
+      {
+        "word": "sound",
+        "lemma": "sound",
+        "pos": "adjective",
+        "sense": "based on valid reason or good judgment; financially secure",
+        "key": "v8|sound|adjective|financial health"
+      },
+      {
+        "word": "asset quality",
+        "lemma": "asset quality",
+        "pos": "noun",
+        "sense": "the creditworthiness of a bank's loan portfolio",
+        "key": "v8|asset quality|noun|banking metric"
+      },
+      {
+        "word": "capital buffers",
+        "lemma": "capital buffer",
+        "pos": "noun",
+        "sense": "extra capital held by banks to absorb losses",
+        "key": "v8|capital buffer|noun|regulatory capital"
+      },
+      {
+        "word": "scheduled commercial banks",
+        "lemma": "scheduled commercial bank",
+        "pos": "noun",
+        "sense": "banks included in the second schedule of the Reserve Bank of India Act",
+        "key": "v8|scheduled commercial bank|noun|banking sector"
+      },
+      {
+        "word": "accelerated",
         "lemma": "accelerate",
         "pos": "verb",
-        "sense": "to increase the speed or rate of something",
-        "key": "v8|accelerate|verb|process improvement"
+        "sense": "to increase in speed or rate",
+        "key": "v8|accelerate|verb|growth rate"
       },
       {
-        "word": "collaboration",
-        "lemma": "collaboration",
+        "word": "capital to risk-weighted assets ratio",
+        "lemma": "capital to risk-weighted assets ratio",
         "pos": "noun",
-        "sense": "the action of working with someone to produce something",
-        "key": "v8|collaboration|noun|professional cooperation"
+        "sense": "a measure of a bank's capital expressed as a percentage of its risk-weighted credit exposures",
+        "key": "v8|capital to risk-weighted assets ratio|noun|banking regulation"
       },
       {
-        "word": "consultancy",
-        "lemma": "consultancy",
+        "word": "gross non-performing assets",
+        "lemma": "gross non-performing asset",
         "pos": "noun",
-        "sense": "the provision of expert advice",
-        "key": "v8|consultancy|noun|professional services"
+        "sense": "loans or advances that are in default or close to being in default",
+        "key": "v8|gross non-performing asset|noun|credit risk"
       },
       {
-        "word": "hands-on guidance",
-        "lemma": "hands-on guidance",
+        "word": "multi-decadal",
+        "lemma": "multi-decadal",
+        "pos": "adjective",
+        "sense": "spanning or lasting for several decades",
+        "key": "v8|multi-decadal|adjective|time period"
+      },
+      {
+        "word": "profitability",
+        "lemma": "profitability",
+        "pos": "noun",
+        "sense": "the degree to which a business or activity yields profit or profit relative to costs",
+        "key": "v8|profitability|noun|financial performance"
+      },
+      {
+        "word": "robust",
+        "lemma": "robust",
+        "pos": "adjective",
+        "sense": "strong and healthy; vigorous",
+        "key": "v8|robust|adjective|economic strength"
+      },
+      {
+        "word": "return on assets",
+        "lemma": "return on assets",
+        "pos": "noun",
+        "sense": "an indicator of how profitable a company is relative to its total assets",
+        "key": "v8|return on assets|noun|financial metric"
+      },
+      {
+        "word": "return on equity",
+        "lemma": "return on equity",
+        "pos": "noun",
+        "sense": "a measure of financial performance calculated by dividing net income by shareholders' equity",
+        "key": "v8|return on equity|noun|financial metric"
+      },
+      {
+        "word": "annualised",
+        "lemma": "annualise",
+        "pos": "adjective",
+        "sense": "calculated or expressed on an annual basis",
+        "key": "v8|annualise|adjective|financial calculation"
+      },
+      {
+        "word": "urban co-operative banks",
+        "lemma": "urban co-operative bank",
+        "pos": "noun",
+        "sense": "banks owned and operated by their members in urban areas",
+        "key": "v8|urban co-operative bank|noun|banking sector"
+      },
+      {
+        "word": "non-banking financial companies",
+        "lemma": "non-banking financial company",
+        "pos": "noun",
+        "sense": "financial institutions that do not hold a full banking license",
+        "key": "v8|non-banking financial company|noun|financial sector"
+      },
+      {
+        "word": "coupled with",
+        "lemma": "couple with",
         "pos": "phrase",
-        "sense": "practical, direct instruction or help",
-        "key": "v8|hands-on guidance|phrase|technical training"
-      },
+        "sense": "combined with or joined with",
+        "key": "v8|couple with|phrase|conjunction"
+      }
+    ]
+  },
+  "952fcf40c3e34613f6ca": {
+    "article_key": "a365ef7d68cf5f5aefe5a880e227e166c58b1d5c8596ced07ad71a0fac7c6787",
+    "requests": [
       {
-        "word": "skilling",
-        "lemma": "skilling",
+        "word": "Auction",
+        "lemma": "auction",
         "pos": "noun",
-        "sense": "the process of learning new skills",
-        "key": "v8|skilling|noun|workforce development"
+        "sense": "a public sale in which goods or assets are sold to the highest bidder",
+        "key": "v8|auction|noun|financial transaction"
       },
       {
-        "word": "metallurgical",
-        "lemma": "metallurgical",
-        "pos": "adjective",
-        "sense": "relating to the branch of science concerned with metals",
-        "key": "v8|metallurgical|adjective|scientific field"
+        "word": "Dated Securities",
+        "lemma": "dated securities",
+        "pos": "phrase",
+        "sense": "debt instruments with a specific maturity date",
+        "key": "v8|dated securities|phrase|financial instrument"
       },
       {
-        "word": "indigenous technologies",
-        "lemma": "indigenous technology",
+        "word": "re-issue",
+        "lemma": "re-issue",
         "pos": "noun",
-        "sense": "technologies developed within a particular country",
-        "key": "v8|indigenous technology|noun|national development"
+        "sense": "the act of issuing a security again",
+        "key": "v8|re-issue|noun|financial process"
       },
       {
-        "word": "import-dependent",
-        "lemma": "import-dependent",
-        "pos": "adjective",
-        "sense": "relying on foreign countries for goods or services",
-        "key": "v8|import-dependent|adjective|economic status"
+        "word": "notified amount",
+        "lemma": "notified amount",
+        "pos": "phrase",
+        "sense": "the specific sum of money officially announced for sale",
+        "key": "v8|notified amount|phrase|economic term"
       },
       {
-        "word": "strengthen",
-        "lemma": "strengthen",
+        "word": "retain",
+        "lemma": "retain",
         "pos": "verb",
-        "sense": "to make something stronger or more effective",
-        "key": "v8|strengthen|verb|capacity building"
+        "sense": "to keep possession of something",
+        "key": "v8|retain|verb|general action"
       },
       {
-        "word": "ecosystem",
-        "lemma": "ecosystem",
+        "word": "additional subscription",
+        "lemma": "additional subscription",
+        "pos": "phrase",
+        "sense": "extra amount of securities requested by investors beyond the initial offer",
+        "key": "v8|additional subscription|phrase|investment term"
+      },
+      {
+        "word": "multiple price method",
+        "lemma": "multiple price method",
+        "pos": "phrase",
+        "sense": "an auction mechanism where successful bidders pay different prices based on their bids",
+        "key": "v8|multiple price method|phrase|auction mechanism"
+      },
+      {
+        "word": "competitive bids",
+        "lemma": "competitive bid",
+        "pos": "phrase",
+        "sense": "bids where the price is determined by the market competition",
+        "key": "v8|competitive bid|phrase|financial bidding"
+      },
+      {
+        "word": "non-competitive bids",
+        "lemma": "non-competitive bid",
+        "pos": "phrase",
+        "sense": "bids where the price is predetermined rather than negotiated through competition",
+        "key": "v8|non-competitive bid|phrase|financial bidding"
+      },
+      {
+        "word": "electronic format",
+        "lemma": "electronic format",
+        "pos": "phrase",
+        "sense": "data presented in a digital rather than physical form",
+        "key": "v8|electronic format|phrase|technical format"
+      },
+      {
+        "word": "successful bidders",
+        "lemma": "successful bidder",
+        "pos": "phrase",
+        "sense": "entities that have won the auction by meeting the required criteria",
+        "key": "v8|successful bidder|phrase|auction participants"
+      },
+      {
+        "word": "underwriting",
+        "lemma": "underwrite",
         "pos": "noun",
-        "sense": "a complex network or interconnected system",
-        "key": "v8|ecosystem|noun|industrial environment"
+        "sense": "the process of guaranteeing the sale of a security",
+        "key": "v8|underwrite|noun|financial service"
+      },
+      {
+        "word": "Primary Dealers",
+        "lemma": "primary dealer",
+        "pos": "phrase",
+        "sense": "financial institutions authorized to participate in government security auctions",
+        "key": "v8|primary dealer|phrase|financial institution"
+      },
+      {
+        "word": "eligible",
+        "lemma": "eligible",
+        "pos": "adjective",
+        "sense": "having the right to do or obtain something",
+        "key": "v8|eligible|adjective|legal status"
+      },
+      {
+        "word": "commencing",
+        "lemma": "commence",
+        "pos": "verb",
+        "sense": "beginning or starting",
+        "key": "v8|commence|verb|temporal term"
+      },
+      {
+        "word": "nominal",
+        "lemma": "nominal",
+        "pos": "adjective",
+        "sense": "relating to the face value of a security",
+        "key": "v8|nominal|adjective|financial value"
+      },
+      {
+        "word": "allotted",
+        "lemma": "allot",
+        "pos": "verb",
+        "sense": "distributed or assigned as a share",
+        "key": "v8|allot|verb|distribution process"
+      },
+      {
+        "word": "institutions",
+        "lemma": "institution",
+        "pos": "noun",
+        "sense": "large organizations, typically financial ones",
+        "key": "v8|institution|noun|economic entity"
+      },
+      {
+        "word": "Non-Residents",
+        "lemma": "non-resident",
+        "pos": "noun",
+        "sense": "individuals or entities not residing in the country of the security",
+        "key": "v8|non-resident|noun|legal status"
+      },
+      {
+        "word": "subject to",
+        "lemma": "subject to",
+        "pos": "phrase",
+        "sense": "conditional upon or governed by certain rules",
+        "key": "v8|subject to|phrase|legal condition"
+      },
+      {
+        "word": "guidelines",
+        "lemma": "guideline",
+        "pos": "noun",
+        "sense": "official rules or instructions",
+        "key": "v8|guideline|noun|policy term"
+      },
+      {
+        "word": "Repayment",
+        "lemma": "repayment",
+        "pos": "noun",
+        "sense": "the act of paying back money",
+        "key": "v8|repayment|noun|financial term"
+      },
+      {
+        "word": "Settlement Date",
+        "lemma": "settlement date",
+        "pos": "phrase",
+        "sense": "the date on which a transaction is finalized and funds are transferred",
+        "key": "v8|settlement date|phrase|financial term"
       }
     ]
   }

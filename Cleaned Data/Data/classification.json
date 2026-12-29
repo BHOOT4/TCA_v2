@@ -1,55 +1,175 @@
 {
-  "sha256": "7c994572f1042f9c221942874f3689dbe45712641bcc166db62b0b6dd835359c",
+  "sha256": "7d32716d977ac62901603ba2eb471c97c2d62cb0e970cc82251f4af240cc68df",
   "scores": {
-    "5418b6f75e844c1d1591": {
-      "id": "5418b6f75e844c1d1591",
-      "upsc": 75,
-      "banking": 70,
-      "ssc": 70,
-      "category": "Economy/Industrial Growth",
-      "eligible": true,
-      "event": "Growth in India's Capital Goods sector production and exports (2019-2025)",
-      "entity": "Capital Goods Sector India"
-    },
     "285409cb3a1a9e482721": {
       "id": "285409cb3a1a9e482721",
-      "upsc": 0,
+      "upsc": 20,
       "banking": 0,
-      "ssc": 0,
-      "category": "Science/Astronomy",
-      "eligible": false,
-      "event": "Moon Corona and Halo phenomenon observation",
+      "ssc": 20,
+      "category": "Science",
+      "eligible": true,
+      "event": "Atmospheric optical phenomena (Moon Corona and Halos), Dec 2026",
       "entity": "Moon"
     },
     "1f9cbf386e503c2b0cca": {
       "id": "1f9cbf386e503c2b0cca",
-      "upsc": 0,
+      "upsc": 30,
       "banking": 0,
-      "ssc": 0,
-      "category": "Science/Geography",
-      "eligible": false,
-      "event": "Satellite imagery analysis of Bear River, USA",
+      "ssc": 30,
+      "category": "Geography/Science",
+      "eligible": true,
+      "event": "Landsat 9 satellite imagery of Bear River floodplain, Sept 2026",
       "entity": "NASA Earth Observatory"
     },
     "e04410d5b0f6b77e309a": {
       "id": "e04410d5b0f6b77e309a",
-      "upsc": 0,
+      "upsc": 20,
       "banking": 0,
-      "ssc": 0,
-      "category": "Science/Astronomy",
-      "eligible": false,
-      "event": "Geminid Meteor Shower observation",
-      "entity": "Asteroid 3200 Phaethon"
+      "ssc": 20,
+      "category": "Science",
+      "eligible": true,
+      "event": "Geminid Meteor Shower observation, Dec 2026",
+      "entity": "3200 Phaethon"
     },
-    "0d6532f1a7a839a6e37c": {
-      "id": "0d6532f1a7a839a6e37c",
+    "952fcf40c3e34613f6ca": {
+      "id": "952fcf40c3e34613f6ca",
+      "upsc": 60,
+      "banking": 85,
+      "ssc": 75,
+      "category": "Economy/Banking",
+      "eligible": true,
+      "event": "Auction of Government of India Dated Securities worth ₹36,000 crore, Jan 2027",
+      "entity": "Reserve Bank of India"
+    },
+    "6b90ccd6025b64bad0de": {
+      "id": "6b90ccd6025b64bad0de",
+      "upsc": 55,
+      "banking": 70,
+      "ssc": 65,
+      "category": "Economy/Banking",
+      "eligible": true,
+      "event": "Conversion/Switch of State Government Securities worth ₹14,050 crore, Dec 2026",
+      "entity": "State Government Securities"
+    },
+    "bce4f70bda5018868201": {
+      "id": "bce4f70bda5018868201",
       "upsc": 0,
-      "banking": 0,
+      "banking": 40,
       "ssc": 0,
-      "category": "Art/History",
+      "category": "Banking Regulation",
       "eligible": false,
-      "event": "Artistic analysis of Jean-François Millet's painting",
-      "entity": "Jean-François Millet"
+      "event": "Monetary penalty on Allahabad District Co-operative Bank, Dec 2026",
+      "entity": "Allahabad District Co-operative Bank Ltd"
+    },
+    "cb817a09c3915a40a769": {
+      "id": "cb817a09c3915a40a769",
+      "upsc": 15,
+      "banking": 20,
+      "ssc": 10,
+      "category": "Regulatory Action",
+      "eligible": false,
+      "event": "Monetary penalty on Udhamsinghnagar District Cooperative Bank for KYC non-compliance",
+      "entity": "Udhamsinghnagar District Cooperative Bank Ltd"
+    },
+    "a2ebae92ba160cdee37b": {
+      "id": "a2ebae92ba160cdee37b",
+      "upsc": 15,
+      "banking": 20,
+      "ssc": 10,
+      "category": "Regulatory Action",
+      "eligible": false,
+      "event": "Monetary penalty on Wardha District Central Co-operative Bank for KYC non-compliance",
+      "entity": "Wardha District Central Co-operative Bank Ltd"
+    },
+    "197475dbad06de3bc069": {
+      "id": "197475dbad06de3bc069",
+      "upsc": 10,
+      "banking": 15,
+      "ssc": 5,
+      "category": "Regulatory Action",
+      "eligible": false,
+      "event": "Monetary penalty on UP Money Limited for statutory contravention",
+      "entity": "UP Money Limited"
+    },
+    "486a70e28095eb015f96": {
+      "id": "486a70e28095eb015f96",
+      "upsc": 15,
+      "banking": 20,
+      "ssc": 10,
+      "category": "Regulatory Action",
+      "eligible": false,
+      "event": "Monetary penalty on Vishwakalyan Sahakara Bank for late submission of accounts",
+      "entity": "Vishwakalyan Sahakara Bank Niyamit Co-operative Bank Limited"
+    },
+    "90773db524fdd6a416de": {
+      "id": "90773db524fdd6a416de",
+      "upsc": 85,
+      "banking": 95,
+      "ssc": 75,
+      "category": "Report/Publication",
+      "eligible": true,
+      "event": "Release of Statistical Tables Relating to Banks in India 2025-26",
+      "entity": "Reserve Bank of India"
+    },
+    "4ebbad723d37750e24b0": {
+      "id": "4ebbad723d37750e24b0",
+      "upsc": 85,
+      "banking": 95,
+      "ssc": 80,
+      "category": "Reports & Economic Indicators",
+      "eligible": true,
+      "event": "RBI releases Report on Trend and Progress of Banking in India 2025-26",
+      "entity": "Reserve Bank of India"
+    },
+    "77294fd068944534aed3": {
+      "id": "77294fd068944534aed3",
+      "upsc": 40,
+      "banking": 0,
+      "ssc": 20,
+      "category": "Science & Astronomy",
+      "eligible": false,
+      "event": "NASA James Webb Space Telescope image of Uranus rings and moons",
+      "entity": "NASA"
+    },
+    "a0cefe0d34f3a438a95b": {
+      "id": "a0cefe0d34f3a438a95b",
+      "upsc": 30,
+      "banking": 0,
+      "ssc": 10,
+      "category": "Science & Earth Observation",
+      "eligible": false,
+      "event": "NASA Earth Observatory satellite imagery of Iceland lava field",
+      "entity": "NASA"
+    },
+    "01733e69ea2847a02773": {
+      "id": "01733e69ea2847a02773",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 50,
+      "category": "International Relations & Space Policy",
+      "eligible": true,
+      "event": "Expansion of Artemis Accords signatories to 79 nations",
+      "entity": "Artemis Accords"
+    },
+    "54a1067bace669f93807": {
+      "id": "54a1067bace669f93807",
+      "upsc": 55,
+      "banking": 0,
+      "ssc": 30,
+      "category": "Science & Technology",
+      "eligible": false,
+      "event": "NASA CSDA Program evaluation of commercial satellite data",
+      "entity": "NASA"
+    },
+    "ce054c200a0b2cd3da43": {
+      "id": "ce054c200a0b2cd3da43",
+      "upsc": 35,
+      "banking": 0,
+      "ssc": 15,
+      "category": "Science & Astronomy",
+      "eligible": false,
+      "event": "James Webb Space Telescope observation of NGC 602 star cluster",
+      "entity": "James Webb Space Telescope"
     }
   }
 }

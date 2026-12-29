@@ -15576,5 +15576,1009 @@
     "antonyms": [],
     "antonym_status": "fewer_genuine_equivalents",
     "synonym_status": "complete"
+  },
+  "v8|annualise|adjective|financial calculation": {
+    "hindi_meaning": "वार्षिक आधार पर गणना किया गया",
+    "english_meaning": "calculated or expressed on an annual basis",
+    "synonyms": [
+      "yearly",
+      "per annum"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|urban co-operative bank|noun|banking sector": {
+    "hindi_meaning": "शहरी सहकारी बैंक",
+    "english_meaning": "banks owned and operated by their members in urban areas",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|non-banking financial company|noun|financial sector": {
+    "hindi_meaning": "गैर-बैंकिंग वित्तीय कंपनियां",
+    "english_meaning": "financial institutions that do not hold a full banking license",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|couple with|phrase|conjunction": {
+    "hindi_meaning": "के साथ मिलकर",
+    "english_meaning": "combined with or joined with",
+    "synonyms": [
+      "along with",
+      "combined with",
+      "linked with"
+    ],
+    "antonyms": [
+      "separated from",
+      "detached from"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|annual|adjective|frequency descriptor": {
+    "hindi_meaning": "वार्षिक",
+    "english_meaning": "occurring once every year",
+    "synonyms": [
+      "yearly",
+      "anniversary",
+      "perennial"
+    ],
+    "antonyms": [
+      "daily",
+      "monthly",
+      "weekly"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|entity-wise|adverb|data organization": {
+    "hindi_meaning": "इकाई के अनुसार",
+    "english_meaning": "categorized or organized by individual legal or business entities",
+    "synonyms": [
+      "entity by entity",
+      "individually"
+    ],
+    "antonyms": [
+      "aggregate",
+      "collectively"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|maturity profile|phrase|financial scheduling": {
+    "hindi_meaning": "परिपक्वता प्रोफ़ाइल",
+    "english_meaning": "the schedule of when various financial instruments or debts become due",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|financial ratio|phrase|financial analysis": {
+    "hindi_meaning": "वित्तीय अनुपात",
+    "english_meaning": "mathematical relationships between different items in financial statements",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|compliance|noun|legal adherence": {
+    "hindi_meaning": "अनुपालन",
+    "english_meaning": "the act of obeying an order, rule, or law",
+    "synonyms": [
+      "adherence",
+      "conformity",
+      "obedience"
+    ],
+    "antonyms": [
+      "defiance",
+      "noncompliance",
+      "resistance"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|resilient|adjective|economic stability": {
+    "hindi_meaning": "लचीला या पुनरुत्थानशील",
+    "english_meaning": "able to withstand or recover quickly from difficult conditions",
+    "synonyms": [
+      "tough",
+      "buoyant"
+    ],
+    "antonyms": [
+      "fragile",
+      "vulnerable",
+      "brittle"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|double-digit|adjective|numerical growth": {
+    "hindi_meaning": "दो अंकों वाला",
+    "english_meaning": "a number from 10 to 99",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|balance sheet|noun|financial accounting": {
+    "hindi_meaning": "तुलन पत्र",
+    "english_meaning": "a statement of the assets, liabilities, and capital of a business",
+    "synonyms": [
+      "financial statement",
+      "statement of financial position",
+      "balance"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|sound|adjective|financial health": {
+    "hindi_meaning": "ठोस या सुरक्षित",
+    "english_meaning": "based on valid reason or good judgment; financially secure",
+    "synonyms": [
+      "stable",
+      "robust",
+      "reliable"
+    ],
+    "antonyms": [
+      "unstable",
+      "flawed",
+      "precarious"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|asset quality|noun|banking metric": {
+    "hindi_meaning": "परिसंपत्ति गुणवत्ता",
+    "english_meaning": "the creditworthiness of a bank's loan portfolio",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|capital buffer|noun|regulatory capital": {
+    "hindi_meaning": "पूंजीगत बफर",
+    "english_meaning": "extra capital held by banks to absorb losses",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|scheduled commercial bank|noun|banking sector": {
+    "hindi_meaning": "अनुसूचित वाणिज्यिक बैंक",
+    "english_meaning": "banks included in the second schedule of the Reserve Bank of India Act",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|eligible|adjective|legal status": {
+    "hindi_meaning": "पात्र, योग्य",
+    "english_meaning": "having the right to do or obtain something",
+    "synonyms": [
+      "qualified",
+      "entitled"
+    ],
+    "antonyms": [
+      "ineligible",
+      "unqualified",
+      "unfit"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|commence|verb|temporal term": {
+    "hindi_meaning": "आरंभ करना, शुरू करना",
+    "english_meaning": "beginning or starting",
+    "synonyms": [
+      "starting",
+      "initiating",
+      "launching"
+    ],
+    "antonyms": [
+      "concluding",
+      "terminating",
+      "ending"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|allot|verb|distribution process": {
+    "hindi_meaning": "आवंटित, विभाजित",
+    "english_meaning": "distributed or assigned as a share",
+    "synonyms": [
+      "assigned",
+      "allocated",
+      "apportioned"
+    ],
+    "antonyms": [
+      "withheld",
+      "retained",
+      "withdrawn"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|institution|noun|economic entity": {
+    "hindi_meaning": "संस्थाएं",
+    "english_meaning": "large organizations, typically financial ones",
+    "synonyms": [
+      "organizations",
+      "establishments",
+      "entities"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|subject to|phrase|legal condition": {
+    "hindi_meaning": "के अधीन, के अनुपालन में",
+    "english_meaning": "conditional upon or governed by certain rules",
+    "synonyms": [
+      "contingent on",
+      "dependent on",
+      "conditional"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|guideline|noun|policy term": {
+    "hindi_meaning": "दिशानिर्देश, नियम",
+    "english_meaning": "official rules or instructions",
+    "synonyms": [
+      "directives",
+      "regulations",
+      "instructions"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|repayment|noun|financial term": {
+    "hindi_meaning": "पुनर्भुगतान, ऋण चुकाना",
+    "english_meaning": "the act of paying back money",
+    "synonyms": [
+      "reimbursement",
+      "restitution",
+      "remittance"
+    ],
+    "antonyms": [
+      "payment",
+      "expenditure",
+      "disbursement"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|settlement date|phrase|financial term": {
+    "hindi_meaning": "निपटान तिथि",
+    "english_meaning": "the date on which a transaction is finalized and funds are transferred",
+    "synonyms": [
+      "closing date",
+      "completion date",
+      "transaction date"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|time series data|phrase|statistical term": {
+    "hindi_meaning": "समय श्रृंखला डेटा",
+    "english_meaning": "a sequence of data points recorded at specific time intervals",
+    "synonyms": [
+      "chronological data",
+      "temporal data",
+      "sequential data"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|simultaneously|adverb|temporal descriptor": {
+    "hindi_meaning": "एक साथ",
+    "english_meaning": "at the same time",
+    "synonyms": [
+      "concurrently",
+      "coincidentally"
+    ],
+    "antonyms": [
+      "sequentially",
+      "separately",
+      "successively"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|re-issue|noun|financial process": {
+    "hindi_meaning": "पुनः जारी करना",
+    "english_meaning": "the act of issuing a security again",
+    "synonyms": [
+      "republication",
+      "reissuance",
+      "renewal"
+    ],
+    "antonyms": [
+      "withdrawal",
+      "cancellation",
+      "revocation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|retain|verb|general action": {
+    "hindi_meaning": "बनाए रखना",
+    "english_meaning": "to keep possession of something",
+    "synonyms": [
+      "maintain",
+      "preserve",
+      "keep"
+    ],
+    "antonyms": [
+      "lose",
+      "relinquish",
+      "discard"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|competitive bid|phrase|financial bidding": {
+    "hindi_meaning": "प्रतिस्पर्धी बोलियाँ",
+    "english_meaning": "bids where the price is determined by the market competition",
+    "synonyms": [
+      "competitive tenders",
+      "market bids",
+      "contested bids"
+    ],
+    "antonyms": [
+      "non-competitive bids",
+      "sole-source bids",
+      "direct awards"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|non-competitive bid|phrase|financial bidding": {
+    "hindi_meaning": "गैर-प्रतिस्पर्धी बोलियाँ",
+    "english_meaning": "bids where the price is predetermined rather than negotiated through competition",
+    "synonyms": [
+      "non-competitive tenders",
+      "direct bids",
+      "fixed-price bids"
+    ],
+    "antonyms": [
+      "competitive bids",
+      "auction bids",
+      "contested bids"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|electronic format|phrase|technical format": {
+    "hindi_meaning": "इलेक्ट्रॉनिक प्रारूप",
+    "english_meaning": "data presented in a digital rather than physical form",
+    "synonyms": [
+      "digital format",
+      "machine-readable format",
+      "soft copy"
+    ],
+    "antonyms": [
+      "physical format",
+      "hard copy",
+      "analog format"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|successful bidder|phrase|auction participants": {
+    "hindi_meaning": "सफल बोलीदाता",
+    "english_meaning": "entities that have won the auction by meeting the required criteria",
+    "synonyms": [
+      "winning bidders",
+      "successful tenderers",
+      "awardees"
+    ],
+    "antonyms": [
+      "unsuccessful bidders",
+      "failed bidders",
+      "rejected applicants"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|capital to risk weighted asset ratio|phrase|banking regulation": {
+    "hindi_meaning": "पूंजी से जोखिम भारित संपत्ति अनुपात",
+    "english_meaning": "a measure of a bank's capital expressed as a percentage of its risk-weighted credit exposures",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|non-performing asset|phrase|banking risk": {
+    "hindi_meaning": "गैर-निष्पादित परिसंपत्तियां",
+    "english_meaning": "loans or advances that are in default or close to being in default",
+    "synonyms": [
+      "bad loans",
+      "defaulted assets",
+      "non-performing loans"
+    ],
+    "antonyms": [
+      "performing assets",
+      "performing loans"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|exposure|noun|financial risk": {
+    "hindi_meaning": "जोखिम की मात्रा / जोखिम का सामना",
+    "english_meaning": "the amount of money at risk in a particular sector or investment",
+    "synonyms": [
+      "vulnerability",
+      "risk",
+      "uncertainty"
+    ],
+    "antonyms": [
+      "protection",
+      "security",
+      "immunity"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|contingent liability|phrase|accounting term": {
+    "hindi_meaning": "आकस्मिक देनदारियां",
+    "english_meaning": "potential liabilities that may occur depending on the outcome of an uncertain future event",
+    "synonyms": [
+      "potential liabilities",
+      "conditional liabilities"
+    ],
+    "antonyms": [
+      "certain liabilities",
+      "fixed liabilities",
+      "actual liabilities"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|scheduled commercial bank|phrase|banking classification": {
+    "hindi_meaning": "अनुसूचित वाणिज्यिक बैंक",
+    "english_meaning": "banks included in the second schedule of the Reserve Bank of India Act",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|priority sector advance|phrase|banking policy": {
+    "hindi_meaning": "प्राथमिकता प्राप्त क्षेत्र के अग्रिम",
+    "english_meaning": "loans provided to specific sectors of the economy deemed important for development",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|unclaimed deposit|phrase|banking term": {
+    "hindi_meaning": "लावारिस जमा",
+    "english_meaning": "money held in bank accounts that has had no activity for a long period",
+    "synonyms": [
+      "unclaimed funds",
+      "dormant deposits",
+      "unclaimed balances"
+    ],
+    "antonyms": [
+      "active accounts",
+      "claimed deposits",
+      "active deposits"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|consolidated balance sheet|phrase|accounting term": {
+    "hindi_meaning": "समेकित तुलन पत्रक",
+    "english_meaning": "a financial statement that combines the assets, liabilities, and equity of a parent company and its subsidiaries",
+    "synonyms": [
+      "combined balance sheet",
+      "aggregate balance sheet",
+      "unified balance sheet"
+    ],
+    "antonyms": [
+      "separate balance sheet",
+      "individual balance sheet",
+      "standalone balance sheet"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|accelerate|verb|growth rate": {
+    "hindi_meaning": "तेजी लाना",
+    "english_meaning": "to increase in speed or rate",
+    "synonyms": [
+      "speed up",
+      "hasten",
+      "expedite"
+    ],
+    "antonyms": [
+      "decelerate",
+      "slow",
+      "delay"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|capital to risk-weighted assets ratio|noun|banking regulation": {
+    "hindi_meaning": "पूंजी से जोखिम-भारित संपत्ति अनुपात",
+    "english_meaning": "a measure of a bank's capital expressed as a percentage of its risk-weighted credit exposures",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|gross non-performing asset|noun|credit risk": {
+    "hindi_meaning": "सकल गैर-निष्पादित परिसंपत्तियां",
+    "english_meaning": "loans or advances that are in default or close to being in default",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|multi-decadal|adjective|time period": {
+    "hindi_meaning": "बहु-दशकीय",
+    "english_meaning": "spanning or lasting for several decades",
+    "synonyms": [
+      "decadal",
+      "long-term",
+      "protracted"
+    ],
+    "antonyms": [
+      "short-term",
+      "ephemeral",
+      "brief"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|profitability|noun|financial performance": {
+    "hindi_meaning": "लाभप्रदता",
+    "english_meaning": "the degree to which a business or activity yields profit or profit relative to costs",
+    "synonyms": [
+      "yield",
+      "remunerativeness"
+    ],
+    "antonyms": [
+      "unprofitability",
+      "loss",
+      "insolvency"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|robust|adjective|economic strength": {
+    "hindi_meaning": "मजबूत",
+    "english_meaning": "strong and healthy; vigorous",
+    "synonyms": [
+      "sturdy",
+      "resilient",
+      "vigorous"
+    ],
+    "antonyms": [
+      "weak",
+      "frail",
+      "feeble"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|return on assets|noun|financial metric": {
+    "hindi_meaning": "परिसंपत्तियों पर प्रतिफल",
+    "english_meaning": "an indicator of how profitable a company is relative to its total assets",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|return on equity|noun|financial metric": {
+    "hindi_meaning": "इक्विटी पर प्रतिफल",
+    "english_meaning": "a measure of financial performance calculated by dividing net income by shareholders' equity",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|face value|noun|banking term": {
+    "hindi_meaning": "अंकित मूल्य",
+    "english_meaning": "the nominal value of a security as stated by the issuer",
+    "synonyms": [
+      "nominal value",
+      "par value",
+      "stated value"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|bid|noun|auction process": {
+    "hindi_meaning": "बोली",
+    "english_meaning": "offers to purchase a security at a specific price",
+    "synonyms": [
+      "offers",
+      "tenders",
+      "proposals"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|auction|noun|trading mechanism": {
+    "hindi_meaning": "नीलाम",
+    "english_meaning": "a public sale in which goods or assets are sold to the highest bidder",
+    "synonyms": [
+      "public sale",
+      "vendue",
+      "clearance"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|settlement|noun|transaction completion": {
+    "hindi_meaning": "निपटान",
+    "english_meaning": "the process of completing a transaction and transferring funds/assets",
+    "synonyms": [
+      "completion",
+      "resolution",
+      "liquidation"
+    ],
+    "antonyms": [
+      "dispute",
+      "unsettled state"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|multiple|noun|mathematical quantity": {
+    "hindi_meaning": "गुणज",
+    "english_meaning": "amounts that are products of a specific number",
+    "synonyms": [
+      "factors",
+      "products",
+      "multiplicands"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|quote|adjective|market pricing": {
+    "hindi_meaning": "उद्धृत",
+    "english_meaning": "the price of a security as stated in a market or document",
+    "synonyms": [
+      "stated",
+      "cited",
+      "enumerated"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|closing price|noun|market data": {
+    "hindi_meaning": "समापन मूल्य",
+    "english_meaning": "the final price at which a security is traded during a session",
+    "synonyms": [
+      "closing rate",
+      "final price",
+      "end price"
+    ],
+    "antonyms": [
+      "opening price"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|multiple-price based auction|phrase|auction type": {
+    "hindi_meaning": "बहु-मूल्य आधारित नीलामी",
+    "english_meaning": "an auction where successful bidders pay their own quoted prices",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|switch ratio|noun|financial calculation": {
+    "hindi_meaning": "स्विच अनुपात",
+    "english_meaning": "the ratio used to determine the amount of destination security received",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|round off|verb|mathematical rounding": {
+    "hindi_meaning": "पूर्णांकित करना",
+    "english_meaning": "to express a number to a less exact value for simplicity",
+    "synonyms": [
+      "approximate",
+      "simplify",
+      "estimate"
+    ],
+    "antonyms": [
+      "specify",
+      "detail",
+      "precisely define"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|mature|verb|bond lifecycle": {
+    "hindi_meaning": "परिपक्व होना",
+    "english_meaning": "reaching the end of a financial instrument's term",
+    "synonyms": [
+      "expire",
+      "vest",
+      "ripen"
+    ],
+    "antonyms": [
+      "commence",
+      "originate",
+      "begin"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|re-issue|verb|asset issuance": {
+    "hindi_meaning": "पुनः जारी करना",
+    "english_meaning": "to issue a security again or in a new form",
+    "synonyms": [
+      "reprint",
+      "reproduce",
+      "republish"
+    ],
+    "antonyms": [
+      "withdraw",
+      "cancel",
+      "retract"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|cash consideration|phrase|legal/financial payment": {
+    "hindi_meaning": "नकद प्रतिफल",
+    "english_meaning": "the amount of money paid in exchange for something",
+    "synonyms": [
+      "cash payment",
+      "monetary compensation",
+      "liquid consideration"
+    ],
+    "antonyms": [
+      "barter",
+      "asset exchange",
+      "non-cash consideration"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|lunar orbit|noun|astronomy term": {
+    "hindi_meaning": "चंद्र कक्षा",
+    "english_meaning": "the path of an object around the moon",
+    "synonyms": [
+      "lunar trajectory",
+      "moon orbit"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|emerging space capabilities|phrase|technological development": {
+    "hindi_meaning": "उभरती अंतरिक्ष क्षमताएं",
+    "english_meaning": "developing technological abilities in space exploration",
+    "synonyms": [
+      "developing space technologies",
+      "nascent space abilities"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|founding nation|phrase|political membership": {
+    "hindi_meaning": "संस्थापक राष्ट्र",
+    "english_meaning": "countries that were original members of an agreement or organization",
+    "synonyms": [
+      "charter members",
+      "constituent nations",
+      "original members"
+    ],
+    "antonyms": [
+      "adherent nations",
+      "successor states"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|enhance transparency|phrase|governance principle": {
+    "hindi_meaning": "पारदर्शिता बढ़ाना",
+    "english_meaning": "improving openness and clarity in actions or policies",
+    "synonyms": [
+      "increasing openness",
+      "improving clarity",
+      "promoting accountability"
+    ],
+    "antonyms": [
+      "obscuring details",
+      "reducing openness",
+      "increasing secrecy"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|coordination|phrase|international cooperation": {
+    "hindi_meaning": "राष्ट्रों के बीच समन्वय",
+    "english_meaning": "the organized working together of different countries",
+    "synonyms": [
+      "international cooperation",
+      "global collaboration",
+      "multilateral coordination"
+    ],
+    "antonyms": [
+      "international discord",
+      "nationalistic friction",
+      "disunity"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|conversion|noun|financial transformation": {
+    "hindi_meaning": "परिवर्तन",
+    "english_meaning": "the process of changing one type of security into another",
+    "synonyms": [
+      "transformation",
+      "alteration",
+      "transition"
+    ],
+    "antonyms": [
+      "stagnation",
+      "preservation",
+      "fixation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|security|noun|financial instruments": {
+    "hindi_meaning": "प्रतिभूतियां",
+    "english_meaning": "tradable financial assets such as government bonds",
+    "synonyms": [
+      "financial instruments",
+      "stocks",
+      "bonds"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|aggregate|adjective|total sum": {
+    "hindi_meaning": "कुल / समग्र",
+    "english_meaning": "formed by combining several amounts into a single whole",
+    "synonyms": [
+      "total",
+      "cumulative",
+      "combined"
+    ],
+    "antonyms": [
+      "individual",
+      "separate",
+      "fragmented"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|signatory|noun|legal agreement party": {
+    "hindi_meaning": "हस्ताक्षरकर्ता",
+    "english_meaning": "parties that have signed an official document or agreement",
+    "synonyms": [
+      "signers",
+      "undersigned",
+      "contractors"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|principals meeting|phrase|high-level meeting": {
+    "hindi_meaning": "मुख्य अधिकारियों की बैठक",
+    "english_meaning": "a meeting of high-level leaders or decision-makers",
+    "synonyms": [
+      "summit",
+      "high-level conference",
+      "leadership meeting"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|scientific data sharing|phrase|scientific collaboration": {
+    "hindi_meaning": "वैज्ञानिक डेटा साझाकरण",
+    "english_meaning": "the collaborative exchange of research information",
+    "synonyms": [
+      "data exchange",
+      "information sharing",
+      "research collaboration"
+    ],
+    "antonyms": [
+      "data hoarding",
+      "information secrecy",
+      "data isolation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|interoperability|noun|technical compatibility": {
+    "hindi_meaning": "अंतःक्रियाशीलता",
+    "english_meaning": "the ability of different systems or organizations to work together",
+    "synonyms": [
+      "compatibility",
+      "interconnectivity",
+      "integration"
+    ],
+    "antonyms": [
+      "incompatibility",
+      "isolation",
+      "disconnection"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|debris mitigation|phrase|environmental protection": {
+    "hindi_meaning": "मलबा न्यूनीकरण",
+    "english_meaning": "actions taken to reduce or prevent space junk/waste",
+    "synonyms": [
+      "waste reduction",
+      "debris control",
+      "mitigation"
+    ],
+    "antonyms": [
+      "debris accumulation",
+      "waste generation",
+      "pollution increase"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|in quick succession|phrase|temporal sequence": {
+    "hindi_meaning": "लगातार क्रम में",
+    "english_meaning": "happening one after another in a short period of time",
+    "synonyms": [
+      "consecutively",
+      "rapidly",
+      "sequentially"
+    ],
+    "antonyms": [
+      "sporadically",
+      "intermittently",
+      "irregularly"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|technology demonstration payload|phrase|aerospace technology": {
+    "hindi_meaning": "प्रौद्योगिकी प्रदर्शन पेलोड",
+    "english_meaning": "cargo carried by a spacecraft to test new technologies",
+    "synonyms": [
+      "experimental payloads",
+      "test cargo",
+      "technology demonstrators"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|lunar lander|noun|spacecraft type": {
+    "hindi_meaning": "चंद्र लैंडर",
+    "english_meaning": "spacecraft designed to land on the surface of the moon",
+    "synonyms": [
+      "lunar modules",
+      "moon landers",
+      "lunar descent vehicles"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
   }
 }

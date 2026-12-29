@@ -84,5 +84,9 @@
   "capital goods sector india": {
     "facts": [],
     "status": "pending"
+  },
+  "state government securities": {
+    "facts": [],
+    "status": "pending"
   }
 }

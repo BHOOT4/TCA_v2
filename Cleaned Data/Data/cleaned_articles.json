@@ -1,72 +1,339 @@
 [
   {
-    "id": "5418b6f75e844c1d1591",
-    "title": "Capital Goods: Powering India’s Industrial Growth",
-    "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151322",
+    "id": "4ebbad723d37750e24b0",
+    "title": "Report on Trend and Progress of Banking in India 2025-26",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263",
     "source_urls": [
-      "https://www.pib.gov.in/FactsheetDetails.aspx?Id=151322"
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263"
     ],
-    "published": "2026-12-26T00:00:00+05:30",
-    "date_status": "listing_date",
+    "published": "2026-12-28T17:00:00+05:30",
+    "date_status": "feed_date",
     "classification": {
-      "id": "5418b6f75e844c1d1591",
-      "upsc": 75,
-      "banking": 70,
-      "ssc": 70,
-      "category": "Economy/Industrial Growth",
+      "id": "4ebbad723d37750e24b0",
+      "upsc": 85,
+      "banking": 95,
+      "ssc": 80,
+      "category": "Reports & Economic Indicators",
       "eligible": true,
-      "event": "Growth in India's Capital Goods sector production and exports (2019-2025)",
-      "entity": "Capital Goods Sector India"
+      "event": "RBI releases Report on Trend and Progress of Banking in India 2025-26",
+      "entity": "Reserve Bank of India"
     },
     "exam_labels": [
       "upsc",
       "banking",
       "ssc"
     ],
-    "primary_exam": "upsc",
-    "article": "The sector contributes about 1.9% to India’s GDP and supports initiatives such as Make in India and Atmanirbhar Bharat.\n| What are Capital Goods?\n\nCapital goods are plant, machinery, equipment and accessories used directly or indirectly for manufacturing goods or providing services.\n\nProduction across heavy engineering equipment and other capital-goods sub-sectors rose from ₹2.87 lakh crore in 2019-20 to ₹5.70 lakh crore in 2024-25.\n\nBetween 2019-20 and 2024-25:\n- Earthmoving and mining machinery production increased from ₹31,028 crore to ₹80,750 crore, a rise of 160.3%.\n- Printing machinery increased from ₹12,678 crore to ₹29,716 crore, up 134.4%.\n- Machine tools rose from ₹6,152 crore to ₹14,286 crore, an increase of 132.2%.\n- Plastic-processing machinery more than doubled from ₹2,350 crore to ₹4,827 crore.\n- Heavy electrical engineering equipment increased from ₹1.79 lakh crore to ₹3.84 lakh crore, up 121.97%.\n- Food-processing machinery more than doubled to ₹15,249 crore.\n- Textile machinery increased from ₹5,355 crore to ₹10,461 crore.\n- Dies, moulds and press tools rose to ₹18,400 crore, while process plant equipment reached ₹31,505 crore.\n| Capital Goods Across Industrial Applications Capital goods support production across different parts of the economy.\n\nAcross eight major capital goods sub-sectors, combined exports increased from ₹19,790 crore in 2020-21 to ₹33,356 crore in 2024-25, representing a rise of approximately ~68.5%.\n\nTheir exports rose ~18.4% year-on-year, from US$ 79.52 billion to US$ 94.12 billion during April-November 2026-27.\n\nIts experiential and demonstration centres spread awareness about Industry 4.0 among Indian manufacturing industries and provide a common platform for resource sharing. | \nPhase II: Scaling Up Technology and Capability\nPhase II was notified in January 2022 with an outlay of ₹1,207 crore, including ₹975 crore in budgetary support and ₹232 crore in industry contribution.\n\nThe scheme’s support can be presented through various practical areas:\n| Measure | Purpose | Progress (As on August 2026) | \n| Setting up of New Advanced CoEs and augmentation of Existing CoEs | To accelerate R&D through collaboration between leading academic institutions and private companies engaged in research. | 7 CoEs across six states; a) new centres at IIT Roorkee in Uttarakhand, ARAI in Pune, Maharashtra, and IIT BHU in Varanasi, Uttar Pradesh, and; b) expansion of existing centres at IIT Delhi, IISc Bengaluru, Si’Tarc in Coimbatore, and AMTDC at IIT Madras in Tamil Nadu | \n| Setting up of CEFCs and augmentation of existing CEFCs | To provide industrial units with demonstrations, training, consultancy, hands-on guidance, R&D services and awareness programmes. | 4 CEFCs projects; a) expanding the centres at IISc’s Smart Factory in Bengaluru, Karnataka, and C4i4 in Pune, Maharashtra, and; b) new centres at ARAI in Pune and BHEL in Trichy, Tamil Nadu | \n| Promotion of skilling in Capital Goods Sector | Sector Skill Councils (SSCs) to help develop Qualification Packs (QPs) for skill levels 6 and above; which covers specialized technical skills under National Skill Qualification Framework (NSQF).\n\nQPs for skill levels 6 and above. | \n| Augmentation of Existing Testing and Certification Centres | To meet the testing needs of the capital goods and automotive sectors across mechanical, electrical, chemical, structural, metallurgical and electronic parameters. | Facilities are being expanded at ARAI in Pune, CMTI in Bengaluru, BHEL in Madhya Pradesh and Telangana, IAHT and IMTT in Punjab, and the Fluid Control Research Institute in Kerala | \n| Setting up of Industry Accelerators for Technology Development | Selected academic institutions or industry bodies will act as accelerators, developing indigenous technologies tailored to sectors that are currently import-dependent. | 9 Industry Accelerators supported: 3 in Bengaluru, 3 in Tamil Nadu, and 1 each in Pune, Punjab and Uttarakhand | \nNew Initiatives to Strengthen Capital Goods Manufacturing\nTo further strengthen domestic capital-goods capacity, two additional initiatives were announced in 2026:\n- Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem: The Scheme was approved in November 2026, with an outlay of ₹11,000 crore.",
+    "primary_exam": "banking",
+    "article": "|       | Today, in compliance with Section 36 (2) of the Banking Regulation Act, 1949, the Reserve Bank of India released the Report on Trend and Progress of Banking in India 2025-26.\n\nHighlights       The commercial banking sector in India remained resilient during 2025-26, supported by double-digit balance sheet growth along with sound asset quality and strong capital buffers.\n\nDeposit and credit growth of scheduled commercial banks (SCBs) accelerated during the year.\n\nThe capital to risk-weighted assets ratio (CRAR) of SCBs was 17.7 per cent as on March 31, 2026 and 17.6 per cent as on September 30, 2026.\n\nAsset quality of the SCBs strengthened further, with gross non-performing assets (GNPA) ratio declining to a multi-decadal low of 1.7 per cent at end-March 2026 and 1.5 per cent at end-September 2026.\n\nProfitability of the SCBs remained robust with return on assets (RoA) at 1.4 per cent and return on equity (RoE) at 13.2 per cent in 2025-26.\n\nDuring H1: 2026-27, their annualised RoA and RoE stood at 1.4 per cent and 13.6 per cent, respectively.\n\nDeposit and credit growth of urban co-operative banks accelerated during 2025-26, accompanied by sound asset quality and comfortable capital buffers.\n\nNon-banking financial companies (NBFCs) recorded double-digit credit growth in 2025-26 coupled with sound asset quality.",
     "article_method": "extractive_modular",
-    "source_hash": "9eddef730fcbb8a6995754bbac7d2f6894b0bc719853816c1a5edb86109b5f82",
+    "source_hash": "49e082a67f379649e847e84815c3f0721dc5af50639143052b85e5966cfdd655",
     "selected_sentences": [
       {
+        "id": 0,
+        "text": "|       | Today, in compliance with Section 36 (2) of the Banking Regulation Act, 1949, the Reserve Bank of India released the Report on Trend and Progress of Banking in India 2025-26."
+      },
+      {
+        "id": 2,
+        "text": "Highlights       The commercial banking sector in India remained resilient during 2025-26, supported by double-digit balance sheet growth along with sound asset quality and strong capital buffers."
+      },
+      {
+        "id": 3,
+        "text": "Deposit and credit growth of scheduled commercial banks (SCBs) accelerated during the year."
+      },
+      {
         "id": 4,
-        "text": "The sector contributes about 1.9% to India’s GDP and supports initiatives such as Make in India and Atmanirbhar Bharat.\n| What are Capital Goods?"
+        "text": "The capital to risk-weighted assets ratio (CRAR) of SCBs was 17.7 per cent as on March 31, 2026 and 17.6 per cent as on September 30, 2026."
       },
       {
         "id": 5,
-        "text": "Capital goods are plant, machinery, equipment and accessories used directly or indirectly for manufacturing goods or providing services."
+        "text": "Asset quality of the SCBs strengthened further, with gross non-performing assets (GNPA) ratio declining to a multi-decadal low of 1.7 per cent at end-March 2026 and 1.5 per cent at end-September 2026."
       },
       {
-        "id": 9,
-        "text": "Production across heavy engineering equipment and other capital-goods sub-sectors rose from ₹2.87 lakh crore in 2019-20 to ₹5.70 lakh crore in 2024-25."
+        "id": 6,
+        "text": "Profitability of the SCBs remained robust with return on assets (RoA) at 1.4 per cent and return on equity (RoE) at 13.2 per cent in 2025-26."
+      },
+      {
+        "id": 7,
+        "text": "During H1: 2026-27, their annualised RoA and RoE stood at 1.4 per cent and 13.6 per cent, respectively."
+      },
+      {
+        "id": 8,
+        "text": "Deposit and credit growth of urban co-operative banks accelerated during 2025-26, accompanied by sound asset quality and comfortable capital buffers."
+      },
+      {
+        "id": 10,
+        "text": "Non-banking financial companies (NBFCs) recorded double-digit credit growth in 2025-26 coupled with sound asset quality."
+      }
+    ],
+    "topic": "Reserve Bank of India",
+    "event": "RBI releases Report on Trend and Progress of Banking in India 2025-26",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "90773db524fdd6a416de",
+    "title": "RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264",
+    "source_urls": [
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264"
+    ],
+    "published": "2026-12-28T17:15:00+05:30",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "90773db524fdd6a416de",
+      "upsc": 85,
+      "banking": 95,
+      "ssc": 75,
+      "category": "Report/Publication",
+      "eligible": true,
+      "event": "Release of Statistical Tables Relating to Banks in India 2025-26",
+      "entity": "Reserve Bank of India"
+    },
+    "exam_labels": [
+      "upsc",
+      "banking",
+      "ssc"
+    ],
+    "primary_exam": "banking",
+    "article": "Press Releases\n| () | \n| Date : Dec 28, 2026 | \n| RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’ | \n| Today, the Reserve Bank of India released its annual web publication entitled ‘Statistical Tables Relating to Banks in India: 2025-26’ covering the activities of the Indian banking sector.\n\nThe publication presents entity-wise information on major items of liabilities and assets along with their maturity profile; income and expenses; select financial ratios; capital to risk weighted asset ratios (CRARs); number of employees; movement of non-performing assets (NPAs); exposure to sensitive sectors and contingent liabilities of scheduled commercial banks (excluding regional rural banks).\n\nIn addition, details of priority sector advances, unclaimed deposits of scheduled commercial banks, and state wise distribution of consolidated balance sheet of rural co-operative banks are also presented1.\n\nThe publication can be accessed on the RBI’s Database on Indian Economy (DBIE) (https://data.rbi.org.in) portal under the ‘Publications’ tab, where updated time series data are available. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1786 1 The main points of these data are covered in the ‘Report on Trend and Progress of Banking in India 2025-26’ which is being released simultaneously |",
+    "article_method": "extractive_modular",
+    "source_hash": "9a3fb7a3de282abb652a77ccacf2adcc835cad5d274f40788fb0166ad5d03893",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "Press Releases\n| () | \n| Date : Dec 28, 2026 | \n| RBI releases ‘Statistical Tables Relating to Banks in India: 2025-26’ | \n| Today, the Reserve Bank of India released its annual web publication entitled ‘Statistical Tables Relating to Banks in India: 2025-26’ covering the activities of the Indian banking sector."
+      },
+      {
+        "id": 2,
+        "text": "The publication presents entity-wise information on major items of liabilities and assets along with their maturity profile; income and expenses; select financial ratios; capital to risk weighted asset ratios (CRARs); number of employees; movement of non-performing assets (NPAs); exposure to sensitive sectors and contingent liabilities of scheduled commercial banks (excluding regional rural banks)."
+      },
+      {
+        "id": 3,
+        "text": "In addition, details of priority sector advances, unclaimed deposits of scheduled commercial banks, and state wise distribution of consolidated balance sheet of rural co-operative banks are also presented1."
+      },
+      {
+        "id": 5,
+        "text": "The publication can be accessed on the RBI’s Database on Indian Economy (DBIE) (https://data.rbi.org.in) portal under the ‘Publications’ tab, where updated time series data are available. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1786 1 The main points of these data are covered in the ‘Report on Trend and Progress of Banking in India 2025-26’ which is being released simultaneously |"
+      }
+    ],
+    "topic": "Reserve Bank of India",
+    "event": "Release of Statistical Tables Relating to Banks in India 2025-26",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "952fcf40c3e34613f6ca",
+    "title": "Auction of Government of India Dated Securities",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
+    "source_urls": [
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271"
+    ],
+    "published": "2026-12-28T17:50:00+05:30",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "952fcf40c3e34613f6ca",
+      "upsc": 60,
+      "banking": 85,
+      "ssc": 75,
+      "category": "Economy/Banking",
+      "eligible": true,
+      "event": "Auction of Government of India Dated Securities worth ₹36,000 crore, Jan 2027",
+      "entity": "Reserve Bank of India"
+    },
+    "exam_labels": [
+      "banking",
+      "ssc"
+    ],
+    "primary_exam": "banking",
+    "article": "Press Releases\n| () | \n| Date : Dec 28, 2026 | \n| Auction of Government of India Dated Securities | \n| Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹36,000 crore as per the following details: 2.\n\nGoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above.\n\nThe auction will be conducted using multiple price method.\n\nBoth competitive and non-competitive bids for the auction should be submitted in electronic format on the Reserve Bank of India Core Banking Solution (e-Kuber system) on January 01, 2027 (Friday).\n\nThe non-competitive bids should be submitted between 10:30 a.m. and 11:00 a.m. and the competitive bids should be submitted between 10:30 a.m. and 11:30 a.m. The result will be announced on the same day and payment by successful bidders will have to be made on January 04, 2027 (Monday).\n\nBids for underwriting of the Additional Competitive Underwriting (ACU) portion can be submitted by ‘Primary Dealers’ from 09:00 a.m. up to 09:30 a.m. on January 01, 2027 (Friday) on the Reserve Bank of India Core Banking Solution (e-Kuber system).\n\nThe securities will be eligible for “When Issued” trading for a period commencing from December 29, 2026 – January 01, 2027.\n\nThe securities will be issued for a minimum amount of ₹10,000/- (nominal) and in multiples of ₹10,000/- thereafter.\n\nIn all the auctions, Government security up to 5% of the notified amount for sale of individual security will be allotted to the eligible individuals and institutions under the Scheme for Non-competitive Bidding Facility in the Auctions of Government Securities.\n\nInvestments by Non-Residents are subject to the guidelines on 'Fully Accessible Route' for Investment by Non-residents in Government Securities and other related guidelines as issued by the Reserve Bank from time to time. | \n| Sr No | Security | Date of Repayment | Notified Amount (₹ Crore) | GoI specific Notification | Auction Date | Settlement Date | \n| 1 | 7.06% GS 2041 | Jul 27, 2041 | 23,000 | F.No.4(1)-B(W&M)/2026 dated December 28, 2026 | January 01, 2027 (Friday) | January 04, 2027 (Monday) | \n| 2 | 7.43% GS 2076 | Jan 19, 2076 | 13,000 |  |  |  | \n|  | Total |  | 36,000 |  |  |  |",
+    "article_method": "extractive_modular",
+    "source_hash": "e6b58f36bcd0d1554845951b8dd1179117c45350f639c8ac091bc1bbd897df6c",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "Press Releases\n| () | \n| Date : Dec 28, 2026 | \n| Auction of Government of India Dated Securities | \n| Government of India (GoI) has announced the sale (re-issue) of two dated securities for a notified amount of ₹36,000 crore as per the following details: 2."
+      },
+      {
+        "id": 1,
+        "text": "GoI will have the option to retain additional subscription up to ₹2,000 crore against each security mentioned above."
+      },
+      {
+        "id": 6,
+        "text": "The auction will be conducted using multiple price method."
+      },
+      {
+        "id": 7,
+        "text": "Both competitive and non-competitive bids for the auction should be submitted in electronic format on the Reserve Bank of India Core Banking Solution (e-Kuber system) on January 01, 2027 (Friday)."
+      },
+      {
+        "id": 8,
+        "text": "The non-competitive bids should be submitted between 10:30 a.m. and 11:00 a.m. and the competitive bids should be submitted between 10:30 a.m. and 11:30 a.m. The result will be announced on the same day and payment by successful bidders will have to be made on January 04, 2027 (Monday)."
+      },
+      {
+        "id": 10,
+        "text": "Bids for underwriting of the Additional Competitive Underwriting (ACU) portion can be submitted by ‘Primary Dealers’ from 09:00 a.m. up to 09:30 a.m. on January 01, 2027 (Friday) on the Reserve Bank of India Core Banking Solution (e-Kuber system)."
       },
       {
         "id": 12,
-        "text": "Between 2019-20 and 2024-25:\n- Earthmoving and mining machinery production increased from ₹31,028 crore to ₹80,750 crore, a rise of 160.3%.\n- Printing machinery increased from ₹12,678 crore to ₹29,716 crore, up 134.4%.\n- Machine tools rose from ₹6,152 crore to ₹14,286 crore, an increase of 132.2%.\n- Plastic-processing machinery more than doubled from ₹2,350 crore to ₹4,827 crore.\n- Heavy electrical engineering equipment increased from ₹1.79 lakh crore to ₹3.84 lakh crore, up 121.97%.\n- Food-processing machinery more than doubled to ₹15,249 crore.\n- Textile machinery increased from ₹5,355 crore to ₹10,461 crore.\n- Dies, moulds and press tools rose to ₹18,400 crore, while process plant equipment reached ₹31,505 crore.\n| Capital Goods Across Industrial Applications Capital goods support production across different parts of the economy."
+        "text": "The securities will be eligible for “When Issued” trading for a period commencing from December 29, 2026 – January 01, 2027."
       },
       {
-        "id": 20,
-        "text": "Across eight major capital goods sub-sectors, combined exports increased from ₹19,790 crore in 2020-21 to ₹33,356 crore in 2024-25, representing a rise of approximately ~68.5%."
-      },
-      {
-        "id": 22,
-        "text": "Their exports rose ~18.4% year-on-year, from US$ 79.52 billion to US$ 94.12 billion during April-November 2026-27."
+        "id": 24,
+        "text": "The securities will be issued for a minimum amount of ₹10,000/- (nominal) and in multiples of ₹10,000/- thereafter."
       },
       {
         "id": 26,
-        "text": "Its experiential and demonstration centres spread awareness about Industry 4.0 among Indian manufacturing industries and provide a common platform for resource sharing. | \nPhase II: Scaling Up Technology and Capability\nPhase II was notified in January 2022 with an outlay of ₹1,207 crore, including ₹975 crore in budgetary support and ₹232 crore in industry contribution."
+        "text": "In all the auctions, Government security up to 5% of the notified amount for sale of individual security will be allotted to the eligible individuals and institutions under the Scheme for Non-competitive Bidding Facility in the Auctions of Government Securities."
       },
       {
-        "id": 27,
-        "text": "The scheme’s support can be presented through various practical areas:\n| Measure | Purpose | Progress (As on August 2026) | \n| Setting up of New Advanced CoEs and augmentation of Existing CoEs | To accelerate R&D through collaboration between leading academic institutions and private companies engaged in research. | 7 CoEs across six states; a) new centres at IIT Roorkee in Uttarakhand, ARAI in Pune, Maharashtra, and IIT BHU in Varanasi, Uttar Pradesh, and; b) expansion of existing centres at IIT Delhi, IISc Bengaluru, Si’Tarc in Coimbatore, and AMTDC at IIT Madras in Tamil Nadu | \n| Setting up of CEFCs and augmentation of existing CEFCs | To provide industrial units with demonstrations, training, consultancy, hands-on guidance, R&D services and awareness programmes. | 4 CEFCs projects; a) expanding the centres at IISc’s Smart Factory in Bengaluru, Karnataka, and C4i4 in Pune, Maharashtra, and; b) new centres at ARAI in Pune and BHEL in Trichy, Tamil Nadu | \n| Promotion of skilling in Capital Goods Sector | Sector Skill Councils (SSCs) to help develop Qualification Packs (QPs) for skill levels 6 and above; which covers specialized technical skills under National Skill Qualification Framework (NSQF)."
-      },
-      {
-        "id": 29,
-        "text": "QPs for skill levels 6 and above. | \n| Augmentation of Existing Testing and Certification Centres | To meet the testing needs of the capital goods and automotive sectors across mechanical, electrical, chemical, structural, metallurgical and electronic parameters. | Facilities are being expanded at ARAI in Pune, CMTI in Bengaluru, BHEL in Madhya Pradesh and Telangana, IAHT and IMTT in Punjab, and the Fluid Control Research Institute in Kerala | \n| Setting up of Industry Accelerators for Technology Development | Selected academic institutions or industry bodies will act as accelerators, developing indigenous technologies tailored to sectors that are currently import-dependent. | 9 Industry Accelerators supported: 3 in Bengaluru, 3 in Tamil Nadu, and 1 each in Pune, Punjab and Uttarakhand | \nNew Initiatives to Strengthen Capital Goods Manufacturing\nTo further strengthen domestic capital-goods capacity, two additional initiatives were announced in 2026:\n- Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem: The Scheme was approved in November 2026, with an outlay of ₹11,000 crore."
+        "id": 65,
+        "text": "Investments by Non-Residents are subject to the guidelines on 'Fully Accessible Route' for Investment by Non-residents in Government Securities and other related guidelines as issued by the Reserve Bank from time to time. | \n| Sr No | Security | Date of Repayment | Notified Amount (₹ Crore) | GoI specific Notification | Auction Date | Settlement Date | \n| 1 | 7.06% GS 2041 | Jul 27, 2041 | 23,000 | F.No.4(1)-B(W&M)/2026 dated December 28, 2026 | January 01, 2027 (Friday) | January 04, 2027 (Monday) | \n| 2 | 7.43% GS 2076 | Jan 19, 2076 | 13,000 |  |  |  | \n|  | Total |  | 36,000 |  |  |  |"
       }
     ],
-    "topic": "Capital Goods Sector India",
-    "event": "Growth in India's Capital Goods sector production and exports (2019-2025)",
+    "topic": "Reserve Bank of India",
+    "event": "Auction of Government of India Dated Securities worth ₹36,000 crore, Jan 2027",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "01733e69ea2847a02773",
+    "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+    "source_url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+    "source_urls": [
+      "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+    ],
+    "published": "2026-12-28T20:58:44+00:00",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "01733e69ea2847a02773",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 50,
+      "category": "International Relations & Space Policy",
+      "eligible": true,
+      "event": "Expansion of Artemis Accords signatories to 79 nations",
+      "entity": "Artemis Accords"
+    },
+    "exam_labels": [
+      "upsc"
+    ],
+    "primary_exam": "upsc",
+    "article": "More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct. 6, 2026, for a principals meeting during the 77th International Astronautical Congress in Antalya, Türkiye.\n\nA record 20 nations representing regions around the world and space programs of all sizes signed the accords in 2026, bringing the total to 79 by year’s end with Kazakhstan’s signing in December.\n\nIn 2026, NASA gave each of its Artemis Accords partners the opportunity to put the 10 principles into practice on its Moon Base, including through scientific data sharing, interoperability, and debris mitigation on and around the Moon.\n\nThis was followed in quick succession by an opportunity for all the partners to submit proposals for scientific and technology demonstration payloads to fly on NASA’s lunar landers beginning in 2027 and fly CubeSats on future Artemis missions.\n\nThe following month, four CubeSats from Artemis Accords signatories Argentina, Germany, the Kingdom of Saudi Arabia, and the Republic of Korea were launched aboard Artemis II.\n\nIn May, representatives from NASA, the U.S. Department of State and 30 countries gathered in Lima, Peru, for the fourth annual Artemis Accords workshop, the first held in South America.\n\nMore than 40 ministers and space agency leaders reviewed progress, adopted recommendations to mitigate debris in lunar orbit and on the lunar surface, and discussed ways to expand participation by nations with emerging space capabilities.\n\nDuring the first Trump Administration, the United States, led by NASA and the U.S. Department of State, joined seven other founding nations in 2020 to establish the Artemis Accords in response to growing interest in lunar activities by governments and private companies.\n\nThe Artemis Accords are the first set of practical principles aimed at enhancing transparency, safety, and coordination among nations as they explore the Moon, Mars, and beyond.",
+    "article_method": "extractive_modular",
+    "source_hash": "56b60eb72de688d2af79cc006c167cbc0c293205e14a0b5282c90c1331b7e12c",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "More than 40 representatives of the Artemis Accords signatories, including NASA Deputy Administrator Matt Anderson, met Oct. 6, 2026, for a principals meeting during the 77th International Astronautical Congress in Antalya, Türkiye."
+      },
+      {
+        "id": 3,
+        "text": "A record 20 nations representing regions around the world and space programs of all sizes signed the accords in 2026, bringing the total to 79 by year’s end with Kazakhstan’s signing in December."
+      },
+      {
+        "id": 4,
+        "text": "In 2026, NASA gave each of its Artemis Accords partners the opportunity to put the 10 principles into practice on its Moon Base, including through scientific data sharing, interoperability, and debris mitigation on and around the Moon."
+      },
+      {
+        "id": 8,
+        "text": "This was followed in quick succession by an opportunity for all the partners to submit proposals for scientific and technology demonstration payloads to fly on NASA’s lunar landers beginning in 2027 and fly CubeSats on future Artemis missions."
+      },
+      {
+        "id": 9,
+        "text": "The following month, four CubeSats from Artemis Accords signatories Argentina, Germany, the Kingdom of Saudi Arabia, and the Republic of Korea were launched aboard Artemis II."
+      },
+      {
+        "id": 11,
+        "text": "In May, representatives from NASA, the U.S. Department of State and 30 countries gathered in Lima, Peru, for the fourth annual Artemis Accords workshop, the first held in South America."
+      },
+      {
+        "id": 18,
+        "text": "More than 40 ministers and space agency leaders reviewed progress, adopted recommendations to mitigate debris in lunar orbit and on the lunar surface, and discussed ways to expand participation by nations with emerging space capabilities."
+      },
+      {
+        "id": 20,
+        "text": "During the first Trump Administration, the United States, led by NASA and the U.S. Department of State, joined seven other founding nations in 2020 to establish the Artemis Accords in response to growing interest in lunar activities by governments and private companies."
+      },
+      {
+        "id": 21,
+        "text": "The Artemis Accords are the first set of practical principles aimed at enhancing transparency, safety, and coordination among nations as they explore the Moon, Mars, and beyond."
+      }
+    ],
+    "topic": "Artemis Accords",
+    "event": "Expansion of Artemis Accords signatories to 79 nations",
+    "language": "en",
+    "rights_status": "reuse_permission_review_required",
+    "publication_ready": false
+  },
+  {
+    "id": "6b90ccd6025b64bad0de",
+    "title": "Conversion/Switch of State Government Securities",
+    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270",
+    "source_urls": [
+      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270"
+    ],
+    "published": "2026-12-28T17:40:00+05:30",
+    "date_status": "feed_date",
+    "classification": {
+      "id": "6b90ccd6025b64bad0de",
+      "upsc": 55,
+      "banking": 70,
+      "ssc": 65,
+      "category": "Economy/Banking",
+      "eligible": true,
+      "event": "Conversion/Switch of State Government Securities worth ₹14,050 crore, Dec 2026",
+      "entity": "State Government Securities"
+    },
+    "exam_labels": [
+      "banking"
+    ],
+    "primary_exam": "banking",
+    "article": "Press Releases\n| () | \n| Date : Dec 28, 2026 | \n| Conversion/Switch of State Government Securities | \n| The following State Governments have announced the conversion/switch of their securities through auction for an aggregate amount of ₹14,050 crore (face value).\n\nBids for the auction should be submitted in electronic format on the e-Kuber platform on December 31, 2026 (Thursday) between 10:30 AM and 11:30 AM.\n\nThe result of the auction will be announced on the same day and settlement will take place on January 01, 2027 (Friday).\n\nMinimum bid size would be ₹10,000 and in multiples of ₹10,000 thereafter.\n\nThe price of the source security quoted must be equal to the FBIL closing price of the source security as on the previous working day.\n\nThe auction will be a multiple-price based auction, i.e. successful bids will get accepted at their respective quoted prices for the source and destination securities.\n\nThe switch ratio, which is the ratio of the price of the source security to the price of the destination security, would be rounded off at 8 decimal places.\n\nThe amount of destination security (FV) would be rounded-off to the nearest lower value in multiples of ₹10,000.\n\nFor other auction related difficulties, IDMD auction team can be contacted (email; Phone no: 022-22702431, 22705125). | \n| Date of Auction | Source Securities | Amount (FV) of Source Securities (in ₹ crore) | Destination Securities | \n| December 31, 2026 (Thursday) | 7.6% Andhra Pradesh SDL 2027 (maturing on Apr 26, 2027) | 1,000 | 7.68% Andhra Pradesh SGS 2051 (maturing on Jul 29, 2051) | \n|  | 7.54% Andhra Pradesh SGS 2029 (maturing on Jan 11, 2029) | 1,000 | 7.51% Andhra Pradesh SGS 2036 (maturing on Jul 15, 2036) | \n|  | 7.61% Assam SDL 2027 (maturing on Oct 25, 2027) | 500 | 8.15% Assam SGS 2035 (maturing on Oct 28, 2035) | \n|  | 7.97% Assam SDL 2028 (maturing on Apr 11, 2028) | 500 | 7.87% Assam SGS 2046 (maturing on Feb 11, 2046) | \n|  | 8.05% Bihar SDL 2028 (maturing on Feb 14, 2028) | 1,000 | 8.1% Bihar SGS 2044 (maturing on Nov 11, 2044) | \n|  | 8.44% Bihar SDL 2029 (maturing on Mar 06, 2029) | 1,000 | 7.69% Bihar SGS 2035 (maturing on Apr 29, 2035) | \n|  | 7.28% Chhattisgarh SDL 2027 (maturing on Sep 25, 2027) | 1,000 | 7.37% Chhattisgarh SGS 2031 (maturing on Apr 15, 2031) | \n|  | 7.79% Chhattisgarh SDL 2028 (maturing on Jan 03, 2028) | 1,000 | 7.99% Chhattisgarh SGS 2047 (maturing on Sep 16, 2047) | \n|  | 7.2% Maharashtra SDL 2027 (maturing on Aug 09, 2027) | 2,000 | 7.48% Maharashtra SGS 2037 (maturing on Feb 25, 2037) | \n|  | 8.08% Maharashtra SDL 2028 (maturing on Dec 26, 2028) | 2,000 | 7.63% Maharashtra SGS 2039 (maturing on Aug 27, 2039) | \n|  | 7.25% Manipur SDL 2029 (maturing on Aug 14, 2029) | 100 | 7.75% Manipur SGS 2033 (maturing on May 13, 2033) | \n|  | 7.49% Meghalaya SGS 2027 (maturing on Dec 21, 2027) | 250 | 7.74% Meghalaya SGS 2035 (maturing on Mar 25, 2035) | \n|  | 7.22% Mizoram SDL 2029 (maturing on Aug 14, 2029) | 100 | 7.14% Mizoram SGS 2033 (maturing on Nov 12, 2033) | \n|  | 7.3% Odisha SDL 2029 (maturing on Aug 23, 2029) | 300 | 7.59% Odisha SGS 2046 (maturing on Jan 21, 2046) | \n|  | 7.8% Odisha SDL 2029 (maturing on Dec 13, 2029) | 300 | 7.7% Odisha SGS 2044 (maturing on Jul 22, 2044) | \n|  | 7.78% Telangana SDL 2027 (maturing on May 29, 2027) | 1,000 | 7.76% Telangana SGS 2039 (maturing on Feb 11, 2039) | \n|  | 7.5% Telangana SDL 2028 (maturing on Apr 15, 2028) | 1,000 | 7.54% Telangana SGS 2033 (maturing on Apr 22, 2033) | \n|  | Total | 14,050 |  | \n| Amount of Source Security (FV) | ₹10,00,00,000.00 | \n| Price of Source Security | ₹97.50 | \n| Price of Destination Security | ₹99.20 | \n| Switch Ratio (rounded-off at 8 decimals) | 0.98286290 | \n| Destination Security FV before rounding off | ₹9,82,86,290.00 | \n| Destination Security FV re-issued after rounding-off | ₹9,82,80,000.00 | \n| Odd amount of rounded-off destination security (FV) | ₹6290.00 | \n| Cash consideration due to rounding off (Clean Price calculated at the quoted price of destination security) | ₹6240.00 |",
+    "article_method": "extractive_modular",
+    "source_hash": "bff8314feb70675f4f556efd1f00d6df6a8c915d926581b7bc4a4917eb35209b",
+    "selected_sentences": [
+      {
+        "id": 0,
+        "text": "Press Releases\n| () | \n| Date : Dec 28, 2026 | \n| Conversion/Switch of State Government Securities | \n| The following State Governments have announced the conversion/switch of their securities through auction for an aggregate amount of ₹14,050 crore (face value)."
+      },
+      {
+        "id": 3,
+        "text": "Bids for the auction should be submitted in electronic format on the e-Kuber platform on December 31, 2026 (Thursday) between 10:30 AM and 11:30 AM."
+      },
+      {
+        "id": 4,
+        "text": "The result of the auction will be announced on the same day and settlement will take place on January 01, 2027 (Friday)."
+      },
+      {
+        "id": 14,
+        "text": "Minimum bid size would be ₹10,000 and in multiples of ₹10,000 thereafter."
+      },
+      {
+        "id": 18,
+        "text": "The price of the source security quoted must be equal to the FBIL closing price of the source security as on the previous working day."
+      },
+      {
+        "id": 24,
+        "text": "The auction will be a multiple-price based auction, i.e. successful bids will get accepted at their respective quoted prices for the source and destination securities."
+      },
+      {
+        "id": 33,
+        "text": "The switch ratio, which is the ratio of the price of the source security to the price of the destination security, would be rounded off at 8 decimal places."
+      },
+      {
+        "id": 36,
+        "text": "The amount of destination security (FV) would be rounded-off to the nearest lower value in multiples of ₹10,000."
+      },
+      {
+        "id": 47,
+        "text": "For other auction related difficulties, IDMD auction team can be contacted (email; Phone no: 022-22702431, 22705125). | \n| Date of Auction | Source Securities | Amount (FV) of Source Securities (in ₹ crore) | Destination Securities | \n| December 31, 2026 (Thursday) | 7.6% Andhra Pradesh SDL 2027 (maturing on Apr 26, 2027) | 1,000 | 7.68% Andhra Pradesh SGS 2051 (maturing on Jul 29, 2051) | \n|  | 7.54% Andhra Pradesh SGS 2029 (maturing on Jan 11, 2029) | 1,000 | 7.51% Andhra Pradesh SGS 2036 (maturing on Jul 15, 2036) | \n|  | 7.61% Assam SDL 2027 (maturing on Oct 25, 2027) | 500 | 8.15% Assam SGS 2035 (maturing on Oct 28, 2035) | \n|  | 7.97% Assam SDL 2028 (maturing on Apr 11, 2028) | 500 | 7.87% Assam SGS 2046 (maturing on Feb 11, 2046) | \n|  | 8.05% Bihar SDL 2028 (maturing on Feb 14, 2028) | 1,000 | 8.1% Bihar SGS 2044 (maturing on Nov 11, 2044) | \n|  | 8.44% Bihar SDL 2029 (maturing on Mar 06, 2029) | 1,000 | 7.69% Bihar SGS 2035 (maturing on Apr 29, 2035) | \n|  | 7.28% Chhattisgarh SDL 2027 (maturing on Sep 25, 2027) | 1,000 | 7.37% Chhattisgarh SGS 2031 (maturing on Apr 15, 2031) | \n|  | 7.79% Chhattisgarh SDL 2028 (maturing on Jan 03, 2028) | 1,000 | 7.99% Chhattisgarh SGS 2047 (maturing on Sep 16, 2047) | \n|  | 7.2% Maharashtra SDL 2027 (maturing on Aug 09, 2027) | 2,000 | 7.48% Maharashtra SGS 2037 (maturing on Feb 25, 2037) | \n|  | 8.08% Maharashtra SDL 2028 (maturing on Dec 26, 2028) | 2,000 | 7.63% Maharashtra SGS 2039 (maturing on Aug 27, 2039) | \n|  | 7.25% Manipur SDL 2029 (maturing on Aug 14, 2029) | 100 | 7.75% Manipur SGS 2033 (maturing on May 13, 2033) | \n|  | 7.49% Meghalaya SGS 2027 (maturing on Dec 21, 2027) | 250 | 7.74% Meghalaya SGS 2035 (maturing on Mar 25, 2035) | \n|  | 7.22% Mizoram SDL 2029 (maturing on Aug 14, 2029) | 100 | 7.14% Mizoram SGS 2033 (maturing on Nov 12, 2033) | \n|  | 7.3% Odisha SDL 2029 (maturing on Aug 23, 2029) | 300 | 7.59% Odisha SGS 2046 (maturing on Jan 21, 2046) | \n|  | 7.8% Odisha SDL 2029 (maturing on Dec 13, 2029) | 300 | 7.7% Odisha SGS 2044 (maturing on Jul 22, 2044) | \n|  | 7.78% Telangana SDL 2027 (maturing on May 29, 2027) | 1,000 | 7.76% Telangana SGS 2039 (maturing on Feb 11, 2039) | \n|  | 7.5% Telangana SDL 2028 (maturing on Apr 15, 2028) | 1,000 | 7.54% Telangana SGS 2033 (maturing on Apr 22, 2033) | \n|  | Total | 14,050 |  | \n| Amount of Source Security (FV) | ₹10,00,00,000.00 | \n| Price of Source Security | ₹97.50 | \n| Price of Destination Security | ₹99.20 | \n| Switch Ratio (rounded-off at 8 decimals) | 0.98286290 | \n| Destination Security FV before rounding off | ₹9,82,86,290.00 | \n| Destination Security FV re-issued after rounding-off | ₹9,82,80,000.00 | \n| Odd amount of rounded-off destination security (FV) | ₹6290.00 | \n| Cash consideration due to rounding off (Clean Price calculated at the quoted price of destination security) | ₹6240.00 |"
+      }
+    ],
+    "topic": "State Government Securities",
+    "event": "Conversion/Switch of State Government Securities worth ₹14,050 crore, Dec 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
