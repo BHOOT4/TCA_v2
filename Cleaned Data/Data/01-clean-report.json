@@ -1,23 +1,23 @@
 {
-  "day": "2026-12-29",
+  "day": "2026-12-30",
   "status": "complete",
-  "api_calls": 9,
+  "api_calls": 13,
   "article_errors": 0,
   "classification_errors": 0,
   "vocabulary_errors": 0,
   "generated_this_run": 0,
-  "input_count": 18,
+  "input_count": 11,
   "source_rejected": {
     "insufficient_safe_text": 1
   },
-  "usable_count": 17,
-  "artifact_sha256": "7d32716d977ac62901603ba2eb471c97c2d62cb0e970cc82251f4af240cc68df",
-  "neurons_local": 251.5,
-  "stage_neurons": 251.5,
-  "elapsed_seconds": 14.26,
-  "classified_count": 17,
-  "accepted_count": 5,
+  "usable_count": 10,
+  "artifact_sha256": "7c4bb916109efe8b820caa23b0eef80907927fecea8ab7e3f3e8599088902b2b",
+  "neurons_local": 164.382,
+  "stage_neurons": 164.382,
+  "elapsed_seconds": 20.21,
+  "classified_count": 10,
+  "accepted_count": 10,
   "classification_pending_count": 0,
-  "event_count": 5,
-  "cleaned_count": 5
+  "event_count": 10,
+  "cleaned_count": 10
 }

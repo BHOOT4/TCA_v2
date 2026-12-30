@@ -1,34 +1,64 @@
 {
-  "group_hash": "2a181c6db848859d8a7234f9370a730fb7c7a412a500d037f619beaa5cfc611e",
+  "group_hash": "226e3f3718ae27dc98244ad3774d600d43fd299a6a2545d59871e4ae01ce834a",
   "groups": [
     {
-      "id": "4ebbad723d37750e24b0",
+      "id": "dd48ffc254e194c9f792",
       "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64263"
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0"
       ]
     },
     {
-      "id": "90773db524fdd6a416de",
+      "id": "487552d8b404e4d4ca0c",
       "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64264"
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0"
       ]
     },
     {
-      "id": "952fcf40c3e34613f6ca",
+      "id": "814199a6ea944b9ae83b",
       "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271"
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0"
       ]
     },
     {
-      "id": "01733e69ea2847a02773",
+      "id": "a4a36776aec69d84eced",
       "urls": [
-        "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0"
       ]
     },
     {
-      "id": "6b90ccd6025b64bad0de",
+      "id": "fe20e44195e086ef917b",
       "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64270"
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0"
+      ]
+    },
+    {
+      "id": "fc69e26270fe9b1c02fb",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0"
+      ]
+    },
+    {
+      "id": "6bd443a9dd980f803cec",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0"
+      ]
+    },
+    {
+      "id": "0bb8e5ff7e825c8e842d",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0"
+      ]
+    },
+    {
+      "id": "d1c8b21d9bbd45cf11bc",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278"
+      ]
+    },
+    {
+      "id": "86e6c048953195a86d7e",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276"
       ]
     }
   ]

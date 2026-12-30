@@ -16580,5 +16580,1023 @@
     "antonyms": [],
     "antonym_status": "fewer_genuine_equivalents",
     "synonym_status": "complete"
+  },
+  "v8|undertaking|noun|business activity": {
+    "hindi_meaning": "उपक्रम या कार्य",
+    "english_meaning": "a task, project, or business enterprise",
+    "synonyms": [
+      "enterprise",
+      "venture",
+      "endeavor"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|direction|noun|regulatory instruction": {
+    "hindi_meaning": "निर्देश या आदेश",
+    "english_meaning": "official instructions or orders issued by an authority",
+    "synonyms": [
+      "instructions",
+      "directives",
+      "mandates"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|hereinafter referred to as|phrase|legal terminology": {
+    "hindi_meaning": "जिसे आगे कहा गया है",
+    "english_meaning": "a legal term used to introduce a shortened name for something previously mentioned",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|pursuant to|phrase|legal compliance": {
+    "hindi_meaning": "के अनुसरण में",
+    "english_meaning": "in accordance with or following a specific rule or circular",
+    "synonyms": [
+      "according to",
+      "in compliance with",
+      "consistent with"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|extant|adjective|current status": {
+    "hindi_meaning": "वर्तमान में अस्तित्व में",
+    "english_meaning": "still in existence; surviving",
+    "synonyms": [
+      "surviving",
+      "existing"
+    ],
+    "antonyms": [
+      "extinct",
+      "defunct",
+      "vanished"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|in exercise of the powers|phrase|legal authority": {
+    "hindi_meaning": "शक्तियों का प्रयोग करते हुए",
+    "english_meaning": "using the legal authority granted to an entity",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|confer|verb|granting authority": {
+    "hindi_meaning": "प्रदान किया गया",
+    "english_meaning": "granted or bestowed a title, degree, benefit, or right",
+    "synonyms": [
+      "bestowed",
+      "granted",
+      "accorded"
+    ],
+    "antonyms": [
+      "withdrawn",
+      "revoked",
+      "retracted"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|expedient|adjective|practical necessity": {
+    "hindi_meaning": "उपयुक्त या सुविधाजनक",
+    "english_meaning": "convenient and practical although possibly improper or immoral",
+    "synonyms": [
+      "advantageous",
+      "practical",
+      "pragmatic"
+    ],
+    "antonyms": [
+      "unsuitable",
+      "inappropriate",
+      "improper"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|consolidate|verb|combining elements": {
+    "hindi_meaning": "समेकित करना",
+    "english_meaning": "combining several things into a single more effective or coherent whole",
+    "synonyms": [
+      "merging",
+      "unifying",
+      "amalgamating"
+    ],
+    "antonyms": [
+      "separating",
+      "dividing",
+      "dissolving"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|update|verb|modernizing information": {
+    "hindi_meaning": "अद्यतन करना",
+    "english_meaning": "making something more modern or up to date",
+    "synonyms": [
+      "modernizing",
+      "refreshing",
+      "renovating"
+    ],
+    "antonyms": [
+      "outdating",
+      "obsoleting",
+      "stagnating"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|existing|adjective|current status": {
+    "hindi_meaning": "वर्तमान",
+    "english_meaning": "currently in use or present at a particular time",
+    "synonyms": [
+      "current",
+      "present",
+      "extant"
+    ],
+    "antonyms": [
+      "past",
+      "former",
+      "extinct"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|in exercise of|phrase|legal authority": {
+    "hindi_meaning": "के प्रयोग में",
+    "english_meaning": "using the legal power or right granted by law",
+    "synonyms": [
+      "exercising",
+      "utilizing",
+      "applying"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|public interest|phrase|societal welfare": {
+    "hindi_meaning": "जनहित",
+    "english_meaning": "the welfare or well-being of the general public",
+    "synonyms": [
+      "common good",
+      "public welfare",
+      "societal benefit"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|hereinafter|adverb|legal reference": {
+    "hindi_meaning": "इसके पश्चात",
+    "english_meaning": "in the part of a document that follows",
+    "synonyms": [
+      "subsequently",
+      "hereafter",
+      "later"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|assurance framework|phrase|governance structure": {
+    "hindi_meaning": "आश्वासन ढांचा",
+    "english_meaning": "a structured set of processes to provide confidence in the effectiveness of controls",
+    "synonyms": [
+      "governance structure",
+      "control framework",
+      "compliance system"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|existing|adjective|current state": {
+    "hindi_meaning": "मौजूदा",
+    "english_meaning": "currently in being or in use",
+    "synonyms": [
+      "prevailing",
+      "actual",
+      "living"
+    ],
+    "antonyms": [
+      "nonexistent",
+      "absent",
+      "defunct"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|public interest|noun|policy objective": {
+    "hindi_meaning": "जनहित",
+    "english_meaning": "the welfare or well-being of the general public",
+    "synonyms": [
+      "public welfare",
+      "common good",
+      "general interest"
+    ],
+    "antonyms": [
+      "private interest",
+      "self-interest"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|hereby|adverb|formal adverb": {
+    "hindi_meaning": "इसके द्वारा",
+    "english_meaning": "by means of this document or action",
+    "synonyms": [
+      "herein",
+      "thereby"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|specify|verb|detailed description": {
+    "hindi_meaning": "निर्दिष्ट",
+    "english_meaning": "stated clearly and in detail",
+    "synonyms": [
+      "stipulated",
+      "defined",
+      "particularized"
+    ],
+    "antonyms": [
+      "vague",
+      "unspecified"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|provision|noun|legal clause": {
+    "hindi_meaning": "प्रावधान",
+    "english_meaning": "a condition or requirement in a legal document",
+    "synonyms": [
+      "clause",
+      "stipulation",
+      "condition"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|come into force|phrase|legal implementation": {
+    "hindi_meaning": "लागू होना",
+    "english_meaning": "to become legally valid or active",
+    "synonyms": [
+      "take effect",
+      "become operative",
+      "be implemented"
+    ],
+    "antonyms": [
+      "expire",
+      "cease"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|with immediate effect|phrase|temporal immediacy": {
+    "hindi_meaning": "तत्काल प्रभाव से",
+    "english_meaning": "starting right now without delay",
+    "synonyms": [
+      "instantly",
+      "immediately",
+      "forthwith"
+    ],
+    "antonyms": [
+      "eventually",
+      "later"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|modify|verb|alteration": {
+    "hindi_meaning": "संशोधित करना",
+    "english_meaning": "to make partial changes to something",
+    "synonyms": [
+      "alter",
+      "amend",
+      "adjust"
+    ],
+    "antonyms": [
+      "preserve",
+      "maintain"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|authorisation|noun|official permission": {
+    "hindi_meaning": "प्राधिकरण / अनुमति",
+    "english_meaning": "the action of giving official permission for something to happen",
+    "synonyms": [
+      "permission",
+      "authorization",
+      "sanction"
+    ],
+    "antonyms": [
+      "prohibition",
+      "denial",
+      "ban"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|effective immediately|phrase|instant implementation": {
+    "hindi_meaning": "तत्काल प्रभाव से",
+    "english_meaning": "taking effect without any delay",
+    "synonyms": [
+      "instantly",
+      "immediately",
+      "forthwith"
+    ],
+    "antonyms": [
+      "eventually",
+      "later",
+      "gradually"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|modify|verb|making changes": {
+    "hindi_meaning": "संशोधित करना",
+    "english_meaning": "make partial changes to something to improve it or make it less extreme",
+    "synonyms": [
+      "alter",
+      "adjust",
+      "amend"
+    ],
+    "antonyms": [
+      "preserve",
+      "maintain",
+      "replicate"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|substitute|verb|replacement action": {
+    "hindi_meaning": "प्रतिस्थापित किया",
+    "english_meaning": "replaced one thing with another",
+    "synonyms": [
+      "replaced",
+      "exchanged",
+      "swapped"
+    ],
+    "antonyms": [
+      "retained",
+      "kept",
+      "maintained"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|outsourcing|noun|business procurement": {
+    "hindi_meaning": "बाहरी स्रोत से सेवा लेना",
+    "english_meaning": "obtaining goods or services from an outside or foreign supplier",
+    "synonyms": [
+      "subcontracting",
+      "externalization",
+      "delegation"
+    ],
+    "antonyms": [
+      "insourcing",
+      "in-house production"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|cybersecurity|noun|digital security": {
+    "hindi_meaning": "साइबर सुरक्षा",
+    "english_meaning": "the state of being protected against the criminal or unauthorized use of electronic data",
+    "synonyms": [
+      "digital security",
+      "information security",
+      "data protection"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|resilience|noun|systemic robustness": {
+    "hindi_meaning": "लचीलापन / पुनरुत्थान की क्षमता",
+    "english_meaning": "the capacity to recover quickly from difficulties; toughness",
+    "synonyms": [
+      "toughness",
+      "flexibility",
+      "adaptability"
+    ],
+    "antonyms": [
+      "fragility",
+      "vulnerability",
+      "weakness"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|assurance framework|phrase|compliance structure": {
+    "hindi_meaning": "आश्वासन ढांचा",
+    "english_meaning": "a structured set of processes to provide confidence that objectives will be met",
+    "synonyms": [
+      "compliance structure",
+      "governance framework",
+      "verification system"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|fraud risk management|phrase|risk mitigation": {
+    "hindi_meaning": "धोखाधड़ी जोखिम प्रबंधन",
+    "english_meaning": "the process of identifying, assessing, and controlling risks related to fraudulent activities",
+    "synonyms": [
+      "fraud mitigation",
+      "fraud prevention",
+      "risk control"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|exercise of the powers|phrase|legal authority use": {
+    "hindi_meaning": "शक्तियों का प्रयोग",
+    "english_meaning": "the use of legal or official authority to perform a task",
+    "synonyms": [
+      "utilization of authority",
+      "application of powers",
+      "deployment of functions"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|confer|verb|granting rights": {
+    "hindi_meaning": "प्रदान किया गया",
+    "english_meaning": "granted or bestowed a title, degree, benefit, or right",
+    "synonyms": [
+      "bestowed",
+      "granted",
+      "accorded"
+    ],
+    "antonyms": [
+      "withheld",
+      "retracted",
+      "denied"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|hereinafter|adverb|legal positioning": {
+    "hindi_meaning": "इसके बाद",
+    "english_meaning": "in the part of a document that follows",
+    "synonyms": [
+      "hereafter",
+      "subsequently",
+      "following this"
+    ],
+    "antonyms": [
+      "previously",
+      "heretofore",
+      "formerly"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|outsourcing|noun|external service procurement": {
+    "hindi_meaning": "बाहरीकरण",
+    "english_meaning": "obtaining goods or services from an outside or foreign supplier",
+    "synonyms": [
+      "subcontracting",
+      "externalization",
+      "delegation"
+    ],
+    "antonyms": [
+      "insourcing",
+      "in-house production",
+      "internalization"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|exercise of the powers|phrase|legal authority usage": {
+    "hindi_meaning": "शक्तियों का प्रयोग",
+    "english_meaning": "the use of legal authority granted to an entity",
+    "synonyms": [
+      "exercise of authority",
+      "execution of powers",
+      "implementation of mandate"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|commencement|noun|start of validity": {
+    "hindi_meaning": "प्रारंभ",
+    "english_meaning": "the beginning or start of something, such as a law",
+    "synonyms": [
+      "inception",
+      "initiation"
+    ],
+    "antonyms": [
+      "conclusion",
+      "termination",
+      "cessation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|applicable|adjective|relevance": {
+    "hindi_meaning": "लागू",
+    "english_meaning": "relevant or appropriate to a particular situation",
+    "synonyms": [
+      "relevant",
+      "pertinent",
+      "germane"
+    ],
+    "antonyms": [
+      "irrelevant",
+      "inapplicable",
+      "unrelated"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|effective|adjective|operational status": {
+    "hindi_meaning": "प्रभावी",
+    "english_meaning": "in operation; having the power to produce an effect",
+    "synonyms": [
+      "operational",
+      "functional",
+      "efficacious"
+    ],
+    "antonyms": [
+      "ineffective",
+      "void"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|consolidate|verb|combining information": {
+    "hindi_meaning": "एकीकृत करना",
+    "english_meaning": "combining several things into a single more effective or coherent whole",
+    "synonyms": [
+      "merging",
+      "unifying",
+      "amalgamating"
+    ],
+    "antonyms": [
+      "separating",
+      "dividing",
+      "splitting"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|update|verb|modernizing content": {
+    "hindi_meaning": "अद्यतन करना",
+    "english_meaning": "making something more modern or up to date",
+    "synonyms": [
+      "modernizing",
+      "refreshing",
+      "renovating"
+    ],
+    "antonyms": [
+      "outdating",
+      "obsoleting",
+      "stagnating"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|in exercise of|phrase|legal authority usage": {
+    "hindi_meaning": "का प्रयोग करते हुए",
+    "english_meaning": "using the legal power or authority granted by a law",
+    "synonyms": [
+      "exercising",
+      "utilizing",
+      "applying"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|confer|verb|granting power": {
+    "hindi_meaning": "प्रदान किया गया",
+    "english_meaning": "granted or bestowed a title, degree, benefit, or right",
+    "synonyms": [
+      "bestowed",
+      "granted",
+      "accorded"
+    ],
+    "antonyms": [
+      "withheld",
+      "denied",
+      "retracted"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|public interest|noun|societal welfare": {
+    "hindi_meaning": "जनहित",
+    "english_meaning": "the welfare or well-being of the general public",
+    "synonyms": [
+      "public welfare",
+      "common good",
+      "societal benefit"
+    ],
+    "antonyms": [
+      "private interest",
+      "self-interest",
+      "individualism"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|hereinafter|adverb|legal document reference": {
+    "hindi_meaning": "इसके बाद",
+    "english_meaning": "in the part of a document that follows",
+    "synonyms": [
+      "subsequently",
+      "hereafter",
+      "later"
+    ],
+    "antonyms": [
+      "previously",
+      "formerly",
+      "heretofore"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|specify|verb|clear identification": {
+    "hindi_meaning": "निर्दिष्ट",
+    "english_meaning": "identified clearly and definitely",
+    "synonyms": [
+      "stipulated",
+      "designated",
+      "particularized"
+    ],
+    "antonyms": [
+      "vague",
+      "unspecified",
+      "ambiguous"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|commencement|noun|official start": {
+    "hindi_meaning": "प्रारंभ",
+    "english_meaning": "the beginning or start of something, such as a law or regulation",
+    "synonyms": [
+      "inception",
+      "initiation",
+      "outset"
+    ],
+    "antonyms": [
+      "conclusion",
+      "termination",
+      "cessation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|fraud risk management|phrase|risk control": {
+    "hindi_meaning": "धोखाधड़ी जोखिम प्रबंधन",
+    "english_meaning": "the process of identifying, assessing, and controlling risks related to fraudulent activities",
+    "synonyms": [
+      "fraud prevention",
+      "risk mitigation",
+      "fraud control"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|effective immediately|phrase|immediate implementation": {
+    "hindi_meaning": "तत्काल प्रभाव से",
+    "english_meaning": "taking effect or becoming operative without delay",
+    "synonyms": [
+      "with immediate effect",
+      "instantly",
+      "promptly"
+    ],
+    "antonyms": [
+      "eventually",
+      "gradually",
+      "delayed"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|invite|verb|formal request": {
+    "hindi_meaning": "आमंत्रित करना",
+    "english_meaning": "to formally request something, such as comments or participation",
+    "synonyms": [
+      "solicit",
+      "request",
+      "summon"
+    ],
+    "antonyms": [
+      "reject",
+      "dismiss",
+      "exclude"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|public comment|phrase|regulatory feedback": {
+    "hindi_meaning": "सार्वजनिक टिप्पणियाँ",
+    "english_meaning": "feedback or opinions provided by the general public on a proposed rule",
+    "synonyms": [
+      "public feedback",
+      "public input",
+      "community opinions"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|amendment direction|phrase|regulatory modification": {
+    "hindi_meaning": "संशोधन निर्देश",
+    "english_meaning": "instructions that modify existing regulatory rules",
+    "synonyms": [
+      "modification orders",
+      "amendment instructions",
+      "revision directives"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|hereafter referred as|phrase|legal reference": {
+    "hindi_meaning": "इसके बाद ... के रूप में जाना जाएगा",
+    "english_meaning": "used to introduce a shorthand name for a document or entity used later in the text",
+    "synonyms": [
+      "hereinafter called",
+      "subsequently known as",
+      "denoted hereafter as"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|prescribe|verb|regulatory mandate": {
+    "hindi_meaning": "निर्धारित करना",
+    "english_meaning": "to state authoritatively that something must be done",
+    "synonyms": [
+      "mandate",
+      "dictate",
+      "ordain"
+    ],
+    "antonyms": [
+      "prohibit",
+      "forbid",
+      "allow"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|closure|noun|business termination": {
+    "hindi_meaning": "बंदी या समापन",
+    "english_meaning": "the act of shutting down or closing an establishment",
+    "synonyms": [
+      "shutdown",
+      "termination",
+      "cessation"
+    ],
+    "antonyms": [
+      "opening",
+      "commencement",
+      "inception"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|interested party|phrase|stakeholders": {
+    "hindi_meaning": "हितधारक",
+    "english_meaning": "people or organizations that have a stake in a particular matter",
+    "synonyms": [
+      "stakeholders",
+      "concerned parties",
+      "interested groups"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|entity-wise|adjective|organizational classification": {
+    "hindi_meaning": "इकाई के अनुसार",
+    "english_meaning": "categorized or organized according to specific individual entities",
+    "synonyms": [
+      "entity-based",
+      "unit-wise",
+      "itemized"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|authorisation|noun|legal permission": {
+    "hindi_meaning": "प्राधिकरण या अनुमति",
+    "english_meaning": "official permission or legal power to perform a specific action",
+    "synonyms": [
+      "permission",
+      "authorization",
+      "sanction"
+    ],
+    "antonyms": [
+      "prohibition",
+      "ban",
+      "disallowance"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|consolidate|verb|merging information": {
+    "hindi_meaning": "समेकित करना",
+    "english_meaning": "combining several things into a single more effective or coherent whole",
+    "synonyms": [
+      "merging",
+      "unifying",
+      "amalgamating"
+    ],
+    "antonyms": [
+      "separating",
+      "dividing",
+      "dissolving"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|update|verb|information revision": {
+    "hindi_meaning": "अद्यतन करना",
+    "english_meaning": "making something more modern or incorporating the latest information",
+    "synonyms": [
+      "modernizing",
+      "refreshing",
+      "upgrading"
+    ],
+    "antonyms": [
+      "outdating",
+      "obsoleting",
+      "reverting"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|instruction|noun|procedural guidance": {
+    "hindi_meaning": "निर्देश",
+    "english_meaning": "detailed information on how something should be done",
+    "synonyms": [
+      "directions",
+      "guidelines",
+      "commands"
+    ],
+    "antonyms": [
+      "confusion",
+      "disorder",
+      "misinformation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|digital channel|phrase|banking technology": {
+    "hindi_meaning": "डिजिटल माध्यम",
+    "english_meaning": "electronic methods or platforms used to deliver services",
+    "synonyms": [
+      "electronic platforms",
+      "online channels",
+      "virtual mediums"
+    ],
+    "antonyms": [
+      "physical channels",
+      "analog channels",
+      "manual methods"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|banking service|phrase|financial services": {
+    "hindi_meaning": "बैंकिंग सेवाएँ",
+    "english_meaning": "financial activities and products provided by banks",
+    "synonyms": [
+      "financial services",
+      "banking operations",
+      "fiscal services"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|amend|verb|legal modification": {
+    "hindi_meaning": "संशोधन करना",
+    "english_meaning": "to make minor changes in a text in order to make it fairer or more accurate",
+    "synonyms": [
+      "modify",
+      "alter",
+      "revise"
+    ],
+    "antonyms": [
+      "corrupt",
+      "damage",
+      "worsen"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|pertain to|phrase|relational link": {
+    "hindi_meaning": "से संबंधित",
+    "english_meaning": "relating to or being applicable to",
+    "synonyms": [
+      "relating to",
+      "concerning",
+      "regarding"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|operational flexibility|phrase|business agility": {
+    "hindi_meaning": "परिचालन लचीलापन",
+    "english_meaning": "the ability of a business to adapt its processes to changing circumstances",
+    "synonyms": [
+      "agility",
+      "adaptability",
+      "versatility"
+    ],
+    "antonyms": [
+      "rigidity",
+      "inflexibility",
+      "stagnation"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|ease of doing business|phrase|economic policy": {
+    "hindi_meaning": "व्यापार करने में सुगमता",
+    "english_meaning": "the simplicity and efficiency of the regulatory environment for companies",
+    "synonyms": [
+      "business ease",
+      "regulatory simplicity",
+      "commercial efficiency"
+    ],
+    "antonyms": [
+      "bureaucratic hurdles",
+      "regulatory complexity",
+      "red tape"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|consequently|adverb|logical consequence": {
+    "hindi_meaning": "परिणामस्वरूप",
+    "english_meaning": "as a result",
+    "synonyms": [
+      "therefore",
+      "accordingly",
+      "thus"
+    ],
+    "antonyms": [
+      "nevertheless",
+      "nonetheless",
+      "regardless"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|reference|noun|document citation": {
+    "hindi_meaning": "संदर्भ",
+    "english_meaning": "mentions or citations of other documents or sections",
+    "synonyms": [
+      "citations",
+      "allusions",
+      "mentions"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|acceptance of public deposits|phrase|banking activity": {
+    "hindi_meaning": "सार्वजनिक जमा स्वीकार करना",
+    "english_meaning": "the legal activity of financial institutions taking money from the public",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|update suitably|phrase|appropriate adjustment": {
+    "hindi_meaning": "उचित रूप से अद्यतन",
+    "english_meaning": "to change something in an appropriate or proper manner",
+    "synonyms": [
+      "appropriately updated",
+      "properly revised",
+      "suitably modified"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
   }
 }
