@@ -1,4 +1,294 @@
 {
+  "487552d8b404e4d4ca0c": {
+    "article_key": "6775cdc5df45eeb5265d81550c9258557c7b74fc248fd89e85221f5d0aa71ccb",
+    "requests": [
+      {
+        "word": "Authorisation",
+        "lemma": "authorisation",
+        "pos": "noun",
+        "sense": "the action of giving official permission for something to happen",
+        "key": "v8|authorisation|noun|official permission"
+      },
+      {
+        "word": "Amendment",
+        "lemma": "amendment",
+        "pos": "noun",
+        "sense": "a minor change or addition designed to improve a text or piece of legislation",
+        "key": "v8|amendment|noun|legal modification"
+      },
+      {
+        "word": "consolidating",
+        "lemma": "consolidate",
+        "pos": "verb",
+        "sense": "combining several things into a single more effective or coherent whole",
+        "key": "v8|consolidate|verb|combining elements"
+      },
+      {
+        "word": "updating",
+        "lemma": "update",
+        "pos": "verb",
+        "sense": "making something more modern or up to date",
+        "key": "v8|update|verb|modernizing information"
+      },
+      {
+        "word": "existing",
+        "lemma": "existing",
+        "pos": "adjective",
+        "sense": "currently in being or in use",
+        "key": "v8|existing|adjective|current status"
+      },
+      {
+        "word": "in exercise of",
+        "lemma": "in exercise of",
+        "pos": "phrase",
+        "sense": "using the legal power or right to do something",
+        "key": "v8|in exercise of|phrase|legal authority"
+      },
+      {
+        "word": "conferred",
+        "lemma": "confer",
+        "pos": "verb",
+        "sense": "granted or bestowed a title, degree, benefit, or right",
+        "key": "v8|confer|verb|granting power"
+      },
+      {
+        "word": "expedient",
+        "lemma": "expedient",
+        "pos": "adjective",
+        "sense": "convenient and practical although possibly improper or immoral",
+        "key": "v8|expedient|adjective|practical necessity"
+      },
+      {
+        "word": "public interest",
+        "lemma": "public interest",
+        "pos": "phrase",
+        "sense": "the welfare or well-being of the general public",
+        "key": "v8|public interest|phrase|societal welfare"
+      },
+      {
+        "word": "hereinafter",
+        "lemma": "hereinafter",
+        "pos": "adverb",
+        "sense": "in the part of a document that follows",
+        "key": "v8|hereinafter|adverb|legal reference"
+      },
+      {
+        "word": "specified",
+        "lemma": "specify",
+        "pos": "verb",
+        "sense": "identified clearly and definitely",
+        "key": "v8|specify|verb|clear identification"
+      },
+      {
+        "word": "Commencement",
+        "lemma": "commencement",
+        "pos": "noun",
+        "sense": "the beginning or start of something, such as a law",
+        "key": "v8|commencement|noun|official start"
+      },
+      {
+        "word": "effective immediately",
+        "lemma": "effective immediately",
+        "pos": "phrase",
+        "sense": "taking effect without any delay",
+        "key": "v8|effective immediately|phrase|instant implementation"
+      },
+      {
+        "word": "modify",
+        "lemma": "modify",
+        "pos": "verb",
+        "sense": "make partial or minor changes to something",
+        "key": "v8|modify|verb|making changes"
+      },
+      {
+        "word": "substituted",
+        "lemma": "substitute",
+        "pos": "verb",
+        "sense": "replaced one thing with another",
+        "key": "v8|substitute|verb|replacement action"
+      },
+      {
+        "word": "Cybersecurity",
+        "lemma": "cybersecurity",
+        "pos": "noun",
+        "sense": "the state of being protected against the criminal or unauthorized use of electronic data",
+        "key": "v8|cybersecurity|noun|digital security"
+      },
+      {
+        "word": "Resilience",
+        "lemma": "resilience",
+        "pos": "noun",
+        "sense": "the capacity to recover quickly from difficulties; toughness",
+        "key": "v8|resilience|noun|systemic robustness"
+      },
+      {
+        "word": "Assurance Framework",
+        "lemma": "assurance framework",
+        "pos": "phrase",
+        "sense": "a structured set of processes to provide confidence in the effectiveness of controls",
+        "key": "v8|assurance framework|phrase|governance structure"
+      },
+      {
+        "word": "Fraud Risk Management",
+        "lemma": "fraud risk management",
+        "pos": "phrase",
+        "sense": "the process of identifying, assessing, and controlling risks related to fraud",
+        "key": "v8|fraud risk management|phrase|risk mitigation"
+      }
+    ]
+  },
+  "814199a6ea944b9ae83b": {
+    "article_key": "a741a8dc6d1a360aa29defd4eba3409c452f35c39d9d919c57ca24361d909150",
+    "requests": [
+      {
+        "word": "Authorisation",
+        "lemma": "authorisation",
+        "pos": "noun",
+        "sense": "the action of giving official permission for something to happen",
+        "key": "v8|authorisation|noun|official permission"
+      },
+      {
+        "word": "Amendment",
+        "lemma": "amendment",
+        "pos": "noun",
+        "sense": "a minor change or addition designed to improve a text or piece of legislation",
+        "key": "v8|amendment|noun|legal modification"
+      },
+      {
+        "word": "Directions",
+        "lemma": "direction",
+        "pos": "noun",
+        "sense": "official instructions or orders issued by an authority",
+        "key": "v8|direction|noun|regulatory instructions"
+      },
+      {
+        "word": "consolidating",
+        "lemma": "consolidate",
+        "pos": "verb",
+        "sense": "combining several things into a single more effective or coherent whole",
+        "key": "v8|consolidate|verb|combining information"
+      },
+      {
+        "word": "updating",
+        "lemma": "update",
+        "pos": "verb",
+        "sense": "making something more modern or up to date",
+        "key": "v8|update|verb|modernizing content"
+      },
+      {
+        "word": "existing",
+        "lemma": "existing",
+        "pos": "adjective",
+        "sense": "currently in being or in use",
+        "key": "v8|existing|adjective|current state"
+      },
+      {
+        "word": "exercise of the powers",
+        "lemma": "exercise of the powers",
+        "pos": "phrase",
+        "sense": "the use of legal authority granted to an entity",
+        "key": "v8|exercise of the powers|phrase|legal authority usage"
+      },
+      {
+        "word": "conferred",
+        "lemma": "confer",
+        "pos": "verb",
+        "sense": "granted or bestowed a title, degree, benefit, or right",
+        "key": "v8|confer|verb|granting authority"
+      },
+      {
+        "word": "expedient",
+        "lemma": "expedient",
+        "pos": "adjective",
+        "sense": "convenient and practical although possibly improper or immoral",
+        "key": "v8|expedient|adjective|practical necessity"
+      },
+      {
+        "word": "public interest",
+        "lemma": "public interest",
+        "pos": "phrase",
+        "sense": "the welfare or well-being of the general public",
+        "key": "v8|public interest|phrase|societal welfare"
+      },
+      {
+        "word": "hereinafter",
+        "lemma": "hereinafter",
+        "pos": "adverb",
+        "sense": "in the part of a document that follows",
+        "key": "v8|hereinafter|adverb|legal positioning"
+      },
+      {
+        "word": "specified",
+        "lemma": "specify",
+        "pos": "verb",
+        "sense": "identified clearly and definitely",
+        "key": "v8|specify|verb|clear identification"
+      },
+      {
+        "word": "Commencement",
+        "lemma": "commencement",
+        "pos": "noun",
+        "sense": "the beginning or start of something, such as a law",
+        "key": "v8|commencement|noun|start of validity"
+      },
+      {
+        "word": "effective immediately",
+        "lemma": "effective immediately",
+        "pos": "phrase",
+        "sense": "taking effect without any delay",
+        "key": "v8|effective immediately|phrase|instant implementation"
+      },
+      {
+        "word": "modify",
+        "lemma": "modify",
+        "pos": "verb",
+        "sense": "make partial or minor changes to something",
+        "key": "v8|modify|verb|making changes"
+      },
+      {
+        "word": "substituted",
+        "lemma": "substitute",
+        "pos": "verb",
+        "sense": "replaced one thing with another",
+        "key": "v8|substitute|verb|replacement action"
+      },
+      {
+        "word": "applicable",
+        "lemma": "applicable",
+        "pos": "adjective",
+        "sense": "relevant or appropriate to a particular situation",
+        "key": "v8|applicable|adjective|relevance"
+      },
+      {
+        "word": "Outsourcing",
+        "lemma": "outsourcing",
+        "pos": "noun",
+        "sense": "obtaining goods or services from an outside or foreign supplier",
+        "key": "v8|outsourcing|noun|business procurement"
+      },
+      {
+        "word": "Resilience",
+        "lemma": "resilience",
+        "pos": "noun",
+        "sense": "the capacity to recover quickly from difficulties; toughness",
+        "key": "v8|resilience|noun|systemic robustness"
+      },
+      {
+        "word": "Assurance Framework",
+        "lemma": "assurance framework",
+        "pos": "phrase",
+        "sense": "a structured set of processes to provide confidence in a system",
+        "key": "v8|assurance framework|phrase|governance structure"
+      },
+      {
+        "word": "Fraud Risk Management",
+        "lemma": "fraud risk management",
+        "pos": "phrase",
+        "sense": "the process of identifying and mitigating risks related to fraudulent activities",
+        "key": "v8|fraud risk management|phrase|risk mitigation"
+      }
+    ]
+  },
   "a4a36776aec69d84eced": {
     "article_key": "bec8237ccf5f5192b9a8d4f202b6bf67ca97febceeb82c91fb210343978aedf3",
     "requests": [
@@ -261,8 +551,8 @@
       }
     ]
   },
-  "487552d8b404e4d4ca0c": {
-    "article_key": "6775cdc5df45eeb5265d81550c9258557c7b74fc248fd89e85221f5d0aa71ccb",
+  "fe20e44195e086ef917b": {
+    "article_key": "1e1e55ada64f4aed63144b86bd492b534c47815fa86f93cdfe7f4518e741d03b",
     "requests": [
       {
         "word": "Authorisation",
@@ -279,6 +569,13 @@
         "key": "v8|amendment|noun|legal modification"
       },
       {
+        "word": "Directions",
+        "lemma": "direction",
+        "pos": "noun",
+        "sense": "official instructions or orders issued by an authority",
+        "key": "v8|direction|noun|regulatory instructions"
+      },
+      {
         "word": "consolidating",
         "lemma": "consolidate",
         "pos": "verb",
@@ -286,32 +583,18 @@
         "key": "v8|consolidate|verb|combining elements"
       },
       {
-        "word": "updating",
-        "lemma": "update",
-        "pos": "verb",
-        "sense": "making something more modern or up to date",
-        "key": "v8|update|verb|modernizing information"
-      },
-      {
-        "word": "existing",
-        "lemma": "existing",
-        "pos": "adjective",
-        "sense": "currently in being or in use",
-        "key": "v8|existing|adjective|current status"
-      },
-      {
         "word": "in exercise of",
         "lemma": "in exercise of",
         "pos": "phrase",
-        "sense": "using the legal power or right to do something",
-        "key": "v8|in exercise of|phrase|legal authority"
+        "sense": "using the legal power or authority granted by a law",
+        "key": "v8|in exercise of|phrase|legal authority usage"
       },
       {
         "word": "conferred",
         "lemma": "confer",
         "pos": "verb",
         "sense": "granted or bestowed a title, degree, benefit, or right",
-        "key": "v8|confer|verb|granting power"
+        "key": "v8|confer|verb|granting rights"
       },
       {
         "word": "expedient",
@@ -332,7 +615,7 @@
         "lemma": "hereinafter",
         "pos": "adverb",
         "sense": "in the part of a document that follows",
-        "key": "v8|hereinafter|adverb|legal reference"
+        "key": "v8|hereinafter|adverb|legal document reference"
       },
       {
         "word": "specified",
@@ -345,21 +628,21 @@
         "word": "Commencement",
         "lemma": "commencement",
         "pos": "noun",
-        "sense": "the beginning or start of something, such as a law",
+        "sense": "the beginning or start of something, such as a law or regulation",
         "key": "v8|commencement|noun|official start"
       },
       {
         "word": "effective immediately",
         "lemma": "effective immediately",
         "pos": "phrase",
-        "sense": "taking effect without any delay",
-        "key": "v8|effective immediately|phrase|instant implementation"
+        "sense": "taking effect or becoming operative without delay",
+        "key": "v8|effective immediately|phrase|immediate implementation"
       },
       {
         "word": "modify",
         "lemma": "modify",
         "pos": "verb",
-        "sense": "make partial or minor changes to something",
+        "sense": "make partial changes to something to improve it or make it less extreme",
         "key": "v8|modify|verb|making changes"
       },
       {
@@ -370,11 +653,11 @@
         "key": "v8|substitute|verb|replacement action"
       },
       {
-        "word": "Cybersecurity",
-        "lemma": "cybersecurity",
+        "word": "Outsourcing",
+        "lemma": "outsourcing",
         "pos": "noun",
-        "sense": "the state of being protected against the criminal or unauthorized use of electronic data",
-        "key": "v8|cybersecurity|noun|digital security"
+        "sense": "obtaining goods or services from an outside or foreign supplier",
+        "key": "v8|outsourcing|noun|business procurement"
       },
       {
         "word": "Resilience",
@@ -394,7 +677,7 @@
         "word": "Fraud Risk Management",
         "lemma": "fraud risk management",
         "pos": "phrase",
-        "sense": "the process of identifying, assessing, and controlling risks related to fraud",
+        "sense": "the process of identifying, assessing, and controlling risks related to fraudulent activities",
         "key": "v8|fraud risk management|phrase|risk mitigation"
       }
     ]
@@ -689,303 +972,6 @@
       }
     ]
   },
-  "814199a6ea944b9ae83b": {
-    "article_key": "a741a8dc6d1a360aa29defd4eba3409c452f35c39d9d919c57ca24361d909150",
-    "requests": [
-      {
-        "word": "Authorisation",
-        "lemma": "authorisation",
-        "pos": "noun",
-        "sense": "the action of giving official permission for something to happen",
-        "key": "v8|authorisation|noun|official permission"
-      },
-      {
-        "word": "Amendment",
-        "lemma": "amendment",
-        "pos": "noun",
-        "sense": "a minor change or addition designed to improve a text or piece of legislation",
-        "key": "v8|amendment|noun|legal modification"
-      },
-      {
-        "word": "Directions",
-        "lemma": "direction",
-        "pos": "noun",
-        "sense": "official instructions or orders issued by an authority",
-        "key": "v8|direction|noun|regulatory instructions"
-      },
-      {
-        "word": "consolidating",
-        "lemma": "consolidate",
-        "pos": "verb",
-        "sense": "combining several things into a single more effective or coherent whole",
-        "key": "v8|consolidate|verb|combining information"
-      },
-      {
-        "word": "updating",
-        "lemma": "update",
-        "pos": "verb",
-        "sense": "making something more modern or up to date",
-        "key": "v8|update|verb|modernizing content"
-      },
-      {
-        "word": "existing",
-        "lemma": "existing",
-        "pos": "adjective",
-        "sense": "currently in being or in use",
-        "key": "v8|existing|adjective|current state"
-      },
-      {
-        "word": "exercise of the powers",
-        "lemma": "exercise of the powers",
-        "pos": "phrase",
-        "sense": "the use of legal authority granted to an entity",
-        "key": "v8|exercise of the powers|phrase|legal authority usage"
-      },
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed a title, degree, benefit, or right",
-        "key": "v8|confer|verb|granting authority"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical although possibly improper or immoral",
-        "key": "v8|expedient|adjective|practical necessity"
-      },
-      {
-        "word": "public interest",
-        "lemma": "public interest",
-        "pos": "phrase",
-        "sense": "the welfare or well-being of the general public",
-        "key": "v8|public interest|phrase|societal welfare"
-      },
-      {
-        "word": "hereinafter",
-        "lemma": "hereinafter",
-        "pos": "adverb",
-        "sense": "in the part of a document that follows",
-        "key": "v8|hereinafter|adverb|legal positioning"
-      },
-      {
-        "word": "specified",
-        "lemma": "specify",
-        "pos": "verb",
-        "sense": "identified clearly and definitely",
-        "key": "v8|specify|verb|clear identification"
-      },
-      {
-        "word": "Commencement",
-        "lemma": "commencement",
-        "pos": "noun",
-        "sense": "the beginning or start of something, such as a law",
-        "key": "v8|commencement|noun|start of validity"
-      },
-      {
-        "word": "effective immediately",
-        "lemma": "effective immediately",
-        "pos": "phrase",
-        "sense": "taking effect without any delay",
-        "key": "v8|effective immediately|phrase|instant implementation"
-      },
-      {
-        "word": "modify",
-        "lemma": "modify",
-        "pos": "verb",
-        "sense": "make partial or minor changes to something",
-        "key": "v8|modify|verb|making changes"
-      },
-      {
-        "word": "substituted",
-        "lemma": "substitute",
-        "pos": "verb",
-        "sense": "replaced one thing with another",
-        "key": "v8|substitute|verb|replacement action"
-      },
-      {
-        "word": "applicable",
-        "lemma": "applicable",
-        "pos": "adjective",
-        "sense": "relevant or appropriate to a particular situation",
-        "key": "v8|applicable|adjective|relevance"
-      },
-      {
-        "word": "Outsourcing",
-        "lemma": "outsourcing",
-        "pos": "noun",
-        "sense": "obtaining goods or services from an outside or foreign supplier",
-        "key": "v8|outsourcing|noun|business procurement"
-      },
-      {
-        "word": "Resilience",
-        "lemma": "resilience",
-        "pos": "noun",
-        "sense": "the capacity to recover quickly from difficulties; toughness",
-        "key": "v8|resilience|noun|systemic robustness"
-      },
-      {
-        "word": "Assurance Framework",
-        "lemma": "assurance framework",
-        "pos": "phrase",
-        "sense": "a structured set of processes to provide confidence in a system",
-        "key": "v8|assurance framework|phrase|governance structure"
-      },
-      {
-        "word": "Fraud Risk Management",
-        "lemma": "fraud risk management",
-        "pos": "phrase",
-        "sense": "the process of identifying and mitigating risks related to fraudulent activities",
-        "key": "v8|fraud risk management|phrase|risk mitigation"
-      }
-    ]
-  },
-  "d1c8b21d9bbd45cf11bc": {
-    "article_key": "e0618639116d15e100005ebdae70bcf0dd98a2d58990f1f80dd6c2897c2f40e9",
-    "requests": [
-      {
-        "word": "invites",
-        "lemma": "invite",
-        "pos": "verb",
-        "sense": "to formally request something, such as comments or participation",
-        "key": "v8|invite|verb|formal request"
-      },
-      {
-        "word": "public comments",
-        "lemma": "public comment",
-        "pos": "phrase",
-        "sense": "feedback or opinions provided by the general public on a proposed rule",
-        "key": "v8|public comment|phrase|regulatory feedback"
-      },
-      {
-        "word": "Branch Authorisation",
-        "lemma": "branch authorisation",
-        "pos": "phrase",
-        "sense": "the official permission granted to open a branch office",
-        "key": "v8|branch authorisation|phrase|regulatory permission"
-      },
-      {
-        "word": "Amendment Directions",
-        "lemma": "amendment direction",
-        "pos": "phrase",
-        "sense": "instructions that modify existing regulatory rules",
-        "key": "v8|amendment direction|phrase|regulatory modification"
-      },
-      {
-        "word": "hereafter referred as",
-        "lemma": "hereafter referred as",
-        "pos": "phrase",
-        "sense": "used to introduce a shorthand name for a document or entity used later in the text",
-        "key": "v8|hereafter referred as|phrase|legal reference"
-      },
-      {
-        "word": "inter alia",
-        "lemma": "inter alia",
-        "pos": "phrase",
-        "sense": "among other things",
-        "key": "v8|inter alia|phrase|legal latin"
-      },
-      {
-        "word": "prescribes",
-        "lemma": "prescribe",
-        "pos": "verb",
-        "sense": "to state authoritatively that something must be done",
-        "key": "v8|prescribe|verb|regulatory mandate"
-      },
-      {
-        "word": "regulations",
-        "lemma": "regulation",
-        "pos": "noun",
-        "sense": "rules made and maintained by an authority",
-        "key": "v8|regulation|noun|legal rules"
-      },
-      {
-        "word": "closure",
-        "lemma": "closure",
-        "pos": "noun",
-        "sense": "the act of shutting down or closing an establishment",
-        "key": "v8|closure|noun|business termination"
-      },
-      {
-        "word": "draft",
-        "lemma": "draft",
-        "pos": "noun",
-        "sense": "a preliminary version of a document",
-        "key": "v8|draft|noun|preliminary document"
-      },
-      {
-        "word": "amend",
-        "lemma": "amend",
-        "pos": "verb",
-        "sense": "to make minor changes in a text in order to make it fairer or more accurate",
-        "key": "v8|amend|verb|legal modification"
-      },
-      {
-        "word": "pertaining to",
-        "lemma": "pertain to",
-        "pos": "phrase",
-        "sense": "relating to or being applicable to",
-        "key": "v8|pertain to|phrase|relational link"
-      },
-      {
-        "word": "operational flexibility",
-        "lemma": "operational flexibility",
-        "pos": "phrase",
-        "sense": "the ability of a business to adapt its processes to changing circumstances",
-        "key": "v8|operational flexibility|phrase|business agility"
-      },
-      {
-        "word": "ease of doing business",
-        "lemma": "ease of doing business",
-        "pos": "phrase",
-        "sense": "the simplicity and efficiency of the regulatory environment for companies",
-        "key": "v8|ease of doing business|phrase|economic policy"
-      },
-      {
-        "word": "consequently",
-        "lemma": "consequently",
-        "pos": "adverb",
-        "sense": "as a result",
-        "key": "v8|consequently|adverb|logical consequence"
-      },
-      {
-        "word": "references",
-        "lemma": "reference",
-        "pos": "noun",
-        "sense": "mentions or citations of other documents or sections",
-        "key": "v8|reference|noun|document citation"
-      },
-      {
-        "word": "Acceptance of Public Deposits",
-        "lemma": "acceptance of public deposits",
-        "pos": "phrase",
-        "sense": "the legal activity of financial institutions taking money from the public",
-        "key": "v8|acceptance of public deposits|phrase|banking activity"
-      },
-      {
-        "word": "updated suitably",
-        "lemma": "update suitably",
-        "pos": "phrase",
-        "sense": "to change something in an appropriate or proper manner",
-        "key": "v8|update suitably|phrase|appropriate adjustment"
-      },
-      {
-        "word": "Regulated Entities",
-        "lemma": "regulated entity",
-        "pos": "phrase",
-        "sense": "organizations that are subject to supervision by a regulatory authority",
-        "key": "v8|regulated entity|phrase|financial regulation"
-      },
-      {
-        "word": "interested parties",
-        "lemma": "interested party",
-        "pos": "phrase",
-        "sense": "people or organizations that have a stake in a particular matter",
-        "key": "v8|interested party|phrase|stakeholders"
-      }
-    ]
-  },
   "fc69e26270fe9b1c02fb": {
     "article_key": "24509ebed54fda2787fa524a1df38edb90dac6cf4771e8e1dc0f047f5626e9a3",
     "requests": [
@@ -1117,216 +1103,232 @@
       }
     ]
   },
-  "86e6c048953195a86d7e": {
-    "article_key": "985cd2b1ab0b565e4489a3f7d8ac44011cf5a83e58dfd627fcca80a7f140d80e",
+  "0b54eae69e92a5996ff0": {
+    "article_key": "8ff507f433636f5935a99a5c830a57bf64d726665ee14eee54fcde739c9232d4",
     "requests": [
       {
-        "word": "issued",
-        "lemma": "issue",
-        "pos": "verb",
-        "sense": "to officially make something available or to publish a formal document",
-        "key": "v8|issue|verb|official publication"
-      },
-      {
-        "word": "entity-wise",
-        "lemma": "entity-wise",
-        "pos": "adjective",
-        "sense": "categorized or organized according to specific individual entities",
-        "key": "v8|entity-wise|adjective|organizational classification"
-      },
-      {
-        "word": "authorisation",
-        "lemma": "authorisation",
-        "pos": "noun",
-        "sense": "official permission or legal power to perform a specific action",
-        "key": "v8|authorisation|noun|legal permission"
-      },
-      {
-        "word": "directions",
-        "lemma": "direction",
-        "pos": "noun",
-        "sense": "official instructions or orders issued by an authority",
-        "key": "v8|direction|noun|regulatory instructions"
-      },
-      {
-        "word": "consolidating",
-        "lemma": "consolidate",
-        "pos": "verb",
-        "sense": "combining several things into a single more effective or coherent whole",
-        "key": "v8|consolidate|verb|merging information"
-      },
-      {
-        "word": "updating",
-        "lemma": "update",
-        "pos": "verb",
-        "sense": "making something more modern or incorporating the latest information",
-        "key": "v8|update|verb|information revision"
-      },
-      {
-        "word": "existing",
-        "lemma": "existing",
-        "pos": "adjective",
-        "sense": "currently in use or present at a particular time",
-        "key": "v8|existing|adjective|current status"
-      },
-      {
-        "word": "instructions",
-        "lemma": "instruction",
-        "pos": "noun",
-        "sense": "detailed information on how something should be done",
-        "key": "v8|instruction|noun|procedural guidance"
-      },
-      {
-        "word": "digital channels",
-        "lemma": "digital channel",
+        "word": "collective assessment",
+        "lemma": "collective assessment",
         "pos": "phrase",
-        "sense": "electronic methods or platforms used to deliver services",
-        "key": "v8|digital channel|phrase|banking technology"
+        "sense": "a shared evaluation or judgment made by a group",
+        "key": "v8|collective assessment|phrase|group evaluation"
       },
       {
-        "word": "banking services",
-        "lemma": "banking service",
-        "pos": "phrase",
-        "sense": "financial activities and products provided by banks",
-        "key": "v8|banking service|phrase|financial services"
-      },
-      {
-        "word": "amendment",
-        "lemma": "amendment",
-        "pos": "noun",
-        "sense": "a minor change or addition designed to improve a text or piece of legislation",
-        "key": "v8|amendment|noun|legal modification"
-      }
-    ]
-  },
-  "fe20e44195e086ef917b": {
-    "article_key": "1e1e55ada64f4aed63144b86bd492b534c47815fa86f93cdfe7f4518e741d03b",
-    "requests": [
-      {
-        "word": "Authorisation",
-        "lemma": "authorisation",
-        "pos": "noun",
-        "sense": "the action of giving official permission for something to happen",
-        "key": "v8|authorisation|noun|official permission"
-      },
-      {
-        "word": "Amendment",
-        "lemma": "amendment",
-        "pos": "noun",
-        "sense": "a minor change or addition designed to improve a text or piece of legislation",
-        "key": "v8|amendment|noun|legal modification"
-      },
-      {
-        "word": "Directions",
-        "lemma": "direction",
-        "pos": "noun",
-        "sense": "official instructions or orders issued by an authority",
-        "key": "v8|direction|noun|regulatory instructions"
-      },
-      {
-        "word": "consolidating",
-        "lemma": "consolidate",
-        "pos": "verb",
-        "sense": "combining several things into a single more effective or coherent whole",
-        "key": "v8|consolidate|verb|combining elements"
-      },
-      {
-        "word": "in exercise of",
-        "lemma": "in exercise of",
-        "pos": "phrase",
-        "sense": "using the legal power or authority granted by a law",
-        "key": "v8|in exercise of|phrase|legal authority usage"
-      },
-      {
-        "word": "conferred",
-        "lemma": "confer",
-        "pos": "verb",
-        "sense": "granted or bestowed a title, degree, benefit, or right",
-        "key": "v8|confer|verb|granting rights"
-      },
-      {
-        "word": "expedient",
-        "lemma": "expedient",
-        "pos": "adjective",
-        "sense": "convenient and practical although possibly improper or immoral",
-        "key": "v8|expedient|adjective|practical necessity"
-      },
-      {
-        "word": "public interest",
-        "lemma": "public interest",
-        "pos": "phrase",
-        "sense": "the welfare or well-being of the general public",
-        "key": "v8|public interest|phrase|societal welfare"
-      },
-      {
-        "word": "hereinafter",
-        "lemma": "hereinafter",
-        "pos": "adverb",
-        "sense": "in the part of a document that follows",
-        "key": "v8|hereinafter|adverb|legal document reference"
-      },
-      {
-        "word": "specified",
-        "lemma": "specify",
-        "pos": "verb",
-        "sense": "identified clearly and definitely",
-        "key": "v8|specify|verb|clear identification"
-      },
-      {
-        "word": "Commencement",
-        "lemma": "commencement",
-        "pos": "noun",
-        "sense": "the beginning or start of something, such as a law or regulation",
-        "key": "v8|commencement|noun|official start"
-      },
-      {
-        "word": "effective immediately",
-        "lemma": "effective immediately",
-        "pos": "phrase",
-        "sense": "taking effect or becoming operative without delay",
-        "key": "v8|effective immediately|phrase|immediate implementation"
-      },
-      {
-        "word": "modify",
-        "lemma": "modify",
-        "pos": "verb",
-        "sense": "make partial changes to something to improve it or make it less extreme",
-        "key": "v8|modify|verb|making changes"
-      },
-      {
-        "word": "substituted",
-        "lemma": "substitute",
-        "pos": "verb",
-        "sense": "replaced one thing with another",
-        "key": "v8|substitute|verb|replacement action"
-      },
-      {
-        "word": "Outsourcing",
-        "lemma": "outsourcing",
-        "pos": "noun",
-        "sense": "obtaining goods or services from an outside or foreign supplier",
-        "key": "v8|outsourcing|noun|business procurement"
-      },
-      {
-        "word": "Resilience",
+        "word": "resilience",
         "lemma": "resilience",
         "pos": "noun",
-        "sense": "the capacity to recover quickly from difficulties; toughness",
-        "key": "v8|resilience|noun|systemic robustness"
+        "sense": "the capacity to recover quickly from difficulties",
+        "key": "v8|resilience|noun|systemic durability"
       },
       {
-        "word": "Assurance Framework",
-        "lemma": "assurance framework",
+        "word": "financial stability",
+        "lemma": "financial stability",
         "pos": "phrase",
-        "sense": "a structured set of processes to provide confidence in the effectiveness of controls",
-        "key": "v8|assurance framework|phrase|governance structure"
+        "sense": "a state where the financial system is functioning smoothly",
+        "key": "v8|financial stability|phrase|economic stability"
       },
       {
-        "word": "Fraud Risk Management",
-        "lemma": "fraud risk management",
+        "word": "heightened",
+        "lemma": "heighten",
+        "pos": "adjective",
+        "sense": "increased or intensified in level or intensity",
+        "key": "v8|heighten|adjective|increased intensity"
+      },
+      {
+        "word": "geopolitical uncertainty",
+        "lemma": "geopolitical uncertainty",
         "pos": "phrase",
-        "sense": "the process of identifying, assessing, and controlling risks related to fraudulent activities",
-        "key": "v8|fraud risk management|phrase|risk mitigation"
+        "sense": "unpredictability arising from international political tensions",
+        "key": "v8|geopolitical uncertainty|phrase|political risk"
+      },
+      {
+        "word": "reassessment",
+        "lemma": "reassessment",
+        "pos": "noun",
+        "sense": "the act of evaluating something again",
+        "key": "v8|reassessment|noun|re-evaluation process"
+      },
+      {
+        "word": "investment prospects",
+        "lemma": "investment prospects",
+        "pos": "phrase",
+        "sense": "the likelihood of future success for investments",
+        "key": "v8|investment prospects|phrase|investment outlook"
+      },
+      {
+        "word": "financial conditions tightened",
+        "lemma": "financial conditions tighten",
+        "pos": "phrase",
+        "sense": "a situation where credit becomes harder to obtain and more expensive",
+        "key": "v8|financial conditions tighten|phrase|monetary tightening"
+      },
+      {
+        "word": "underlying vulnerabilities",
+        "lemma": "underlying vulnerability",
+        "pos": "phrase",
+        "sense": "hidden or fundamental weaknesses in a system",
+        "key": "v8|underlying vulnerability|phrase|fundamental weakness"
+      },
+      {
+        "word": "elevated",
+        "lemma": "elevate",
+        "pos": "adjective",
+        "sense": "high or increased in amount or level",
+        "key": "v8|elevate|adjective|high level"
+      },
+      {
+        "word": "public debt",
+        "lemma": "public debt",
+        "pos": "phrase",
+        "sense": "the total amount of money owed by a government",
+        "key": "v8|public debt|phrase|government debt"
+      },
+      {
+        "word": "financial interconnectedness",
+        "lemma": "financial interconnectedness",
+        "pos": "phrase",
+        "sense": "the degree to which financial entities are linked to one another",
+        "key": "v8|financial interconnectedness|phrase|systemic linkage"
+      },
+      {
+        "word": "operational risks",
+        "lemma": "operational risk",
+        "pos": "phrase",
+        "sense": "risks resulting from inadequate or failed internal processes or systems",
+        "key": "v8|operational risk|phrase|business risk"
+      },
+      {
+        "word": "amplify",
+        "lemma": "amplify",
+        "pos": "verb",
+        "sense": "to increase the size, effect, or intensity of something",
+        "key": "v8|amplify|verb|increase effect"
+      },
+      {
+        "word": "global headwinds",
+        "lemma": "global headwinds",
+        "pos": "phrase",
+        "sense": "global economic conditions that make growth difficult",
+        "key": "v8|global headwinds|phrase|economic obstacles"
+      },
+      {
+        "word": "macroeconomic fundamentals",
+        "lemma": "macroeconomic fundamental",
+        "pos": "phrase",
+        "sense": "the core economic indicators of a country",
+        "key": "v8|macroeconomic fundamental|phrase|economic indicators"
+      },
+      {
+        "word": "corporate balance sheets",
+        "lemma": "corporate balance sheet",
+        "pos": "phrase",
+        "sense": "a statement of the assets, liabilities, and capital of a company",
+        "key": "v8|corporate balance sheet|phrase|financial statement"
+      },
+      {
+        "word": "well-capitalised",
+        "lemma": "well-capitalised",
+        "pos": "adjective",
+        "sense": "having a large amount of capital or financial strength",
+        "key": "v8|well-capitalised|adjective|strong capital"
+      },
+      {
+        "word": "prudent policies",
+        "lemma": "prudent policy",
+        "pos": "phrase",
+        "sense": "policies characterized by cautious and wise management",
+        "key": "v8|prudent policy|phrase|cautious management"
+      },
+      {
+        "word": "exposed to",
+        "lemma": "expose to",
+        "pos": "phrase",
+        "sense": "subject to potential harm or risk",
+        "key": "v8|expose to|phrase|risk exposure"
+      },
+      {
+        "word": "warranting continued vigilance",
+        "lemma": "warrant continued vigilance",
+        "pos": "phrase",
+        "sense": "requiring ongoing careful attention and watchfulness",
+        "key": "v8|warrant continued vigilance|phrase|need for caution"
+      },
+      {
+        "word": "underpinned by",
+        "lemma": "underpin",
+        "pos": "phrase",
+        "sense": "supported or strengthened by something",
+        "key": "v8|underpin|phrase|supported by"
+      },
+      {
+        "word": "liquidity buffers",
+        "lemma": "liquidity buffer",
+        "pos": "phrase",
+        "sense": "extra liquid assets held to meet unexpected demands",
+        "key": "v8|liquidity buffer|phrase|cash reserves"
+      },
+      {
+        "word": "asset quality",
+        "lemma": "asset quality",
+        "pos": "phrase",
+        "sense": "the creditworthiness of a bank's loans",
+        "key": "v8|asset quality|phrase|loan quality"
+      },
+      {
+        "word": "sustained profitability",
+        "lemma": "sustained profitability",
+        "pos": "phrase",
+        "sense": "the ability to maintain profit over a long period",
+        "key": "v8|sustained profitability|phrase|long-term profit"
+      },
+      {
+        "word": "macro stress tests",
+        "lemma": "macro stress test",
+        "pos": "phrase",
+        "sense": "simulations used to determine the resilience of the financial system",
+        "key": "v8|macro stress test|phrase|risk simulation"
+      },
+      {
+        "word": "aggregate capital ratios",
+        "lemma": "aggregate capital ratio",
+        "pos": "phrase",
+        "sense": "the total ratio of capital to risk-weighted assets",
+        "key": "v8|aggregate capital ratio|phrase|capital measurement"
+      },
+      {
+        "word": "regulatory minima",
+        "lemma": "regulatory minimum",
+        "pos": "phrase",
+        "sense": "the lowest levels required by law or regulation",
+        "key": "v8|regulatory minimum|phrase|legal minimums"
+      },
+      {
+        "word": "adverse hypothetical scenarios",
+        "lemma": "adverse hypothetical scenario",
+        "pos": "phrase",
+        "sense": "imagined negative situations used for testing",
+        "key": "v8|adverse hypothetical scenario|phrase|test scenarios"
+      },
+      {
+        "word": "non-banking financial intermediaries",
+        "lemma": "non-banking financial intermediary",
+        "pos": "phrase",
+        "sense": "entities that provide financial services but do not hold a banking license",
+        "key": "v8|non-banking financial intermediary|phrase|financial institutions"
+      },
+      {
+        "word": "non-performing assets",
+        "lemma": "non-performing asset",
+        "pos": "phrase",
+        "sense": "loans or debts that are in default or close to default",
+        "key": "v8|non-performing asset|phrase|bad loans"
+      },
+      {
+        "word": "solvency buffers",
+        "lemma": "solvency buffer",
+        "pos": "phrase",
+        "sense": "capital held to ensure a firm can meet long-term obligations",
+        "key": "v8|solvency buffer|phrase|solvency protection"
       }
     ]
   }

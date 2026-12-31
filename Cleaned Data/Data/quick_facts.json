@@ -1,96 +1,5 @@
 [
   {
-    "id": "dd48ffc254e194c9f792",
-    "article_key": "a5ddf56f0cbabb85def63a0243ca0b6c09fb35d7c82dade64a38d7683ad017ad",
-    "quick_facts": [
-      "The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026.",
-      "The directions allow banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX).",
-      "The review of the extant Directions was pursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA).",
-      "The amended provisions shall come into force with immediate effect.",
-      "The Amendment Directions modify the Directions by deleting paragraph 72 in Chapter IV and deleting the words \"/SCC\" in paragraph 74."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026.",
-        "evidence_ids": [
-          0,
-          5
-        ]
-      },
-      {
-        "text": "The directions allow banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX).",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The review of the extant Directions was pursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA).",
-        "evidence_ids": [
-          1
-        ]
-      },
-      {
-        "text": "The amended provisions shall come into force with immediate effect.",
-        "evidence_ids": [
-          7
-        ]
-      },
-      {
-        "text": "The Amendment Directions modify the Directions by deleting paragraph 72 in Chapter IV and deleting the words \"/SCC\" in paragraph 74.",
-        "evidence_ids": [
-          9
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "0bb8e5ff7e825c8e842d",
-    "article_key": "4804ca312d68569d92fa6a3d9ede5a8aed642799ab0c79b6d1ba00da812a4b63",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
-      "The Amendment Directions were issued on December 29, 2026.",
-      "The Reserve Bank issued the Amendment Directions in exercise of powers conferred by Section 35A of the Banking Regulation Act, 1949.",
-      "The Directions shall be called the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
-      "These Directions shall be effective immediately."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The Amendment Directions were issued on December 29, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The Reserve Bank issued the Amendment Directions in exercise of powers conferred by Section 35A of the Banking Regulation Act, 1949.",
-        "evidence_ids": [
-          3
-        ]
-      },
-      {
-        "text": "The Directions shall be called the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "These Directions shall be effective immediately.",
-        "evidence_ids": [
-          5
-        ]
-      }
-    ],
-    "status": "complete",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
     "id": "487552d8b404e4d4ca0c",
     "article_key": "6775cdc5df45eeb5265d81550c9258557c7b74fc248fd89e85221f5d0aa71ccb",
     "quick_facts": [
@@ -126,51 +35,6 @@
       }
     ],
     "status": "insufficient_supported_facts",
-    "verification": "ai_source_check_not_independent"
-  },
-  {
-    "id": "6bd443a9dd980f803cec",
-    "article_key": "6c6bf67629bb362397b009efa29325087ffd500e18c9a6a78ca91e8d8e899927",
-    "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
-      "The Amendment Directions were issued on December 29, 2026.",
-      "These Directions shall be effective immediately.",
-      "The Amendment Directions modify the Master Direction by substituting Paragraph 8.",
-      "The instructions for banks offering digital banking services include guidelines on Outsourcing of Information Technology Services, Cybersecurity, Digital Payment Security Controls, and Fraud Risk Management."
-    ],
-    "fact_evidence": [
-      {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The Amendment Directions were issued on December 29, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "These Directions shall be effective immediately.",
-        "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "The Amendment Directions modify the Master Direction by substituting Paragraph 8.",
-        "evidence_ids": [
-          7
-        ]
-      },
-      {
-        "text": "The instructions for banks offering digital banking services include guidelines on Outsourcing of Information Technology Services, Cybersecurity, Digital Payment Security Controls, and Fraud Risk Management.",
-        "evidence_ids": [
-          8
-        ]
-      }
-    ],
-    "status": "complete",
     "verification": "ai_source_check_not_independent"
   },
   {
@@ -223,9 +87,10 @@
     "article_key": "bec8237ccf5f5192b9a8d4f202b6bf67ca97febceeb82c91fb210343978aedf3",
     "quick_facts": [
       "The Reserve Bank of India issued the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 on December 29, 2026.",
+      "The Amendment Directions modify the Master Direction by substituting Paragraph 8.",
+      "These Directions shall be effective immediately.",
       "The Reserve Bank issued the Amendment Directions in exercise of powers conferred by Section 35A of the Banking Regulation Act, 1949.",
-      "The Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 shall be effective immediately.",
-      "The Amendment Directions modify the Master Direction by substituting Paragraph 8."
+      "Instructions for banks offering digital banking services include the Reserve Bank of India (Regional Rural Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026."
     ],
     "fact_evidence": [
       {
@@ -235,66 +100,73 @@
         ]
       },
       {
+        "text": "The Amendment Directions modify the Master Direction by substituting Paragraph 8.",
+        "evidence_ids": [
+          7
+        ]
+      },
+      {
+        "text": "These Directions shall be effective immediately.",
+        "evidence_ids": [
+          5
+        ]
+      },
+      {
         "text": "The Reserve Bank issued the Amendment Directions in exercise of powers conferred by Section 35A of the Banking Regulation Act, 1949.",
         "evidence_ids": [
           3
         ]
       },
       {
-        "text": "The Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 shall be effective immediately.",
+        "text": "Instructions for banks offering digital banking services include the Reserve Bank of India (Regional Rural Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026.",
         "evidence_ids": [
-          5
-        ]
-      },
-      {
-        "text": "The Amendment Directions modify the Master Direction by substituting Paragraph 8.",
-        "evidence_ids": [
-          7
+          8
         ]
       }
     ],
-    "status": "insufficient_supported_facts",
+    "status": "complete",
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "fc69e26270fe9b1c02fb",
-    "article_key": "24509ebed54fda2787fa524a1df38edb90dac6cf4771e8e1dc0f047f5626e9a3",
+    "id": "dd48ffc254e194c9f792",
+    "article_key": "a5ddf56f0cbabb85def63a0243ca0b6c09fb35d7c82dade64a38d7683ad017ad",
     "quick_facts": [
-      "The Reserve Bank of India issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
-      "The Amendment Directions were issued on December 29, 2026.",
-      "The directions were issued to consolidate and update existing instructions on use of digital channels for providing banking services.",
-      "The directions shall be effective immediately.",
-      "The Amendment Directions modify the Master Direction by substituting Paragraph 8."
+      "The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026.",
+      "The directions allow banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX).",
+      "The review of the extant Directions was pursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA).",
+      "The amended provisions shall come into force with immediate effect.",
+      "The Amendment Directions modify the Directions by deleting paragraph 72 in Chapter IV and deleting the words \"/SCC\" in paragraph 74."
     ],
     "fact_evidence": [
       {
-        "text": "The Reserve Bank of India issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+        "text": "The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026.",
         "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The Amendment Directions were issued on December 29, 2026.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The directions were issued to consolidate and update existing instructions on use of digital channels for providing banking services.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The directions shall be effective immediately.",
-        "evidence_ids": [
+          0,
           5
         ]
       },
       {
-        "text": "The Amendment Directions modify the Master Direction by substituting Paragraph 8.",
+        "text": "The directions allow banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX).",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The review of the extant Directions was pursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA).",
+        "evidence_ids": [
+          1
+        ]
+      },
+      {
+        "text": "The amended provisions shall come into force with immediate effect.",
         "evidence_ids": [
           7
+        ]
+      },
+      {
+        "text": "The Amendment Directions modify the Directions by deleting paragraph 72 in Chapter IV and deleting the words \"/SCC\" in paragraph 74.",
+        "evidence_ids": [
+          9
         ]
       }
     ],
@@ -347,44 +219,82 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "d1c8b21d9bbd45cf11bc",
-    "article_key": "e0618639116d15e100005ebdae70bcf0dd98a2d58990f1f80dd6c2897c2f40e9",
+    "id": "0b54eae69e92a5996ff0",
+    "article_key": "8ff507f433636f5935a99a5c830a57bf64d726665ee14eee54fcde739c9232d4",
     "quick_facts": [
-      "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions.",
-      "The Reserve Bank has published the draft Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions, 2026.",
-      "The amendment aims to amend regulations pertaining to closure of branches by NBFCs to provide operational flexibility and ease of doing business.",
-      "References in the Reserve Bank of India (Non-Banking Financial Companies - Acceptance of Public Deposits) Directions, 2025 and the Reserve Bank of India (Housing Finance Companies) Directions, 2025 shall be updated suitably.",
-      "Comments on the draft Amendment Directions are invited from Regulated Entities and other interested parties till January 19, 2027."
+      "The FSR reflects the assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability.",
+      "The global financial system remained resilient amid heightened geopolitical uncertainty and a reassessment of artificial intelligence (AI) investment prospects.",
+      "The Indian economy has demonstrated considerable strength and resilience in the midst of substantial global headwinds.",
+      "Macro stress tests reaffirm the banking system’s resilience, with aggregate capital ratios remaining well above regulatory minima even under adverse hypothetical scenarios."
     ],
     "fact_evidence": [
       {
-        "text": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions.",
-        "evidence_ids": [
-          0
-        ]
-      },
-      {
-        "text": "The Reserve Bank has published the draft Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions, 2026.",
+        "text": "The FSR reflects the assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability.",
         "evidence_ids": [
           1
         ]
       },
       {
-        "text": "The amendment aims to amend regulations pertaining to closure of branches by NBFCs to provide operational flexibility and ease of doing business.",
-        "evidence_ids": [
-          1
-        ]
-      },
-      {
-        "text": "References in the Reserve Bank of India (Non-Banking Financial Companies - Acceptance of Public Deposits) Directions, 2025 and the Reserve Bank of India (Housing Finance Companies) Directions, 2025 shall be updated suitably.",
+        "text": "The global financial system remained resilient amid heightened geopolitical uncertainty and a reassessment of artificial intelligence (AI) investment prospects.",
         "evidence_ids": [
           2
         ]
       },
       {
-        "text": "Comments on the draft Amendment Directions are invited from Regulated Entities and other interested parties till January 19, 2027.",
+        "text": "The Indian economy has demonstrated considerable strength and resilience in the midst of substantial global headwinds.",
+        "evidence_ids": [
+          4
+        ]
+      },
+      {
+        "text": "Macro stress tests reaffirm the banking system’s resilience, with aggregate capital ratios remaining well above regulatory minima even under adverse hypothetical scenarios.",
+        "evidence_ids": [
+          7
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "0bb8e5ff7e825c8e842d",
+    "article_key": "4804ca312d68569d92fa6a3d9ede5a8aed642799ab0c79b6d1ba00da812a4b63",
+    "quick_facts": [
+      "The Reserve Bank of India issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+      "The Amendment Directions were issued on December 29, 2026.",
+      "The Reserve Bank issued the Amendment Directions in exercise of powers conferred by Section 35A of the Banking Regulation Act, 1949.",
+      "The Directions shall be called the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+      "These Directions shall be effective immediately."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The Reserve Bank of India issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The Amendment Directions were issued on December 29, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The Reserve Bank issued the Amendment Directions in exercise of powers conferred by Section 35A of the Banking Regulation Act, 1949.",
         "evidence_ids": [
           3
+        ]
+      },
+      {
+        "text": "The Directions shall be called the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+        "evidence_ids": [
+          5
+        ]
+      },
+      {
+        "text": "These Directions shall be effective immediately.",
+        "evidence_ids": [
+          5
         ]
       }
     ],
@@ -392,44 +302,89 @@
     "verification": "ai_source_check_not_independent"
   },
   {
-    "id": "86e6c048953195a86d7e",
-    "article_key": "985cd2b1ab0b565e4489a3f7d8ac44011cf5a83e58dfd627fcca80a7f140d80e",
+    "id": "6bd443a9dd980f803cec",
+    "article_key": "6c6bf67629bb362397b009efa29325087ffd500e18c9a6a78ca91e8d8e899927",
     "quick_facts": [
-      "The Reserve Bank issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025.",
-      "The directions consolidate and update existing instructions on use of digital channels for providing banking services.",
-      "The Reserve Bank has today issued Amendment Directions for 2026.",
-      "Amendment Directions, 2026 cover Commercial Banks, Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, and Rural Co-operative Banks.",
-      "The press release is identified as 2026-2027/1798."
+      "The Reserve Bank of India issued the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+      "The Amendment Directions were issued on December 29, 2026.",
+      "These Directions shall be effective immediately.",
+      "The Amendment Directions modify the Master Direction by substituting Paragraph 8.",
+      "The instructions for banks offering digital banking services include guidelines on Outsourcing of Information Technology Services, Cybersecurity, Digital Payment Security Controls, and Fraud Risk Management."
     ],
     "fact_evidence": [
       {
-        "text": "The Reserve Bank issued the entity-wise Digital Banking Channels Authorisation, Directions, 2025.",
+        "text": "The Reserve Bank of India issued the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
         "evidence_ids": [
           0
         ]
       },
       {
-        "text": "The directions consolidate and update existing instructions on use of digital channels for providing banking services.",
+        "text": "The Amendment Directions were issued on December 29, 2026.",
         "evidence_ids": [
           0
         ]
       },
       {
-        "text": "The Reserve Bank has today issued Amendment Directions for 2026.",
+        "text": "These Directions shall be effective immediately.",
         "evidence_ids": [
-          4
+          5
         ]
       },
       {
-        "text": "Amendment Directions, 2026 cover Commercial Banks, Small Finance Banks, Payments Banks, Local Area Banks, Regional Rural Banks, Urban Co-operative Banks, and Rural Co-operative Banks.",
+        "text": "The Amendment Directions modify the Master Direction by substituting Paragraph 8.",
         "evidence_ids": [
-          4
+          7
         ]
       },
       {
-        "text": "The press release is identified as 2026-2027/1798.",
+        "text": "The instructions for banks offering digital banking services include guidelines on Outsourcing of Information Technology Services, Cybersecurity, Digital Payment Security Controls, and Fraud Risk Management.",
         "evidence_ids": [
-          4
+          8
+        ]
+      }
+    ],
+    "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "fc69e26270fe9b1c02fb",
+    "article_key": "24509ebed54fda2787fa524a1df38edb90dac6cf4771e8e1dc0f047f5626e9a3",
+    "quick_facts": [
+      "The Reserve Bank of India issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+      "The Amendment Directions were issued on December 29, 2026.",
+      "The directions were issued to consolidate and update existing instructions on use of digital channels for providing banking services.",
+      "The directions shall be effective immediately.",
+      "The Amendment Directions modify the Master Direction by substituting Paragraph 8."
+    ],
+    "fact_evidence": [
+      {
+        "text": "The Reserve Bank of India issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The Amendment Directions were issued on December 29, 2026.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The directions were issued to consolidate and update existing instructions on use of digital channels for providing banking services.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The directions shall be effective immediately.",
+        "evidence_ids": [
+          5
+        ]
+      },
+      {
+        "text": "The Amendment Directions modify the Master Direction by substituting Paragraph 8.",
+        "evidence_ids": [
+          7
         ]
       }
     ],

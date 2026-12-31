@@ -1,12 +1,6 @@
 {
-  "group_hash": "226e3f3718ae27dc98244ad3774d600d43fd299a6a2545d59871e4ae01ce834a",
+  "group_hash": "3254ee213fdb3c2bd118cc87c3968f2010e6db27b920e117cae94324d0593cba",
   "groups": [
-    {
-      "id": "dd48ffc254e194c9f792",
-      "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0"
-      ]
-    },
     {
       "id": "487552d8b404e4d4ca0c",
       "urls": [
@@ -32,6 +26,18 @@
       ]
     },
     {
+      "id": "dd48ffc254e194c9f792",
+      "urls": [
+        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0"
+      ]
+    },
+    {
+      "id": "0b54eae69e92a5996ff0",
+      "urls": [
+        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288"
+      ]
+    },
+    {
       "id": "fc69e26270fe9b1c02fb",
       "urls": [
         "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0"
@@ -47,18 +53,6 @@
       "id": "0bb8e5ff7e825c8e842d",
       "urls": [
         "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0"
-      ]
-    },
-    {
-      "id": "d1c8b21d9bbd45cf11bc",
-      "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278"
-      ]
-    },
-    {
-      "id": "86e6c048953195a86d7e",
-      "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276"
       ]
     }
   ]

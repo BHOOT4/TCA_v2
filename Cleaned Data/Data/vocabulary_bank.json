@@ -17598,5 +17598,440 @@
     "antonyms": [],
     "antonym_status": "fewer_genuine_equivalents",
     "synonym_status": "complete"
+  },
+  "v8|macro stress test|phrase|risk simulation": {
+    "hindi_meaning": "मैक्रो स्ट्रेस टेस्ट (वित्तीय प्रणाली की मजबूती जांचने हेतु सिमुलेशन)",
+    "english_meaning": "simulations used to determine the resilience of the financial system",
+    "synonyms": [
+      "systemic stress tests",
+      "macroeconomic simulations",
+      "financial resilience testing"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|aggregate capital ratio|phrase|capital measurement": {
+    "hindi_meaning": "कुल पूंजी अनुपात",
+    "english_meaning": "the total ratio of capital to risk-weighted assets",
+    "synonyms": [
+      "cumulative capital ratios",
+      "total capital ratios",
+      "combined capital ratios"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|regulatory minimum|phrase|legal minimums": {
+    "hindi_meaning": "नियामक न्यूनतम स्तर",
+    "english_meaning": "the lowest levels required by law or regulation",
+    "synonyms": [
+      "statutory minimums",
+      "regulatory baselines",
+      "legal requirements"
+    ],
+    "antonyms": [
+      "regulatory maximums",
+      "legal ceilings",
+      "statutory limits"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|adverse hypothetical scenario|phrase|test scenarios": {
+    "hindi_meaning": "प्रतिकूल काल्पनिक परिदृश्य",
+    "english_meaning": "imagined negative situations used for testing",
+    "synonyms": [
+      "unfavorable hypothetical scenarios",
+      "negative theoretical models",
+      "adverse simulations"
+    ],
+    "antonyms": [
+      "favorable hypothetical scenarios",
+      "idealized scenarios",
+      "optimistic projections"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|non-banking financial intermediary|phrase|financial institutions": {
+    "hindi_meaning": "गैर-बैंकिंग वित्तीय मध्यस्थ",
+    "english_meaning": "entities that provide financial services but do not hold a banking license",
+    "synonyms": [
+      "non-bank financial institutions",
+      "shadow banking entities",
+      "non-bank financial companies"
+    ],
+    "antonyms": [
+      "commercial banks",
+      "banking institutions",
+      "depository institutions"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|non-performing asset|phrase|bad loans": {
+    "hindi_meaning": "गैर-निष्पादित परिसंपत्तियां",
+    "english_meaning": "loans or debts that are in default or close to default",
+    "synonyms": [
+      "bad loans",
+      "defaulted assets",
+      "delinquent loans"
+    ],
+    "antonyms": [
+      "performing assets",
+      "performing loans",
+      "good loans"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|solvency buffer|phrase|solvency protection": {
+    "hindi_meaning": "शोधन क्षमता बफर",
+    "english_meaning": "capital held to ensure a firm can meet long-term obligations",
+    "synonyms": [
+      "solvency reserves",
+      "capital cushions",
+      "solvency margins"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|well-capitalised|adjective|strong capital": {
+    "hindi_meaning": "अच्छी पूंजी वाला",
+    "english_meaning": "having a large amount of capital or financial strength",
+    "synonyms": [
+      "solvent",
+      "financially sound",
+      "resourceful"
+    ],
+    "antonyms": [
+      "undercapitalised",
+      "insolvent",
+      "broke"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|prudent policy|phrase|cautious management": {
+    "hindi_meaning": "विवेकपूर्ण नीतियां",
+    "english_meaning": "policies characterized by cautious and wise management",
+    "synonyms": [
+      "judicious policies",
+      "cautious policies",
+      "prudent management"
+    ],
+    "antonyms": [
+      "imprudent policies",
+      "reckless policies",
+      "rash policies"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|expose to|phrase|risk exposure": {
+    "hindi_meaning": "के प्रति संवेदनशील या जोखिम में",
+    "english_meaning": "subject to potential harm or risk",
+    "synonyms": [
+      "vulnerable to",
+      "susceptible to",
+      "subject to"
+    ],
+    "antonyms": [
+      "protected from",
+      "immune to",
+      "shielded from"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|warrant continued vigilance|phrase|need for caution": {
+    "hindi_meaning": "निरंतर सतर्कता की आवश्यकता",
+    "english_meaning": "requiring ongoing careful attention and watchfulness",
+    "synonyms": [
+      "necessitating vigilance",
+      "demanding attention",
+      "requiring caution"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|underpin|phrase|supported by": {
+    "hindi_meaning": "के द्वारा समर्थित",
+    "english_meaning": "supported or strengthened by something",
+    "synonyms": [
+      "supported by",
+      "reinforced by",
+      "bolstered by"
+    ],
+    "antonyms": [
+      "undermined by",
+      "weakened by",
+      "destabilized by"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|liquidity buffer|phrase|cash reserves": {
+    "hindi_meaning": "तरलता बफर (नकदी भंडार)",
+    "english_meaning": "extra liquid assets held to meet unexpected demands",
+    "synonyms": [
+      "cash reserves",
+      "liquidity reserves",
+      "contingency funds"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|asset quality|phrase|loan quality": {
+    "hindi_meaning": "परिसंपत्ति की गुणवत्ता",
+    "english_meaning": "the creditworthiness of a bank's loans",
+    "synonyms": [
+      "loan quality",
+      "creditworthiness",
+      "asset integrity"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|sustained profitability|phrase|long-term profit": {
+    "hindi_meaning": "निरंतर लाभप्रदता",
+    "english_meaning": "the ability to maintain profit over a long period",
+    "synonyms": [
+      "continuous profitability",
+      "persistent profit",
+      "steady profitability"
+    ],
+    "antonyms": [
+      "intermittent profitability",
+      "erratic profitability",
+      "unstable profitability"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|elevate|adjective|high level": {
+    "hindi_meaning": "ऊंचा या बढ़ा हुआ",
+    "english_meaning": "high or increased in amount or level",
+    "synonyms": [
+      "raised",
+      "heightened",
+      "augmented"
+    ],
+    "antonyms": [
+      "lowered",
+      "reduced",
+      "diminished"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|public debt|phrase|government debt": {
+    "hindi_meaning": "सार्वजनिक ऋण",
+    "english_meaning": "the total amount of money owed by a government",
+    "synonyms": [
+      "government debt",
+      "national debt",
+      "sovereign debt"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|financial interconnectedness|phrase|systemic linkage": {
+    "hindi_meaning": "वित्तीय अंतर्संबंध",
+    "english_meaning": "the degree to which financial entities are linked to one another",
+    "synonyms": [
+      "financial integration",
+      "systemic linkage",
+      "financial interdependence"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|operational risk|phrase|business risk": {
+    "hindi_meaning": "परिचालन जोखिम",
+    "english_meaning": "risks resulting from inadequate or failed internal processes or systems",
+    "synonyms": [
+      "process risk",
+      "systemic risk"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|amplify|verb|increase effect": {
+    "hindi_meaning": "बढ़ाना या तीव्र करना",
+    "english_meaning": "to increase the size, effect, or intensity of something",
+    "synonyms": [
+      "magnify",
+      "intensify",
+      "augment"
+    ],
+    "antonyms": [
+      "attenuate",
+      "diminish",
+      "reduce"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|global headwinds|phrase|economic obstacles": {
+    "hindi_meaning": "वैश्विक प्रतिकूल परिस्थितियाँ",
+    "english_meaning": "global economic conditions that make growth difficult",
+    "synonyms": [
+      "economic obstacles",
+      "global challenges",
+      "economic headwinds"
+    ],
+    "antonyms": [
+      "economic tailwinds",
+      "economic drivers",
+      "growth catalysts"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|macroeconomic fundamental|phrase|economic indicators": {
+    "hindi_meaning": "समष्टि आर्थिक बुनियादी तत्व",
+    "english_meaning": "the core economic indicators of a country",
+    "synonyms": [
+      "economic indicators",
+      "macroeconomic drivers",
+      "economic foundations"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|corporate balance sheet|phrase|financial statement": {
+    "hindi_meaning": "कॉर्पोरेट तुलन पत्र",
+    "english_meaning": "a statement of the assets, liabilities, and capital of a company",
+    "synonyms": [
+      "financial statement",
+      "statement of financial position",
+      "company ledger"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|collective assessment|phrase|group evaluation": {
+    "hindi_meaning": "सामूहिक मूल्यांकन",
+    "english_meaning": "a shared evaluation or judgment made by a group",
+    "synonyms": [
+      "group evaluation",
+      "joint assessment",
+      "communal appraisal"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|resilience|noun|systemic durability": {
+    "hindi_meaning": "लचीलापन / पुनरुत्थान की क्षमता",
+    "english_meaning": "the capacity to recover quickly from difficulties",
+    "synonyms": [
+      "toughness",
+      "resiliency",
+      "buoyancy"
+    ],
+    "antonyms": [
+      "fragility",
+      "vulnerability",
+      "weakness"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|heighten|adjective|increased intensity": {
+    "hindi_meaning": "बढ़ा हुआ / तीव्र",
+    "english_meaning": "increased or intensified in level or intensity",
+    "synonyms": [
+      "intensified",
+      "augmented",
+      "elevated"
+    ],
+    "antonyms": [
+      "diminished",
+      "lowered",
+      "reduced"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|geopolitical uncertainty|phrase|political risk": {
+    "hindi_meaning": "भू-राजनीतिक अनिश्चितता",
+    "english_meaning": "unpredictability arising from international political tensions",
+    "synonyms": [
+      "geopolitical instability",
+      "political volatility",
+      "international uncertainty"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|reassessment|noun|re-evaluation process": {
+    "hindi_meaning": "पुनर्मूल्यांकन",
+    "english_meaning": "the act of evaluating something again",
+    "synonyms": [
+      "re-evaluation",
+      "review",
+      "reconsideration"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|investment prospects|phrase|investment outlook": {
+    "hindi_meaning": "निवेश की संभावनाएं",
+    "english_meaning": "the likelihood of future success for investments",
+    "synonyms": [
+      "investment outlook",
+      "investment opportunities",
+      "investment potential"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|financial conditions tighten|phrase|monetary tightening": {
+    "hindi_meaning": "वित्तीय स्थितियां सख्त होना",
+    "english_meaning": "a situation where credit becomes harder to obtain and more expensive",
+    "synonyms": [
+      "monetary tightening",
+      "credit contraction",
+      "financial tightening"
+    ],
+    "antonyms": [
+      "monetary easing",
+      "financial loosening",
+      "credit expansion"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|underlying vulnerability|phrase|fundamental weakness": {
+    "hindi_meaning": "अंतर्निहित कमजोरियां",
+    "english_meaning": "hidden or fundamental weaknesses in a system",
+    "synonyms": [
+      "fundamental weaknesses",
+      "inherent flaws",
+      "latent vulnerabilities"
+    ],
+    "antonyms": [
+      "inherent strengths",
+      "structural advantages",
+      "core stabilities"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
   }
 }
