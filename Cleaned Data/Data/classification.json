@@ -1,105 +1,105 @@
 {
-  "sha256": "e39293cd8583e9edb91b06070bd0f51798ab7be119c825a4c64864d8b08e1e92",
+  "sha256": "1bfb6e39e9cb94420439d2f099e27bc5aeaefda4ab66f6f1fce881afe495b2e0",
   "scores": {
-    "0b54eae69e92a5996ff0": {
-      "id": "0b54eae69e92a5996ff0",
-      "upsc": 85,
-      "banking": 90,
-      "ssc": 75,
-      "category": "Reports",
-      "eligible": true,
-      "event": "RBI Financial Stability Report (FSR) December 2026 release",
-      "entity": "Reserve Bank of India"
+    "14d1b111c80c90fd4c9d": {
+      "id": "14d1b111c80c90fd4c9d",
+      "upsc": 10,
+      "banking": 0,
+      "ssc": 10,
+      "category": "Science & Geography",
+      "eligible": false,
+      "event": "Lenticular cloud formation observation, Sept 2024",
+      "entity": "NASA Earth Observatory"
     },
-    "881a168f1d6528ed490c": {
-      "id": "881a168f1d6528ed490c",
+    "ef13f578d656179c02b6": {
+      "id": "ef13f578d656179c02b6",
+      "upsc": 30,
+      "banking": 0,
+      "ssc": 20,
+      "category": "Awards",
+      "eligible": false,
+      "event": "NASA Engineering & Safety Center Honor Awards 2026",
+      "entity": "NASA"
+    },
+    "7f54bf699954e8087974": {
+      "id": "7f54bf699954e8087974",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 65,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Artemis III SLS short stack tanking test, Jan 2027",
+      "entity": "NASA"
+    },
+    "e8f330877bcfaa6066e1": {
+      "id": "e8f330877bcfaa6066e1",
+      "upsc": 65,
+      "banking": 0,
+      "ssc": 40,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Flammability testing of woven fabrics for high oxygen lunar/Martian environments",
+      "entity": "NASA Engineering and Safety Center"
+    },
+    "dfdce0165ba5a48d1566": {
+      "id": "dfdce0165ba5a48d1566",
+      "upsc": 85,
+      "banking": 0,
+      "ssc": 75,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Signing of NASA Authorization Act of 2026",
+      "entity": "NASA"
+    },
+    "f4dbb3b399a18bfaade4": {
+      "id": "f4dbb3b399a18bfaade4",
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "Routine Operations",
+      "category": "General Interest",
       "eligible": false,
-      "event": "T-Bill Auction Result",
-      "entity": "Reserve Bank of India"
+      "event": "Astronomy Picture of the Day",
+      "entity": "NASA"
     },
-    "487552d8b404e4d4ca0c": {
-      "id": "487552d8b404e4d4ca0c",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Policy Change",
+    "de527cdcde2d0b2de42d": {
+      "id": "de527cdcde2d0b2de42d",
+      "upsc": 65,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Environment",
       "eligible": true,
-      "event": "Amendment Directions for Digital Banking Channels in Rural Co-operative Banks",
-      "entity": "Reserve Bank of India"
+      "event": "40th Anniversary of Montreal Protocol",
+      "entity": "Montreal Protocol"
     },
-    "814199a6ea944b9ae83b": {
-      "id": "814199a6ea944b9ae83b",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Policy Change",
-      "eligible": true,
-      "event": "Amendment Directions for Digital Banking Channels in Urban Co-operative Banks",
-      "entity": "Reserve Bank of India"
+    "22f4483aac813a014664": {
+      "id": "22f4483aac813a014664",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "General Interest",
+      "eligible": false,
+      "event": "Skywatching Tips",
+      "entity": "NASA"
     },
-    "a4a36776aec69d84eced": {
-      "id": "a4a36776aec69d84eced",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Policy Change",
+    "868d8377dc25b4ec4538": {
+      "id": "868d8377dc25b4ec4538",
+      "upsc": 60,
+      "banking": 0,
+      "ssc": 50,
+      "category": "Science & Technology",
       "eligible": true,
-      "event": "Amendment Directions for Digital Banking Channels in Regional Rural Banks",
-      "entity": "Reserve Bank of India"
+      "event": "Artemis III SLS Rocket Rollout",
+      "entity": "NASA"
     },
-    "fe20e44195e086ef917b": {
-      "id": "fe20e44195e086ef917b",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Policy Change",
-      "eligible": true,
-      "event": "Amendment Directions for Digital Banking Channels in Local Area Banks",
-      "entity": "Reserve Bank of India"
-    },
-    "fc69e26270fe9b1c02fb": {
-      "id": "fc69e26270fe9b1c02fb",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 70,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "Amendment to Digital Banking Channels Authorisation for Payments Banks, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "6bd443a9dd980f803cec": {
-      "id": "6bd443a9dd980f803cec",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 70,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "Amendment to Digital Banking Channels Authorisation for Small Finance Banks, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "0bb8e5ff7e825c8e842d": {
-      "id": "0bb8e5ff7e825c8e842d",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 70,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "Amendment to Digital Banking Channels Authorisation for Commercial Banks, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "dd48ffc254e194c9f792": {
-      "id": "dd48ffc254e194c9f792",
-      "upsc": 80,
-      "banking": 95,
-      "ssc": 75,
-      "category": "Financial Regulation",
-      "eligible": true,
-      "event": "Amendment to Commercial Banks' Undertaking of Financial Services regarding IIBX SCC framework, Dec 2026",
-      "entity": "India International Bullion Exchange"
+    "34babaa6ed0c752203c7": {
+      "id": "34babaa6ed0c752203c7",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "General Interest",
+      "eligible": false,
+      "event": "Astronomy Picture of the Day",
+      "entity": "NASA"
     }
   }
 }

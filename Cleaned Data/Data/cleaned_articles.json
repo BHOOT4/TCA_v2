@@ -1,524 +1,137 @@
 [
   {
-    "id": "487552d8b404e4d4ca0c",
-    "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+    "id": "dfdce0165ba5a48d1566",
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "source_url": "https://www.nasa.gov/news-release/nasa/",
     "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0"
+      "https://www.nasa.gov/news-release/nasa/"
     ],
-    "published": "2026-12-29T16:25:00+05:30",
+    "published": "2027-01-01T03:02:03+00:00",
     "date_status": "feed_date",
     "classification": {
-      "id": "487552d8b404e4d4ca0c",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Policy Change",
-      "eligible": true,
-      "event": "Amendment Directions for Digital Banking Channels in Rural Co-operative Banks",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/359 DOR.RAUG.AUT.REC.No.302/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services.\n\nAccordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.\n\nShort Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2) These Directions shall be effective immediately.\n\nThe Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8.\n\nThe following instructions shall be applicable for banks offering digital banking services: (1) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (2) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (Chapters II, III, IV and V of the MD are extended to RCBs) (3) Reserve Bank of India (Rural Co-operative Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |",
-    "article_method": "extractive_modular",
-    "source_hash": "2ce033b784e8929b3490a7979d5d8cf45cf5a026d22fbed17dd8349a68abdb4f",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/359 DOR.RAUG.AUT.REC.No.302/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services."
-      },
-      {
-        "id": 3,
-        "text": "Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified."
-      },
-      {
-        "id": 5,
-        "text": "Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2) These Directions shall be effective immediately."
-      },
-      {
-        "id": 7,
-        "text": "The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8."
-      },
-      {
-        "id": 8,
-        "text": "The following instructions shall be applicable for banks offering digital banking services: (1) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (2) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (Chapters II, III, IV and V of the MD are extended to RCBs) (3) Reserve Bank of India (Rural Co-operative Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "Amendment Directions for Digital Banking Channels in Rural Co-operative Banks",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "814199a6ea944b9ae83b",
-    "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0"
-    ],
-    "published": "2026-12-29T16:25:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "814199a6ea944b9ae83b",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Policy Change",
-      "eligible": true,
-      "event": "Amendment Directions for Digital Banking Channels in Urban Co-operative Banks",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/358 DOR.RAUG.AUT.REC.No.301/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services.\n\nAccordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.\n\nShort Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately.\n\nThe Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8.\n\nThe following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Urban Co-operative Banks – Managing Risks in Outsourcing) Directions, 2025, dated November 28, 2025 (for Tier 3 and Tier 4 banks), as amended from time to time. (2) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (4) Reserve Bank of India (Urban Co-operative Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |",
-    "article_method": "extractive_modular",
-    "source_hash": "fc52744d847a4bf32437838a3ee8755b028bee3f51a05661029cf62583b35c99",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/358 DOR.RAUG.AUT.REC.No.301/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services."
-      },
-      {
-        "id": 3,
-        "text": "Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified."
-      },
-      {
-        "id": 5,
-        "text": "Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately."
-      },
-      {
-        "id": 7,
-        "text": "The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8."
-      },
-      {
-        "id": 8,
-        "text": "The following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Urban Co-operative Banks – Managing Risks in Outsourcing) Directions, 2025, dated November 28, 2025 (for Tier 3 and Tier 4 banks), as amended from time to time. (2) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (4) Reserve Bank of India (Urban Co-operative Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "Amendment Directions for Digital Banking Channels in Urban Co-operative Banks",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "a4a36776aec69d84eced",
-    "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0"
-    ],
-    "published": "2026-12-29T16:25:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "a4a36776aec69d84eced",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Policy Change",
-      "eligible": true,
-      "event": "Amendment Directions for Digital Banking Channels in Regional Rural Banks",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/357 DOR.RAUG.AUT.REC.No.300/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services.\n\nAccordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.\n\nShort Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2) These Directions shall be effective immediately.\n\nThe Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8.\n\nThe following instructions shall be applicable for banks offering digital banking services: (1) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (2) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (Chapters II, III, IV and V of the MD are extended to RRBs) (3) Reserve Bank of India (Regional Rural Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |",
-    "article_method": "extractive_modular",
-    "source_hash": "281cdcd837822ce0b869bef4668d060267db33321f71098aa291a02ef9674f1b",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/357 DOR.RAUG.AUT.REC.No.300/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services."
-      },
-      {
-        "id": 3,
-        "text": "Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified."
-      },
-      {
-        "id": 5,
-        "text": "Short Title and Commencement (1) These Directions shall be called the Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2) These Directions shall be effective immediately."
-      },
-      {
-        "id": 7,
-        "text": "The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8."
-      },
-      {
-        "id": 8,
-        "text": "The following instructions shall be applicable for banks offering digital banking services: (1) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (2) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (Chapters II, III, IV and V of the MD are extended to RRBs) (3) Reserve Bank of India (Regional Rural Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "Amendment Directions for Digital Banking Channels in Regional Rural Banks",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "dd48ffc254e194c9f792",
-    "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0"
-    ],
-    "published": "2026-12-29T16:00:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "dd48ffc254e194c9f792",
-      "upsc": 80,
-      "banking": 95,
-      "ssc": 75,
-      "category": "Financial Regulation",
-      "eligible": true,
-      "event": "Amendment to Commercial Banks' Undertaking of Financial Services regarding IIBX SCC framework, Dec 2026",
-      "entity": "India International Bullion Exchange"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 | \n| RBI/DOR/2026-27/351 DOR.RAUG.AUT.REC.No.294/24.01.041/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 Reserve Bank has issued Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 (hereinafter referred to as the ‘Directions’ which allows banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX).\n\nPursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA) reviewing the SCC framework for trading on IIBX, the extant Directions have been reviewed.\n\nAccordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified.\n\nThese revised instructions shall be called the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026.\n\nThe amended provisions shall come into force with immediate effect.\n\nThese Amendment Directions shall modify the Directions as under: i) In Chapter IV, paragraph 72 stands deleted. ii) In paragraph 74, the words “/SCC” shall be deleted. (Manoranjan Padhy) Chief General Manager |",
-    "article_method": "extractive_modular",
-    "source_hash": "ac9904753d8a555323b65b83444ad19fbb5727c7a4c728b5ba777bfc1f608ab0",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 | \n| RBI/DOR/2026-27/351 DOR.RAUG.AUT.REC.No.294/24.01.041/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026 Reserve Bank has issued Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Directions, 2025 (hereinafter referred to as the ‘Directions’ which allows banks to operate as Special Category Clients (SCC) at the India International Bullion Exchange (IIBX)."
-      },
-      {
-        "id": 1,
-        "text": "Pursuant to circular IFSCA-PMTS/10/2023-Precious Metals/2026/7 dated October 27, 2026, issued by International Financial Services Centres Authority (IFSCA) reviewing the SCC framework for trading on IIBX, the extant Directions have been reviewed."
-      },
-      {
-        "id": 3,
-        "text": "Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified."
-      },
-      {
-        "id": 5,
-        "text": "These revised instructions shall be called the Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026."
-      },
-      {
-        "id": 7,
-        "text": "The amended provisions shall come into force with immediate effect."
-      },
-      {
-        "id": 9,
-        "text": "These Amendment Directions shall modify the Directions as under: i) In Chapter IV, paragraph 72 stands deleted. ii) In paragraph 74, the words “/SCC” shall be deleted. (Manoranjan Padhy) Chief General Manager |"
-      }
-    ],
-    "topic": "India International Bullion Exchange",
-    "event": "Amendment to Commercial Banks' Undertaking of Financial Services regarding IIBX SCC framework, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "fe20e44195e086ef917b",
-    "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0"
-    ],
-    "published": "2026-12-29T16:25:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "fe20e44195e086ef917b",
-      "upsc": 75,
-      "banking": 95,
-      "ssc": 80,
-      "category": "Policy Change",
-      "eligible": true,
-      "event": "Amendment Directions for Digital Banking Channels in Local Area Banks",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/356 DOR.RAUG.AUT.REC.No.299/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services.\n\nAccordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.\n\nShort Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately.\n\nThe Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8.\n\nThe following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Local Area Banks – Managing Risks in Outsourcing) Directions, 2025 dated November 28, 2025, as amended from time to time. (2) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (Chapters II, III, IV and V of the MD are extended to LABs) (4) Reserve Bank of India (Local Area Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |",
-    "article_method": "extractive_modular",
-    "source_hash": "26dccc77ad9463fc736c318fe7b2a4d4df818782f8580b1e7c2460a2a9806037",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/356 DOR.RAUG.AUT.REC.No.299/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services."
-      },
-      {
-        "id": 3,
-        "text": "Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified."
-      },
-      {
-        "id": 5,
-        "text": "Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately."
-      },
-      {
-        "id": 7,
-        "text": "The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8."
-      },
-      {
-        "id": 8,
-        "text": "The following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Local Area Banks – Managing Risks in Outsourcing) Directions, 2025 dated November 28, 2025, as amended from time to time. (2) Reserve Bank of India (Urban Co-operative Banks – Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Urban Co-operative Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (Chapters II, III, IV and V of the MD are extended to LABs) (4) Reserve Bank of India (Local Area Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "Amendment Directions for Digital Banking Channels in Local Area Banks",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "0b54eae69e92a5996ff0",
-    "title": "RBI releases the Financial Stability Report, December 2026",
-    "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288"
-    ],
-    "published": "2026-12-30T16:00:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "0b54eae69e92a5996ff0",
+      "id": "dfdce0165ba5a48d1566",
       "upsc": 85,
-      "banking": 90,
+      "banking": 0,
       "ssc": 75,
-      "category": "Reports",
+      "category": "Science & Technology",
       "eligible": true,
-      "event": "RBI Financial Stability Report (FSR) December 2026 release",
-      "entity": "Reserve Bank of India"
+      "event": "Signing of NASA Authorization Act of 2026",
+      "entity": "NASA"
     },
     "exam_labels": [
       "upsc",
-      "banking",
       "ssc"
     ],
-    "primary_exam": "banking",
-    "article": "|       | Today, the Reserve Bank released the December 2026 edition of the Financial Stability Report (FSR).\n\nThe FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability.\n\nHighlights:       The global financial system remained resilient amid heightened geopolitical uncertainty and a reassessment of artificial intelligence (AI) investment prospects, even as financial conditions tightened.\n\nDespite the resilience, underlying vulnerabilities—including elevated global public debt, growing financial interconnectedness linked to AI-related financing, and increasing operational risks driven by cyber-attacks—could amplify global financial stability risks over time.\n\nThe Indian economy has demonstrated considerable strength and resilience in the midst of substantial global headwinds, anchored by strong macroeconomic fundamentals, sound corporate balance sheets, a well-capitalised banking system and prudent policies.\n\nThe domestic economy and the financial system, however, remain exposed to geopolitical shocks, and emerging cyber and AI-related risks, warranting continued vigilance.\n\nThe strength of the domestic financial system is underpinned by strong bank and non-bank balance sheets, characterised by adequate capital and liquidity buffers, improved asset quality and sustained profitability.\n\nMacro stress tests reaffirm the banking system’s resilience, with aggregate capital ratios remaining well above regulatory minima even under adverse hypothetical scenarios.\n\nNon-banking financial intermediaries, including non-banking financial companies (NBFCs) and insurance firms, remain financially sound and resilient, supported by strong capitalisation, healthy profitability, low non-performing assets and adequate solvency buffers. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1810 |  |",
+    "primary_exam": "upsc",
+    "article": "Credit: NASA On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027.\n\nThe legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts to the surface of the Moon and establishing a Moon Base.\n\nThe authorization act endorses those priorities, including goals for human exploration at the Moon and Mars.\n\nEarly next year, NASA plans to launch its first Moon Base mission (Moon Base-1) to begin to build America’s enduring presence there.\n\nThe bill underscores and affirms the language in the President’s Executive Order, directing initial elements be in place by Dec. 31, 2030.\n\nThe bill also highlights continued support of NASA’s CLPS (Commercial Lunar Payload Services) initiative, which calls for purchasing commercial deliveries of science and technology demonstrations to the Moon.\n\nCloser to Earth, the authorization act extends U.S. policy to utilize the International Space Station through 2032, while preserving NASA’s flexibility to transition to commercial space stations.\n\nIt also advances NASA’s space nuclear power and propulsion efforts, including the deployment of a lunar surface reactor by 2030, consistent with the President’s National Space Policy.",
     "article_method": "extractive_modular",
-    "source_hash": "e8357a347013f02e39d44ec28cb29bfd4c39f1288fa8f0d84f654134ed2c2986",
+    "source_hash": "563a6207aa9bd0f8c0c11060cf329269ed2577c88134eda0cc5ebd591000ccf6",
     "selected_sentences": [
       {
         "id": 0,
-        "text": "|       | Today, the Reserve Bank released the December 2026 edition of the Financial Stability Report (FSR)."
+        "text": "Credit: NASA On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027."
       },
       {
         "id": 1,
-        "text": "The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on the resilience of the Indian financial system and risks to financial stability."
-      },
-      {
-        "id": 2,
-        "text": "Highlights:       The global financial system remained resilient amid heightened geopolitical uncertainty and a reassessment of artificial intelligence (AI) investment prospects, even as financial conditions tightened."
-      },
-      {
-        "id": 3,
-        "text": "Despite the resilience, underlying vulnerabilities—including elevated global public debt, growing financial interconnectedness linked to AI-related financing, and increasing operational risks driven by cyber-attacks—could amplify global financial stability risks over time."
-      },
-      {
-        "id": 4,
-        "text": "The Indian economy has demonstrated considerable strength and resilience in the midst of substantial global headwinds, anchored by strong macroeconomic fundamentals, sound corporate balance sheets, a well-capitalised banking system and prudent policies."
+        "text": "The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts to the surface of the Moon and establishing a Moon Base."
       },
       {
         "id": 5,
-        "text": "The domestic economy and the financial system, however, remain exposed to geopolitical shocks, and emerging cyber and AI-related risks, warranting continued vigilance."
+        "text": "The authorization act endorses those priorities, including goals for human exploration at the Moon and Mars."
       },
       {
         "id": 6,
-        "text": "The strength of the domestic financial system is underpinned by strong bank and non-bank balance sheets, characterised by adequate capital and liquidity buffers, improved asset quality and sustained profitability."
-      },
-      {
-        "id": 7,
-        "text": "Macro stress tests reaffirm the banking system’s resilience, with aggregate capital ratios remaining well above regulatory minima even under adverse hypothetical scenarios."
+        "text": "Early next year, NASA plans to launch its first Moon Base mission (Moon Base-1) to begin to build America’s enduring presence there."
       },
       {
         "id": 8,
-        "text": "Non-banking financial intermediaries, including non-banking financial companies (NBFCs) and insurance firms, remain financially sound and resilient, supported by strong capitalisation, healthy profitability, low non-performing assets and adequate solvency buffers. (Brij Raj)            Chief General Manager Press Release: 2026-2027/1810 |  |"
+        "text": "The bill underscores and affirms the language in the President’s Executive Order, directing initial elements be in place by Dec. 31, 2030."
+      },
+      {
+        "id": 9,
+        "text": "The bill also highlights continued support of NASA’s CLPS (Commercial Lunar Payload Services) initiative, which calls for purchasing commercial deliveries of science and technology demonstrations to the Moon."
+      },
+      {
+        "id": 11,
+        "text": "Closer to Earth, the authorization act extends U.S. policy to utilize the International Space Station through 2032, while preserving NASA’s flexibility to transition to commercial space stations."
+      },
+      {
+        "id": 14,
+        "text": "It also advances NASA’s space nuclear power and propulsion efforts, including the deployment of a lunar surface reactor by 2030, consistent with the President’s National Space Policy."
       }
     ],
-    "topic": "Reserve Bank of India",
-    "event": "RBI Financial Stability Report (FSR) December 2026 release",
+    "topic": "NASA",
+    "event": "Signing of NASA Authorization Act of 2026",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false
   },
   {
-    "id": "0bb8e5ff7e825c8e842d",
-    "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+    "id": "7f54bf699954e8087974",
+    "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+    "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
     "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0"
+      "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
     ],
-    "published": "2026-12-29T16:25:00+05:30",
+    "published": "2026-12-30T19:21:39+00:00",
     "date_status": "feed_date",
     "classification": {
-      "id": "0bb8e5ff7e825c8e842d",
+      "id": "7f54bf699954e8087974",
       "upsc": 75,
-      "banking": 90,
-      "ssc": 70,
-      "category": "Regulatory Policy",
+      "banking": 0,
+      "ssc": 65,
+      "category": "Science & Technology",
       "eligible": true,
-      "event": "Amendment to Digital Banking Channels Authorisation for Commercial Banks, Dec 2026",
-      "entity": "Reserve Bank of India"
+      "event": "Artemis III SLS short stack tanking test, Jan 2027",
+      "entity": "NASA"
     },
     "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
+      "upsc"
     ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/353 DOR.RAUG.AUT.REC.No.296/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services.\n\nAccordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.\n\nShort Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately.\n\nThe Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8.\n\nThe following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Commercial Banks – Managing Risks in Outsourcing) Directions, 2025 dated November 28, 2025, as amended from time to time. (2) Reserve Bank of India (Commercial Banks - Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Commercial Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (4) Reserve Bank of India (Commercial Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |",
+    "primary_exam": "upsc",
+    "article": "The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission.\n\nNASA/John Kraus Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration.\n\nThe SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.\n\nAt the pad, teams will load the core stage with super-cold liquid hydrogen and liquid oxygen to evaluate the new quick disconnect interfaces that NASA teams manufactured and demonstrate updated propellant loading procedures developed for the short stack configuration.\n\nThe tanking test will include practicing terminal count, which is the final ten minutes of the countdown, bringing the core stage tanks to flight pressure and putting the redesigned quick disconnect interfaces through pressures and loads representative of a launch attempt.\n\nEngineers will measure leakage at the interfaces to verify it remains within allowable limits as the countdown continues to T-30 seconds, or the final 30 seconds before an actual launch would occur.\n\nAt that point, the ground launch sequencer transitions to the automated launch sequencer, demonstrating the automated transition and putting the rocket and ground systems in a safe configuration.\n\nFollowing cutoff after T-30 seconds, teams recycle the clock to T-10 minutes to complete additional test objectives, including a quick disconnect pressurization test of the ground support cryogenic lines to evaluate a method for preventing contamination from entering.\n\nL-32 hours, 50 minutes / T-30H30M and counting The launch team arrives to their console stations (L-32H50M) The countdown clock begins (L-32H40M) Fill the water tank for the sound suppression system (L-31H – L-22H30M) Liquid Oxygen (LOX)/Liquid Hydrogen (LH2) system preparations for vehicle loading (L-32H40M – L-20H40M) The core stage is powered up (L-31H20M – L-30H50M) Final preparations of the four RS-25 engines (L-26H10M – L-21H30M) Charge core stage flight batteries (L-26H40M – L-20H50M) L-11 hours, 30 minutes / T-09H15M and counting All non-essential personnel leave Launch Complex 39B (L-11H30M – L-10H Contingency crew is assembled (L-10H30M) Air-to-gaseous nitrogen (GN2) changeover and vehicle cavity inerting (L-10H20M – L-8H05M) Ground Launch Sequencer (GLS) activation (L-9H15M – 7H45M) L-8 hours, 40 minutes / T-06H20M and holding Launch team conducts a weather and tanking briefing (L-8H40M – L-6H55M) 1-hour 45-minute built in countdown hold begins (L-8H35M – L-6H50M) Verify red crew (L-8H30M) Launch team decides if they are “go” or “no-go” to begin tanking the rocket (L-6H50M) Resume T-Clock from T-6H20M (L-6H50M) L-6 hours, 50 minutes / T-06H20M and counting Core stage LOX transfer line chilldown (L-6H40M – L-6H30M) Core stage LH2 chilldown (L-6H40M – L-6H) Core stage LOX main propulsion system chilldown (L-6H30M – L-5H45M) Core stage LH2 slow fill (L-6H-5H25M) Core stage LOX slow fill (L-5H45M – L-2H40M) Core stage LH2 fast fill (L-5H25M – L-3H50M) Core stage LOX fast fill (L-5H35M – L-5H30M) Core stage LH2 topping (L-3H50M – L3H40M) Core stage LH2 replenish (L-3H40M) Core stage LOX topping (L-2H40M-L-2H30M) L-2 hours, 30 minutes / T-02H and counting Core stage LOX replenish (L-2H30M) All stages replenish (L-2H30M) L-60 minutes / T-30M and counting Launch director brief – Flight vehicle/thermal protection system scan results with the imagery console (L-1H00M) L-40 minutes / T-10M and holding Built in 30-minute countdown hold begins (L-40M/T-10M) L-25 minutes / T-10M and holding Transition team to the Orion to Earth communication loop (L-26M) Terminal count readiness poll (L-17M) T-10 minutes and counting Ground Launch Sequencer (GLS) initiates terminal count (T-10M) Core stage LH2 terminate replenish (T-6M) GLS go for core stage LH2 tank pressurization (T-5M36S) GLS is go for LH2 high flow bleed check (T-4M40S) GLS is go for core stage auxiliary power unit (APU) start (T-4M) Core stage LOX terminate replenish (T-4M) GLS is go for purge sequence 4 (T-3M10S) GLS go for core stage LOX tank pressurization (T-2M50S) Core stage switches to internal power (T-1M30S) GLS sends “go for automated launch sequencer” command (T-33S) Core stage flight computer to automated launching sequencer (T-30S) GLS cutoff (T-29S) Inside the terminal countdown, teams have a few options to hold the count if needed.",
     "article_method": "extractive_modular",
-    "source_hash": "39de52a3ea8fd42665d2c821f099904833714d87f3409b5c9554f1bebf6f6881",
+    "source_hash": "cbe0f5b74e89ea27d1cd9c81ba64b088db51da04e93a2dfe6aec0251c05314cf",
     "selected_sentences": [
       {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/353 DOR.RAUG.AUT.REC.No.296/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services."
+        "id": 1,
+        "text": "The short stack, consisting of the rocket’s core stage and twin solid rocket boosters, will undergo a tanking test to evaluate redesigned propellant loading hardware and demonstrate countdown procedures ahead of the Artemis III mission."
+      },
+      {
+        "id": 2,
+        "text": "NASA/John Kraus Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration."
       },
       {
         "id": 3,
-        "text": "Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified."
-      },
-      {
-        "id": 5,
-        "text": "Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately."
-      },
-      {
-        "id": 7,
-        "text": "The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8."
+        "text": "The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft."
       },
       {
         "id": 8,
-        "text": "The following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Commercial Banks – Managing Risks in Outsourcing) Directions, 2025 dated November 28, 2025, as amended from time to time. (2) Reserve Bank of India (Commercial Banks - Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Commercial Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (4) Reserve Bank of India (Commercial Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |"
+        "text": "At the pad, teams will load the core stage with super-cold liquid hydrogen and liquid oxygen to evaluate the new quick disconnect interfaces that NASA teams manufactured and demonstrate updated propellant loading procedures developed for the short stack configuration."
+      },
+      {
+        "id": 9,
+        "text": "The tanking test will include practicing terminal count, which is the final ten minutes of the countdown, bringing the core stage tanks to flight pressure and putting the redesigned quick disconnect interfaces through pressures and loads representative of a launch attempt."
+      },
+      {
+        "id": 10,
+        "text": "Engineers will measure leakage at the interfaces to verify it remains within allowable limits as the countdown continues to T-30 seconds, or the final 30 seconds before an actual launch would occur."
+      },
+      {
+        "id": 11,
+        "text": "At that point, the ground launch sequencer transitions to the automated launch sequencer, demonstrating the automated transition and putting the rocket and ground systems in a safe configuration."
+      },
+      {
+        "id": 12,
+        "text": "Following cutoff after T-30 seconds, teams recycle the clock to T-10 minutes to complete additional test objectives, including a quick disconnect pressurization test of the ground support cryogenic lines to evaluate a method for preventing contamination from entering."
+      },
+      {
+        "id": 23,
+        "text": "L-32 hours, 50 minutes / T-30H30M and counting The launch team arrives to their console stations (L-32H50M) The countdown clock begins (L-32H40M) Fill the water tank for the sound suppression system (L-31H – L-22H30M) Liquid Oxygen (LOX)/Liquid Hydrogen (LH2) system preparations for vehicle loading (L-32H40M – L-20H40M) The core stage is powered up (L-31H20M – L-30H50M) Final preparations of the four RS-25 engines (L-26H10M – L-21H30M) Charge core stage flight batteries (L-26H40M – L-20H50M) L-11 hours, 30 minutes / T-09H15M and counting All non-essential personnel leave Launch Complex 39B (L-11H30M – L-10H Contingency crew is assembled (L-10H30M) Air-to-gaseous nitrogen (GN2) changeover and vehicle cavity inerting (L-10H20M – L-8H05M) Ground Launch Sequencer (GLS) activation (L-9H15M – 7H45M) L-8 hours, 40 minutes / T-06H20M and holding Launch team conducts a weather and tanking briefing (L-8H40M – L-6H55M) 1-hour 45-minute built in countdown hold begins (L-8H35M – L-6H50M) Verify red crew (L-8H30M) Launch team decides if they are “go” or “no-go” to begin tanking the rocket (L-6H50M) Resume T-Clock from T-6H20M (L-6H50M) L-6 hours, 50 minutes / T-06H20M and counting Core stage LOX transfer line chilldown (L-6H40M – L-6H30M) Core stage LH2 chilldown (L-6H40M – L-6H) Core stage LOX main propulsion system chilldown (L-6H30M – L-5H45M) Core stage LH2 slow fill (L-6H-5H25M) Core stage LOX slow fill (L-5H45M – L-2H40M) Core stage LH2 fast fill (L-5H25M – L-3H50M) Core stage LOX fast fill (L-5H35M – L-5H30M) Core stage LH2 topping (L-3H50M – L3H40M) Core stage LH2 replenish (L-3H40M) Core stage LOX topping (L-2H40M-L-2H30M) L-2 hours, 30 minutes / T-02H and counting Core stage LOX replenish (L-2H30M) All stages replenish (L-2H30M) L-60 minutes / T-30M and counting Launch director brief – Flight vehicle/thermal protection system scan results with the imagery console (L-1H00M) L-40 minutes / T-10M and holding Built in 30-minute countdown hold begins (L-40M/T-10M) L-25 minutes / T-10M and holding Transition team to the Orion to Earth communication loop (L-26M) Terminal count readiness poll (L-17M) T-10 minutes and counting Ground Launch Sequencer (GLS) initiates terminal count (T-10M) Core stage LH2 terminate replenish (T-6M) GLS go for core stage LH2 tank pressurization (T-5M36S) GLS is go for LH2 high flow bleed check (T-4M40S) GLS is go for core stage auxiliary power unit (APU) start (T-4M) Core stage LOX terminate replenish (T-4M) GLS is go for purge sequence 4 (T-3M10S) GLS go for core stage LOX tank pressurization (T-2M50S) Core stage switches to internal power (T-1M30S) GLS sends “go for automated launch sequencer” command (T-33S) Core stage flight computer to automated launching sequencer (T-30S) GLS cutoff (T-29S) Inside the terminal countdown, teams have a few options to hold the count if needed."
       }
     ],
-    "topic": "Reserve Bank of India",
-    "event": "Amendment to Digital Banking Channels Authorisation for Commercial Banks, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "6bd443a9dd980f803cec",
-    "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0"
-    ],
-    "published": "2026-12-29T16:25:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "6bd443a9dd980f803cec",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 70,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "Amendment to Digital Banking Channels Authorisation for Small Finance Banks, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/354 DOR.RAUG.AUT.REC.No.297/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services.\n\nAccordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.\n\nShort Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately.\n\nThe Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8.\n\nThe following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Small Finance Banks – Managing Risks in Outsourcing) Directions, 2025 dated November 28, 2025, as amended from time to time. (2) Reserve Bank of India (Small Finance Banks - Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Small Finance Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (4) Reserve Bank of India (Small Finance Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |",
-    "article_method": "extractive_modular",
-    "source_hash": "357745600c4da1dd0fdd141622f2ea6c6a98ca34ae23f63f1799736691f917a5",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/354 DOR.RAUG.AUT.REC.No.297/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services."
-      },
-      {
-        "id": 3,
-        "text": "Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified."
-      },
-      {
-        "id": 5,
-        "text": "Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately."
-      },
-      {
-        "id": 7,
-        "text": "The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8."
-      },
-      {
-        "id": 8,
-        "text": "The following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Small Finance Banks – Managing Risks in Outsourcing) Directions, 2025 dated November 28, 2025, as amended from time to time. (2) Reserve Bank of India (Small Finance Banks - Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Small Finance Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (4) Reserve Bank of India (Small Finance Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.” (Manoranjan Padhy) Chief General Manager |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "Amendment to Digital Banking Channels Authorisation for Small Finance Banks, Dec 2026",
-    "language": "en",
-    "rights_status": "reuse_permission_review_required",
-    "publication_ready": false
-  },
-  {
-    "id": "fc69e26270fe9b1c02fb",
-    "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
-    "source_url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
-    "source_urls": [
-      "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0"
-    ],
-    "published": "2026-12-29T16:25:00+05:30",
-    "date_status": "feed_date",
-    "classification": {
-      "id": "fc69e26270fe9b1c02fb",
-      "upsc": 75,
-      "banking": 90,
-      "ssc": 70,
-      "category": "Regulatory Policy",
-      "eligible": true,
-      "event": "Amendment to Digital Banking Channels Authorisation for Payments Banks, Dec 2026",
-      "entity": "Reserve Bank of India"
-    },
-    "exam_labels": [
-      "upsc",
-      "banking",
-      "ssc"
-    ],
-    "primary_exam": "banking",
-    "article": "Notifications\n| () | \n| Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/355 DOR.RAUG.AUT.REC.No.298/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services.\n\nAccordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified.\n\nShort Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately.\n\nThe Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8.\n\nThe following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Payment Banks – Managing Risks in Outsourcing) Directions, 2025 dated November 28, 2025, as amended from time to time. (2) Reserve Bank of India (Payments Banks - Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Payments Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (4) Reserve Bank of India (Payments Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.\" (Manoranjan Padhy) Chief General Manager |",
-    "article_method": "extractive_modular",
-    "source_hash": "1d95d44273c4c2755053368c21a38e2a5d96b314230a4a5709e7da0b9d5f3d17",
-    "selected_sentences": [
-      {
-        "id": 0,
-        "text": "Notifications\n| () | \n| Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 | \n| RBI/DOR/2026-27/355 DOR.RAUG.AUT.REC.No.298/24.01.056/2026-27 December 29, 2026 Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026 The Reserve Bank has issued the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Directions, 2025 (“Master Direction”) by consolidating and updating the existing instructions on use of digital channels for providing banking services."
-      },
-      {
-        "id": 3,
-        "text": "Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby issues the Amendment Directions hereinafter specified."
-      },
-      {
-        "id": 5,
-        "text": "Short Title and Commencement (1)These Directions shall be called the Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026. (2)These Directions shall be effective immediately."
-      },
-      {
-        "id": 7,
-        "text": "The Amendment Directions shall modify the Master Direction as under: (i) Paragraph 8 of the Master Direction shall be substituted by the following, namely:- “8."
-      },
-      {
-        "id": 8,
-        "text": "The following instructions shall be applicable for banks offering digital banking services: (1) Guidelines on Outsourcing of Information Technology Services as specified in Reserve Bank of India (Payment Banks – Managing Risks in Outsourcing) Directions, 2025 dated November 28, 2025, as amended from time to time. (2) Reserve Bank of India (Payments Banks - Cybersecurity, Technology: Risk, Resilience and Assurance Framework) Directions, 2026 dated July 31, 2026 as amended from time to time. (3) Reserve Bank of India (Payments Banks - Digital Payment Security Controls) Directions, 2026 dated July 31, 2026 as amended from time to time. (4) Reserve Bank of India (Payments Banks - Fraud Risk Management) Directions, 2026 dated July 31, 2026 as amended from time to time.\" (Manoranjan Padhy) Chief General Manager |"
-      }
-    ],
-    "topic": "Reserve Bank of India",
-    "event": "Amendment to Digital Banking Channels Authorisation for Payments Banks, Dec 2026",
+    "topic": "NASA",
+    "event": "Artemis III SLS short stack tanking test, Jan 2027",
     "language": "en",
     "rights_status": "reuse_permission_review_required",
     "publication_ready": false

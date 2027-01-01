@@ -18033,5 +18033,726 @@
     ],
     "antonym_status": "complete",
     "synonym_status": "complete"
+  },
+  "v8|endorse|verb|formal support": {
+    "hindi_meaning": "समर्थन करना",
+    "english_meaning": "to declare one's public approval or support of",
+    "synonyms": [
+      "support",
+      "approve",
+      "advocate"
+    ],
+    "antonyms": [
+      "oppose",
+      "reject",
+      "condemn"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|enduring presence|phrase|long term existence": {
+    "hindi_meaning": "स्थायी उपस्थिति",
+    "english_meaning": "a lasting or long-term existence in a specific location",
+    "synonyms": [
+      "lasting presence",
+      "permanent existence",
+      "perpetual presence"
+    ],
+    "antonyms": [
+      "transient presence",
+      "fleeting existence",
+      "temporary presence"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|underscore|verb|emphasize importance": {
+    "hindi_meaning": "ज़ोर देना",
+    "english_meaning": "to emphasize or show that something is important",
+    "synonyms": [
+      "emphasize",
+      "highlight",
+      "stress"
+    ],
+    "antonyms": [
+      "understate",
+      "downplay",
+      "ignore"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|affirm|verb|strong assertion": {
+    "hindi_meaning": "पुष्टि करना",
+    "english_meaning": "to state as a fact; assert strongly and publicly",
+    "synonyms": [
+      "assert",
+      "confirm",
+      "validate"
+    ],
+    "antonyms": [
+      "deny",
+      "refute",
+      "contradict"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|executive order|phrase|legal directive": {
+    "hindi_meaning": "कार्यकारी आदेश",
+    "english_meaning": "a rule or order issued by the president to an executive branch of the government and having the force of law",
+    "synonyms": [
+      "directive",
+      "decree",
+      "mandate"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|initiative|noun|strategic plan": {
+    "hindi_meaning": "पहल",
+    "english_meaning": "an act or strategy intended to resolve a difficulty or improve a situation",
+    "synonyms": [
+      "enterprise",
+      "undertaking",
+      "measure"
+    ],
+    "antonyms": [
+      "inaction",
+      "idleness",
+      "passivity"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|utilize|verb|make use of": {
+    "hindi_meaning": "उपयोग करना",
+    "english_meaning": "to make practical and effective use of",
+    "synonyms": [
+      "employ",
+      "exploit",
+      "apply"
+    ],
+    "antonyms": [
+      "waste",
+      "squander",
+      "neglect"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|preserve|verb|maintain state": {
+    "hindi_meaning": "संरक्षित करना",
+    "english_meaning": "maintaining something in its original or existing state",
+    "synonyms": [
+      "maintain",
+      "conserve",
+      "protect"
+    ],
+    "antonyms": [
+      "destroy",
+      "damage",
+      "neglect"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|flexibility|noun|adaptability": {
+    "hindi_meaning": "लचीलापन",
+    "english_meaning": "the ability to be easily modified to respond to altered circumstances",
+    "synonyms": [
+      "adaptability",
+      "pliability",
+      "versatility"
+    ],
+    "antonyms": [
+      "rigidity",
+      "inflexibility",
+      "stiffness"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|transition|verb|change process": {
+    "hindi_meaning": "परिवर्तन करना",
+    "english_meaning": "the process of changing from one state or condition to another",
+    "synonyms": [
+      "transform",
+      "convert",
+      "shift"
+    ],
+    "antonyms": [
+      "remain",
+      "stagnate",
+      "persist"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|propulsion|noun|mechanical movement": {
+    "hindi_meaning": "प्रणोदन",
+    "english_meaning": "the action of driving or pushing forward",
+    "synonyms": [
+      "thrust",
+      "impulsion",
+      "momentum"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|deployment|noun|strategic placement": {
+    "hindi_meaning": "तैनाती",
+    "english_meaning": "the movement of troops or equipment to a place or position for military action or use",
+    "synonyms": [
+      "stationing",
+      "positioning",
+      "allocation"
+    ],
+    "antonyms": [
+      "withdrawal",
+      "retraction",
+      "removal"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|consistent with|phrase|alignment": {
+    "hindi_meaning": "के अनुरूप",
+    "english_meaning": "in agreement with or in line with something",
+    "synonyms": [
+      "compatible with",
+      "congruent with",
+      "accordant with"
+    ],
+    "antonyms": [
+      "inconsistent with",
+      "contradictory to",
+      "conflicting with"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|consist of|phrase|compositional phrase": {
+    "hindi_meaning": "से बना हुआ",
+    "english_meaning": "made up of or composed of specific parts",
+    "synonyms": [
+      "comprising",
+      "composing",
+      "containing"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|undergo|verb|process verb": {
+    "hindi_meaning": "झेलना या अनुभव करना",
+    "english_meaning": "to experience or be subjected to a process or test",
+    "synonyms": [
+      "endure",
+      "sustain",
+      "experience"
+    ],
+    "antonyms": [
+      "avoid",
+      "evade",
+      "escape"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|evaluate|verb|analytical verb": {
+    "hindi_meaning": "मूल्यांकन करना",
+    "english_meaning": "to assess or determine the quality or value of something",
+    "synonyms": [
+      "assess",
+      "appraise",
+      "analyze"
+    ],
+    "antonyms": [
+      "ignore",
+      "neglect",
+      "disregard"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|contamination|noun|scientific term": {
+    "hindi_meaning": "दूषण, संदूषण",
+    "english_meaning": "the action of making something impure or unsuitable",
+    "synonyms": [
+      "pollution",
+      "adulteration"
+    ],
+    "antonyms": [
+      "purification",
+      "cleansing"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|suppression|noun|technical term": {
+    "hindi_meaning": "दमन, रोकथाम",
+    "english_meaning": "the act of preventing or reducing something",
+    "synonyms": [
+      "repression",
+      "restraint",
+      "subjugation"
+    ],
+    "antonyms": [
+      "encouragement",
+      "promotion",
+      "incitement"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|non-essential|adjective|classification adjective": {
+    "hindi_meaning": "गैर-जरूरी, अनावश्यक",
+    "english_meaning": "not absolutely necessary",
+    "synonyms": [
+      "unnecessary",
+      "superfluous",
+      "optional"
+    ],
+    "antonyms": [
+      "essential",
+      "crucial",
+      "vital"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|contingency|noun|risk management term": {
+    "hindi_meaning": "आकस्मिकता, अनिश्चित घटना",
+    "english_meaning": "a future event or circumstance which is possible but cannot be predicted with certainty",
+    "synonyms": [
+      "possibility",
+      "eventuality",
+      "chance"
+    ],
+    "antonyms": [
+      "certainty",
+      "inevitability",
+      "plan"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|inert|noun|chemical technical term": {
+    "hindi_meaning": "निष्क्रिय करना",
+    "english_meaning": "the process of making a space or substance chemically inactive",
+    "synonyms": [
+      "deactivation",
+      "inactivation",
+      "neutralization"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|briefing|noun|professional term": {
+    "hindi_meaning": "संक्षिप्त विवरण, सूचना सत्र",
+    "english_meaning": "a meeting for giving information or instructions",
+    "synonyms": [
+      "instruction",
+      "debrief",
+      "orientation"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|replenish|verb|operational verb": {
+    "hindi_meaning": "पुनः भरना, फिर से भरना",
+    "english_meaning": "to fill something up again",
+    "synonyms": [
+      "refill",
+      "restore"
+    ],
+    "antonyms": [
+      "deplete",
+      "exhaust",
+      "empty"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|thermal protection|noun|engineering technical term": {
+    "hindi_meaning": "तापीय सुरक्षा",
+    "english_meaning": "systems designed to shield against heat",
+    "synonyms": [
+      "heat shielding",
+      "thermal insulation",
+      "heat protection"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|leakage|noun|physical phenomenon": {
+    "hindi_meaning": "रिसाव",
+    "english_meaning": "the accidental escape of a liquid or gas",
+    "synonyms": [
+      "seepage",
+      "escape",
+      "outflow"
+    ],
+    "antonyms": [
+      "containment",
+      "retention"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|allowable limit|phrase|technical specification": {
+    "hindi_meaning": "अनुमेय सीमाएँ",
+    "english_meaning": "the maximum or minimum levels permitted by regulation or design",
+    "synonyms": [
+      "permissible limits",
+      "tolerances",
+      "allowances"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|transition|verb|change verb": {
+    "hindi_meaning": "परिवर्तित होना",
+    "english_meaning": "to change from one state or condition to another",
+    "synonyms": [
+      "transform",
+      "shift",
+      "alter"
+    ],
+    "antonyms": [
+      "stagnate",
+      "remain",
+      "persist"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|automated|adjective|technology adjective": {
+    "hindi_meaning": "स्वचालित",
+    "english_meaning": "operated by largely automatic equipment",
+    "synonyms": [
+      "automatic",
+      "mechanized",
+      "robotic"
+    ],
+    "antonyms": [
+      "manual",
+      "hand-operated"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|cutoff|noun|operational term": {
+    "hindi_meaning": "कटौती या समाप्ति",
+    "english_meaning": "the act of stopping a process or flow",
+    "synonyms": [
+      "interruption",
+      "termination",
+      "discontinuation"
+    ],
+    "antonyms": [
+      "continuation",
+      "extension"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|recycle|verb|operational verb": {
+    "hindi_meaning": "पुनर्चक्रित करना या दोहराना",
+    "english_meaning": "to repeat a process or return to a previous state",
+    "synonyms": [
+      "reiterate",
+      "reprocess",
+      "repeat"
+    ],
+    "antonyms": [
+      "discard",
+      "waste"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|pressurization|noun|engineering technical term": {
+    "hindi_meaning": "दबाव बढ़ाना",
+    "english_meaning": "the act of increasing pressure in a container",
+    "synonyms": [
+      "compression",
+      "pressurizing"
+    ],
+    "antonyms": [
+      "depressurization",
+      "decompression"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|cryogenic|adjective|scientific adjective": {
+    "hindi_meaning": "अति निम्न तापमान संबंधी",
+    "english_meaning": "relating to very low temperatures",
+    "synonyms": [
+      "ultra-low temperature",
+      "subzero"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|readiness poll|noun|operational procedure": {
+    "hindi_meaning": "तैयारी सर्वेक्षण / तत्परता जाँच",
+    "english_meaning": "a formal check to ensure all systems are ready",
+    "synonyms": [
+      "readiness check",
+      "pre-flight check",
+      "status assessment"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|purge sequence|noun|engineering technical term": {
+    "hindi_meaning": "शुद्धिकरण अनुक्रम",
+    "english_meaning": "a series of steps to clear out a system using gas or liquid",
+    "synonyms": [
+      "cleansing cycle",
+      "flushing procedure",
+      "evacuation sequence"
+    ],
+    "antonyms": [
+      "contamination process",
+      "infusion sequence",
+      "filling procedure"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|bipartisan|adjective|political cooperation": {
+    "hindi_meaning": "द्विदलीय",
+    "english_meaning": "involving the agreement or cooperation of two political parties that usually oppose each other's policies",
+    "synonyms": [
+      "multilateral",
+      "collaborative",
+      "joint"
+    ],
+    "antonyms": [
+      "partisan",
+      "unilateral",
+      "nonpartisan"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|authorization|noun|official permission": {
+    "hindi_meaning": "प्राधिकरण या अनुमति",
+    "english_meaning": "the action of giving official permission for something to happen",
+    "synonyms": [
+      "permission",
+      "sanction",
+      "approval"
+    ],
+    "antonyms": [
+      "prohibition",
+      "denial",
+      "veto"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|legislative|adjective|law making": {
+    "hindi_meaning": "विधायी",
+    "english_meaning": "relating to the making of laws",
+    "synonyms": [
+      "statutory",
+      "lawmaking",
+      "parliamentary"
+    ],
+    "antonyms": [
+      "judicial",
+      "executive"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|funding levels|phrase|financial allocation": {
+    "hindi_meaning": "वित्त पोषण स्तर",
+    "english_meaning": "the amount of money allocated for a specific purpose",
+    "synonyms": [
+      "budgetary amounts",
+      "financial allocations",
+      "funding scales"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|fiscal year|phrase|financial period": {
+    "hindi_meaning": "वित्तीय वर्ष",
+    "english_meaning": "a period used by governments and businesses for financial reporting and budgeting",
+    "synonyms": [
+      "fiscal period",
+      "financial year",
+      "accounting period"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|legislation|noun|legal framework": {
+    "hindi_meaning": "विधान या कानून",
+    "english_meaning": "laws, considered collectively",
+    "synonyms": [
+      "statutes",
+      "acts",
+      "regulations"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|aeronautics|noun|aerospace science": {
+    "hindi_meaning": "विमान विज्ञान",
+    "english_meaning": "the science or practice of travel through the air",
+    "synonyms": [
+      "aviation",
+      "aerospace",
+      "flight science"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|policy priorities|phrase|strategic focus": {
+    "hindi_meaning": "नीतिगत प्राथमिकताएं",
+    "english_meaning": "the most important goals or areas of focus within a policy framework",
+    "synonyms": [
+      "strategic objectives",
+      "policy focuses",
+      "key agendas"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|redesign|adjective|modification adjective": {
+    "hindi_meaning": "पुनर्निर्मित",
+    "english_meaning": "having been planned or drawn again to improve something",
+    "synonyms": [
+      "reconfigured",
+      "reworked",
+      "remodelled"
+    ],
+    "antonyms": [
+      "original",
+      "unchanged",
+      "unaltered"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|propellant|noun|aerospace technical term": {
+    "hindi_meaning": "प्रणोदक",
+    "english_meaning": "a substance used to provide thrust for a rocket",
+    "synonyms": [
+      "fuel",
+      "combustant",
+      "driving force"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|rendezvous|noun|aerospace technical term": {
+    "hindi_meaning": "मिलन स्थल या समय",
+    "english_meaning": "a meeting at an agreed time and place, often in space",
+    "synonyms": [
+      "appointment",
+      "meeting",
+      "encounter"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|docking|noun|aerospace technical term": {
+    "hindi_meaning": "संयोजन प्रक्रिया",
+    "english_meaning": "the process of two spacecraft joining together",
+    "synonyms": [
+      "coupling",
+      "joining",
+      "connection"
+    ],
+    "antonyms": [
+      "separation",
+      "detachment",
+      "disconnection"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|comprise|phrase|compositional phrase": {
+    "hindi_meaning": "से बना हुआ",
+    "english_meaning": "made up of or consisting of",
+    "synonyms": [
+      "composed of",
+      "constituted by",
+      "consisting of"
+    ],
+    "antonyms": [
+      "excluded from",
+      "void of",
+      "lacking"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|quick disconnect|noun|engineering technical term": {
+    "hindi_meaning": "त्वरित विच्छेदन",
+    "english_meaning": "a coupling designed for rapid attachment and detachment",
+    "synonyms": [
+      "quick-release coupling",
+      "fast connector",
+      "rapid disconnect"
+    ],
+    "antonyms": [
+      "permanent connection",
+      "fixed coupling",
+      "secure attachment"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|terminal count|noun|aerospace technical term": {
+    "hindi_meaning": "अंतिम गणना",
+    "english_meaning": "the final phase of a countdown before launch",
+    "synonyms": [
+      "final countdown",
+      "concluding phase",
+      "last stage"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|representative of|phrase|comparative phrase": {
+    "hindi_meaning": "का प्रतिनिधि",
+    "english_meaning": "serving as a typical example of something",
+    "synonyms": [
+      "characteristic of",
+      "typical of",
+      "exemplifying"
+    ],
+    "antonyms": [
+      "atypical of",
+      "unrepresentative of",
+      "unlike"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
   }
 }

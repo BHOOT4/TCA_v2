@@ -1,58 +1,16 @@
 {
-  "group_hash": "3254ee213fdb3c2bd118cc87c3968f2010e6db27b920e117cae94324d0593cba",
+  "group_hash": "81531358b1d781c9095e160f2a56c82b42a0590ea875011a68c7cece1fad2bf5",
   "groups": [
     {
-      "id": "487552d8b404e4d4ca0c",
+      "id": "dfdce0165ba5a48d1566",
       "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0"
+        "https://www.nasa.gov/news-release/nasa/"
       ]
     },
     {
-      "id": "814199a6ea944b9ae83b",
+      "id": "7f54bf699954e8087974",
       "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0"
-      ]
-    },
-    {
-      "id": "a4a36776aec69d84eced",
-      "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0"
-      ]
-    },
-    {
-      "id": "fe20e44195e086ef917b",
-      "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0"
-      ]
-    },
-    {
-      "id": "dd48ffc254e194c9f792",
-      "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0"
-      ]
-    },
-    {
-      "id": "0b54eae69e92a5996ff0",
-      "urls": [
-        "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288"
-      ]
-    },
-    {
-      "id": "fc69e26270fe9b1c02fb",
-      "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0"
-      ]
-    },
-    {
-      "id": "6bd443a9dd980f803cec",
-      "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0"
-      ]
-    },
-    {
-      "id": "0bb8e5ff7e825c8e842d",
-      "urls": [
-        "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0"
+        "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
       ]
     }
   ]
