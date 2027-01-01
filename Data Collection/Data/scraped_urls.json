@@ -1,16 +1,5 @@
 {
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0": "2026-12-24",
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0": "2026-12-24",
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0": "2026-12-24",
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0": "2026-12-24",
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0": "2026-12-24",
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0": "2026-12-24",
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0": "2026-12-24",
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13798&Mode=0": "2026-12-24",
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13797&Mode=0": "2026-12-24",
-  "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0": "2026-12-24",
   "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/": "2026-12-26",
-  "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64245": "2026-12-24",
   "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0": "2026-12-27",
   "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0": "2026-12-27",
   "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0": "2026-12-27",
@@ -53,5 +42,15 @@
   "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0": "2026-12-31",
   "https://www.rbi.org.in/scripts/AnnualReportPublications.aspx?Id=24317": "2026-12-30",
   "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288": "2026-12-31",
-  "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286": "2026-12-31"
+  "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64286": "2026-12-31",
+  "https://www.nasa.gov/news-release/nasa/": "2027-01-01",
+  "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/": "2027-01-01",
+  "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/": "2027-01-01",
+  "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/": "2027-01-01",
+  "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/": "2027-01-01",
+  "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/": "2027-01-01",
+  "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/": "2027-01-01",
+  "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/": "2027-01-01",
+  "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/": "2027-01-01",
+  "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/": "2027-01-01"
 }
