@@ -1,8 +1,8 @@
 [
   {
-    "id": "dfdce0165ba5a48d1566",
-    "article_key": "199b8733b605399ffcb604a5f87d2b4ae9238ab57820d59c2994ed19506f1d81",
-    "topic": "national aeronautics and space administration",
+    "id": "41531cae4bd5e841e909",
+    "article_key": "7414011debace0d5c683bb3e66323c60176cc952034dd689a4c01c565ae6a5d2",
+    "topic": "reserve bank of india",
     "static_facts": [],
     "status": "pending",
     "count": 0,
@@ -11,6 +11,15 @@
   {
     "id": "7f54bf699954e8087974",
     "article_key": "b7ba735b2db06b48b4b1b44552450b9a70ce3d23e5ac0ee73d15d59f52d4b2e5",
+    "topic": "national aeronautics and space administration",
+    "static_facts": [],
+    "status": "pending",
+    "count": 0,
+    "review_required": true
+  },
+  {
+    "id": "dfdce0165ba5a48d1566",
+    "article_key": "199b8733b605399ffcb604a5f87d2b4ae9238ab57820d59c2994ed19506f1d81",
     "topic": "national aeronautics and space administration",
     "static_facts": [],
     "status": "pending",

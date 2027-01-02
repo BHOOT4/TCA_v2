@@ -18754,5 +18754,371 @@
     ],
     "antonym_status": "complete",
     "synonym_status": "complete"
+  },
+  "v8|entrepreneurship initiative|noun|policy term": {
+    "hindi_meaning": "उद्यमिता पहल",
+    "english_meaning": "A program designed to support the starting and running of new businesses",
+    "synonyms": [
+      "business startup program",
+      "enterprise scheme",
+      "entrepreneurial venture"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|restructured phase|noun|administrative term": {
+    "hindi_meaning": "पुनर्गठित चरण",
+    "english_meaning": "A period of time following the reorganization of a program or system",
+    "synonyms": [
+      "reorganized stage",
+      "reformed period",
+      "reconfigured phase"
+    ],
+    "antonyms": [
+      "original phase",
+      "unaltered stage",
+      "initial period"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|credit-linked|adjective|financial term": {
+    "hindi_meaning": "ऋण-संबद्ध",
+    "english_meaning": "Connected to or dependent on the availability of credit",
+    "synonyms": [
+      "credit-based",
+      "loan-dependent",
+      "debt-linked"
+    ],
+    "antonyms": [
+      "unsecured",
+      "non-credit",
+      "cash-based"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|formal financial system|noun|economic term": {
+    "hindi_meaning": "औपचारिक वित्तीय प्रणाली",
+    "english_meaning": "The regulated network of banks and financial institutions",
+    "synonyms": [
+      "regulated financial network",
+      "institutional banking system",
+      "official financial structure"
+    ],
+    "antonyms": [
+      "informal financial sector",
+      "unregulated money market",
+      "shadow banking system"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|accident insurance scheme|noun|insurance term": {
+    "hindi_meaning": "दुर्घटना बीमा योजना",
+    "english_meaning": "A program providing coverage for injuries resulting from accidents",
+    "synonyms": [
+      "accident coverage plan",
+      "casualty insurance program",
+      "accident indemnity scheme"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|contributory pension scheme|noun|social security term": {
+    "hindi_meaning": "अंशदायी पेंशन योजना",
+    "english_meaning": "A retirement plan where both employer and employee make payments",
+    "synonyms": [
+      "contributory retirement plan",
+      "funded pension scheme",
+      "employee-employer pension plan"
+    ],
+    "antonyms": [
+      "non-contributory pension scheme",
+      "unfunded pension scheme"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|unorganised sector|noun|economic term": {
+    "hindi_meaning": "असंगठित क्षेत्र",
+    "english_meaning": "The part of an economy consisting of small-scale, informal businesses",
+    "synonyms": [
+      "informal sector",
+      "unregulated sector",
+      "unstructured economy"
+    ],
+    "antonyms": [
+      "organised sector",
+      "formal sector",
+      "regulated sector"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|cumulative enrolment|noun|statistical term": {
+    "hindi_meaning": "संचयी नामांकन",
+    "english_meaning": "The total number of people registered over a period of time",
+    "synonyms": [
+      "aggregate enrolments",
+      "total registrations",
+      "accumulated enrolments"
+    ],
+    "antonyms": [
+      "individual enrolment",
+      "single registration"
+    ],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|affordable credit|noun|banking term": {
+    "hindi_meaning": "सस्ती ऋण सुविधा",
+    "english_meaning": "Loans provided at interest rates that are manageable for the borrower",
+    "synonyms": [
+      "low-cost credit",
+      "affordable lending",
+      "manageable credit"
+    ],
+    "antonyms": [
+      "predatory lending",
+      "expensive credit",
+      "exorbitant loans"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|financial empowerment|noun|policy term": {
+    "hindi_meaning": "वित्तीय सशक्तिकरण",
+    "english_meaning": "The process of increasing access to and control over financial resources",
+    "synonyms": [
+      "financial autonomy",
+      "economic empowerment",
+      "financial independence"
+    ],
+    "antonyms": [
+      "financial dependency",
+      "economic disenfranchisement",
+      "financial instability"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|loan sanction|phrase|banking term": {
+    "hindi_meaning": "स्वीकृत ऋण",
+    "english_meaning": "The formal approval of a loan application",
+    "synonyms": [
+      "approved loans",
+      "authorized loans",
+      "loan approvals"
+    ],
+    "antonyms": [
+      "loan rejections",
+      "denied loans",
+      "loan refusals"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|loan disburse|phrase|banking term": {
+    "hindi_meaning": "ऋण वितरित किया गया",
+    "english_meaning": "The actual payment of the approved loan amount to the borrower",
+    "synonyms": [
+      "loan paid out",
+      "loan released",
+      "loan distributed"
+    ],
+    "antonyms": [
+      "loan withheld",
+      "loan recalled",
+      "loan frozen"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|facilitate|verb|formal verb": {
+    "hindi_meaning": "सुगम बनाना",
+    "english_meaning": "To make an action or process easier",
+    "synonyms": [
+      "ease",
+      "assist",
+      "expedite"
+    ],
+    "antonyms": [
+      "hinder",
+      "obstruct",
+      "impede"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|enrolment|noun|administrative term": {
+    "hindi_meaning": "नामांकन",
+    "english_meaning": "The action of enrolling or being enrolled in a scheme or program",
+    "synonyms": [
+      "registration",
+      "inscription",
+      "entry"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|integration|noun|technical term": {
+    "hindi_meaning": "एकीकरण",
+    "english_meaning": "The act of combining different parts into a whole",
+    "synonyms": [
+      "unification",
+      "combination",
+      "merger"
+    ],
+    "antonyms": [
+      "separation",
+      "segregation",
+      "division"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|backbone|noun|metaphorical noun": {
+    "hindi_meaning": "मुख्य आधार",
+    "english_meaning": "The main support or most important part of a system",
+    "synonyms": [
+      "foundation",
+      "pillar",
+      "core"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|digital payments ecosystem|noun|fintech term": {
+    "hindi_meaning": "डिजिटल भुगतान पारिस्थितिकी तंत्र",
+    "english_meaning": "The complex network of technologies, institutions, and users involved in digital transactions",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|retail digital transaction|noun|economic term": {
+    "hindi_meaning": "खुदरा डिजिटल लेनदेन",
+    "english_meaning": "Electronic payments made by individual consumers for goods and services",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|real-time payment system|noun|banking technology": {
+    "hindi_meaning": "वास्तविक समय भुगतान प्रणाली",
+    "english_meaning": "A system that processes and settles payments immediately",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|annually renewable|adjective|legal/insurance term": {
+    "hindi_meaning": "वार्षिक रूप से नवीकरणीय",
+    "english_meaning": "A contract or scheme that must be renewed every year",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|financial inclusion index|noun|economic metric": {
+    "hindi_meaning": "वित्तीय समावेशन सूचकांक",
+    "english_meaning": "A metric used to measure the extent to which financial services are available and accessible to all segments of society",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|bank account ownership|noun|banking terminology": {
+    "hindi_meaning": "बैंक खाता स्वामित्व",
+    "english_meaning": "The state of individuals possessing an account within a banking institution",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|strengthen|verb|general verb": {
+    "hindi_meaning": "मजबूत किया",
+    "english_meaning": "To make something more robust or effective",
+    "synonyms": [
+      "fortify",
+      "reinforce",
+      "bolster"
+    ],
+    "antonyms": [
+      "weaken",
+      "undermine",
+      "enfeeble"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|digital financial infrastructure|noun|fintech term": {
+    "hindi_meaning": "डिजिटल वित्तीय बुनियादी ढांचा",
+    "english_meaning": "The underlying technological systems that support digital financial services",
+    "synonyms": [],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "fewer_genuine_equivalents"
+  },
+  "v8|near-universal|adjective|descriptive adjective": {
+    "hindi_meaning": "लगभग सार्वभौमिक",
+    "english_meaning": "Covering almost everyone or everything in a given area",
+    "synonyms": [
+      "ubiquitous",
+      "pervasive",
+      "widespread"
+    ],
+    "antonyms": [
+      "limited",
+      "localized",
+      "restricted"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|inhabit|adjective|demographic term": {
+    "hindi_meaning": "आबाद",
+    "english_meaning": "A place where people live",
+    "synonyms": [
+      "populated",
+      "occupied",
+      "settled"
+    ],
+    "antonyms": [
+      "uninhabited",
+      "desolate",
+      "vacant"
+    ],
+    "antonym_status": "complete",
+    "synonym_status": "complete"
+  },
+  "v8|banking outlet|noun|banking terminology": {
+    "hindi_meaning": "बैंकिंग आउटलेट",
+    "english_meaning": "A physical or digital point of service for banking transactions",
+    "synonyms": [
+      "branch",
+      "service point",
+      "establishment"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
+  },
+  "v8|saturation campaign|noun|policy term": {
+    "hindi_meaning": "संतृप्ति अभियान",
+    "english_meaning": "An initiative aimed at reaching every possible target within a specific area or group",
+    "synonyms": [
+      "comprehensive campaign",
+      "all-out effort",
+      "intensive drive"
+    ],
+    "antonyms": [],
+    "antonym_status": "fewer_genuine_equivalents",
+    "synonym_status": "complete"
   }
 }

@@ -1,54 +1,34 @@
 {
-  "sha256": "1bfb6e39e9cb94420439d2f099e27bc5aeaefda4ab66f6f1fce881afe495b2e0",
+  "sha256": "1d478aa4a694ba953149c9bf52e1434c002262b40fbf7986fe34562ecd4a1b8a",
   "scores": {
-    "14d1b111c80c90fd4c9d": {
-      "id": "14d1b111c80c90fd4c9d",
-      "upsc": 10,
-      "banking": 0,
-      "ssc": 10,
-      "category": "Science & Geography",
-      "eligible": false,
-      "event": "Lenticular cloud formation observation, Sept 2024",
-      "entity": "NASA Earth Observatory"
-    },
-    "ef13f578d656179c02b6": {
-      "id": "ef13f578d656179c02b6",
-      "upsc": 30,
-      "banking": 0,
-      "ssc": 20,
-      "category": "Awards",
-      "eligible": false,
-      "event": "NASA Engineering & Safety Center Honor Awards 2026",
-      "entity": "NASA"
-    },
-    "7f54bf699954e8087974": {
-      "id": "7f54bf699954e8087974",
-      "upsc": 75,
-      "banking": 0,
-      "ssc": 65,
-      "category": "Science & Technology",
+    "41531cae4bd5e841e909": {
+      "id": "41531cae4bd5e841e909",
+      "upsc": 85,
+      "banking": 90,
+      "ssc": 75,
+      "category": "Economy/Social Schemes",
       "eligible": true,
-      "event": "Artemis III SLS short stack tanking test, Jan 2027",
-      "entity": "NASA"
-    },
-    "e8f330877bcfaa6066e1": {
-      "id": "e8f330877bcfaa6066e1",
-      "upsc": 65,
-      "banking": 0,
-      "ssc": 40,
-      "category": "Science & Technology",
-      "eligible": true,
-      "event": "Flammability testing of woven fabrics for high oxygen lunar/Martian environments",
-      "entity": "NASA Engineering and Safety Center"
+      "event": "Nationwide Financial Inclusion Saturation Campaign launch and RBI Financial Inclusion Index update",
+      "entity": "Reserve Bank of India"
     },
     "dfdce0165ba5a48d1566": {
       "id": "dfdce0165ba5a48d1566",
-      "upsc": 85,
+      "upsc": 75,
       "banking": 0,
-      "ssc": 75,
+      "ssc": 0,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "Signing of NASA Authorization Act of 2026",
+      "event": "Signing of NASA Authorization Act of 2026 for FY 2027 funding",
+      "entity": "NASA"
+    },
+    "8540bc570f5eb01f42a6": {
+      "id": "8540bc570f5eb01f42a6",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Science",
+      "eligible": false,
+      "event": "Astronomy Picture of the Day (APOD) feature",
       "entity": "NASA"
     },
     "f4dbb3b399a18bfaade4": {
@@ -56,19 +36,19 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "General Interest",
+      "category": "Science",
       "eligible": false,
-      "event": "Astronomy Picture of the Day",
+      "event": "Astronomy Picture of the Day (APOD) feature",
       "entity": "NASA"
     },
     "de527cdcde2d0b2de42d": {
       "id": "de527cdcde2d0b2de42d",
-      "upsc": 65,
+      "upsc": 40,
       "banking": 0,
       "ssc": 0,
       "category": "Environment",
-      "eligible": true,
-      "event": "40th Anniversary of Montreal Protocol",
+      "eligible": false,
+      "event": "Anniversary of Montreal Protocol and satellite mission milestones",
       "entity": "Montreal Protocol"
     },
     "22f4483aac813a014664": {
@@ -76,19 +56,19 @@
       "upsc": 0,
       "banking": 0,
       "ssc": 0,
-      "category": "General Interest",
+      "category": "Science",
       "eligible": false,
-      "event": "Skywatching Tips",
+      "event": "Monthly skywatching tips and astronomical events",
       "entity": "NASA"
     },
     "868d8377dc25b4ec4538": {
       "id": "868d8377dc25b4ec4538",
-      "upsc": 60,
+      "upsc": 75,
       "banking": 0,
-      "ssc": 50,
+      "ssc": 70,
       "category": "Science & Technology",
       "eligible": true,
-      "event": "Artemis III SLS Rocket Rollout",
+      "event": "NASA Artemis III SLS Short Stack rollout and upcoming tanking test, Dec 2026",
       "entity": "NASA"
     },
     "34babaa6ed0c752203c7": {
@@ -98,7 +78,37 @@
       "ssc": 0,
       "category": "General Interest",
       "eligible": false,
-      "event": "Astronomy Picture of the Day",
+      "event": "Annual summary of rocket launches",
+      "entity": "NASA"
+    },
+    "14d1b111c80c90fd4c9d": {
+      "id": "14d1b111c80c90fd4c9d",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Science",
+      "eligible": false,
+      "event": "Lenticular cloud formation observation in New Zealand",
+      "entity": "NASA Earth Observatory"
+    },
+    "ef13f578d656179c02b6": {
+      "id": "ef13f578d656179c02b6",
+      "upsc": 0,
+      "banking": 0,
+      "ssc": 0,
+      "category": "Awards",
+      "eligible": false,
+      "event": "NASA Engineering & Safety Center Honor Awards 2026",
+      "entity": "NASA"
+    },
+    "7f54bf699954e8087974": {
+      "id": "7f54bf699954e8087974",
+      "upsc": 75,
+      "banking": 0,
+      "ssc": 70,
+      "category": "Science & Technology",
+      "eligible": true,
+      "event": "Artemis III SLS short stack tanking test procedures and objectives",
       "entity": "NASA"
     }
   }

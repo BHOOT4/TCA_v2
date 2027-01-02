@@ -365,5 +365,213 @@
         "key": "v8|consistent with|phrase|alignment"
       }
     ]
+  },
+  "41531cae4bd5e841e909": {
+    "article_key": "7414011debace0d5c683bb3e66323c60176cc952034dd689a4c01c565ae6a5d2",
+    "requests": [
+      {
+        "word": "Financial Inclusion Index",
+        "lemma": "financial inclusion index",
+        "pos": "noun",
+        "sense": "A metric used to measure the extent to which financial services are available and accessible to all segments of society",
+        "key": "v8|financial inclusion index|noun|economic metric"
+      },
+      {
+        "word": "bank account ownership",
+        "lemma": "bank account ownership",
+        "pos": "noun",
+        "sense": "The state of individuals possessing an account within a banking institution",
+        "key": "v8|bank account ownership|noun|banking terminology"
+      },
+      {
+        "word": "strengthened",
+        "lemma": "strengthen",
+        "pos": "verb",
+        "sense": "To make something more robust or effective",
+        "key": "v8|strengthen|verb|general verb"
+      },
+      {
+        "word": "digital financial infrastructure",
+        "lemma": "digital financial infrastructure",
+        "pos": "noun",
+        "sense": "The underlying technological systems that support digital financial services",
+        "key": "v8|digital financial infrastructure|noun|fintech term"
+      },
+      {
+        "word": "near-universal",
+        "lemma": "near-universal",
+        "pos": "adjective",
+        "sense": "Covering almost everyone or everything in a given area",
+        "key": "v8|near-universal|adjective|descriptive adjective"
+      },
+      {
+        "word": "inhabited",
+        "lemma": "inhabit",
+        "pos": "adjective",
+        "sense": "A place where people live",
+        "key": "v8|inhabit|adjective|demographic term"
+      },
+      {
+        "word": "banking outlet",
+        "lemma": "banking outlet",
+        "pos": "noun",
+        "sense": "A physical or digital point of service for banking transactions",
+        "key": "v8|banking outlet|noun|banking terminology"
+      },
+      {
+        "word": "Saturation Campaign",
+        "lemma": "saturation campaign",
+        "pos": "noun",
+        "sense": "An initiative aimed at reaching every possible target within a specific area or group",
+        "key": "v8|saturation campaign|noun|policy term"
+      },
+      {
+        "word": "facilitate",
+        "lemma": "facilitate",
+        "pos": "verb",
+        "sense": "To make an action or process easier",
+        "key": "v8|facilitate|verb|formal verb"
+      },
+      {
+        "word": "enrolment",
+        "lemma": "enrolment",
+        "pos": "noun",
+        "sense": "The action of enrolling or being enrolled in a scheme or program",
+        "key": "v8|enrolment|noun|administrative term"
+      },
+      {
+        "word": "integration",
+        "lemma": "integration",
+        "pos": "noun",
+        "sense": "The act of combining different parts into a whole",
+        "key": "v8|integration|noun|technical term"
+      },
+      {
+        "word": "backbone",
+        "lemma": "backbone",
+        "pos": "noun",
+        "sense": "The main support or most important part of a system",
+        "key": "v8|backbone|noun|metaphorical noun"
+      },
+      {
+        "word": "digital payments ecosystem",
+        "lemma": "digital payments ecosystem",
+        "pos": "noun",
+        "sense": "The complex network of technologies, institutions, and users involved in digital transactions",
+        "key": "v8|digital payments ecosystem|noun|fintech term"
+      },
+      {
+        "word": "retail digital transactions",
+        "lemma": "retail digital transaction",
+        "pos": "noun",
+        "sense": "Electronic payments made by individual consumers for goods and services",
+        "key": "v8|retail digital transaction|noun|economic term"
+      },
+      {
+        "word": "real-time payment system",
+        "lemma": "real-time payment system",
+        "pos": "noun",
+        "sense": "A system that processes and settles payments immediately",
+        "key": "v8|real-time payment system|noun|banking technology"
+      },
+      {
+        "word": "annually renewable",
+        "lemma": "annually renewable",
+        "pos": "adjective",
+        "sense": "A contract or scheme that must be renewed every year",
+        "key": "v8|annually renewable|adjective|legal/insurance term"
+      },
+      {
+        "word": "accident insurance scheme",
+        "lemma": "accident insurance scheme",
+        "pos": "noun",
+        "sense": "A program providing coverage for injuries resulting from accidents",
+        "key": "v8|accident insurance scheme|noun|insurance term"
+      },
+      {
+        "word": "contributory pension scheme",
+        "lemma": "contributory pension scheme",
+        "pos": "noun",
+        "sense": "A retirement plan where both employer and employee make payments",
+        "key": "v8|contributory pension scheme|noun|social security term"
+      },
+      {
+        "word": "unorganised sector",
+        "lemma": "unorganised sector",
+        "pos": "noun",
+        "sense": "The part of an economy consisting of small-scale, informal businesses",
+        "key": "v8|unorganised sector|noun|economic term"
+      },
+      {
+        "word": "cumulative enrolments",
+        "lemma": "cumulative enrolment",
+        "pos": "noun",
+        "sense": "The total number of people registered over a period of time",
+        "key": "v8|cumulative enrolment|noun|statistical term"
+      },
+      {
+        "word": "Affordable Credit",
+        "lemma": "affordable credit",
+        "pos": "noun",
+        "sense": "Loans provided at interest rates that are manageable for the borrower",
+        "key": "v8|affordable credit|noun|banking term"
+      },
+      {
+        "word": "Financial Empowerment",
+        "lemma": "financial empowerment",
+        "pos": "noun",
+        "sense": "The process of increasing access to and control over financial resources",
+        "key": "v8|financial empowerment|noun|policy term"
+      },
+      {
+        "word": "Loans sanctioned",
+        "lemma": "loan sanction",
+        "pos": "phrase",
+        "sense": "The formal approval of a loan application",
+        "key": "v8|loan sanction|phrase|banking term"
+      },
+      {
+        "word": "Loan disbursed",
+        "lemma": "loan disburse",
+        "pos": "phrase",
+        "sense": "The actual payment of the approved loan amount to the borrower",
+        "key": "v8|loan disburse|phrase|banking term"
+      },
+      {
+        "word": "Livelihood",
+        "lemma": "livelihood",
+        "pos": "noun",
+        "sense": "A means of securing the necessities of life",
+        "key": "v8|livelihood|noun|socio-economic term"
+      },
+      {
+        "word": "Entrepreneurship Initiative",
+        "lemma": "entrepreneurship initiative",
+        "pos": "noun",
+        "sense": "A program designed to support the starting and running of new businesses",
+        "key": "v8|entrepreneurship initiative|noun|policy term"
+      },
+      {
+        "word": "restructured phase",
+        "lemma": "restructured phase",
+        "pos": "noun",
+        "sense": "A period of time following the reorganization of a program or system",
+        "key": "v8|restructured phase|noun|administrative term"
+      },
+      {
+        "word": "Credit-Linked",
+        "lemma": "credit-linked",
+        "pos": "adjective",
+        "sense": "Connected to or dependent on the availability of credit",
+        "key": "v8|credit-linked|adjective|financial term"
+      },
+      {
+        "word": "formal financial system",
+        "lemma": "formal financial system",
+        "pos": "noun",
+        "sense": "The regulated network of banks and financial institutions",
+        "key": "v8|formal financial system|noun|economic term"
+      }
+    ]
   }
 }

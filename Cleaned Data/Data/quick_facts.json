@@ -1,36 +1,37 @@
 [
   {
-    "id": "dfdce0165ba5a48d1566",
-    "article_key": "199b8733b605399ffcb604a5f87d2b4ae9238ab57820d59c2994ed19506f1d81",
+    "id": "41531cae4bd5e841e909",
+    "article_key": "7414011debace0d5c683bb3e66323c60176cc952034dd689a4c01c565ae6a5d2",
     "quick_facts": [
-      "President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law on Dec. 30.",
-      "The legislation provides legislative direction and authorizes funding levels for NASA for fiscal year 2027.",
-      "The act supports returning American astronauts to the Moon and establishing a Moon Base.",
-      "The authorization act extends U.S. policy to utilize the International Space Station through 2032."
+      "The Government announced a Nationwide Financial Inclusion Saturation Campaign in October 2026.",
+      "The campaign covers 2.70 lakh Gram Panchayats and Urban Local Bodies from 21 October to 15 January 2027.",
+      "Banks conduct camps to facilitate enrolment under PMJJBY, PMSBY and APY, and the opening of PMJDY accounts.",
+      "As of 25 Dec 2026, PM Mudra Yojana sanctioned 4.18 crore+ loans and disbursed ₹4.06 lakh crore."
     ],
     "fact_evidence": [
       {
-        "text": "President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law on Dec. 30.",
+        "text": "The Government announced a Nationwide Financial Inclusion Saturation Campaign in October 2026.",
         "evidence_ids": [
-          0
+          10
         ]
       },
       {
-        "text": "The legislation provides legislative direction and authorizes funding levels for NASA for fiscal year 2027.",
+        "text": "The campaign covers 2.70 lakh Gram Panchayats and Urban Local Bodies from 21 October to 15 January 2027.",
         "evidence_ids": [
-          0
+          12
         ]
       },
       {
-        "text": "The act supports returning American astronauts to the Moon and establishing a Moon Base.",
+        "text": "Banks conduct camps to facilitate enrolment under PMJJBY, PMSBY and APY, and the opening of PMJDY accounts.",
         "evidence_ids": [
-          1
+          13,
+          14
         ]
       },
       {
-        "text": "The authorization act extends U.S. policy to utilize the International Space Station through 2032.",
+        "text": "As of 25 Dec 2026, PM Mudra Yojana sanctioned 4.18 crore+ loans and disbursed ₹4.06 lakh crore.",
         "evidence_ids": [
-          11
+          15
         ]
       }
     ],
@@ -83,6 +84,45 @@
       }
     ],
     "status": "complete",
+    "verification": "ai_source_check_not_independent"
+  },
+  {
+    "id": "dfdce0165ba5a48d1566",
+    "article_key": "199b8733b605399ffcb604a5f87d2b4ae9238ab57820d59c2994ed19506f1d81",
+    "quick_facts": [
+      "President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law on Dec. 30.",
+      "The legislation provides legislative direction and authorizes funding levels for NASA for fiscal year 2027.",
+      "The act supports returning astronauts to the Moon, establishing a Moon Base, and human exploration at the Moon and Mars.",
+      "The authorization act extends U.S. policy to utilize the International Space Station through 2032."
+    ],
+    "fact_evidence": [
+      {
+        "text": "President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law on Dec. 30.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The legislation provides legislative direction and authorizes funding levels for NASA for fiscal year 2027.",
+        "evidence_ids": [
+          0
+        ]
+      },
+      {
+        "text": "The act supports returning astronauts to the Moon, establishing a Moon Base, and human exploration at the Moon and Mars.",
+        "evidence_ids": [
+          1,
+          5
+        ]
+      },
+      {
+        "text": "The authorization act extends U.S. policy to utilize the International Space Station through 2032.",
+        "evidence_ids": [
+          11
+        ]
+      }
+    ],
+    "status": "insufficient_supported_facts",
     "verification": "ai_source_check_not_independent"
   }
 ]
